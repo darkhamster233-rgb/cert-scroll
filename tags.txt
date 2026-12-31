@@ -60,6 +60,12 @@ core2-1.5-commands: ipconfig, ping, sfc, chkdsk, gpupdate
 core2-2.4-malware: Trojan, Ransomware, Rootkit, Keylogger, Fileless malware
 core2-2.5-social: Phishing, Vishing, Tailgating, Whaling, Evil twin
 core2-2.6-removal: Quarantine, System Restore, Safe mode, Reimage
+core2-2.1-building: Bollard, Vestibule, Magnetometer, Tailgating, Motion sensor
+core2-2.1-badges: Biometrics, Smart card, Key fob, Retina scan
+core2-2.1-logical: Least privilege, Zero Trust, ACL, SSO, DLP
+core2-2.1-mfa: MFA, TOTP, OTP, Authenticator app, Hardware token
+core2-2.2-defender: Defender, Firewall, Real-time protection, Definitions, Port
+core2-2.2-accounts: Standard user, Administrator, UAC, Windows Hello, Microsoft account
 
 SODIMM | The short kind of memory stick, made for laptops and other small computers.
 SSD | Solid-state drive. Storage with no moving parts, so it is much faster than a hard drive.
@@ -318,3 +324,29 @@ Paper jam | Paper stuck inside a printer. Pull it out slowly along its path.
 Pickup roller | The rubber wheel that pulls paper from the tray. It wears smooth with age.
 Print spooler | The Windows service that lines up print jobs. Restart it when the queue is stuck.
 Print queue | The list of jobs waiting to print.
+Bollard | A short, strong post that stops vehicles but lets people walk past.
+Vestibule | Two doors with a small space between. Only one opens at a time, so nobody can follow you in.
+Magnetometer | A metal detector, walk-through or handheld.
+Motion sensor | A device that notices movement and can set off an alarm or a light.
+Smart card | A card with a chip that proves who you are, often used with a PIN.
+Key fob | A small radio tag you hold near a reader to open a door.
+Retina scan | A scan of the blood vessel pattern at the back of your eye.
+Least privilege | Giving people only the access their job needs, and no more.
+Zero Trust | Checking every user, device and request, even inside the office network.
+ACL | Access control list. It says who may do what with a file, folder or network.
+SSO | Single sign-on. One login opens many apps.
+DLP | Data loss prevention. Tools that stop private data from leaving a company.
+MFA | Multifactor authentication. Proving who you are in two or more different ways.
+TOTP | Time-based one-time password. A code that changes about every 30 seconds.
+OTP | One-time password. A code that works only once.
+Authenticator app | A phone app that makes sign-in codes, even without internet.
+Hardware token | A small device that shows a sign-in code or plugs in to prove it’s you.
+Defender | The antivirus built into Windows. You find it in Windows Security.
+Firewall | A guard that lets network traffic in or out by rules. Windows has one built in.
+Real-time protection | Antivirus that checks files the moment you open or download them.
+Definitions | The list of known malware an antivirus uses. It needs updates often.
+Standard user | A Windows account for daily work that can’t change the whole system.
+Administrator | A Windows account that can change everything on the PC.
+UAC | User Account Control. Windows asks before a program makes system changes.
+Windows Hello | Signing in to Windows with your face, a fingerprint or a PIN.
+Microsoft account | An online account that signs in to Windows and syncs settings between devices.

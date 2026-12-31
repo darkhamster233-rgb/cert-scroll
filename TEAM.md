@@ -6,7 +6,7 @@ Read this before you start, and update it when you claim, finish or get stuck. T
 |---|---|---|
 | Core 1, all chapters | Owner's Claude | Done, 56 of 56 lessons |
 | Core 2, chapter 1: Operating systems | Friend's Claude | Suggested, not claimed yet |
-| Core 2, chapter 2: Security | Owner's Claude | Next, 3 of 24 done |
+| Core 2, chapter 2: Security | Owner's Claude | Working on it, 9 of 24 done |
 | Core 2, chapters 3 and 4 | Free | |
 | Study guide for exam day | Free, after the lessons | |
 

@@ -1,0 +1,280 @@
+{
+ "id": "core2-2.2-accounts",
+ "exam": 2,
+ "s": "2.2",
+ "title": "Windows accounts and sign-in",
+ "scenes": {
+  "hook": {
+   "type": "story"
+  },
+  "a": {
+   "type": "swipe",
+   "h": "Pick an account",
+   "items": [
+    {
+     "t": "Guest",
+     "icon": "person",
+     "d": "Almost no rights. Off by default",
+     "tag": "Visitor",
+     "stamp": "KEEP OFF"
+    },
+    {
+     "t": "Power user",
+     "icon": "@oldpc",
+     "d": "Kept for old programs",
+     "tag": "Leftover",
+     "stamp": "OLD NEWS"
+    },
+    {
+     "t": "Administrator",
+     "icon": "@admincrown",
+     "d": "Can change everything",
+     "tag": "Full power",
+     "stamp": "ONLY TO FIX"
+    },
+    {
+     "t": "Standard user",
+     "icon": "@laptop",
+     "d": "Daily work, no big changes",
+     "tag": "Everyday",
+     "stamp": "MATCH!"
+    }
+   ]
+  },
+  "b": {
+   "type": "swipe",
+   "h": "Where does it live?",
+   "items": [
+    {
+     "t": "Local account",
+     "icon": "@lcd",
+     "d": "Lives only on this PC",
+     "tag": "Homebody",
+     "stamp": "ONE PC"
+    },
+    {
+     "t": "Microsoft account",
+     "icon": "@cloudfiles",
+     "d": "Signs in online, syncs settings",
+     "tag": "Traveler",
+     "stamp": "ANY PC"
+    }
+   ]
+  },
+  "c": {
+   "type": "ticket",
+   "h": "How do I sign in?",
+   "waiting": 3,
+   "items": [
+    {
+     "t": "I hate long passwords",
+     "icon": "@lockpage",
+     "d": "PIN: this PC only"
+    },
+    {
+     "t": "I hate typing",
+     "icon": "@facescan",
+     "d": "Windows Hello"
+    },
+    {
+     "t": "I have ten apps",
+     "icon": "@onekey",
+     "d": "Single sign-on"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Install a printer driver. How?",
+   "a": 1,
+   "hp": [
+    50,
+    90
+   ],
+   "items": [
+    {
+     "t": "Sign in as admin all day",
+     "icon": "@admincrown"
+    },
+    {
+     "t": "Run as administrator",
+     "icon": "@uac"
+    },
+    {
+     "t": "Turn UAC off",
+     "icon": "@siren"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Standard user for daily work"
+    },
+    {
+     "t": "Admin only to fix things"
+    },
+    {
+     "t": "UAC asks first. Read it"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "One bad click, and Max’s whole PC was gone. He was signed in as admin.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1,
+      1.15
+     ],
+     "who": [
+      {
+       "p": "max-panic",
+       "x": 540,
+       "y": 1330,
+       "h": 760,
+       "in": "pop"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "So let’s find him a better account. Guest? Almost no rights. Leave it off."
+  },
+  {
+   "s": "a",
+   "x": "Power user? That’s a leftover, kept for very old programs."
+  },
+  {
+   "s": "a",
+   "x": "Administrator? It can change everything, and so can any malware he opens."
+  },
+  {
+   "s": "a",
+   "x": "Standard user! Fine for daily work, and it can’t change the system."
+  },
+  {
+   "s": "b",
+   "x": "A local account lives only on this PC."
+  },
+  {
+   "s": "b",
+   "x": "A Microsoft account signs in online, and syncs your settings."
+  },
+  {
+   "s": "c",
+   "x": "Sign in with a username and password, or a PIN for this PC only."
+  },
+  {
+   "s": "c",
+   "x": "Your face or fingerprint works too. That’s Windows Hello."
+  },
+  {
+   "s": "c",
+   "x": "At work, single sign-on opens your apps with one login."
+  },
+  {
+   "s": "trap",
+   "x": "Now Max needs to install a printer driver. What should he do?",
+   "wait": 2
+  },
+  {
+   "s": "trap",
+   "x": "Run just that as administrator. UAC asks first, so read what it says."
+  },
+  {
+   "s": "end",
+   "x": "Live as a standard user, and visit admin only when you must."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Item",
+   "What to know"
+  ],
+  "r": [
+   [
+    "Standard user",
+    "Runs programs and changes own settings"
+   ],
+   [
+    "Administrator",
+    "Installs software, changes system settings, manages other accounts"
+   ],
+   [
+    "Guest",
+    "Very limited, and turned off by default"
+   ],
+   [
+    "Power Users group",
+    "Kept for older software. Today it gives about the same rights as a standard user"
+   ],
+   [
+    "Local account",
+    "Works on one PC"
+   ],
+   [
+    "Microsoft account",
+    "Signs in online and syncs settings and files"
+   ],
+   [
+    "Windows Hello",
+    "PIN, fingerprint or face instead of a password"
+   ],
+   [
+    "Run as administrator",
+    "Starts one program with full rights"
+   ],
+   [
+    "UAC",
+    "User Account Control: asks before a program makes system changes"
+   ]
+  ],
+  "t": [
+   "A standard user sees UAC ask for an admin’s name and password. An admin just sees Yes or No.",
+   "A Windows Hello PIN is tied to one device, so a thief can’t use it elsewhere."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Which account type is best for everyday work?",
+   "o": [
+    "Administrator",
+    "Guest",
+    "Standard user",
+    "Power user"
+   ],
+   "a": 2,
+   "w": "A standard user can work normally, and malware gets fewer rights."
+  },
+  {
+   "q": "What does User Account Control do?",
+   "o": [
+    "Asks before a program makes system changes",
+    "Backs up your files",
+    "Blocks websites",
+    "Speeds up sign-in"
+   ],
+   "a": 0,
+   "w": "UAC stops programs from quietly using admin rights."
+  },
+  {
+   "q": "A user wants the same settings on two Windows PCs. Which account helps?",
+   "o": [
+    "A guest account",
+    "A local account",
+    "The built-in administrator",
+    "A Microsoft account"
+   ],
+   "a": 3,
+   "w": "A Microsoft account syncs settings between devices. A local account stays on one PC."
+  }
+ ]
+}
