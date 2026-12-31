@@ -1,0 +1,229 @@
+{
+ "id": "core2-2.6-removal",
+ "exam": 2,
+ "s": "2.6",
+ "title": "Removing malware in order",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Clean it in order",
+   "items": [
+    {
+     "t": "Isolate",
+     "icon": "cut"
+    },
+    {
+     "t": "Clean",
+     "icon": "shield"
+    },
+    {
+     "t": "Teach",
+     "icon": "person"
+    }
+   ]
+  },
+  "a": {
+   "type": "steps",
+   "h": "First, contain it",
+   "items": [
+    {
+     "t": "Verify the symptoms",
+     "d": "Is it really malware?"
+    },
+    {
+     "t": "Quarantine the PC",
+     "d": "Take it off the network"
+    },
+    {
+     "t": "Turn off System Restore",
+     "d": "Old restore points can be infected"
+    },
+    {
+     "t": "Update, then scan",
+     "d": "In safe mode if needed"
+    }
+   ]
+  },
+  "b": {
+   "type": "steps",
+   "h": "Then, recover",
+   "items": [
+    {
+     "t": "Reimage if needed",
+     "d": "The surest way to be clean"
+    },
+    {
+     "t": "Schedule scans, update",
+     "d": "Keep it from coming back"
+    },
+    {
+     "t": "Turn System Restore on",
+     "d": "Make a fresh restore point"
+    },
+    {
+     "t": "Teach the user",
+     "d": "Always the last step"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "It’s malware. Next?",
+   "items": [
+    {
+     "t": "Isolate",
+     "icon": "cut",
+     "d": "Quarantine, not a scan"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Verify, then quarantine"
+    },
+    {
+     "t": "Restore off, clean, restore on"
+    },
+    {
+     "t": "Teach the user last"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "The exam loves this one: malware removal, in the right order."
+  },
+  {
+   "s": "a",
+   "x": "First, verify the symptoms."
+  },
+  {
+   "s": "a",
+   "x": "Quarantine the PC. Take it off the network."
+  },
+  {
+   "s": "a",
+   "x": "Turn off System Restore, so nothing infected is saved."
+  },
+  {
+   "s": "a",
+   "x": "Update the anti-malware tool, then scan and remove."
+  },
+  {
+   "s": "b",
+   "x": "If it’s still not clean, reimage it."
+  },
+  {
+   "s": "b",
+   "x": "Schedule scans and install updates."
+  },
+  {
+   "s": "b",
+   "x": "Turn System Restore on, and make a new restore point."
+  },
+  {
+   "s": "b",
+   "x": "Last, teach the user."
+  },
+  {
+   "s": "trap",
+   "x": "You’ve verified it’s malware. What’s next? Quarantine, not a scan."
+  },
+  {
+   "s": "end",
+   "x": "Verify, quarantine, restore off, clean, restore on, teach."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Order",
+   "Step"
+  ],
+  "r": [
+   [
+    "1",
+    "Investigate and verify the symptoms"
+   ],
+   [
+    "2",
+    "Quarantine the infected system"
+   ],
+   [
+    "3",
+    "Disable System Restore (Windows Home)"
+   ],
+   [
+    "4",
+    "Remediate the infected system"
+   ],
+   [
+    "5",
+    "Update the anti-malware software"
+   ],
+   [
+    "6",
+    "Scan and remove (safe mode, preinstallation environment)"
+   ],
+   [
+    "7",
+    "Reimage or reinstall"
+   ],
+   [
+    "8",
+    "Schedule scans and run updates"
+   ],
+   [
+    "9",
+    "Enable System Restore and create a restore point (Windows Home)"
+   ],
+   [
+    "10",
+    "Educate the end user"
+   ]
+  ],
+  "t": [
+   "Some study guides merge steps and count fewer. The order stays the same.",
+   "Once malware is confirmed, disconnect the network cable or Wi-Fi so it can’t spread."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You’ve confirmed that a PC has malware. What do you do next?",
+   "o": [
+    "Run a full scan",
+    "Teach the user",
+    "Take it off the network",
+    "Create a restore point"
+   ],
+   "a": 2,
+   "w": "Quarantine comes right after verifying, so the infection can’t spread."
+  },
+  {
+   "q": "Why is System Restore turned off before cleaning?",
+   "o": [
+    "It slows the scan",
+    "Restore points can hold the infection",
+    "It needs the internet",
+    "It deletes user files"
+   ],
+   "a": 1,
+   "w": "Restoring an infected point later would bring the malware back."
+  },
+  {
+   "q": "The PC is clean, updated and has a new restore point. What is the last step?",
+   "o": [
+    "Quarantine it",
+    "Reimage it",
+    "Educate the user",
+    "Disable System Restore"
+   ],
+   "a": 2,
+   "w": "Teaching the user how it happened is the final step."
+  }
+ ]
+}

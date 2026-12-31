@@ -1,0 +1,142 @@
+{
+ "id": "core1-3.4-raid",
+ "exam": 1,
+ "s": "3.4",
+ "title": "RAID in a minute",
+ "film": "raid",
+ "lines": [
+  {
+   "s": "hook",
+   "x": "RAID is several drives working as one. Here are the five levels to know."
+  },
+  {
+   "s": "r0",
+   "x": "RAID 0 stripes. It splits your files across the drives."
+  },
+  {
+   "s": "r0",
+   "x": "It’s fast, but one dead drive, and it’s all gone.",
+   "cue": "fail"
+  },
+  {
+   "s": "r1",
+   "x": "RAID 1 mirrors. Two drives, two full copies."
+  },
+  {
+   "s": "r1",
+   "x": "One can die. The price is half your space.",
+   "cue": "fail"
+  },
+  {
+   "s": "r5",
+   "x": "RAID 5 adds parity: math that rebuilds a missing piece."
+  },
+  {
+   "s": "r5",
+   "x": "Use three drives or more, and it survives losing one.",
+   "cue": "fail"
+  },
+  {
+   "s": "r6",
+   "x": "RAID 6 doubles the parity."
+  },
+  {
+   "s": "r6",
+   "x": "Use four or more, and it survives losing any two.",
+   "cue": "fail"
+  },
+  {
+   "s": "r10",
+   "x": "RAID 10 stripes across mirrored pairs, so it’s fast and safe."
+  },
+  {
+   "s": "r10",
+   "x": "But each pair can only lose one drive.",
+   "cue": "fail"
+  },
+  {
+   "s": "end",
+   "x": "And RAID is never a backup. Delete a file, and it’s deleted everywhere."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Level",
+   "Drives",
+   "Can lose",
+   "Space you keep"
+  ],
+  "r": [
+   [
+    "RAID 0, stripes",
+    "2+",
+    "None",
+    "All of it"
+   ],
+   [
+    "RAID 1, mirrors",
+    "2",
+    "1",
+    "Half"
+   ],
+   [
+    "RAID 5, one parity",
+    "3+",
+    "1",
+    "All but one drive"
+   ],
+   [
+    "RAID 6, two parities",
+    "4+",
+    "Any 2",
+    "All but two drives"
+   ],
+   [
+    "RAID 10, mirrored pairs, striped",
+    "4+",
+    "1 per pair",
+    "Half"
+   ]
+  ],
+  "t": [
+   "Space for RAID 5: drives minus one, times the size. Four 2 TB drives give 6 TB.",
+   "Space for RAID 6: drives minus two, times the size. Four 2 TB drives give 4 TB.",
+   "RAID is not a backup. It covers a dead drive, not deleted files, malware or a fire."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You have four drives, and any two of them must be able to fail. Which level do you pick?",
+   "o": [
+    "RAID 0",
+    "RAID 5",
+    "RAID 6",
+    "RAID 10"
+   ],
+   "a": 2,
+   "w": "RAID 6 keeps two sets of parity. RAID 10 can lose two drives as well, but not if both are in the same mirrored pair."
+  },
+  {
+   "q": "Four 2 TB drives run in RAID 5. How much space can you use?",
+   "o": [
+    "8 TB",
+    "6 TB",
+    "4 TB",
+    "2 TB"
+   ],
+   "a": 1,
+   "w": "One drive’s worth goes to parity. Three drives times 2 TB leaves 6 TB."
+  },
+  {
+   "q": "A client has RAID 1 and deletes a folder by mistake. What gets it back?",
+   "o": [
+    "The second drive",
+    "A RAID rebuild",
+    "A backup",
+    "Swapping the drives"
+   ],
+   "a": 2,
+   "w": "The mirror copies the delete at once. Only a separate backup still has the folder."
+  }
+ ]
+}

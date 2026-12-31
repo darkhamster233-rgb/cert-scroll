@@ -1,0 +1,273 @@
+{
+ "id": "core1-2.1-ports",
+ "exam": 1,
+ "s": "2.1",
+ "title": "Ports worth knowing",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Ports are door numbers",
+   "items": [
+    {
+     "t": "Web",
+     "icon": "globe"
+    },
+    {
+     "t": "Mail",
+     "icon": "mail"
+    },
+    {
+     "t": "Remote",
+     "icon": "screen"
+    }
+   ]
+  },
+  "a": {
+   "type": "list",
+   "h": "Remote and web",
+   "items": [
+    {
+     "t": "22 SSH",
+     "icon": "lock",
+     "d": "Encrypted command line"
+    },
+    {
+     "t": "23 Telnet",
+     "icon": "term",
+     "d": "The same, in plain text"
+    },
+    {
+     "t": "80 HTTP",
+     "icon": "globe",
+     "d": "Web pages, not encrypted"
+    },
+    {
+     "t": "443 HTTPS",
+     "icon": "shield",
+     "d": "Web pages, encrypted"
+    }
+   ]
+  },
+  "b": {
+   "type": "list",
+   "h": "Mail and network",
+   "items": [
+    {
+     "t": "25 SMTP",
+     "icon": "up",
+     "d": "Sends mail"
+    },
+    {
+     "t": "110 POP3 and 143 IMAP",
+     "icon": "down",
+     "d": "Fetch mail"
+    },
+    {
+     "t": "53 DNS",
+     "icon": "tag",
+     "d": "Finds names"
+    },
+    {
+     "t": "67 and 68 DHCP",
+     "icon": "box",
+     "d": "Hand out addresses"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "The look-alikes",
+   "items": [
+    {
+     "t": "389 or 3389",
+     "icon": "eye",
+     "d": "389 is not 3389"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Learn them in pairs"
+    },
+    {
+     "t": "22 safe, 23 not"
+    },
+    {
+     "t": "443 safe, 80 not"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "A port is a door number. It tells a computer which service you want."
+  },
+  {
+   "s": "a",
+   "x": "Port 22 is SSH, an encrypted command line."
+  },
+  {
+   "s": "a",
+   "x": "23 is Telnet. Same job, but anyone can read it."
+  },
+  {
+   "s": "a",
+   "x": "80 is the plain web."
+  },
+  {
+   "s": "a",
+   "x": "443 is the encrypted web."
+  },
+  {
+   "s": "b",
+   "x": "25 sends mail."
+  },
+  {
+   "s": "b",
+   "x": "110 and 143 fetch it."
+  },
+  {
+   "s": "b",
+   "x": "53 is DNS, for names."
+  },
+  {
+   "s": "b",
+   "x": "67 and 68 are DHCP, for addresses."
+  },
+  {
+   "s": "trap",
+   "x": "Watch the look-alikes. 389 is LDAP, which looks people up."
+  },
+  {
+   "s": "trap",
+   "x": "3389 is RDP, which controls a Windows desktop."
+  },
+  {
+   "s": "end",
+   "x": "Learn them in pairs, safe and unsafe, and they stick."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Port",
+   "Name",
+   "What it does"
+  ],
+  "r": [
+   [
+    "20, 21",
+    "FTP",
+    "Moves files (20 data, 21 control)"
+   ],
+   [
+    "22",
+    "SSH",
+    "Encrypted command line"
+   ],
+   [
+    "23",
+    "Telnet",
+    "Command line in plain text"
+   ],
+   [
+    "25",
+    "SMTP",
+    "Sends mail"
+   ],
+   [
+    "53",
+    "DNS",
+    "Turns names into addresses"
+   ],
+   [
+    "67, 68",
+    "DHCP",
+    "Hands out addresses (67 server, 68 client)"
+   ],
+   [
+    "80",
+    "HTTP",
+    "Web, not encrypted"
+   ],
+   [
+    "110",
+    "POP3",
+    "Fetches mail"
+   ],
+   [
+    "143",
+    "IMAP",
+    "Fetches mail and keeps it in sync"
+   ],
+   [
+    "137, 139",
+    "NetBIOS",
+    "Older Windows sharing"
+   ],
+   [
+    "389",
+    "LDAP",
+    "Looks up users in a directory"
+   ],
+   [
+    "443",
+    "HTTPS",
+    "Web, encrypted"
+   ],
+   [
+    "445",
+    "SMB",
+    "Windows file sharing"
+   ],
+   [
+    "3389",
+    "RDP",
+    "Controls a Windows desktop"
+   ]
+  ],
+  "t": [
+   "TCP checks that data arrived. UDP just sends it, which suits calls and streaming.",
+   "Encrypted means private on the way. It doesn’t prove the site is honest.",
+   "Practice typing them in the Ports tab."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Users can browse the web but nobody can open the company file share. Which port should you check?",
+   "o": [
+    "tcp/443",
+    "tcp/445",
+    "tcp/25",
+    "tcp/22"
+   ],
+   "a": 1,
+   "w": "Windows file sharing (SMB) uses 445. Browsing works, so 80 and 443 are open."
+  },
+  {
+   "q": "Which port should replace Telnet for managing a switch?",
+   "o": [
+    "21",
+    "23",
+    "22",
+    "80"
+   ],
+   "a": 2,
+   "w": "SSH on 22 does the same job as Telnet, but encrypted."
+  },
+  {
+   "q": "A technician needs to control a Windows desktop from home. Which port is used?",
+   "o": [
+    "389",
+    "3389",
+    "143",
+    "53"
+   ],
+   "a": 1,
+   "w": "RDP is 3389. Port 389 is LDAP, the directory lookup."
+  }
+ ]
+}

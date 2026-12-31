@@ -1,0 +1,257 @@
+{
+ "id": "core1-2.3-services",
+ "exam": 1,
+ "s": "2.3",
+ "title": "Who does what on a network",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "The quiet servers",
+   "items": [
+    {
+     "t": "Names",
+     "icon": "globe"
+    },
+    {
+     "t": "Files",
+     "icon": "folder"
+    },
+    {
+     "t": "Logs",
+     "icon": "log"
+    }
+   ]
+  },
+  "a": {
+   "type": "list",
+   "h": "Server roles",
+   "items": [
+    {
+     "t": "DNS",
+     "icon": "globe",
+     "d": "Turns names into addresses"
+    },
+    {
+     "t": "DHCP",
+     "icon": "box",
+     "d": "Hands out addresses"
+    },
+    {
+     "t": "File and print",
+     "icon": "folder",
+     "d": "Shared folders and printers"
+    },
+    {
+     "t": "AAA",
+     "icon": "key",
+     "d": "Who you are, what you may do"
+    },
+    {
+     "t": "Syslog",
+     "icon": "log",
+     "d": "Collects every device’s logs"
+    }
+   ]
+  },
+  "b": {
+   "type": "duo",
+   "h": "In the middle",
+   "items": [
+    {
+     "t": "Proxy",
+     "icon": "person",
+     "d": "Makes requests for you"
+    },
+    {
+     "t": "Load balancer",
+     "icon": "scale",
+     "d": "Shares work across servers"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Factory systems",
+   "items": [
+    {
+     "t": "SCADA",
+     "icon": "plant",
+     "d": "Keep it off the office network"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "DNS finds"
+    },
+    {
+     "t": "DHCP gives"
+    },
+    {
+     "t": "AAA checks"
+    },
+    {
+     "t": "Syslog remembers"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Every office network runs on a few quiet servers."
+  },
+  {
+   "s": "a",
+   "x": "DNS turns names into addresses."
+  },
+  {
+   "s": "a",
+   "x": "DHCP hands those addresses out."
+  },
+  {
+   "s": "a",
+   "x": "File and print servers share folders and printers."
+  },
+  {
+   "s": "a",
+   "x": "An AAA server checks who you are, and what you may do.",
+   "say": "A triple A server checks who you are, and what you may do."
+  },
+  {
+   "s": "a",
+   "x": "Syslog collects logs from every device."
+  },
+  {
+   "s": "b",
+   "x": "Some sit in the middle. A proxy makes requests for you."
+  },
+  {
+   "s": "b",
+   "x": "A load balancer spreads the work across several servers."
+  },
+  {
+   "s": "trap",
+   "x": "SCADA systems run factories and power plants."
+  },
+  {
+   "s": "trap",
+   "x": "They’re often old, so keep them off the office network."
+  },
+  {
+   "s": "end",
+   "x": "DNS finds, DHCP gives, AAA checks, and syslog remembers.",
+   "say": "D N S finds, D H C P gives, triple A checks, and syslog remembers."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Service",
+   "Job"
+  ],
+  "r": [
+   [
+    "DNS",
+    "Turns names into IP addresses"
+   ],
+   [
+    "DHCP",
+    "Gives each device an IP address"
+   ],
+   [
+    "File server",
+    "Stores shared folders"
+   ],
+   [
+    "Print server",
+    "Queues and shares printers"
+   ],
+   [
+    "Mail server",
+    "Sends and stores email"
+   ],
+   [
+    "Web server",
+    "Serves web pages"
+   ],
+   [
+    "AAA",
+    "Authentication, authorization, accounting"
+   ],
+   [
+    "Syslog",
+    "Collects logs in one place"
+   ],
+   [
+    "NTP server",
+    "Keeps every clock in sync"
+   ],
+   [
+    "Database server",
+    "Stores structured data for apps"
+   ],
+   [
+    "Proxy",
+    "Makes requests on a user’s behalf"
+   ],
+   [
+    "Load balancer",
+    "Spreads traffic across servers"
+   ],
+   [
+    "Spam gateway",
+    "Filters mail before it arrives"
+   ],
+   [
+    "UTM",
+    "Several security tools in one box"
+   ],
+   [
+    "SCADA",
+    "Controls industrial equipment"
+   ]
+  ],
+  "t": [
+   "Can open sites by IP address but not by name? Suspect DNS.",
+   "Old and industrial devices often can’t be patched, so put them on their own network segment."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Users can reach a site by its IP address but not by its name. Which service has failed?",
+   "o": [
+    "DHCP",
+    "DNS",
+    "Syslog",
+    "Proxy"
+   ],
+   "a": 1,
+   "w": "DNS turns the name into an address. The address itself still works."
+  },
+  {
+   "q": "A busy web shop needs to split visitors across four servers. What does that?",
+   "o": [
+    "Load balancer",
+    "Print server",
+    "Spam gateway",
+    "AAA server"
+   ],
+   "a": 0,
+   "w": "A load balancer sends each request to a server that has room."
+  },
+  {
+   "q": "Where should you look for logs from every switch and firewall at once?",
+   "o": [
+    "File server",
+    "DHCP server",
+    "Syslog server",
+    "Mail server"
+   ],
+   "a": 2,
+   "w": "Devices send their logs to the syslog server, so you search one place."
+  }
+ ]
+}

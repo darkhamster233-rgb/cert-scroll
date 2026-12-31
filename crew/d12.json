@@ -1,0 +1,736 @@
+[
+ {
+  "s": "1.1",
+  "k": "ticket",
+  "who": "Field sales rep",
+  "q": "My trackpad is slowly rising out of the laptop, and the lid won't close flat. It still works, so I kept using it. What should happen first?",
+  "o": [
+   "Press the case shut and reseat the trackpad",
+   "Drain the battery to zero, then recalibrate it",
+   "Stop using it and replace the swollen battery",
+   "Update the trackpad driver and restart"
+  ],
+  "a": 2,
+  "w": "The battery sits under the trackpad. A swollen lithium battery is a fire risk, so it gets replaced, never pressed flat or charged again."
+ },
+ {
+  "s": "1.1",
+  "k": "swipe",
+  "q": "You should drain a lithium-ion laptop battery to 0% before every charge.",
+  "a": false,
+  "w": "That advice came from old nickel-cadmium batteries. Lithium-ion has no memory effect, and constant deep drains wear it out faster."
+ },
+ {
+  "s": "1.1",
+  "k": "order",
+  "q": "Swap a laptop's M.2 SSD. Put the steps in order.",
+  "i": [
+   "Shut down and unplug the charger",
+   "Remove the bottom cover",
+   "Disconnect the internal battery",
+   "Unscrew and remove the old SSD",
+   "Insert and screw down the new SSD",
+   "Close it up and check the BIOS sees it"
+  ],
+  "w": "Unplugging the charger isn't enough, because the battery still feeds the board. Disconnect it before you touch any other part."
+ },
+ {
+  "s": "1.1",
+  "k": "ticket",
+  "who": "Hospital IT lead",
+  "q": "Nurses share laptops and hate typing passwords. They want to tap their staff badge on the laptop to sign in. What must the laptop have?",
+  "o": [
+   "A built-in NFC scanner",
+   "A fingerprint reader",
+   "A second Bluetooth radio",
+   "An infrared webcam"
+  ],
+  "a": 0,
+  "w": "Badge taps use near-field communication. A badge is something you have, while a fingerprint or face is something you are."
+ },
+ {
+  "s": "1.1",
+  "k": "fact",
+  "q": "Why won't a printed photo unlock a Windows Hello laptop?",
+  "w": "Windows Hello face sign-in uses an infrared camera, and a printed photo doesn't look like a real face in infrared. It's also why an ordinary webcam can't do it. If face sign-in is missing, check the hardware first."
+ },
+ {
+  "s": "1.2",
+  "k": "ticket",
+  "who": "Training coordinator",
+  "q": "My USB-C to HDMI adapter works on my manager's laptop but not on mine. My USB-C port charges fine. What is the most likely cause?",
+  "o": [
+   "My adapter is plugged in upside down",
+   "My HDMI cable needs its own power supply",
+   "My laptop needs a Lightning adapter instead",
+   "My USB-C port doesn't support video output"
+  ],
+  "a": 3,
+  "w": "USB-C is only the plug shape. Some ports carry just power and data, so check the laptop's specs for DisplayPort or Thunderbolt support."
+ },
+ {
+  "s": "1.2",
+  "k": "swipe",
+  "q": "The newest iPhones still charge with a Lightning cable.",
+  "a": false,
+  "w": "Apple moved to USB-C with the iPhone 15. You still need to know Lightning, because plenty of older iPhones and accessories use it."
+ },
+ {
+  "s": "1.2",
+  "k": "match",
+  "q": "Match each job to the connection it uses.",
+  "p": [
+   [
+    "Charge an iPhone 14",
+    "Lightning"
+   ],
+   [
+    "Send music to earbuds",
+    "Bluetooth"
+   ],
+   [
+    "Tap to pay at a till",
+    "NFC"
+   ],
+   [
+    "Charge a 2014 Android",
+    "Micro-USB"
+   ]
+  ],
+  "w": "Range is the clue for wireless: NFC needs a near touch, Bluetooth covers a room. For wired, the age and brand of the phone decide."
+ },
+ {
+  "s": "1.3",
+  "k": "ticket",
+  "who": "Travelling consultant",
+  "q": "I land in Japan tomorrow. I want cheap local data, but my home number has to stay active. My phone supports eSIM. What's the best plan?",
+  "o": [
+   "Take out the eSIM and swap in a local one",
+   "Add a local eSIM plan next to my home line",
+   "Use airplane mode and pair with Bluetooth",
+   "Turn on home data roaming and leave it on"
+  ],
+  "a": 1,
+  "w": "An eSIM plan is downloaded, not inserted. Phones with dual-SIM support can use one line for data and keep the other for calls."
+ },
+ {
+  "s": "1.3",
+  "k": "swipe",
+  "q": "In airplane mode, you can turn Wi-Fi back on and still browse.",
+  "a": true,
+  "w": "Airplane mode shuts off the radios, but Wi-Fi and Bluetooth can be switched back on separately. The cellular radio stays off."
+ },
+ {
+  "s": "1.3",
+  "k": "ticket",
+  "who": "HR manager",
+  "q": "Someone just left. Their own phone still has our email and files, plus years of family photos. It's enrolled in our MDM. What do we do?",
+  "o": [
+   "Send a full factory reset to the phone",
+   "Send a selective wipe of company data",
+   "Ask the carrier to block the phone",
+   "Wait for the email password to expire"
+  ],
+  "a": 1,
+  "w": "On a BYOD phone the device belongs to the employee. MDM can remove only the work accounts, apps and files and leave the rest alone."
+ },
+ {
+  "s": "1.3",
+  "k": "match",
+  "q": "Match each worry to the MDM policy that answers it.",
+  "p": [
+   [
+    "Anyone can open the phone",
+    "Required screen lock"
+   ],
+   [
+    "Staff install risky games",
+    "Approved app list"
+   ],
+   [
+    "Photos taken in a lab",
+    "Camera disabled"
+   ],
+   [
+    "Phone left in a taxi",
+    "Remote wipe"
+   ]
+  ],
+  "w": "MDM policies are pushed from one console, so the rule applies to every enrolled phone without anyone touching each one."
+ },
+ {
+  "s": "1.3",
+  "k": "swipe",
+  "q": "You can switch carriers on an eSIM phone without getting a new plastic card.",
+  "a": true,
+  "w": "The eSIM chip stays put and only the carrier profile changes. You download the new one, often by scanning a QR code."
+ },
+ {
+  "s": "1.3",
+  "k": "fact",
+  "q": "Does your phone's GPS need a cell signal?",
+  "w": "No. A GPS receiver only listens to satellites, so it works with no bars at all. Cell towers and Wi-Fi just help it get a location faster and indoors. The map pictures are what need data, unless you download them first."
+ },
+ {
+  "s": "2.1",
+  "k": "ticket",
+  "who": "Print shop owner",
+  "q": "Once my laptop downloads an email, it disappears from my phone. I want every message on both. What do I change?",
+  "o": [
+   "Switch the phone from IMAP to POP3",
+   "Open tcp/25 on the shop's firewall",
+   "Switch the laptop from IMAP to SMTP",
+   "Switch the laptop from POP3 to IMAP"
+  ],
+  "a": 3,
+  "w": "POP3 often downloads mail and deletes it from the server. IMAP keeps mail on the server, so every device sees the same inbox."
+ },
+ {
+  "s": "2.1",
+  "k": "swipe",
+  "q": "POP3 is the protocol that sends your outgoing email.",
+  "a": false,
+  "w": "POP3 and IMAP only collect mail. Sending is SMTP's job, so mail that arrives but won't leave points to an SMTP problem."
+ },
+ {
+  "s": "2.1",
+  "k": "match",
+  "q": "The firewall blocks everything. Match each request to the port to open.",
+  "p": [
+   [
+    "Secure command line",
+    "tcp/22"
+   ],
+   [
+    "Shop on a secure website",
+    "tcp/443"
+   ],
+   [
+    "Open a Windows file share",
+    "tcp/445"
+   ],
+   [
+    "Control a Windows desktop",
+    "tcp/3389"
+   ]
+  ],
+  "w": "SSH, HTTPS, SMB and RDP each listen on their own port. Open only the ones people need and leave the rest closed."
+ },
+ {
+  "s": "2.2",
+  "k": "ticket",
+  "who": "Warehouse supervisor",
+  "q": "We hung three access points in one hall. All are 2.4 GHz, all on channel 6, and all slow. What do you change?",
+  "o": [
+   "Set them to channels 1, 6 and 11",
+   "Set them to channels 5, 6 and 7",
+   "Keep channel 6 and raise the power",
+   "Keep channel 6 and widen it to 40 MHz"
+  ],
+  "a": 0,
+  "w": "At 2.4 GHz, only 1, 6 and 11 don't overlap in North America. More power or wider channels just makes the access points collide more."
+ },
+ {
+  "s": "2.2",
+  "k": "swipe",
+  "q": "6 GHz Wi-Fi reaches farther through walls than 2.4 GHz.",
+  "a": false,
+  "w": "Higher frequencies are absorbed more by walls. 6 GHz wins on speed and space, while 2.4 GHz wins on reach."
+ },
+ {
+  "s": "2.2",
+  "k": "swipe",
+  "q": "A Wi-Fi 6 laptop may be unable to use the 6 GHz band.",
+  "a": true,
+  "w": "The name is a trap. Wi-Fi 6 uses 2.4 and 5 GHz. The E in Wi-Fi 6E is what adds the 6 GHz band."
+ },
+ {
+  "s": "2.2",
+  "k": "fact",
+  "q": "Why does the 6 GHz band feel so empty?",
+  "w": "Only Wi-Fi 6E and Wi-Fi 7 gear can use it, so older devices never join in. It also has far more channels than 2.4 or 5 GHz, with room for very wide ones. The price is shorter range, so you need access points closer together."
+ },
+ {
+  "s": "2.3",
+  "k": "ticket",
+  "who": "Payroll clerk",
+  "q": "After last night's power cut, I can't sign in to the domain. My password is right, but my PC's clock is 20 minutes slow. What's the fix?",
+  "o": [
+   "Clear the PC's local DNS cache",
+   "Renew the PC's DHCP address",
+   "Sync the PC with the NTP server",
+   "Turn off the PC's proxy setting"
+  ],
+  "a": 2,
+  "w": "Windows domain logins use time-stamped tickets, so a clock that is minutes off gets rejected. NTP keeps every device on the same time."
+ },
+ {
+  "s": "2.3",
+  "k": "ticket",
+  "who": "School principal",
+  "q": "Students' web requests should pass through one server that blocks gambling sites and logs what was visited. What do you install?",
+  "o": [
+   "A load balancer",
+   "A syslog server",
+   "A DHCP server",
+   "A proxy server"
+  ],
+  "a": 3,
+  "w": "A proxy makes the web request for the user, so it can check, block and log it. A syslog server stores logs but can't block a site."
+ },
+ {
+  "s": "2.3",
+  "k": "match",
+  "q": "Match each complaint to the service you check first.",
+  "p": [
+   [
+    "Sites open by IP, not name",
+    "DNS"
+   ],
+   [
+    "PC has a 169.254 address",
+    "DHCP"
+   ],
+   [
+    "Log times don't line up",
+    "NTP"
+   ],
+   [
+    "Junk mail floods inboxes",
+    "Spam gateway"
+   ]
+  ],
+  "w": "Each symptom points at one job: finding names, handing out addresses, keeping time or filtering mail."
+ },
+ {
+  "s": "2.3",
+  "k": "fact",
+  "q": "Why does the oldest machine in the building get its own network?",
+  "w": "Legacy and embedded systems, such as an old factory controller, often can't be patched or replaced. IT puts them on a separate segment with tight rules, so a break-in there can't spread to everything else."
+ },
+ {
+  "s": "2.4",
+  "k": "ticket",
+  "who": "Receptionist",
+  "q": "Our printer has a static address, 192.168.1.50. Today a laptop got the same one and printing died. The DHCP pool is .10 to .200. What's the fix?",
+  "o": [
+   "Shorten the DHCP lease time to one hour",
+   "Create a DNS A record for 192.168.1.50",
+   "Exclude 192.168.1.50 from the DHCP scope",
+   "Set the laptop to a static 192.168.1.50"
+  ],
+  "a": 2,
+  "w": "The DHCP server doesn't know about addresses typed in by hand. An exclusion tells it never to hand that one out."
+ },
+ {
+  "s": "2.4",
+  "k": "ticket",
+  "who": "Bakery owner",
+  "q": "We just moved to a new domain. We can send email, but customers' messages to us bounce. Which DNS record do you check first?",
+  "o": [
+   "The DKIM record",
+   "The MX record",
+   "The SPF record",
+   "The CNAME record"
+  ],
+  "a": 1,
+  "w": "Other mail servers look up the MX record to learn where to deliver. SPF and DKIM protect the mail you send, not the mail you get."
+ },
+ {
+  "s": "2.4",
+  "k": "swipe",
+  "q": "Two VLANs on the same switch need a router to talk to each other.",
+  "a": true,
+  "w": "Each VLAN acts like a separate network. Traffic between them has to be routed, by a router or a switch with routing built in."
+ },
+ {
+  "s": "2.4",
+  "k": "match",
+  "q": "Match each DHCP setting to what it does.",
+  "p": [
+   [
+    "Scope",
+    "Range of IPs to hand out"
+   ],
+   [
+    "Exclusion",
+    "IPs never handed out"
+   ],
+   [
+    "Reservation",
+    "Same IP for one device"
+   ],
+   [
+    "Lease time",
+    "How long an IP is kept"
+   ]
+  ],
+  "w": "Exclusions protect addresses you set by hand. Reservations let DHCP do the work while the device still keeps one address."
+ },
+ {
+  "s": "2.4",
+  "k": "order",
+  "q": "Nobody has this .com name cached. Put the DNS lookup in order.",
+  "i": [
+   "The PC checks its own DNS cache",
+   "The PC asks its DNS server",
+   "The DNS server asks a root server",
+   "The DNS server asks the .com server",
+   "It asks the site's own name server",
+   "The PC gets the IP address"
+  ],
+  "w": "Each server only knows who to ask next, from the root down to the domain itself. Caching lets later lookups skip most of this."
+ },
+ {
+  "s": "2.5",
+  "k": "ticket",
+  "who": "Clinic manager",
+  "q": "We want guest and medical devices kept apart on one switch. Your technician finds the switch has no login page and no settings. What's needed?",
+  "o": [
+   "Replace it with a managed switch",
+   "Plug a patch panel in front of it",
+   "Add a PoE injector to the switch",
+   "Connect the guests to higher ports"
+  ],
+  "a": 0,
+  "w": "VLANs have to be configured, and an unmanaged switch has nothing to configure. A managed switch costs more but gives you that control."
+ },
+ {
+  "s": "2.5",
+  "k": "swipe",
+  "q": "It's safe to plug a normal laptop into a standard PoE switch port.",
+  "a": true,
+  "w": "A standard PoE switch checks whether the device wants power before it sends any. The laptop just gets a data connection."
+ },
+ {
+  "s": "2.5",
+  "k": "order",
+  "q": "A web page comes in over fiber. Order the boxes it passes through.",
+  "i": [
+   "Optical network terminal (ONT)",
+   "Router",
+   "Switch",
+   "Access point",
+   "Laptop on Wi-Fi"
+  ],
+  "w": "The ONT turns light into an Ethernet signal, the router moves it onto your network, and the switch passes it to the access point."
+ },
+ {
+  "s": "2.6",
+  "k": "ticket",
+  "who": "Front desk",
+  "q": "Nothing online will load. My PC shows 192.168.4.22, mask 255.255.255.0, and the gateway is blank. What can this PC still reach?",
+  "o": [
+   "Only devices on its own subnet",
+   "Only websites opened by IP address",
+   "Only devices on other subnets",
+   "Only websites that use HTTPS"
+  ],
+  "a": 0,
+  "w": "Local traffic goes straight to the other device. Anything beyond the subnet has to go through the default gateway, and there isn't one."
+ },
+ {
+  "s": "2.6",
+  "k": "swipe",
+  "q": "A 169.254 address means the DHCP server gave the PC a bad address.",
+  "a": false,
+  "w": "It means no DHCP server answered, so the PC made up its own address. Check the cable, the switch and then the DHCP server."
+ },
+ {
+  "s": "2.6",
+  "k": "fact",
+  "q": "Your home IP address is probably the same as a neighbor's.",
+  "w": "Many home routers hand out the same private addresses, such as 192.168.1.x. They never clash because private addresses aren't routed on the internet. NAT swaps them for your router's public address on the way out."
+ },
+ {
+  "s": "2.7",
+  "k": "ticket",
+  "who": "Farm owner",
+  "q": "No cable or fiber out here, and the phone exchange is miles away. I can see a local provider's tower from my roof. Video calls matter most. What fits?",
+  "o": [
+   "Geostationary satellite",
+   "Fixed wireless from a WISP",
+   "DSL on the old phone line",
+   "Dial-up on the phone line"
+  ],
+  "a": 1,
+  "w": "A WISP beams service to a rooftop antenna and has far less delay than a distant satellite. DSL gets worse the farther you are from the exchange."
+ },
+ {
+  "s": "2.7",
+  "k": "swipe",
+  "q": "WLAN is just another way to write WAN.",
+  "a": false,
+  "w": "A WLAN is a local network that happens to be wireless. A WAN links sites that are far apart, usually over wires or fiber."
+ },
+ {
+  "s": "2.7",
+  "k": "fact",
+  "q": "Why do some satellites answer far faster than others?",
+  "w": "Distance. Older services use satellites about 22,000 miles up, so a reply takes half a second or more. Low Earth orbit satellites are only a few hundred miles up and cut most of that delay. Both still need a clear view of the sky."
+ },
+ {
+  "s": "2.8",
+  "k": "ticket",
+  "who": "Junior technician",
+  "q": "I crimped a new patch cable, and the cable tester says pin 3 isn't connected at one end. What do I do now?",
+  "o": [
+   "Squeeze the same plug again with pliers",
+   "Punch that end into a 110 block instead",
+   "Cut off that plug and crimp on a new one",
+   "Plug in a loopback adapter and retest"
+  ],
+  "a": 2,
+  "w": "A wire that didn't reach the end of the plug can't be fixed from outside. RJ45 plugs are single-use and cheap, so start that end again."
+ },
+ {
+  "s": "2.8",
+  "k": "order",
+  "q": "Make an Ethernet patch cable. Put the steps in order.",
+  "i": [
+   "Strip off the outer jacket",
+   "Untwist and line up the eight wires",
+   "Trim the wires to an even length",
+   "Push the wires into the RJ45 plug",
+   "Crimp the plug",
+   "Check the cable with a tester"
+  ],
+  "w": "Lining up comes before trimming, so all eight wires reach the end of the plug. Uneven wires are the usual cause of a missing pin."
+ },
+ {
+  "s": "2.8",
+  "k": "fact",
+  "q": "A network cable can pass the tester and still be bad.",
+  "w": "A basic cable tester only checks that each pin connects to the right pin. It can't see crosstalk or signal loss, which cause slow or flaky links. Measuring those takes a more advanced and much pricier tester."
+ },
+ {
+  "s": "1.1",
+  "k": "quiz",
+  "q": "A technician adds a second 8 GB SO-DIMM to a laptop that already has 8 GB. The laptop starts normally but still reports 8 GB. What should the technician do first?",
+  "o": [
+   "Replace the laptop's system board",
+   "Reinstall the operating system",
+   "Swap the SSD for a larger one",
+   "Reseat the new memory module"
+  ],
+  "a": 3,
+  "w": "A module that isn't fully seated is simply not detected. Try the quick, free fix before you suspect the slot or the board.",
+  "v": 1
+ },
+ {
+  "s": "1.1",
+  "k": "quiz",
+  "q": "A laptop comes back from a hinge repair. The screen looks fine, but the webcam is dead and Wi-Fi is weak. What is the most likely cause?",
+  "o": [
+   "The Wi-Fi card needs a firmware update",
+   "The screen's inverter has started to fail",
+   "Cables in the hinge are loose or pinched",
+   "The CMOS battery was drained in the repair"
+  ],
+  "a": 2,
+  "w": "Webcam and antenna cables run through the hinge up to the lid. Two lid parts failing right after hinge work points to those cables.",
+  "v": 1
+ },
+ {
+  "s": "1.2",
+  "k": "ticket",
+  "who": "Illustrator",
+  "q": "My new pen draws lines on my tablet, but pressing harder changes nothing. It's a cheap one that works on any touch screen. What do I need?",
+  "o": [
+   "An active stylus made for this tablet",
+   "A new digitizer fitted in this tablet",
+   "An NFC tag to pair the pen and tablet",
+   "A trackpad with its own USB-C cable"
+  ],
+  "a": 0,
+  "w": "A basic stylus only imitates a finger. Pressure needs an active stylus that talks to the tablet, so it must be a compatible model.",
+  "v": 1
+ },
+ {
+  "s": "1.3",
+  "k": "quiz",
+  "q": "Employees use their own phones for work. The company wants work apps and files kept separate from personal ones, under its control. What should the MDM set up?",
+  "o": [
+   "A longer screen lock PIN on each phone",
+   "A block on the camera on each phone",
+   "A full device wipe once every quarter",
+   "A separate work profile on each phone"
+  ],
+  "a": 3,
+  "w": "A work profile, or container, is a walled-off area the company manages. A longer PIN protects the phone but doesn't split the data.",
+  "v": 1
+ },
+ {
+  "s": "1.3",
+  "k": "ticket",
+  "who": "New hire",
+  "q": "My new company phone has no SIM tray at all. The carrier has set up my plan. How do we get the phone on the network?",
+  "o": [
+   "Order a nano-SIM with a USB adapter",
+   "Download the carrier's eSIM profile",
+   "Pair it with a phone that has a SIM",
+   "Set it to discoverable mode"
+  ],
+  "a": 1,
+  "w": "With no tray, the phone relies on its embedded SIM. The carrier's profile downloads over Wi-Fi, often started with a QR code.",
+  "v": 1
+ },
+ {
+  "s": "1.3",
+  "k": "ticket",
+  "who": "Regional manager",
+  "q": "Work email arrives on my phone, but meetings I add on my PC never show up there. It's the same account. What do you check first?",
+  "o": [
+   "The phone is paired with the PC",
+   "Calendar sync is on for that account",
+   "The phone's data cap has been raised",
+   "The SIM card is seated correctly"
+  ],
+  "a": 1,
+  "w": "Mail, contacts and calendar each have their own sync switch. Mail arriving proves the account and the connection already work.",
+  "v": 1
+ },
+ {
+  "s": "2.1",
+  "k": "quiz",
+  "q": "After a firewall change, web, email and file shares all work, but apps can no longer search the company directory. Which port was most likely blocked?",
+  "o": [
+   "tcp/445",
+   "tcp/143",
+   "tcp/3389",
+   "tcp/389"
+  ],
+  "a": 3,
+  "w": "Directory searches use LDAP on tcp/389. File shares on 445 and mail on 143 still work, so those ports are clearly open.",
+  "v": 1
+ },
+ {
+  "s": "2.2",
+  "k": "ticket",
+  "who": "Stockroom lead",
+  "q": "New access points broadcast on 5 GHz and 6 GHz only. Laptops connect, but our old 802.11g barcode scanners see no network. What do you do?",
+  "o": [
+   "Turn on a 2.4 GHz network for the scanners",
+   "Widen the 5 GHz channels to 160 MHz",
+   "Raise the transmit power on 6 GHz",
+   "Move the 5 GHz radios to channel 149"
+  ],
+  "a": 0,
+  "w": "802.11g works only at 2.4 GHz. No change to the 5 or 6 GHz radios will ever make those scanners see the network.",
+  "v": 1
+ },
+ {
+  "s": "2.2",
+  "k": "quiz",
+  "q": "A busy office sets every 6 GHz access point to 320 MHz channels. What is the main downside?",
+  "o": [
+   "Older 2.4 GHz devices lose their signal",
+   "Each access point covers too much area",
+   "Fewer separate channels to go around",
+   "Clients can no longer use encryption"
+  ],
+  "a": 2,
+  "w": "Wide channels are faster, but each one uses up a big slice of the band. Nearby access points then end up sharing the same channel.",
+  "v": 1
+ },
+ {
+  "s": "2.3",
+  "k": "quiz",
+  "q": "Staff have one password for the VPN, another for Wi-Fi and another for the switches. The company wants one central login check. What should it add?",
+  "o": [
+   "A proxy server that caches passwords",
+   "A load balancer for login traffic",
+   "A syslog server for login events",
+   "An authentication (AAA) server"
+  ],
+  "a": 3,
+  "w": "An AAA server checks identity, decides access and records use for many services. Syslog only records what has already happened.",
+  "v": 1
+ },
+ {
+  "s": "2.4",
+  "k": "quiz",
+  "q": "A company starts sending its newsletter through an outside mailing service. Receiving servers report that the messages fail SPF. What is the correct fix?",
+  "o": [
+   "Point the MX record to the service",
+   "Create a CNAME for each subscriber",
+   "Add the service to the SPF TXT record",
+   "Delete the domain's DMARC record"
+  ],
+  "a": 2,
+  "w": "SPF is a DNS list of servers allowed to send for your domain. MX covers incoming mail, and dropping DMARC only hides the problem.",
+  "v": 1
+ },
+ {
+  "s": "2.4",
+  "k": "ticket",
+  "who": "Hotel manager",
+  "q": "A lobby has about 60 guests at a time, but by Wednesday new ones get 169.254 addresses. The guest scope has 200 addresses and an 8-day lease. Best fix?",
+  "o": [
+   "Add more DHCP exclusions",
+   "Shorten the DHCP lease time",
+   "Reserve an IP for each guest",
+   "Change the guest DNS server"
+  ],
+  "a": 1,
+  "w": "Guests who left still hold their addresses for days, so the pool runs dry. A lease of a few hours returns them quickly.",
+  "v": 1
+ },
+ {
+  "s": "2.5",
+  "k": "quiz",
+  "q": "A new access point draws 22 watts. Which is the lowest PoE standard that can power it?",
+  "o": [
+   "PoE+ (802.3at)",
+   "PoE (802.3af)",
+   "PoE++ Type 3 (802.3bt)",
+   "PoE++ Type 4 (802.3bt)"
+  ],
+  "a": 0,
+  "w": "PoE tops out at 15.4 watts, so it falls short. PoE+ gives a device up to 25.5 watts, and PoE++ is more than this one needs.",
+  "v": 1
+ },
+ {
+  "s": "2.6",
+  "k": "quiz",
+  "q": "A PC is set to 192.168.5.20 with subnet mask 255.255.255.0. Which device can it reach without using the default gateway?",
+  "o": [
+   "192.168.5.200",
+   "192.168.50.20",
+   "192.168.6.20",
+   "192.168.15.20"
+  ],
+  "a": 0,
+  "w": "With that mask, the first three numbers must match to be on the same subnet. Everything else goes through the default gateway.",
+  "v": 1
+ },
+ {
+  "s": "2.7",
+  "k": "ticket",
+  "who": "Freelance editor",
+  "q": "I send huge video files from home. Downloads on my DSL are fine, but uploads run all night. Every service is sold here. Which helps most?",
+  "o": [
+   "Cable with a faster download tier",
+   "Fiber with equal speeds both ways",
+   "Satellite with a larger dish",
+   "DSL with a new phone cable"
+  ],
+  "a": 1,
+  "w": "DSL and most cable plans favor downloads. Fiber is often symmetrical, so uploads run as fast as downloads.",
+  "v": 1
+ },
+ {
+  "s": "2.8",
+  "k": "quiz",
+  "q": "A cable tester shows pins 1 and 2 swapped with pins 3 and 6 on a new wall run. What is the most likely cause?",
+  "o": [
+   "The run is longer than 100 meters",
+   "The cable was not rated for plenum use",
+   "One end is T568A and the other is T568B",
+   "The wires were cut by the punchdown tool"
+  ],
+  "a": 2,
+  "w": "T568A and T568B swap the orange and green pairs. Mixing them makes a crossover cable, so use one standard at both ends.",
+  "v": 1
+ }
+]

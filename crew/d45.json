@@ -1,0 +1,827 @@
+[
+ {
+  "s": "4.1",
+  "k": "ticket",
+  "who": "Developer",
+  "q": "I need to test a kernel patch, but every container on this server uses the same kernel. What should I use for the test?",
+  "o": [
+   "A second container image",
+   "A larger container host",
+   "A separate virtual machine",
+   "A private image library"
+  ],
+  "a": 2,
+  "w": "Containers borrow the host's kernel, so patching it affects them all. A VM has a kernel of its own, so you can break it in peace."
+ },
+ {
+  "s": "4.1",
+  "k": "ticket",
+  "who": "Field technician",
+  "q": "VirtualBox says hardware virtualization is turned off. The laptop's CPU does support it. Where do I turn it on?",
+  "o": [
+   "In the laptop's UEFI/BIOS setup",
+   "In the guest's Device Manager",
+   "In the VM's network settings",
+   "In the laptop's power plan"
+  ],
+  "a": 0,
+  "w": "Intel VT-x and AMD-V are processor features that the firmware can switch off. The guest can't change them because it runs on top."
+ },
+ {
+  "s": "4.1",
+  "k": "ticket",
+  "who": "Call center lead",
+  "q": "All forty thin clients froze at 9:02. Every one still has power. They all show VDI desktops. What should you check first?",
+  "o": [
+   "The storage in each thin client",
+   "The memory in each thin client",
+   "The video cable on each monitor",
+   "The network path and VDI servers"
+  ],
+  "a": 3,
+  "w": "With VDI the desktop runs on a central server and travels over the network. Forty failures at once point to something shared."
+ },
+ {
+  "s": "4.1",
+  "k": "swipe",
+  "q": "A Type 1 hypervisor needs Windows or Linux installed underneath it first.",
+  "a": false,
+  "w": "Type 1 runs straight on the hardware, which is why it's called bare metal. Type 2 is the one that needs a host OS."
+ },
+ {
+  "s": "4.1",
+  "k": "swipe",
+  "q": "A VM snapshot is a full replacement for a backup.",
+  "a": false,
+  "w": "A snapshot usually sits on the same storage and depends on the original virtual disk. Lose that disk and you can lose both."
+ },
+ {
+  "s": "4.1",
+  "k": "match",
+  "q": "Match each goal to the best virtualization tool.",
+  "p": [
+   [
+    "Open a suspicious file",
+    "Isolated sandbox"
+   ],
+   [
+    "Many apps on one kernel",
+    "Containers"
+   ],
+   [
+    "Central desktops for staff",
+    "VDI"
+   ],
+   [
+    "Run VMs on bare metal",
+    "Type 1 hypervisor"
+   ]
+  ],
+  "w": "Each tool isolates something different: a test, an app, a whole desktop or a full machine."
+ },
+ {
+  "s": "4.1",
+  "k": "order",
+  "q": "Build a Type 2 virtualization stack from the bottom up.",
+  "i": [
+   "Physical hardware",
+   "Host operating system",
+   "Hypervisor application",
+   "Guest operating system",
+   "App inside the guest"
+  ],
+  "w": "A Type 2 hypervisor is just another program on the host OS. A Type 1 stack would skip the host OS layer."
+ },
+ {
+  "s": "4.1",
+  "k": "fact",
+  "q": "Docker on Windows is often secretly running Linux. Why?",
+  "w": "Containers use the host's kernel, and a Linux container needs a Linux kernel. Docker Desktop on Windows supplies one through a lightweight virtual machine, usually WSL 2. The container still has no kernel of its own."
+ },
+ {
+  "s": "4.2",
+  "k": "ticket",
+  "who": "Marketing manager",
+  "q": "We host one 2 GB video in cloud storage. It went viral, and the bill tripled. We stored nothing new. Which charge went up?",
+  "o": [
+   "Ingress traffic",
+   "Egress traffic",
+   "Reserved storage",
+   "User licenses"
+  ],
+  "a": 1,
+  "w": "Every view sends data out of the cloud, and that's egress. One stored file can be downloaded a million times."
+ },
+ {
+  "s": "4.2",
+  "k": "ticket",
+  "who": "Compliance officer",
+  "q": "Our rules say no other customer may use the same physical server as us. We still want a cloud provider. What do I ask for?",
+  "o": [
+   "Shared resources",
+   "Dedicated resources",
+   "Elastic resources",
+   "Metered resources"
+  ],
+  "a": 1,
+  "w": "Dedicated resources are set aside for one customer. Shared resources are cheaper, but other tenants run on the same hardware."
+ },
+ {
+  "s": "4.2",
+  "k": "ticket",
+  "who": "Sales rep",
+  "q": "I edited a quote on a plane with no Wi-Fi. It lives in my synced cloud folder. What should happen when I get back online?",
+  "o": [
+   "The provider adds storage capacity",
+   "The laptop throws out my offline edits",
+   "The file moves to a private cloud",
+   "The sync client uploads my changes"
+  ],
+  "a": 3,
+  "w": "File synchronization keeps a local copy and a cloud copy matched. It catches up when the connection returns."
+ },
+ {
+  "s": "4.2",
+  "k": "swipe",
+  "q": "In PaaS, a bug in the app's own code is the customer's problem to fix.",
+  "a": true,
+  "w": "The provider runs the servers, OS and platform. The customer writes the app, so the customer owns its bugs."
+ },
+ {
+  "s": "4.2",
+  "k": "match",
+  "q": "Match each story to the cloud characteristic.",
+  "p": [
+   [
+    "Extra servers for one day",
+    "Elasticity"
+   ],
+   [
+    "Site survives a crash",
+    "Availability"
+   ],
+   [
+    "Rivals share one server",
+    "Multitenancy"
+   ],
+   [
+    "Phone and PC files match",
+    "File synchronization"
+   ]
+  ],
+  "w": "Elasticity is about size and availability is about staying up. Exam questions like to blur the two."
+ },
+ {
+  "s": "4.2",
+  "k": "fact",
+  "q": "Moving into the cloud is cheap. Moving out may not be.",
+  "w": "Many providers charge little or nothing for ingress, which is data going in. Egress, the data coming out, is often billed by the gigabyte. Before you choose a provider, price the downloads as well as the storage."
+ },
+ {
+  "s": "5.1",
+  "k": "ticket",
+  "who": "Graphic designer",
+  "q": "My Mac shows a spinning pinwheel every time I use one photo app. Everything else runs fine. What should you do first?",
+  "o": [
+   "Force quit the app, then update it",
+   "Replace the Mac's power supply",
+   "Erase the drive and reload macOS",
+   "Swap the display cable for a new one"
+  ],
+  "a": 0,
+  "w": "The pinwheel means an app has stopped responding. Only one app does it, so start with that app and not the whole Mac."
+ },
+ {
+  "s": "5.1",
+  "k": "ticket",
+  "who": "Shop manager",
+  "q": "I press the power button and get nothing. No fans, no lights. A lamp works in the same outlet. What do you check next?",
+  "o": [
+   "The boot order in the UEFI setup",
+   "The battery on the motherboard",
+   "The PC's power cord and PSU switch",
+   "The graphics driver in Windows"
+  ],
+  "a": 2,
+  "w": "The outlet is good, so follow the power inward. A loose cord or a flipped switch costs nothing to rule out."
+ },
+ {
+  "s": "5.1",
+  "k": "ticket",
+  "who": "Warehouse clerk",
+  "q": "My PC turns itself off about ten minutes after I start it. The vents look like they're wearing a sweater. What is the likely cause?",
+  "o": [
+   "The boot order is incorrect",
+   "The clock battery is dead",
+   "The display cable is loose",
+   "Dust is blocking the airflow"
+  ],
+  "a": 3,
+  "w": "Trapped heat builds up until the PC shuts down to protect the CPU. Clean the vents and check that the fans spin."
+ },
+ {
+  "s": "5.1",
+  "k": "swipe",
+  "q": "A blue screen means you have to reinstall Windows.",
+  "a": false,
+  "w": "Most blue screens come from a bad driver or faulty hardware. Note the stop code and undo recent changes first."
+ },
+ {
+  "s": "5.1",
+  "k": "match",
+  "q": "Match what you need to know to the right tool.",
+  "p": [
+   [
+    "Voltage from the PSU",
+    "Multimeter"
+   ],
+   [
+    "What uses the CPU now",
+    "Task Manager"
+   ],
+   [
+    "Errors logged last night",
+    "Event Viewer"
+   ],
+   [
+    "Whether RAM is faulty",
+    "Memory diagnostic"
+   ]
+  ],
+  "w": "Task Manager shows the present and Event Viewer shows the past. Hardware faults need a hardware test."
+ },
+ {
+  "s": "5.1",
+  "k": "fact",
+  "q": "Pinwheel or blue screen: which one might fix itself?",
+  "w": "The macOS pinwheel. It means an app isn't responding, so it may recover, or you can force quit it. A Windows blue screen means the whole system stopped to protect itself, so the PC must restart."
+ },
+ {
+  "s": "5.2",
+  "k": "ticket",
+  "who": "Server room technician",
+  "q": "The server was moved last night. Now its RAID controller says the array is missing. What is the safest first step?",
+  "o": [
+   "Create a new array on the drives",
+   "Check drive seating and cabling",
+   "Format the drives and start again",
+   "Replace every drive in the server"
+  ],
+  "a": 1,
+  "w": "A move can shake drives or cables loose. Creating a new array or formatting could wipe data that is still there."
+ },
+ {
+  "s": "5.2",
+  "k": "ticket",
+  "who": "Video editor",
+  "q": "My hard drive sits at 100% busy, but files crawl. Health checks pass and nothing odd is running. Which change helps most?",
+  "o": [
+   "Add a second hard drive fan",
+   "Fit a higher-watt power supply",
+   "Move the project files to an SSD",
+   "Install a second network card"
+  ],
+  "a": 2,
+  "w": "A hard drive has to move its heads for each request, so its IOPS are low. An SSD has no moving parts and handles far more."
+ },
+ {
+  "s": "5.2",
+  "k": "ticket",
+  "who": "Night nurse",
+  "q": "The box in the closet has beeped since midnight. One drive light is amber. Patient charts still open. What does this most likely mean?",
+  "o": [
+   "The array is degraded but working",
+   "The array has lost all its data",
+   "The nightly backup has finished",
+   "The server's clock has reset"
+  ],
+  "a": 0,
+  "w": "Redundant arrays keep serving files after a drive fails. The alarm matters because the safety margin is now gone."
+ },
+ {
+  "s": "5.2",
+  "k": "swipe",
+  "q": "RAID 1 protects you when someone deletes the wrong folder.",
+  "a": false,
+  "w": "A mirror copies everything at once, including mistakes. RAID covers drive failure. Only a backup covers people."
+ },
+ {
+  "s": "5.2",
+  "k": "order",
+  "q": "Replace a failed hot-swap drive in a RAID 5 array.",
+  "i": [
+   "Read the alert in the RAID console",
+   "Match the failed drive to its bay",
+   "Pull only that drive",
+   "Insert a compatible replacement",
+   "Confirm the rebuild finishes"
+  ],
+  "w": "Pulling the wrong drive from a degraded RAID 5 array takes it offline. That's why you identify the drive before touching it."
+ },
+ {
+  "s": "5.2",
+  "k": "fact",
+  "q": "A drive can pass S.M.A.R.T. today and die tonight.",
+  "w": "S.M.A.R.T. is good at spotting slow decline, such as a rising count of reallocated sectors. A sudden electronic failure may give no warning. A failing result means replace the drive now. A passing one never means skip the backup."
+ },
+ {
+  "s": "5.3",
+  "k": "ticket",
+  "who": "Trainer",
+  "q": "I plugged my laptop into the meeting room TV. The edges of my desktop are cut off, taskbar included. What should you adjust?",
+  "o": [
+   "The TV's color temperature mode",
+   "The laptop's sleep timer setting",
+   "The TV's overscan or picture size",
+   "The laptop's default audio output"
+  ],
+  "a": 2,
+  "w": "Overscan enlarges the picture past the edges of the screen. Look for a setting such as Just Scan or Screen Fit."
+ },
+ {
+  "s": "5.3",
+  "k": "ticket",
+  "who": "Church volunteer",
+  "q": "The projector's fan and status lights are on, but there's no image. Even its own startup logo is gone. It was dim last week. What failed?",
+  "o": [
+   "The bulb has burned out",
+   "The laptop's resolution is wrong",
+   "The video cable has come loose",
+   "The wrong input is selected"
+  ],
+  "a": 0,
+  "w": "The startup logo comes from the projector, so the cable and input don't matter. Dim and then dark is how a bulb dies."
+ },
+ {
+  "s": "5.3",
+  "k": "swipe",
+  "q": "Burn-in on an OLED screen is usually permanent.",
+  "a": true,
+  "w": "OLED pixels make their own light and wear out unevenly. A ghost image on an LCD is different and will often fade."
+ },
+ {
+  "s": "5.3",
+  "k": "fact",
+  "q": "Why a 4K monitor can look sharper at 1080p than at 1440p",
+  "w": "An LCD has fixed pixels. On a 4K screen, each 1080p pixel fills a neat 2 by 2 block. At 1440p each pixel must cover one and a half, so the edges blur. Native resolution is still the sharpest choice."
+ },
+ {
+  "s": "5.4",
+  "k": "ticket",
+  "who": "Digital artist",
+  "q": "My active pen stopped working on my tablet. My finger still works, and so does a coworker's pen. What should you check first?",
+  "o": [
+   "The tablet's digitizer layer",
+   "The tablet's free storage",
+   "The tablet's screen brightness",
+   "The pen's battery and pairing"
+  ],
+  "a": 3,
+  "w": "Another pen works, so the tablet is fine. That leaves your pen: charge, pairing and then the tip."
+ },
+ {
+  "s": "5.4",
+  "k": "ticket",
+  "who": "Delivery driver",
+  "q": "The app store says the new route app won't work on my phone. I have 40 GB free and strong Wi-Fi. What should you check?",
+  "o": [
+   "The available phone storage",
+   "The operating system version",
+   "The cellular signal strength",
+   "The battery health reading"
+  ],
+  "a": 1,
+  "w": "Apps set a minimum OS version. Update the phone if you can. If it's too old to update, the app won't install."
+ },
+ {
+  "s": "5.4",
+  "k": "swipe",
+  "q": "If a phone's picture is perfect but touch is dead, the digitizer may be bad.",
+  "a": true,
+  "w": "The digitizer senses touch and the display makes the picture. One can fail while the other works. Try a restart first."
+ },
+ {
+  "s": "5.4",
+  "k": "fact",
+  "q": "Some phones slow down as the battery ages. On purpose.",
+  "w": "A worn battery can't always supply short bursts of power. Some phones lower their peak processor speed to avoid a sudden shutdown. Check the battery health screen. A new battery can bring the speed back."
+ },
+ {
+  "s": "5.5",
+  "k": "ticket",
+  "who": "New hire",
+  "q": "I changed my work password this morning. Now the office Wi-Fi says authentication failed. Nobody else has trouble. What is the fix?",
+  "o": [
+   "Move the access point closer",
+   "Update the saved Wi-Fi login",
+   "Extend the DHCP address pool",
+   "Change the wireless channel"
+  ],
+  "a": 1,
+  "w": "Business Wi-Fi often uses your work account. The laptop is still sending the old password, so the network turns it away."
+ },
+ {
+  "s": "5.5",
+  "k": "ticket",
+  "who": "Café owner",
+  "q": "The internet drops a few times a day on every device. During a drop, I can still open the router's admin page. Where do you look?",
+  "o": [
+   "The Wi-Fi password on each laptop",
+   "The channel on the access point",
+   "The cable to the cash register",
+   "The modem and the ISP's line"
+  ],
+  "a": 3,
+  "w": "Reaching the router proves the local network works. A fault that hits everyone sits beyond it, at the modem or provider."
+ },
+ {
+  "s": "5.5",
+  "k": "ticket",
+  "who": "Receptionist",
+  "q": "Desk phone calls turn robotic whenever someone uploads a big file. What should you set up on the router?",
+  "o": [
+   "QoS priority for voice traffic",
+   "A longer DHCP lease time",
+   "A hidden wireless name",
+   "A different DNS server"
+  ],
+  "a": 0,
+  "w": "Voice packets can't wait behind a big upload. Quality of service lets them go first when the link is busy."
+ },
+ {
+  "s": "5.5",
+  "k": "swipe",
+  "q": "One broken wire pair can drop a gigabit link to 100 Mbps.",
+  "a": true,
+  "w": "Gigabit over copper uses all four pairs, and 100 Mbps needs only two. An oddly slow link may just need a new cable."
+ },
+ {
+  "s": "5.5",
+  "k": "match",
+  "q": "Match the symptom to the likely cause.",
+  "p": [
+   [
+    "PC has 169.254.10.8",
+    "No DHCP reply"
+   ],
+   [
+    "IPs work but names fail",
+    "DNS problem"
+   ],
+   [
+    "Login rejected",
+    "Wrong credentials"
+   ],
+   [
+    "Long delay on satellite",
+    "High latency"
+   ]
+  ],
+  "w": "Each symptom points at one service. Name it and you know which settings to open first."
+ },
+ {
+  "s": "5.5",
+  "k": "order",
+  "q": "A laptop opens a website over Wi-Fi. Put the steps in order.",
+  "i": [
+   "Find the network name (SSID)",
+   "Authenticate to the network",
+   "Get an IP address from DHCP",
+   "Look up the site name in DNS",
+   "Request the web page"
+  ],
+  "w": "Each step depends on the one before it. Find the first step that fails and you've found the problem."
+ },
+ {
+  "s": "5.6",
+  "k": "ticket",
+  "who": "Office manager",
+  "q": "The copier prints perfectly, but nothing comes out stapled. The finisher light is blinking. What should you check first?",
+  "o": [
+   "Toner level and drum surface",
+   "Fuser heat and pressure roller",
+   "Staple cartridge and staple path",
+   "Printer driver and IP address"
+  ],
+  "a": 2,
+  "w": "Good print quality clears the imaging parts. Stapling happens in the finisher, where empty or jammed staples are common."
+ },
+ {
+  "s": "5.6",
+  "k": "ticket",
+  "who": "Teacher",
+  "q": "The printer swears Tray 2 doesn't exist. I'm looking right at it. I filled it with paper this morning. What should you do first?",
+  "o": [
+   "Clear the jobs in the print queue",
+   "Replace the toner cartridge",
+   "Assign the printer a static IP",
+   "Take the tray out and reseat it"
+  ],
+  "a": 3,
+  "w": "The printer finds a tray through a sensor or contact. If it isn't pushed all the way in, the printer can't see it."
+ },
+ {
+  "s": "5.6",
+  "k": "swipe",
+  "q": "Damp paper can make a printer jam or pull several sheets at once.",
+  "a": true,
+  "w": "Moisture makes sheets cling and curl. Keep paper sealed and dry, and fan the stack before you load it."
+ },
+ {
+  "s": "5.6",
+  "k": "swipe",
+  "q": "A frozen print queue means the printer's hardware has failed.",
+  "a": false,
+  "w": "The queue lives on the computer or print server. Restart the spooler and clear the stuck job before blaming the printer."
+ },
+ {
+  "s": "5.6",
+  "k": "match",
+  "q": "Match the laser printer fault to its likely source.",
+  "p": [
+   [
+    "Toner rubs off the page",
+    "Fuser"
+   ],
+   [
+    "No sheet leaves the tray",
+    "Pickup roller"
+   ],
+   [
+    "Hole punch does nothing",
+    "Finisher"
+   ],
+   [
+    "Loose specks on the page",
+    "Leaky toner cartridge"
+   ]
+  ],
+  "w": "Follow the paper path: pickup, toner, heat, finishing. The fault usually sits where the job goes wrong."
+ },
+ {
+  "s": "5.6",
+  "k": "fact",
+  "q": "You can diagnose a laser printer with a ruler.",
+  "w": "Marks that repeat at even gaps come from something round that turns. The gap matches that part's circumference. Compare it with the chart in the service manual and you'll know if it's the drum, the fuser or another roller."
+ },
+ {
+  "s": "4.1",
+  "k": "ticket",
+  "who": "IT trainer",
+  "q": "My Windows PC has 32 GB of RAM. I run four VMs at once with 8 GB each, and the whole PC crawls. What is the most likely cause?",
+  "o": [
+   "The guests need public addresses",
+   "No RAM is left for the host OS",
+   "The guests run different OS types",
+   "The host needs a Type 2 hypervisor"
+  ],
+  "a": 1,
+  "w": "Four times 8 GB is all 32 GB. The host then swaps to disk, which slows every guest too.",
+  "v": 1
+ },
+ {
+  "s": "4.1",
+  "k": "quiz",
+  "q": "A security team worries that malware in one guest could reach the hypervisor. Which action reduces that risk the most?",
+  "o": [
+   "Give each guest more memory",
+   "Use bridged mode for all guests",
+   "Keep the hypervisor patched",
+   "Take snapshots more often"
+  ],
+  "a": 2,
+  "w": "VM escape works by exploiting flaws in the hypervisor. Patching removes the known ones.",
+  "v": 1
+ },
+ {
+  "s": "4.1",
+  "k": "quiz",
+  "q": "A company bought one large server to run 60 production VMs with as little overhead as possible. What should be installed on it?",
+  "o": [
+   "A Type 1 hypervisor",
+   "A Type 2 hypervisor",
+   "A container engine",
+   "A VDI client"
+  ],
+  "a": 0,
+  "w": "A Type 1 hypervisor talks to the hardware directly, so no host OS uses up resources. That suits production servers.",
+  "v": 1
+ },
+ {
+  "s": "4.2",
+  "k": "quiz",
+  "q": "A firm must install custom software that needs administrator access to the server OS. It doesn't want to buy hardware. Which model fits?",
+  "o": [
+   "PaaS",
+   "SaaS",
+   "IaaS",
+   "On-premises"
+  ],
+  "a": 2,
+  "w": "IaaS rents you the machine and leaves the OS in your hands. PaaS and SaaS keep the OS under the provider's control.",
+  "v": 1
+ },
+ {
+  "s": "4.2",
+  "k": "ticket",
+  "who": "Online retailer",
+  "q": "Our own data center copes for eleven months. In December, we want the extra load to spill over to a provider. Which cloud model is that?",
+  "o": [
+   "Hybrid",
+   "Private",
+   "Community",
+   "Public"
+  ],
+  "a": 0,
+  "w": "The private side carries the normal load and the public side absorbs the peak. Using both together makes it hybrid.",
+  "v": 1
+ },
+ {
+  "s": "5.1",
+  "k": "quiz",
+  "q": "A PC reboots only during heavy gaming. Temperatures are normal and memory tests pass. A bigger graphics card went in last week. What is the likely cause?",
+  "o": [
+   "The motherboard battery is flat",
+   "The boot order has changed",
+   "The monitor cable is too long",
+   "The power supply is undersized"
+  ],
+  "a": 3,
+  "w": "A stronger card draws more power under load. If the supply can't keep up, the PC resets with no warning.",
+  "v": 1
+ },
+ {
+  "s": "5.1",
+  "k": "ticket",
+  "who": "Lab technician",
+  "q": "I added memory to this PC. Now it beeps at power-on and never shows a picture. What should be tried first?",
+  "o": [
+   "Replace the CPU and its cooler",
+   "Reseat the new RAM modules",
+   "Reinstall the operating system",
+   "Reset the monitor to defaults"
+  ],
+  "a": 1,
+  "w": "The beeps mean POST failed, and memory was the last thing touched. Check the newest change first.",
+  "v": 1
+ },
+ {
+  "s": "5.2",
+  "k": "quiz",
+  "q": "After an M.2 SSD is installed, an older SATA drive vanishes from the UEFI. The SATA drive and cable work in another PC. What is the likely cause?",
+  "o": [
+   "The SATA drive has no drive letter",
+   "The M.2 slot disabled that SATA port",
+   "The SATA drive needs a new driver",
+   "The SATA drive has a full partition"
+  ],
+  "a": 1,
+  "w": "Many boards share lanes between an M.2 slot and certain SATA ports. The manual lists which port to move to.",
+  "v": 1
+ },
+ {
+  "s": "5.2",
+  "k": "ticket",
+  "who": "Home user",
+  "q": "I installed a brand-new second drive. Disk Management lists it, but File Explorer doesn't. What should be done?",
+  "o": [
+   "Replace its data and power cables",
+   "Move it higher in the boot order",
+   "Update the motherboard firmware",
+   "Initialize it and create a volume"
+  ],
+  "a": 3,
+  "w": "Windows can see the hardware, so the cables are fine. A blank drive needs a partition and file system to get a letter.",
+  "v": 1
+ },
+ {
+  "s": "5.2",
+  "k": "quiz",
+  "q": "A RAID 5 array loses one drive. A second drive fails during the rebuild. What is the correct way to recover the data?",
+  "o": [
+   "Fix the array, restore a backup",
+   "Finish the rebuild from parity",
+   "Change the array type to RAID 1",
+   "Swap the bays of the two drives"
+  ],
+  "a": 0,
+  "w": "RAID 5 has enough parity for one failed drive. After a second, the data has to come from somewhere else.",
+  "v": 1
+ },
+ {
+  "s": "5.3",
+  "k": "ticket",
+  "who": "Conference speaker",
+  "q": "The projector sits on a low table and tilts up. My slides look wider at the top than at the bottom. What should be adjusted?",
+  "o": [
+   "Native resolution",
+   "Refresh rate",
+   "Keystone correction",
+   "Color calibration"
+  ],
+  "a": 2,
+  "w": "Projecting at an angle stretches one edge of the image. Keystone correction squares it up, or you can level the projector.",
+  "v": 1
+ },
+ {
+  "s": "5.3",
+  "k": "quiz",
+  "q": "A monitor flashes whenever the desk is bumped. It does the same with a second PC on the same cable. What should be tried first?",
+  "o": [
+   "Update the graphics driver",
+   "Lower the resolution",
+   "Replace the first PC's GPU",
+   "Replace the video cable"
+  ],
+  "a": 3,
+  "w": "Swapping the PC changed nothing, so the PC isn't the cause. Movement points to a loose or damaged cable.",
+  "v": 1
+ },
+ {
+  "s": "5.4",
+  "k": "ticket",
+  "who": "Field sales rep",
+  "q": "My phone only charges if I hold the plug at an angle. I tried three good cables and two chargers. What should be done next?",
+  "o": [
+   "Update the phone's operating system",
+   "Inspect and clean the charging port",
+   "Turn on the phone's low power mode",
+   "Run the touch calibration utility"
+  ],
+  "a": 1,
+  "w": "The cables and chargers are ruled out, so the port is left. Lint often stops the plug from seating.",
+  "v": 1
+ },
+ {
+  "s": "5.4",
+  "k": "ticket",
+  "who": "Traveling consultant",
+  "q": "I landed abroad. My phone shows a local carrier and full bars, but no mobile data. Hotel Wi-Fi works. What should be checked first?",
+  "o": [
+   "The Bluetooth pairing list",
+   "The saved Wi-Fi networks",
+   "The data roaming setting",
+   "The touch screen settings"
+  ],
+  "a": 2,
+  "w": "Many phones block data on foreign networks to prevent surprise charges. Full bars show that the radio itself works.",
+  "v": 1
+ },
+ {
+  "s": "5.5",
+  "k": "quiz",
+  "q": "Switch port 14 keeps going up and down. A new cable doesn't help. The PC is stable on port 15, and a different PC also drops on port 14. What is faulty?",
+  "o": [
+   "The switch port",
+   "The first PC's adapter",
+   "The original cable",
+   "The DHCP server"
+  ],
+  "a": 0,
+  "w": "The problem stayed with the port when the cable and the PC were changed. That isolates the switch interface.",
+  "v": 1
+ },
+ {
+  "s": "5.5",
+  "k": "quiz",
+  "q": "One laptop can't join certificate-based Wi-Fi. The error says the server certificate is not yet valid. Other laptops connect. What should be checked?",
+  "o": [
+   "The access point's channel",
+   "The laptop's DNS server",
+   "The laptop's date and time",
+   "The router's DHCP scope"
+  ],
+  "a": 2,
+  "w": "Certificates have start and end dates. A laptop whose clock is set in the past thinks a good certificate isn't valid yet.",
+  "v": 1
+ },
+ {
+  "s": "5.6",
+  "k": "quiz",
+  "q": "After a power cut, nobody can reach a network printer. It prints its own configuration page perfectly. What is the most likely cause?",
+  "o": [
+   "It received a new IP address",
+   "Its fuser is not heating up",
+   "Its pickup rollers are worn",
+   "Its toner cartridge is empty"
+  ],
+  "a": 0,
+  "w": "The self-test proves the print hardware works. PCs still use the old address, so set a static IP or a DHCP reservation.",
+  "v": 1
+ },
+ {
+  "s": "5.6",
+  "k": "ticket",
+  "who": "Mailroom clerk",
+  "q": "Envelopes jam every time I print from the main tray. Plain paper from that tray is fine. What should be tried first?",
+  "o": [
+   "Restart the spooler and resend the job",
+   "Replace the fuser and the toner",
+   "Reinstall the driver on the print server",
+   "Use manual feed and set the media type"
+  ],
+  "a": 3,
+  "w": "Envelopes are thick and need a straighter path. The media setting lets the printer adjust its speed and heat.",
+  "v": 1
+ }
+]

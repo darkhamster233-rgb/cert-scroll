@@ -1,0 +1,5 @@
+node_modules/
+.build/
+*.wav
+crew/src_*
+dist/

@@ -1,0 +1,544 @@
+[
+ {
+  "s": "3.1",
+  "k": "ticket",
+  "who": "Esports coach",
+  "q": "We bought 144 Hz monitors and motion looks exactly like the old 60 Hz ones. The PCs and cables all support 144 Hz. What should be checked first?",
+  "o": [
+   "Color profile in the display settings",
+   "Brightness level in the monitor menu",
+   "Refresh rate in the display settings",
+   "Text scaling in the display settings"
+  ],
+  "a": 2,
+  "w": "A monitor's top refresh rate is only what it can do. The operating system often starts at 60 Hz until someone picks the higher setting."
+ },
+ {
+  "s": "3.1",
+  "k": "fact",
+  "q": "Why does 1080p look razor sharp on a phone but coarse on a big TV?",
+  "w": "Pixel density. A 6-inch 1080p phone packs in about 367 pixels per inch. A 55-inch 1080p TV has the same number of pixels but only about 40 per inch. Resolution counts pixels; density tells you how tightly they are packed."
+ },
+ {
+  "s": "3.1",
+  "k": "swipe",
+  "q": "A mini-LED display is a type of OLED, so it does not need a backlight.",
+  "a": false,
+  "w": "Mini-LED is still an LCD. It uses thousands of tiny LEDs as the backlight, so zones can dim separately and dark areas look darker."
+ },
+ {
+  "s": "3.1",
+  "k": "ticket",
+  "who": "Print shop owner",
+  "q": "Our two monitors have the same size and resolution. One cannot show the deep greens that our printer produces. Which spec should I compare before buying another?",
+  "o": [
+   "Color gamut",
+   "Refresh rate",
+   "Pixel density",
+   "Response time"
+  ],
+  "a": 0,
+  "w": "Gamut describes which colors a panel can reproduce. A color outside the gamut can't be shown, however sharp or fast the screen is."
+ },
+ {
+  "s": "3.1",
+  "k": "match",
+  "q": "Match each display spec to what it tells you.",
+  "p": [
+   [
+    "Refresh rate",
+    "Screen redraws per second"
+   ],
+   [
+    "Pixel density",
+    "Pixels in each inch"
+   ],
+   [
+    "Color gamut",
+    "Range of colors shown"
+   ],
+   [
+    "Resolution",
+    "Total pixels, wide by high"
+   ]
+  ],
+  "w": "These specs are independent. A screen can be fast but dull, or sharp but slow, so match the spec to the user's job."
+ },
+ {
+  "s": "3.2",
+  "k": "ticket",
+  "who": "Hotel conference host",
+  "q": "A guest's laptop charges from our USB-C monitor cable but shows no picture. Their colleague's laptop works on the same cable. What is the likely cause?",
+  "o": [
+   "The monitor needs a VGA adapter",
+   "The cable carries power only",
+   "The monitor's panel has failed",
+   "The laptop's port lacks video output"
+  ],
+  "a": 3,
+  "w": "USB-C is only a connector shape. Each laptop maker decides whether a port also carries DisplayPort or another video signal."
+ },
+ {
+  "s": "3.2",
+  "k": "swipe",
+  "q": "Two USB-C cables can look identical, yet only one of them can carry video.",
+  "a": true,
+  "w": "The plug shape says nothing about the wiring inside. Some USB-C cables are built only for charging and slow data, so check the cable's rating."
+ },
+ {
+  "s": "3.2",
+  "k": "match",
+  "q": "Match each connection to its usual job.",
+  "p": [
+   [
+    "Lightning",
+    "Older iPhone charging"
+   ],
+   [
+    "eSATA",
+    "External drive data"
+   ],
+   [
+    "DB9",
+    "Serial console port"
+   ],
+   [
+    "Punchdown block",
+    "Ends of building wiring"
+   ]
+  ],
+  "w": "Connector shapes hint at the job. Knowing the job helps you pick the right cable or adapter before you walk to the desk."
+ },
+ {
+  "s": "3.2",
+  "k": "order",
+  "q": "Sort these connections from slowest to fastest maximum speed.",
+  "i": [
+   "USB 2.0",
+   "USB 3.0",
+   "SATA revision 3",
+   "USB 3.2 Gen 2",
+   "Thunderbolt 3"
+  ],
+  "w": "The limits are 480 Mbps, 5 Gbps, 6 Gbps, 10 Gbps and 40 Gbps. A fast drive on a slow port is held back by the port."
+ },
+ {
+  "s": "3.2",
+  "k": "fact",
+  "q": "What cable can run past a huge motor and not even notice?",
+  "w": "Fiber. It sends light through glass or plastic, so electrical noise can't disturb the signal. Copper carries electrical signals, which motors and power lines can upset. Near heavy machinery, think fiber first and shielded copper second."
+ },
+ {
+  "s": "3.3",
+  "k": "ticket",
+  "who": "Remote worker",
+  "q": "I bought a RAM upgrade for my laptop. The laptop takes DDR5 and I bought DDR5, but the stick is about twice as long as the slot. What do I need?",
+  "o": [
+   "A DDR5 DIMM with ECC",
+   "A DDR5 SO-DIMM module",
+   "A DDR4 DIMM module",
+   "A DDR4 SO-DIMM module"
+  ],
+  "a": 1,
+  "w": "DDR generation and physical size are separate choices. Most laptops with memory slots use the short SO-DIMM size, and the generation must match too."
+ },
+ {
+  "s": "3.3",
+  "k": "swipe",
+  "q": "Two matching RAM sticks always run in dual-channel mode, whichever slots you use.",
+  "a": false,
+  "w": "Each stick must sit on a different memory channel. Put both on one channel and you lose the extra bandwidth, so check the motherboard manual."
+ },
+ {
+  "s": "3.3",
+  "k": "fact",
+  "q": "DDR4 and DDR5 sticks both have 288 pins. So why won't they swap?",
+  "w": "The notch sits in a different place, so the wrong stick can't seat. That is deliberate: the two generations use different voltages and signals. If a stick won't go in, don't push harder. Check the DDR version."
+ },
+ {
+  "s": "3.4",
+  "k": "ticket",
+  "who": "Bookkeeper",
+  "q": "The file server is beeping. The RAID 5 console shows one failed drive out of four, but all my files still open. There is a current backup. What should the technician do next?",
+  "o": [
+   "Wipe the array and restore files",
+   "Replace the failed drive and rebuild",
+   "Switch the array over to RAID 0",
+   "Leave it until a second drive fails"
+  ],
+  "a": 1,
+  "w": "Parity lets RAID 5 run with one drive missing, but there is no safety margin left. Rebuilding restores that protection."
+ },
+ {
+  "s": "3.4",
+  "k": "swipe",
+  "q": "RAID 0 across two drives is safer than one drive, because the data is spread out.",
+  "a": false,
+  "w": "RAID 0 has no copy and no parity. Files are split across both drives, so losing either one loses everything. It buys speed, not safety."
+ },
+ {
+  "s": "3.4",
+  "k": "match",
+  "q": "Match each storage type to its best clue.",
+  "p": [
+   [
+    "SAS drive",
+    "Enterprise server storage"
+   ],
+   [
+    "microSD card",
+    "Tiny removable storage"
+   ],
+   [
+    "Blu-ray disc",
+    "Read by a laser"
+   ],
+   [
+    "NVMe SSD",
+    "Flash on PCIe lanes"
+   ]
+  ],
+  "w": "Interface and media both matter. SAS suits busy servers, while NVMe avoids the SATA speed limit by using PCIe."
+ },
+ {
+  "s": "3.4",
+  "k": "fact",
+  "q": "When is a RAID 5 array in the most danger?",
+  "w": "Right after one drive fails. Until the replacement is rebuilt, a second failure loses the array, and rebuilding makes the remaining drives work hard. RAID 6 adds a second set of parity, so it can lose two drives and survive."
+ },
+ {
+  "s": "3.5",
+  "k": "ticket",
+  "who": "Office manager",
+  "q": "I ordered a full ATX motherboard for our compact case. The case label says it supports microATX and Mini-ITX. We need two expansion cards. What should we order instead?",
+  "o": [
+   "A Mini-ITX motherboard",
+   "A larger power supply",
+   "A PCIe riser card",
+   "A microATX motherboard"
+  ],
+  "a": 3,
+  "w": "The case sets the largest board that fits. microATX fits here and has room for several slots, while Mini-ITX normally has just one."
+ },
+ {
+  "s": "3.5",
+  "k": "ticket",
+  "who": "Dental receptionist",
+  "q": "My PC turns itself off after ten minutes, even if it only sits on the BIOS screen. The vents wear a thick coat of dust. Which BIOS reading should the technician check first?",
+  "o": [
+   "CPU temperature",
+   "Boot device order",
+   "System date and time",
+   "Secure Boot status"
+  ],
+  "a": 0,
+  "w": "Failing outside the operating system points to hardware. BIOS temperature monitoring shows overheating without needing Windows."
+ },
+ {
+  "s": "3.5",
+  "k": "swipe",
+  "q": "A motherboard built for an AMD desktop processor cannot accept an Intel desktop processor.",
+  "a": true,
+  "w": "Intel and AMD use different sockets and chipsets. Choose the CPU and motherboard as a pair, then check the board's supported CPU list."
+ },
+ {
+  "s": "3.5",
+  "k": "order",
+  "q": "Put this CPU and cooler installation in order.",
+  "i": [
+   "Set the CPU in its socket",
+   "Lock the CPU retention lever",
+   "Apply thermal paste to the CPU",
+   "Mount the heat sink",
+   "Power on and check the BIOS temperature"
+  ],
+  "w": "Paste fills tiny gaps between the CPU and heat sink, so it goes on just before they meet. The BIOS reading confirms good contact."
+ },
+ {
+  "s": "3.5",
+  "k": "fact",
+  "q": "What does a CPU do when its fan dies?",
+  "w": "It protects itself. First it slows down to make less heat, which is called throttling. If it keeps getting hotter, the system shuts off. So a PC that is slow and then suddenly dead may need cooling, not a new processor."
+ },
+ {
+  "s": "3.6",
+  "k": "ticket",
+  "who": "Hobby gamer",
+  "q": "I fitted a much bigger graphics card. The desktop is fine, but the PC restarts whenever a game gets busy. Temperatures are normal. What is the most likely cause?",
+  "o": [
+   "Not enough free storage space",
+   "A monitor with low resolution",
+   "Not enough power supply wattage",
+   "A missing case fan filter"
+  ],
+  "a": 2,
+  "w": "Graphics cards draw far more power under load than at the desktop. If the supply can't meet the demand, the system can restart."
+ },
+ {
+  "s": "3.6",
+  "k": "ticket",
+  "who": "Facilities manager",
+  "q": "We are buying 40 PCs that run all day. Two power supplies have the same wattage and price. I want less wasted heat and a lower electric bill. What should I compare?",
+  "o": [
+   "80 PLUS efficiency rating",
+   "Number of modular cables",
+   "Number of SATA connectors",
+   "Size of the cooling fan"
+  ],
+  "a": 0,
+  "w": "Efficiency shows how much wall power reaches the parts. The rest turns into heat, and you pay for that as well."
+ },
+ {
+  "s": "3.6",
+  "k": "swipe",
+  "q": "A 600-watt power supply at full load draws more than 600 watts from the wall.",
+  "a": true,
+  "w": "The rating is what it can deliver to the parts. Some energy is lost as heat while converting AC to DC, so the wall draw is higher."
+ },
+ {
+  "s": "3.7",
+  "k": "ticket",
+  "who": "School secretary",
+  "q": "Scan to email stopped when our mail provider began requiring a newer encryption version. The address, password and server settings are correct. What should be tried on the printer?",
+  "o": [
+   "Replace the scanner glass",
+   "Reinstall the PC print driver",
+   "Update the printer firmware",
+   "Clean the document feeder"
+  ],
+  "a": 2,
+  "w": "The printer sends the mail itself, so its own software must support the new encryption. Firmware updates can add that support."
+ },
+ {
+  "s": "3.7",
+  "k": "swipe",
+  "q": "If a network printer is printing well, there is no reason to ever update its firmware.",
+  "a": false,
+  "w": "A network printer is a small computer. Firmware updates can close security holes and add features, even when the pages look perfect."
+ },
+ {
+  "s": "3.7",
+  "k": "match",
+  "q": "Match each print setting to the request it solves.",
+  "p": [
+   [
+    "Duplex",
+    "Use both sides"
+   ],
+   [
+    "Orientation",
+    "Turn the page sideways"
+   ],
+   [
+    "Tray setting",
+    "Pull from the letterhead"
+   ],
+   [
+    "Quality",
+    "Use less toner for drafts"
+   ]
+  ],
+  "w": "Many printer complaints are only settings. Check the print preferences before you open the printer."
+ },
+ {
+  "s": "3.8",
+  "k": "order",
+  "q": "Put the laser printing steps in order, starting when the drum gets its charge.",
+  "i": [
+   "Charging",
+   "Exposing",
+   "Developing",
+   "Transferring",
+   "Fusing",
+   "Cleaning"
+  ],
+  "w": "Toner needs an image on the drum before it can stick, and paper before it can be fused. Many guides add Processing before Charging."
+ },
+ {
+  "s": "3.8",
+  "k": "ticket",
+  "who": "Auto shop clerk",
+  "q": "Our new laser printer prints our three-part carbonless forms, but only the top sheet has any text. The old noisy printer marked all three. Why?",
+  "o": [
+   "The laser toner is the wrong color",
+   "A laser printer doesn't strike the paper",
+   "The forms need a hotter fuser setting",
+   "The laser driver is set to landscape"
+  ],
+  "a": 1,
+  "w": "Carbonless copies need pressure. An impact printer's pins press through every layer, while a laser printer only puts toner on the surface."
+ },
+ {
+  "s": "3.8",
+  "k": "swipe",
+  "q": "Running an inkjet printer's head cleaning cycle uses up some of its ink.",
+  "a": true,
+  "w": "The cycle pushes ink through the nozzles to clear dried ink. It fixes gaps and streaks, but running it over and over empties cartridges."
+ },
+ {
+  "s": "3.8",
+  "k": "fact",
+  "q": "Which part of a laser printer can burn you?",
+  "w": "The fuser. It uses heat and pressure to melt toner into the paper, so it stays dangerously hot after printing. Before you clear a jam near it or fit a maintenance kit, power the printer off and let it cool."
+ },
+ {
+  "s": "3.1",
+  "k": "quiz",
+  "q": "A technician replaces a tablet's cracked glass. The picture is bright and correct, but the tablet ignores fingers and the pen. Which component is most likely disconnected or faulty?",
+  "o": [
+   "Inverter",
+   "Backlight",
+   "LCD panel",
+   "Digitizer"
+  ],
+  "a": 3,
+  "w": "The digitizer turns touch into input and is separate from the parts that make the picture. A good image rules out the display side.",
+  "v": 1
+ },
+ {
+  "s": "3.2",
+  "k": "ticket",
+  "who": "Factory supervisor",
+  "q": "Our Ethernet link drops whenever the large motors start. The copper cable runs right beside them and can't be rerouted. The switch and PC have only RJ45 ports. Which cable is best?",
+  "o": [
+   "Unshielded twisted pair",
+   "Plenum-rated UTP",
+   "Coaxial with F-type ends",
+   "Shielded twisted pair"
+  ],
+  "a": 3,
+  "w": "Shielding helps block electrical noise from the motors. A plenum rating is about fire and smoke, not interference.",
+  "v": 1
+ },
+ {
+  "s": "3.2",
+  "k": "quiz",
+  "q": "A video editor needs one USB-C connection that supports 40 Gbps and can daisy-chain storage and displays. Which should the workstation have?",
+  "o": [
+   "USB 3.0",
+   "Thunderbolt 3",
+   "eSATA",
+   "HDMI"
+  ],
+  "a": 1,
+  "w": "Thunderbolt 3 uses the USB-C connector and carries data and video together, so devices can be linked in a chain from one port.",
+  "v": 1
+ },
+ {
+  "s": "3.3",
+  "k": "ticket",
+  "who": "Lab administrator",
+  "q": "A workstation has crashed from single-bit memory errors. I want memory that corrects them automatically. What must I confirm before I order ECC modules?",
+  "o": [
+   "The storage controller supports RAID",
+   "The operating system is 32-bit",
+   "The motherboard and CPU support ECC",
+   "The power supply is fully modular"
+  ],
+  "a": 2,
+  "w": "ECC works only when the memory controller and board support it. Fit it in the wrong system and it may not boot or may not correct errors.",
+  "v": 1
+ },
+ {
+  "s": "3.4",
+  "k": "quiz",
+  "q": "A server has five 4 TB drives in a single RAID 6 array. How much usable space does the array provide?",
+  "o": [
+   "12 TB",
+   "8 TB",
+   "16 TB",
+   "20 TB"
+  ],
+  "a": 0,
+  "w": "RAID 6 gives up two drives' worth of space to parity. That leaves three drives of 4 TB each for data.",
+  "v": 1
+ },
+ {
+  "s": "3.4",
+  "k": "ticket",
+  "who": "Junior technician",
+  "q": "I put a new M.2 SSD in a slot that supports both SATA and NVMe. It works, but it never goes above about 550 MB/s. Other PCs with this board reach 3,000 MB/s. What is the likely reason?",
+  "o": [
+   "The SSD is formatted with NTFS",
+   "The SSD is missing a Molex cable",
+   "The SSD uses the SATA interface",
+   "The SSD needs to be defragmented"
+  ],
+  "a": 2,
+  "w": "M.2 is only a shape. About 550 MB/s is the practical ceiling of 6 Gbps SATA, while NVMe drives use much faster PCIe lanes.",
+  "v": 1
+ },
+ {
+  "s": "3.5",
+  "k": "ticket",
+  "who": "Library director",
+  "q": "Visitors restart our public PCs from their own USB sticks to get around our controls. How can we best stop this in the firmware?",
+  "o": [
+   "Enable virtualization and update the BIOS",
+   "Set a fan curve and enable the TPM",
+   "Clear the CMOS and load the defaults",
+   "Disable USB boot and set a BIOS password"
+  ],
+  "a": 3,
+  "w": "Turning off USB boot closes the route, and the BIOS password stops visitors from turning it back on.",
+  "v": 1
+ },
+ {
+  "s": "3.5",
+  "k": "quiz",
+  "q": "A technician installs a PCIe x4 card in an open PCIe x16 slot. Both follow the same PCIe version. What should happen?",
+  "o": [
+   "The card works using four lanes",
+   "The card works using sixteen lanes",
+   "The card fails without an adapter",
+   "The card fits but gets no power"
+  ],
+  "a": 0,
+  "w": "PCIe devices agree on a lane count both sides support. A smaller card fits a longer slot, and the extra lanes sit unused.",
+  "v": 1
+ },
+ {
+  "s": "3.6",
+  "k": "quiz",
+  "q": "A graphics card draws power from its PCIe x16 slot, one 6-pin connector and one 8-pin connector. What is the maximum power these sources are rated to supply together?",
+  "o": [
+   "150 watts",
+   "300 watts",
+   "225 watts",
+   "375 watts"
+  ],
+  "a": 1,
+  "w": "The slot supplies up to 75 watts, the 6-pin adds 75 and the 8-pin adds 150. Don't forget to count the slot.",
+  "v": 1
+ },
+ {
+  "s": "3.7",
+  "k": "ticket",
+  "who": "HR assistant",
+  "q": "Printing still works, but scan to folder fails on our office printer. It began the day IT changed the password on the account the printer uses. What should be fixed?",
+  "o": [
+   "The print driver on each PC",
+   "The login saved in the printer",
+   "The paper tray configuration",
+   "The printer's default gateway"
+  ],
+  "a": 1,
+  "w": "Scan to folder signs in to a file share with stored credentials. When the account password changes, the printer keeps using the old one.",
+  "v": 1
+ },
+ {
+  "s": "3.8",
+  "k": "ticket",
+  "who": "Cafe manager",
+  "q": "Every receipt has a thin blank line down the same spot, top to bottom. We tried a new roll of the correct thermal paper. What should be done next?",
+  "o": [
+   "Replace the ink ribbon",
+   "Install a new toner cartridge",
+   "Clean the heating element",
+   "Reset the maintenance counter"
+  ],
+  "a": 2,
+  "w": "Dirt on one part of the heating element stops heat from reaching the paper there, so that strip stays blank all the way down.",
+  "v": 1
+ }
+]

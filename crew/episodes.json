@@ -1,0 +1,90 @@
+[
+ {
+  "id": "ep-laser",
+  "s": "3.8",
+  "k": "clip",
+  "t": "How a laser printer thinks",
+  "sc": [
+   [
+    "A laser printer draws with static.",
+    "No ink. No pens. Seven steps, one spinning drum."
+   ],
+   [
+    "1. Processing",
+    "The printer turns your page into a pattern of tiny dots and keeps it in memory."
+   ],
+   [
+    "2. Charging",
+    "The drum gets an even negative charge, all the way across."
+   ],
+   [
+    "3. Exposing",
+    "The laser draws your page on the drum. Where it hits, the charge drops."
+   ],
+   [
+    "4. Developing",
+    "Toner is negative too, so the charged parts push it away. It sticks only where the laser hit."
+   ],
+   [
+    "5. Transferring",
+    "The paper gets a positive charge and pulls the toner off the drum."
+   ],
+   [
+    "6. Fusing",
+    "Heat and pressure melt the toner into the paper. That’s why pages come out warm."
+   ],
+   [
+    "7. Cleaning",
+    "Leftover toner is scraped off, and the drum is ready for the next page."
+   ]
+  ],
+  "q": "A page comes out and the text rubs off on your thumb. Which step failed?",
+  "o": [
+   "Charging",
+   "Developing",
+   "Transferring",
+   "Fusing"
+  ],
+  "a": 3,
+  "w": "The toner reached the paper, so everything before fusing worked. It was never melted in, so check the fuser.",
+  "n": {
+   "c": [
+    "Step",
+    "What happens"
+   ],
+   "r": [
+    [
+     "Processing",
+     "Page becomes dots in memory"
+    ],
+    [
+     "Charging",
+     "Drum gets a negative charge"
+    ],
+    [
+     "Exposing",
+     "Laser lowers the charge where it draws"
+    ],
+    [
+     "Developing",
+     "Toner sticks where the laser hit"
+    ],
+    [
+     "Transferring",
+     "Paper pulls the toner off the drum"
+    ],
+    [
+     "Fusing",
+     "Heat and pressure melt it in"
+    ],
+    [
+     "Cleaning",
+     "Leftover toner is scraped off"
+    ]
+   ],
+   "t": [
+    "Toner rubs off? Suspect the fuser. It gets hot, so power off and let it cool first."
+   ]
+  }
+ }
+]

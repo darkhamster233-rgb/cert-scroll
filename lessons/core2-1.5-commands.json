@@ -1,0 +1,253 @@
+{
+ "id": "core2-1.5-commands",
+ "exam": 2,
+ "s": "1.5",
+ "title": "Windows commands that save you",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Fix it by typing",
+   "items": [
+    {
+     "t": "Network",
+     "icon": "globe"
+    },
+    {
+     "t": "Disk",
+     "icon": "server"
+    },
+    {
+     "t": "Files",
+     "icon": "folder"
+    }
+   ]
+  },
+  "a": {
+   "type": "list",
+   "h": "Is it the network?",
+   "items": [
+    {
+     "t": "ipconfig",
+     "icon": "term",
+     "d": "Shows your address"
+    },
+    {
+     "t": "ping",
+     "icon": "radio",
+     "d": "Can I reach it?"
+    },
+    {
+     "t": "tracert",
+     "icon": "up",
+     "d": "Where does it stop?"
+    },
+    {
+     "t": "nslookup",
+     "icon": "tag",
+     "d": "Is DNS answering?"
+    }
+   ]
+  },
+  "b": {
+   "type": "list",
+   "h": "Is it Windows?",
+   "items": [
+    {
+     "t": "sfc",
+     "icon": "shield",
+     "d": "Repairs system files"
+    },
+    {
+     "t": "chkdsk",
+     "icon": "server",
+     "d": "Checks the disk"
+    },
+    {
+     "t": "gpupdate",
+     "icon": "person",
+     "d": "Refreshes policies"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "No second chance",
+   "items": [
+    {
+     "t": "diskpart",
+     "icon": "cut",
+     "d": "clean removes every partition"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "ipconfig, then ping"
+    },
+    {
+     "t": "sfc for Windows files"
+    },
+    {
+     "t": "chkdsk for the disk"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "When Windows breaks, a few typed commands tell you why."
+  },
+  {
+   "s": "a",
+   "x": "ipconfig shows your network address."
+  },
+  {
+   "s": "a",
+   "x": "ping asks, can I reach it?"
+  },
+  {
+   "s": "a",
+   "x": "tracert shows where the path stops.",
+   "say": "Trace route shows where the path stops."
+  },
+  {
+   "s": "a",
+   "x": "nslookup tests DNS."
+  },
+  {
+   "s": "b",
+   "x": "sfc repairs Windows system files."
+  },
+  {
+   "s": "b",
+   "x": "chkdsk checks the disk for errors."
+  },
+  {
+   "s": "b",
+   "x": "gpupdate pulls in new group policies."
+  },
+  {
+   "s": "trap",
+   "x": "Be careful with diskpart."
+  },
+  {
+   "s": "trap",
+   "x": "Its clean command removes every partition, and it doesn’t ask first."
+  },
+  {
+   "s": "end",
+   "x": "Start with ipconfig, then ping. Most network problems show up right there."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Command",
+   "What it does"
+  ],
+  "r": [
+   [
+    "ipconfig /all",
+    "Shows full network settings"
+   ],
+   [
+    "ipconfig /renew",
+    "Asks DHCP for an address again"
+   ],
+   [
+    "ping",
+    "Tests if a device answers"
+   ],
+   [
+    "tracert",
+    "Lists each hop on the way"
+   ],
+   [
+    "pathping",
+    "Traces the path and measures loss"
+   ],
+   [
+    "nslookup",
+    "Tests DNS"
+   ],
+   [
+    "netstat",
+    "Shows open connections"
+   ],
+   [
+    "sfc /scannow",
+    "Repairs Windows system files"
+   ],
+   [
+    "chkdsk /f",
+    "Finds and fixes disk errors"
+   ],
+   [
+    "gpupdate /force",
+    "Applies group policy now"
+   ],
+   [
+    "gpresult /r",
+    "Shows which policies apply"
+   ],
+   [
+    "robocopy",
+    "Copies folders reliably"
+   ],
+   [
+    "net use",
+    "Connects a network drive"
+   ],
+   [
+    "diskpart",
+    "Manages disks. clean removes all partitions"
+   ],
+   [
+    "winver",
+    "Shows the Windows version"
+   ]
+  ],
+  "t": [
+   "Add /? after most commands to see its options.",
+   "sfc and chkdsk /f need a command prompt run as administrator."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Windows shows odd errors after a crash, and you suspect damaged system files. What do you run?",
+   "o": [
+    "sfc /scannow",
+    "ping",
+    "gpresult /r",
+    "nslookup"
+   ],
+   "a": 0,
+   "w": "sfc checks protected Windows files and replaces damaged ones."
+  },
+  {
+   "q": "A site won’t load. You want to see where on the way the connection stops. What do you run?",
+   "o": [
+    "chkdsk",
+    "tracert",
+    "winver",
+    "gpupdate"
+   ],
+   "a": 1,
+   "w": "tracert lists each router on the path, so you see the last one that answers."
+  },
+  {
+   "q": "A new group policy isn’t showing up on one PC. What do you try first?",
+   "o": [
+    "diskpart",
+    "netstat",
+    "gpupdate /force",
+    "robocopy"
+   ],
+   "a": 2,
+   "w": "It applies the current policies right away instead of waiting for the next refresh."
+  }
+ ]
+}

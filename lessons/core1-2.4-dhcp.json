@@ -1,0 +1,202 @@
+{
+ "id": "core1-2.4-dhcp",
+ "exam": 1,
+ "s": "2.4",
+ "title": "How a device gets its address",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Four messages, one address",
+   "items": [
+    {
+     "t": "Laptop",
+     "icon": "screen"
+    },
+    {
+     "t": "Server",
+     "icon": "server"
+    }
+   ]
+  },
+  "a": {
+   "type": "steps",
+   "h": "D.O.R.A.",
+   "items": [
+    {
+     "t": "Discover",
+     "d": "“Any DHCP server here?”"
+    },
+    {
+     "t": "Offer",
+     "d": "“You can have this one.”"
+    },
+    {
+     "t": "Request",
+     "d": "“I’ll take it.”"
+    },
+    {
+     "t": "Acknowledge",
+     "d": "“Done. The lease starts.”"
+    }
+   ]
+  },
+  "b": {
+   "type": "duo",
+   "h": "Lease or keep",
+   "items": [
+    {
+     "t": "Lease",
+     "icon": "clock",
+     "d": "Borrowed for a set time"
+    },
+    {
+     "t": "Reservation",
+     "icon": "print",
+     "d": "Same address every time"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "No answer?",
+   "items": [
+    {
+     "t": "169.254",
+     "icon": "warn",
+     "d": "DHCP didn’t answer"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Discover"
+    },
+    {
+     "t": "Offer"
+    },
+    {
+     "t": "Request"
+    },
+    {
+     "t": "Acknowledge"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "A laptop joins the network with no address. Four messages fix that."
+  },
+  {
+   "s": "a",
+   "x": "Discover. The laptop asks if any DHCP server is there."
+  },
+  {
+   "s": "a",
+   "x": "Offer. A server suggests an address."
+  },
+  {
+   "s": "a",
+   "x": "Request. The laptop says, I’ll take that one."
+  },
+  {
+   "s": "a",
+   "x": "Acknowledge. The server confirms, and the lease starts."
+  },
+  {
+   "s": "b",
+   "x": "A lease is borrowed for a set time."
+  },
+  {
+   "s": "b",
+   "x": "A reservation gives the same device the same address, which suits printers."
+  },
+  {
+   "s": "trap",
+   "x": "If nobody answers, Windows picks its own 169.254 address."
+  },
+  {
+   "s": "trap",
+   "x": "When you see one, DHCP didn’t answer."
+  },
+  {
+   "s": "end",
+   "x": "Discover, offer, request, acknowledge. DORA.",
+   "say": "Discover, offer, request, acknowledge. Dora."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Step",
+   "Who speaks",
+   "What happens"
+  ],
+  "r": [
+   [
+    "Discover",
+    "Laptop",
+    "Looks for a DHCP server"
+   ],
+   [
+    "Offer",
+    "Server",
+    "Suggests an address"
+   ],
+   [
+    "Request",
+    "Laptop",
+    "Accepts that address"
+   ],
+   [
+    "Acknowledge",
+    "Server",
+    "Confirms, and the lease starts"
+   ]
+  ],
+  "t": [
+   "Scope: the range of addresses the server may hand out.",
+   "Reservation: the same address for the same device, matched by its MAC address.",
+   "Exclusion: addresses in the range the server must not hand out.",
+   "A 169.254 address (APIPA) only works on the local network. No internet."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A PC shows the address 169.254.18.7. What happened?",
+   "o": [
+    "DNS failed",
+    "It got no answer from DHCP",
+    "The gateway is wrong",
+    "It has a reservation"
+   ],
+   "a": 1,
+   "w": "Windows gives itself a 169.254 address when no DHCP server answers."
+  },
+  {
+   "q": "A printer’s address keeps changing and users lose it. What is the best fix?",
+   "o": [
+    "A shorter lease",
+    "A DHCP reservation",
+    "A new DNS server",
+    "A bigger scope"
+   ],
+   "a": 1,
+   "w": "A reservation ties one address to that printer’s MAC address."
+  },
+  {
+   "q": "Which message comes right after the server’s offer?",
+   "o": [
+    "Discover",
+    "Acknowledge",
+    "Request",
+    "Release"
+   ],
+   "a": 2,
+   "w": "The order is Discover, Offer, Request, Acknowledge."
+  }
+ ]
+}

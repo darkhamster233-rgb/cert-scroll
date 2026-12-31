@@ -1,0 +1,233 @@
+{
+ "id": "core2-2.5-social",
+ "exam": 2,
+ "s": "2.5",
+ "title": "They hack people, not PCs",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "They hack people",
+   "items": [
+    {
+     "t": "Email",
+     "icon": "mail"
+    },
+    {
+     "t": "Phone",
+     "icon": "phone"
+    },
+    {
+     "t": "Text",
+     "icon": "chat"
+    }
+   ]
+  },
+  "a": {
+   "type": "list",
+   "h": "The phishing family",
+   "items": [
+    {
+     "t": "Phishing",
+     "icon": "mail",
+     "d": "A fake email"
+    },
+    {
+     "t": "Vishing",
+     "icon": "phone",
+     "d": "A fake phone call"
+    },
+    {
+     "t": "Smishing",
+     "icon": "chat",
+     "d": "A fake text message"
+    },
+    {
+     "t": "Spear phishing",
+     "icon": "hook",
+     "d": "Aimed at a chosen target"
+    },
+    {
+     "t": "Whaling",
+     "icon": "person",
+     "d": "Aimed at the boss"
+    }
+   ]
+  },
+  "b": {
+   "type": "duo",
+   "h": "In person",
+   "items": [
+    {
+     "t": "Tailgating",
+     "icon": "person",
+     "d": "Follows you in, unnoticed"
+    },
+    {
+     "t": "Shoulder surfing",
+     "icon": "eye",
+     "d": "Reads your screen"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "The warning sign",
+   "items": [
+    {
+     "t": "Hurry!",
+     "icon": "clock",
+     "d": "Pressure means stop and check"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Email: phishing"
+    },
+    {
+     "t": "Voice: vishing"
+    },
+    {
+     "t": "SMS: smishing"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "It’s often easier to trick a person than to break a computer."
+  },
+  {
+   "s": "a",
+   "x": "Phishing is a fake email that wants your password."
+  },
+  {
+   "s": "a",
+   "x": "Vishing is the same thing by phone. V for voice."
+  },
+  {
+   "s": "a",
+   "x": "Smishing comes by text message."
+  },
+  {
+   "s": "a",
+   "x": "Spear phishing is aimed at a chosen target."
+  },
+  {
+   "s": "a",
+   "x": "And whaling goes after the boss."
+  },
+  {
+   "s": "b",
+   "x": "In person, a tailgater slips in behind you."
+  },
+  {
+   "s": "b",
+   "x": "A shoulder surfer reads your screen."
+  },
+  {
+   "s": "trap",
+   "x": "The warning sign is pressure. If a message says hurry, stop, and check another way."
+  },
+  {
+   "s": "end",
+   "x": "Email is phishing, voice is vishing, SMS is smishing.",
+   "say": "Email is phishing, voice is vishing, and S M S is smishing."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Attack",
+   "How it works"
+  ],
+  "r": [
+   [
+    "Phishing",
+    "Fake email that wants your login"
+   ],
+   [
+    "Vishing",
+    "The same, by phone call"
+   ],
+   [
+    "Smishing",
+    "The same, by text message"
+   ],
+   [
+    "QR code phishing",
+    "A code that opens a fake site"
+   ],
+   [
+    "Spear phishing",
+    "Aimed at a chosen target"
+   ],
+   [
+    "Whaling",
+    "Aimed at an executive"
+   ],
+   [
+    "Tailgating",
+    "Follows someone through a door"
+   ],
+   [
+    "Shoulder surfing",
+    "Watches your screen or keys"
+   ],
+   [
+    "Dumpster diving",
+    "Searches the trash for information"
+   ],
+   [
+    "Impersonation",
+    "Pretends to be someone you trust"
+   ],
+   [
+    "Evil twin",
+    "A fake Wi-Fi network with a familiar name"
+   ]
+  ],
+  "t": [
+   "Check another way: call back on a number you already know, not the one in the message.",
+   "A tailgater may slip in unnoticed, or be let in by someone being polite."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "The finance director gets a convincing fake email written just for them. Which term fits best?",
+   "o": [
+    "Smishing",
+    "Whaling",
+    "Vishing",
+    "Tailgating"
+   ],
+   "a": 1,
+   "w": "Whaling is targeted phishing aimed at senior people."
+  },
+  {
+   "q": "A caller claims to be the help desk and asks for a password. What is this?",
+   "o": [
+    "Vishing",
+    "Smishing",
+    "Dumpster diving",
+    "Evil twin"
+   ],
+   "a": 0,
+   "w": "Voice phishing. A real help desk doesn’t need your password."
+  },
+  {
+   "q": "A coffee shop shows two networks with almost the same name, and one is fake. What is the fake one called?",
+   "o": [
+    "Whaling",
+    "Rootkit",
+    "Evil twin",
+    "Spear phishing"
+   ],
+   "a": 2,
+   "w": "An evil twin copies a trusted network name to capture traffic."
+  }
+ ]
+}

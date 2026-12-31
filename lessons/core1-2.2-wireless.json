@@ -1,0 +1,214 @@
+{
+ "id": "core1-2.2-wireless",
+ "exam": 1,
+ "s": "2.2",
+ "title": "Wi-Fi bands and short-range wireless",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Reach or speed?",
+   "items": [
+    {
+     "t": "2.4",
+     "icon": "wifi"
+    },
+    {
+     "t": "5",
+     "icon": "wifi"
+    },
+    {
+     "t": "6",
+     "icon": "wifi"
+    }
+   ]
+  },
+  "a": {
+   "type": "list",
+   "h": "Three Wi-Fi bands",
+   "items": [
+    {
+     "t": "2.4 GHz",
+     "icon": "wifi",
+     "d": "Far, but slow and crowded"
+    },
+    {
+     "t": "5 GHz",
+     "icon": "wifi",
+     "d": "Faster, but walls hurt it"
+    },
+    {
+     "t": "6 GHz",
+     "icon": "wifi",
+     "d": "Newest, clean and fast"
+    }
+   ]
+  },
+  "b": {
+   "type": "duo",
+   "h": "Up close",
+   "items": [
+    {
+     "t": "Bluetooth",
+     "icon": "blue",
+     "d": "About 10 m"
+    },
+    {
+     "t": "NFC",
+     "icon": "tap",
+     "d": "4 cm or less"
+    },
+    {
+     "t": "RFID",
+     "icon": "tag",
+     "d": "Badges and stock tags"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Which Wi-Fi 6?",
+   "items": [
+    {
+     "t": "Wi-Fi 6",
+     "icon": "wifi",
+     "d": "6 GHz needs 6E or 7"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "2.4 is reach"
+    },
+    {
+     "t": "5 is speed"
+    },
+    {
+     "t": "6 needs 6E or 7"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Wi-Fi is always a trade between reach and speed."
+  },
+  {
+   "s": "a",
+   "x": "2.4 gigahertz reaches the farthest, but it’s slow. In the US, use channel 1, 6 or 11."
+  },
+  {
+   "s": "a",
+   "x": "5 gigahertz is faster and has more channels, but walls weaken it."
+  },
+  {
+   "s": "a",
+   "x": "6 gigahertz is the newest. It’s clean and fast, with the shortest reach."
+  },
+  {
+   "s": "b",
+   "x": "Up close, Bluetooth links your gadgets."
+  },
+  {
+   "s": "b",
+   "x": "NFC works when things nearly touch, like tap to pay."
+  },
+  {
+   "s": "b",
+   "x": "And RFID reads tags, like an office badge."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. Plain Wi-Fi 6 can’t use 6 gigahertz."
+  },
+  {
+   "s": "trap",
+   "x": "You need Wi-Fi 6E or Wi-Fi 7."
+  },
+  {
+   "s": "end",
+   "x": "2.4 for reach, 5 for speed, 6 for the newest gear."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Type",
+   "Reach",
+   "Good to know"
+  ],
+  "r": [
+   [
+    "2.4 GHz",
+    "Longest",
+    "Channels 1, 6 and 11 don’t overlap"
+   ],
+   [
+    "5 GHz",
+    "Medium",
+    "Many channels, weaker through walls"
+   ],
+   [
+    "6 GHz",
+    "Shortest",
+    "Wi-Fi 6E and Wi-Fi 7 only"
+   ],
+   [
+    "Bluetooth",
+    "About 10 m",
+    "Headsets, keyboards, mice"
+   ],
+   [
+    "NFC",
+    "4 cm or less",
+    "Tap to pay, tap to pair"
+   ],
+   [
+    "RFID",
+    "Varies by tag",
+    "Badges, stock tracking"
+   ]
+  ],
+  "t": [
+   "802.11 names: b and g use 2.4 GHz, a and ac use 5 GHz, n and ax use both. Wi-Fi 6E is ax on 6 GHz.",
+   "Slow Wi-Fi near the access point? Look for crowded channels first."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A warehouse scanner far from the access point keeps dropping off 5 GHz. What is the simplest first change?",
+   "o": [
+    "Move it to 2.4 GHz",
+    "Move it to 6 GHz",
+    "Use a wider channel",
+    "Hide the network name"
+   ],
+   "a": 0,
+   "w": "2.4 GHz reaches farther and gets through walls better."
+  },
+  {
+   "q": "Three nearby 2.4 GHz access points interfere with each other. Which channels should they use?",
+   "o": [
+    "1, 2 and 3",
+    "1, 6 and 11",
+    "3, 6 and 9",
+    "All on 6"
+   ],
+   "a": 1,
+   "w": "In the US, only 1, 6 and 11 are far enough apart to avoid overlap."
+  },
+  {
+   "q": "Which technology lets a phone pay by touching a terminal?",
+   "o": [
+    "Bluetooth",
+    "RFID badge",
+    "NFC",
+    "Wi-Fi 6E"
+   ],
+   "a": 2,
+   "w": "NFC works at 4 centimeters or less, which is why you have to tap."
+  }
+ ]
+}
