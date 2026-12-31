@@ -46,11 +46,7 @@ Rules for images:
 - Diagrams that teach a fact stay as code. Image models get ports, labels and wiring wrong
 
 ## Job 2: more lessons
-Next up, in this order:
-1. Core 1: 2.5, 2.6, 2.7, 2.8
-2. Core 2: the rest of Security (domain 2)
-3. Core 1: domains 1, 3, 4 and 5
-4. Core 2: domains 1, 3 and 4
+The full plan is `course.txt`, taken from version 4.0 of both objectives documents. Make lessons in that order, one whole chapter at a time, starting with Core 1 chapter 1. A lesson must cover every term in its row. The app shows unmade lessons as "Not made yet".
 
 For each batch of about four:
 1. Write `lessons/<id>.json` like the ones there.

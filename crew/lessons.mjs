@@ -1,9 +1,13 @@
 // Checks every lesson and writes lessons.js, the archive the app reads. Fails on anything that breaks the house format.
 import fs from 'fs';
 const L=fs.readdirSync('lessons').filter(f=>f.endsWith('.json')).map(f=>JSON.parse(fs.readFileSync('lessons/'+f)));const bad=[];
+// the course plan: chapters, and every lesson in order
+const C=[];for(const l of fs.readFileSync('course.txt','utf8').split(/\r?\n/)){if(!l||l[0]==='#')continue;if(l.startsWith('== ')){const[k,n,w]=l.slice(3).split(' | ');C.push({exam:+k[0],n:+k[2],name:n,w:+w,l:[]});continue}const p=l.split(' | '),c=C.at(-1);if(p.length!==3||+p[0][0]!==c.n)bad.push('course.txt: '+l);c.l.push({id:`core${c.exam}-${p[0]}`,s:p[0].split('-')[0],title:p[1],covers:p[2]})}
+const ORD=C.flatMap(c=>c.l.map(l=>l.id));if(new Set(ORD).size!==ORD.length)bad.push('course.txt: same id twice');
 const need=process.argv.includes('--draft')?0:1,out=[];
 for(const d of L){const e=m=>bad.push(d.id+': '+m),v=`lib/${d.id}.mp4`;
  if(![1,2].includes(d.exam)||!/^\d\.\d+$/.test(d.s)||!d.id.startsWith(`core${d.exam}-${d.s}-`))e('id, exam and section must agree');
+ if(!ORD.includes(d.id))e('not in course.txt');else if(C.flatMap(c=>c.l).find(l=>l.id===d.id).title!==d.title)e('title differs from course.txt');
  for(const k of['title','lines','notes','quiz'])if(!d[k])e('no '+k);
  for(const l of d.lines)if(l.x.length>90)e('caption over 90 characters: '+l.x);
  if(!d.film){const o=[...new Set(d.lines.map(l=>l.s))];if(o[0]!=='hook'||o.at(-1)!=='end'||!o.includes('trap'))e('must open with hook, have a trap and close with end');for(const s of o)if(!d.scenes[s])e('no scene '+s)}
@@ -12,5 +16,5 @@ for(const d of L){const e=m=>bad.push(d.id+': '+m),v=`lib/${d.id}.mp4`;
  if(!fs.existsSync(v)){if(need)e('no video');continue}
  out.push({id:d.id,exam:d.exam,s:d.s,title:d.title,mp4:v,text:d.lines.map(l=>l.x),notes:d.notes,quiz:d.quiz})}
 if(bad.length){console.error(bad.join('\n'));process.exit(1)}
-const n=s=>s.s.split('.').reduce((a,b)=>a*100+ +b,0);out.sort((a,b)=>a.exam-b.exam||n(a)-n(b));
-fs.writeFileSync('lessons.js','// Made by crew/lessons.mjs from the lessons folder. One lesson per line.\nwindow.LESSONS=[\n'+out.map(x=>JSON.stringify(x)).join(',\n')+'\n];\n');console.log(out.length+' lessons in the archive');
+out.sort((a,b)=>ORD.indexOf(a.id)-ORD.indexOf(b.id));
+fs.writeFileSync('lessons.js','// Made by crew/lessons.mjs from the lessons folder. One lesson per line.\nwindow.LESSONS=[\n'+out.map(x=>JSON.stringify(x)).join(',\n')+'\n];\nwindow.COURSE=[\n'+C.map(x=>JSON.stringify(x)).join(',\n')+'\n];\n');console.log(out.length+' of '+ORD.length+' lessons in the archive');

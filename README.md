@@ -4,6 +4,8 @@ A study app for CompTIA exams, starting with A+ Core 1 (220-1201) and Core 2 (22
 | Folder | What's in it |
 |---|---|
 | `lessons/` | One file per lesson: script, scenes, notes, questions |
+| `course.txt` | The whole course in order: every chapter, every lesson, what each must cover |
+| `extras/` | Videos that aren't lessons, like how to install |
 | `lib/` | The finished videos, one per lesson |
 | `video/` | The shared look, voice and captions. Every video comes from here |
 | `crew/` | Card sources and the checks |

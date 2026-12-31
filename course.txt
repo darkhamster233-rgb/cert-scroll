@@ -1,0 +1,143 @@
+# The whole course, in order. Follows the CompTIA 220-1201 and 220-1202 exam objectives, version 4.0, in our own words.
+# "== exam.chapter | name | exam weight"   "section-name | title | what it must cover". crew/lessons.mjs reads this file.
+== 1.1 | Mobile devices | 13
+1.1-laptop | Swapping laptop parts | battery; keyboard and keys; laptop RAM; HDD to SSD; wireless card
+1.1-antenna | Antennas, cameras and sensors | Wi-Fi antenna wires and placement; webcam; microphone; fingerprint and face sensors; NFC scanner
+1.2-connectors | USB, USB-C and Lightning | USB; USB-C; microUSB; miniUSB; Lightning
+1.2-accessories | Docks, pens and wireless gear | NFC; Bluetooth; tethering and hotspot; stylus; headset; speakers; webcam; docking station; port replicator; trackpad, drawing pad and track point
+1.3-connect | Getting a phone online | turning wireless and cellular data on and off; 3G, 4G and 5G; Wi-Fi; hotspot; SIM and eSIM; Bluetooth: turn on, enable pairing, find the device, enter the PIN, test; GPS and cellular location
+1.3-mdm | Work phones and syncing | MDM; corporate and BYOD setup; policy enforcement; corporate apps; mail, calendar, contacts and cloud sync; data caps
+== 1.2 | Networking | 23
+2.1-ports | Ports worth knowing | SSH 22; Telnet 23; SMTP 25; DNS 53; DHCP 67 and 68; HTTP 80; POP3 110; IMAP 143; LDAP 389; HTTPS 443; RDP 3389
+2.1-tcpudp | TCP or UDP? | TCP vs UDP; FTP 20 and 21; NetBIOS (NetBT) 137 to 139; SMB (CIFS) 445
+2.2-wireless | Wi-Fi bands and short-range wireless | 2.4, 5 and 6 GHz; Bluetooth; NFC; RFID
+2.2-standards | Wi-Fi generations and channels | 802.11a, b, g, n, ac, ax and be; channel width; channel choice; regional rules
+2.3-services | Who does what on a network | DNS; DHCP; file and print; AAA; syslog; proxy; load balancer; legacy and embedded systems; SCADA
+2.3-servers | Mail, web, data and time | mail server; web server; database server; NTP; spam gateway; UTM; IoT devices
+2.4-dns | DNS records | A; AAAA; CNAME; MX; TXT
+2.4-spam | Stopping fake email | SPF; DKIM; DMARC
+2.4-dhcp | How a device gets its address | DORA; leases; reservations; scope; exclusions
+2.4-vlan | VLANs and VPNs | VLAN; VPN
+2.5-devices | Which box does what | router; managed and unmanaged switch; access point; patch panel; firewall; PoE switch, injectors and standards; cable modem; DSL; ONT; NIC and MAC address
+2.6-addresses | Reading an IP address | IPv4 private and public; static and dynamic; subnet mask; gateway
+2.6-ipv6 | IPv6 and self-made addresses | IPv6; link-local; APIPA
+2.7-internet | Six ways to get online | satellite; fiber; cable; DSL; cellular; WISP; LAN, WAN, PAN, MAN, SAN and WLAN
+2.8-tools | The network tool bag | crimper; stripper; Wi-Fi analyzer; toner probe; punchdown tool; cable tester; loopback plug; network tap
+== 1.3 | Hardware | 25
+3.1-panels | Which screen is it? | LCD: IPS, TN and VA; OLED; Mini-LED; touch screen and digitizer; inverter
+3.1-specs | Reading a monitor's specs | pixel density; refresh rate; resolution; color gamut
+3.2-copper | Copper network cables | cable categories; T568A and T568B; coaxial; shielded and unshielded; direct burial; plenum; RJ11, RJ45, F-type and punchdown block
+3.2-fiber | Fiber cables | single-mode; multimode; ST, SC and LC connectors
+3.2-video | Video cables | HDMI; DisplayPort; DVI; VGA; USB-C; adapters
+3.2-peripheral | USB, serial and drive cables | USB 2.0 and 3.0; Thunderbolt; Lightning; serial and DB9; SATA; eSATA; Molex; microUSB and miniUSB
+3.3-ram | Picking the right RAM | SODIMM; DIMM; DDR generations; ECC; single, dual and quad channel
+3.4-hdd | Hard drives and removable storage | spindle speed; 2.5 and 3.5 inch; flash drives; memory cards; optical drives
+3.4-ssd | SSDs without the confusion | NVMe; SATA; PCIe; SAS; M.2; mSATA
+3.4-raid | RAID in a minute | RAID 0, 1, 5, 6 and 10
+3.5-boards | Motherboard sizes and slots | ATX; microATX; ITX; PCI; PCIe; power connectors; SATA; eSATA; headers; M.2
+3.5-cpu | CPUs that fit | AMD and Intel sockets; multisocket; x86, x64 and ARM; cores; virtualization support
+3.5-bios | Inside BIOS and UEFI | boot options; USB permissions; TPM; fan settings; Secure Boot; boot and BIOS passwords; temperature; HSM
+3.5-cards | Expansion cards and cooling | sound, video, capture and network cards; fans; heat sink; thermal paste and pads; liquid cooling
+3.6-psu | Choosing a power supply | 110 to 120 and 220 to 240 volts; 3.3, 5 and 12 volts; 20+4 pin; redundant; modular; wattage; efficiency
+3.7-setup | Setting up a printer | unboxing and placement; PCL and PostScript drivers; firmware; USB, Ethernet and wireless; duplex, orientation, trays and quality
+3.7-sharing | Shared printers and scanning | printer share; print server; sign-in, badges, audit logs and secured prints; scan to email, SMB and cloud; ADF and flatbed
+3.8-laser | Laser printer care | toner; maintenance kit; calibration; cleaning
+3.8-printers | Inkjet, thermal and impact care | inkjet printhead, roller, feeder, cartridges, calibration and jams; thermal feed assembly, special paper, heating element and debris; impact ribbon, printhead and multipart paper
+== 1.4 | Virtualization and cloud | 11
+4.1-vms | A computer inside a computer | sandbox; test and development; old software; cross-platform; security, network and storage needs
+4.1-hypervisors | Hypervisors, containers and VDI | type 1; type 2; containers; VDI
+4.2-models | Cloud models | private; public; hybrid; community; IaaS; PaaS; SaaS
+4.2-traits | How cloud works and bills | shared and dedicated; metered use; ingress and egress; elasticity; availability; file sync; multitenancy
+== 1.5 | Hardware and network troubleshooting | 28
+5.1-boot | It won't start | POST beeps; crash screens; blank screen; no power; wrong date and time
+5.1-running | It starts, then fails | sluggish; overheating; burning smell; random shutdown; app crashes; odd noise; swollen capacitors
+5.2-drives | Drives that are dying | LED status; grinding; clicking; boot device not found; data loss and corruption; S.M.A.R.T.; slow reads and writes; low IOPS; missing drives
+5.2-raid | RAID in trouble | RAID failure; array missing; audible alarms
+5.3-picture | Bad picture | fuzzy; burn-in; dead pixels; flashing; wrong colors; dim; distorted; sizing
+5.3-source | No picture, no sound | wrong input; cables; burnt-out bulb; projector shutting down; audio
+5.4-power | Phone battery and damage | poor or swollen battery; broken screen; charging; liquid; overheating; damaged ports
+5.4-touch | Phone touch and speed | connectivity; digitizer; malware; cursor drift and touch calibration; apps won't install; stylus; slow performance
+5.5-wireless | Wi-Fi that comes and goes | intermittent wireless; interference; limited connectivity; sign-in failures; intermittent internet
+5.5-slow | Slow networks and bad calls | slow speed; jitter; latency; poor VoIP; port flapping
+5.6-quality | Ugly prints | lines; garbled; faded; speckles; double images; wrong orientation
+5.6-paper | Jams, trays and queues | jams; no feed; misfeed; frozen queue; many prints pending; grinding; staple and hole punch; tray not recognized; connection
+== 2.1 | Operating systems | 28
+1.1-os | Which operating system? | Windows; Linux; macOS; Chrome OS; iPadOS; iOS; Android; end of life; update limits; compatibility
+1.1-filesystems | File systems | NTFS; ReFS; FAT32; exFAT; ext4; XFS; APFS
+1.2-boot | Ways to boot an installer | USB; network; flash and SSD; internet; external drive; internal partition; multiboot
+1.2-installs | Types of install | clean; upgrade; image; remote; zero-touch; recovery partition; repair; hardware compatibility; third-party drivers
+1.2-partitions | Partitions and safe upgrades | GPT; MBR; drive format; backing up files and user preferences; app and driver support; feature updates; product life cycle
+1.3-editions | Windows editions | Windows 10 and 11 Home, Pro and Enterprise; Windows 10 Pro for Workstations; N versions; domain or workgroup; RDP; BitLocker; gpedit; RAM limits; desktop styles
+1.3-win11 | Can it run Windows 11? | TPM; UEFI; in-place upgrade; clean install
+1.4-taskmgr | Task Manager | services; startup; performance; processes; users
+1.4-consoles | The admin consoles | MMC; eventvwr.msc; diskmgmt.msc; taskschd.msc; devmgmt.msc; certmgr.msc; lusrmgr.msc; perfmon.msc; gpedit.msc
+1.4-tools | Six more Windows tools | msinfo32; resmon; msconfig; cleanmgr; dfrgui; regedit
+1.5-commands | Windows commands that save you | ipconfig; ping; tracert; nslookup; sfc; chkdsk; gpupdate; diskpart
+1.5-files | Files and facts by command | cd; dir; md; rmdir; robocopy; format; net use; net user; netstat; pathping; gpresult; hostname; winver; whoami; /?
+1.6-panel | Control Panel | internet options; devices and printers; programs; network center; firewall; mail; sound; users; indexing; Device Manager; File Explorer options: hidden files, extensions, general, view; admin tools
+1.6-power | Power options | hibernate; sleep; standby; power plans; lid; fast startup; USB selective suspend
+1.6-settings | The Settings app | time and language; update and security; personalization; apps; privacy; system; devices; network; gaming; accounts; ease of access
+1.7-sharing | Domains, workgroups and shares | domain or workgroup; shared resources; printers; file servers; mapped drives; network paths
+1.7-connect | Connecting a Windows PC | firewall configuration, restrictions and exceptions; IP, DNS, mask and gateway; static or dynamic; VPN, wireless, wired and WWAN; proxy; public or private; metered
+1.8-apps | Mac apps and folders | .dmg; .pkg; .app; App Store; uninstalling; /Applications, /Users, /Library, /System and /Users/Library; Apple ID limits
+1.8-features | Mac features | desktops; Mission Control; Keychain; Spotlight; iCloud and iCloud Drive; iMessage; FaceTime; gestures; Finder; Dock; Continuity
+1.8-care | Looking after a Mac | Time Machine; updates; RSR; antivirus; displays, networks, printers, scanners, privacy and accessibility; Disk Utility; FileVault; Terminal; Force Quit
+1.9-files | Linux: files | ls; pwd; mv; cp; rm; chmod; chown; grep; find; nano; cat; man
+1.9-admin | Linux: admin and packages | su; sudo; root; apt; dnf; fsck; mount; top; ps; du; df
+1.9-system | Linux: network and system | ip; ping; curl; dig; traceroute; passwd, shadow, hosts, fstab and resolv.conf; systemd; kernel; bootloader
+1.10-apps | Will this app run? | 32 or 64 bit; dedicated or integrated graphics; VRAM; RAM; CPU; storage; external hardware tokens; OS fit; physical media, ISO, download and image; impact on device, network, operation and business
+1.11-cloud | Cloud work tools | email; storage sync; spreadsheets, documents, presentations, video calls and messaging; identity sync; licenses
+== 2.2 | Security | 28
+2.1-building | Guarding the building | bollards; vestibule; badge reader; cameras; alarms; motion sensors; door and equipment locks; guards; fences; lighting; magnetometers
+2.1-badges | Keys, cards and biometrics | keys; key fob; smart card; digital key; retina, fingerprint, palm, face and voice
+2.1-logical | Who gets access | least privilege; Zero Trust; ACLs; SAML; SSO; just-in-time; PAM; IAM; directory services; MDM; DLP
+2.1-mfa | The second lock | MFA; email; hardware token; authenticator app; SMS; voice; TOTP; OTP
+2.2-defender | Defender and the firewall | antivirus on and off; updates; firewall on and off; ports; apps
+2.2-accounts | Windows accounts and sign-in | local and Microsoft; standard, administrator, guest and power user; username and password, PIN, fingerprint, face, SSO and Windows Hello; run as administrator; UAC
+2.2-permissions | NTFS and share permissions | NTFS vs share; attributes; inheritance
+2.2-encryption | BitLocker and EFS | BitLocker; BitLocker To Go; EFS
+2.2-directory | Active Directory basics | joining; login script; OUs; home folders; Group Policy; security groups; folder redirection
+2.3-wifi | Wi-Fi security | WPA2; WPA3; TKIP; AES; RADIUS; TACACS+; Kerberos; multifactor
+2.4-malware | Name that malware | Trojan; rootkit; virus; spyware; ransomware; keylogger; boot sector; cryptominer; stalkerware; fileless; adware; PUP
+2.4-defenses | Tools that fight malware | recovery console; EDR; MDR; XDR; antivirus; anti-malware; email gateway; software firewall; user training and antiphishing; reinstall
+2.5-social | They hack people, not PCs | phishing; vishing; smishing; QR; spear; whaling; shoulder surfing; tailgating; impersonation; dumpster diving
+2.5-attacks | Attacks on systems | DoS; DDoS; evil twin; zero-day; spoofing; on-path; brute force; dictionary; insider; SQL injection; XSS; BEC; supply chain
+2.5-weak | Weak spots | non-compliant; unpatched; unprotected; end of life; BYOD
+2.6-removal | Removing malware in order | verify; quarantine; System Restore off; remediate; update anti-malware; scan and remove; reimage; schedule scans and updates; restore on and new restore point; teach the user
+2.7-passwords | Passwords and good habits | encryption at rest; length, characters, uniqueness, complexity, expiration; BIOS passwords; screen locks; log off; protect hardware and PII; password managers
+2.7-accounts | Locking down accounts | permissions; login times; guest; lockout; timeout; expiry; default admin; AutoRun; unused services
+2.8-phones | Securing a phone | encryption; screen locks: face, PIN, fingerprint, pattern, swipe; configuration profiles; OS and app updates; antivirus and anti-malware; content filtering; locator; remote wipe; backup; failed attempts; MDM; BYOD or corporate-owned; profile security requirements
+2.9-disposal | Destroying data for good | drilling; shredding; degaussing; incineration; recycling and repurposing: wiping; low-level and standard format; vendors; certificates; rules
+2.10-router | Locking down a home router | default passwords; IP filtering; firmware; content filtering; placement; UPnP; screened subnet; secure management
+2.10-wireless | Safer Wi-Fi and firewall | SSID name and broadcast; encryption; guest access; unused ports; port forwarding
+2.11-browser | A safer browser | trusted and untrusted downloads; hashing; patching; trusted and untrusted extensions and plug-ins; password managers; valid certificates
+2.11-settings | Browser settings that matter | pop-ups; clearing data and cache; private mode; sync; ad blockers; proxy; secure DNS; turning features off
+== 2.3 | Software troubleshooting | 23
+3.1-startup | Windows won't start right | blue screen; boot issues; no OS found; frequent shutdowns; services not starting
+3.1-slow | Windows is slow or shaky | degraded performance; apps crashing; low memory; USB resources; instability; slow profile; time drift
+3.2-apps | Phone app problems | won't launch or close; crashes; won't update or install; slow
+3.2-phone | Phone system problems | OS update; battery; reboots; Bluetooth, Wi-Fi and NFC; autorotate
+3.3-phonesec | Is this phone infected? | unofficial stores; developer mode; root and jailbreak; malicious and spoofed apps; odd app behavior; traffic; slow; data limits; limited or no internet; ads; fake warnings; leaks
+3.4-pcsec | Is this PC infected? | no network; alerts; false antivirus alerts; changed, missing or renamed files; files that won't open; notifications; update failures
+3.4-browsersec | Browser warning signs | pop-ups; certificate warnings; redirects; slow browser
+== 2.4 | Operational procedures | 21
+4.1-tickets | A ticket people can use | user and device; description; category; severity; escalation; clear issue description, progress notes and resolution
+4.1-assets | Tracking equipment | inventory; CMDB; tags; procurement; warranty and licensing; assigned users
+4.1-documents | The documents you'll use | incident report; SOP; custom software install steps; onboarding; off-boarding; internal and third-party SLA; knowledge base
+4.2-plan | Planning a change | rollback; backup; sandbox test; responsible staff; request form; purpose; scope
+4.2-approve | Approving a change | standard, normal and emergency; date, freeze and window; affected systems; risk; board; implementation; peer review; acceptance
+4.3-types | Backup types | full; incremental; differential; synthetic full; in-place and alternative recovery
+4.3-rotation | Backups you can trust | testing; frequency; onsite and offsite; GFS; 3-2-1
+4.4-esd | Static electricity and parts | ESD strap; mat; grounding; antistatic bags; handling and storage
+4.4-safety | Keeping yourself safe | cables; unplug first; lifting; fire; goggles; mask; regulations
+4.5-disposal | Batteries, toner and dust | safety data sheets; battery, toner and device disposal; temperature; humidity; ventilation; placement; compressed air and vacuums
+4.5-power | Surges, sags and blackouts | surge; brownout; blackout; UPS; surge suppressor
+4.6-incident | Handling evidence | chain of custody; informing management or police; drive copy; documentation; order of volatility
+4.6-licenses | Licenses and agreements | valid; perpetual; personal and corporate; open source; EULA; DRM; NDA and MNDA; AUP; splash screens
+4.6-data | Data the law protects | payment data; government ID; PII; healthcare; retention; compliance
+4.7-professional | Acting like a professional | formal or business casual dress; language; attitude; listening; culture and professional titles; on time; calls, texts, social media and interruptions; private material
+4.7-difficult | Difficult customers | no arguing; no dismissing; no judging; clarify; discretion; expectations; options; documents; follow up
+4.8-types | Script files | .bat; .ps1; .vbs; .sh; .js; .py
+4.8-uses | What scripts do, and break | automation; restarts; drive mapping; installs; backups; gathering data; updates; malware; changed settings; crashes
+4.9-remote | Remote access tools | RDP; VPN; VNC; SSH; RMM; SPICE; WinRM; screen share, video, file transfer and desktop management; security
+4.10-ai | AI at work | app integration; appropriate use; plagiarism; bias; hallucinations; accuracy; private or public; data security, source and privacy

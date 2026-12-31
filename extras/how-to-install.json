@@ -1,0 +1,160 @@
+{
+ "id": "how-to-install",
+ "exam": 1,
+ "s": "3",
+ "title": "How to install Cert Scroll",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Get Cert Scroll",
+   "items": [
+    {
+     "t": "iPhone",
+     "icon": "phone"
+    },
+    {
+     "t": "Android",
+     "icon": "phone"
+    },
+    {
+     "t": "Computer",
+     "icon": "screen"
+    }
+   ]
+  },
+  "a": {
+   "type": "steps",
+   "h": "On an iPhone",
+   "items": [
+    {
+     "t": "Open it in Safari",
+     "d": "Use the link you were sent"
+    },
+    {
+     "t": "Tap Share",
+     "d": "No Share? Tap the three dots"
+    },
+    {
+     "t": "Add to Home Screen",
+     "d": "Scroll down to find it"
+    },
+    {
+     "t": "Tap Add",
+     "d": "The icon appears"
+    }
+   ]
+  },
+  "b": {
+   "type": "steps",
+   "h": "On Android",
+   "items": [
+    {
+     "t": "Open it in Chrome",
+     "d": "Use the link you were sent"
+    },
+    {
+     "t": "Tap the three dots",
+     "d": "Then Add to Home screen"
+    },
+    {
+     "t": "Tap Install",
+     "d": "The icon appears"
+    }
+   ]
+  },
+  "c": {
+   "type": "steps",
+   "h": "On a computer",
+   "items": [
+    {
+     "t": "Open Chrome or Edge",
+     "d": "Use the same link"
+    },
+    {
+     "t": "Click the install icon",
+     "d": "In the address bar"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Can’t find it?",
+   "items": [
+    {
+     "t": "In a chat app",
+     "icon": "chat",
+     "d": "Open it in your browser"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Then you’re in",
+   "items": [
+    {
+     "t": "Tap the new icon"
+    },
+    {
+     "t": "Type your name"
+    },
+    {
+     "t": "Start day 1"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Here’s how to get Cert Scroll on your phone. It’s free, and it takes a minute."
+  },
+  {
+   "s": "a",
+   "x": "On an iPhone, open the link in Safari."
+  },
+  {
+   "s": "a",
+   "x": "Tap Share. If you don’t see it, tap the three dots first."
+  },
+  {
+   "s": "a",
+   "x": "Scroll down, and tap Add to Home Screen."
+  },
+  {
+   "s": "a",
+   "x": "Then tap Add."
+  },
+  {
+   "s": "b",
+   "x": "On Android, open the link in Chrome."
+  },
+  {
+   "s": "b",
+   "x": "Tap the three dots, then Add to Home screen."
+  },
+  {
+   "s": "b",
+   "x": "Then tap Install."
+  },
+  {
+   "s": "c",
+   "x": "On a computer, open it in Chrome or Edge."
+  },
+  {
+   "s": "c",
+   "x": "Then click the install icon in the address bar."
+  },
+  {
+   "s": "trap",
+   "x": "Can’t find those buttons? You may still be inside a chat app."
+  },
+  {
+   "s": "trap",
+   "x": "Open the link in Safari or Chrome instead."
+  },
+  {
+   "s": "end",
+   "x": "Now tap the new icon, type your name, and start day one."
+  }
+ ]
+}
