@@ -1,0 +1,400 @@
+{
+ "id": "core1-2.1-tcpudp",
+ "exam": 1,
+ "s": "2.1",
+ "title": "TCP or UDP?",
+ "scenes": {
+  "hook": {
+   "type": "story"
+  },
+  "a": {
+   "type": "story"
+  },
+  "b": {
+   "type": "story"
+  },
+  "trap": {
+   "type": "story"
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "TCP: checks delivery"
+    },
+    {
+     "t": "UDP: fast, no checks"
+    },
+    {
+     "t": "SMB: port 445"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Two couriers. One loses parcels all day, and nobody complains. Why?",
+   "shots": [
+    {
+     "bg": "bgdoors",
+     "z": [
+      1.02,
+      1.12
+     ],
+     "who": [
+      {
+       "p": "pip-parcel",
+       "x": 290,
+       "y": 1330,
+       "h": 620,
+       "in": "l"
+      },
+      {
+       "p": "max-toss",
+       "x": 780,
+       "y": 1330,
+       "h": 700,
+       "in": "r"
+      }
+     ]
+    },
+    {
+     "bg": "bgdoors",
+     "z": [
+      1.3,
+      1.45
+     ],
+     "shake": 16,
+     "who": [
+      {
+       "p": "max-toss",
+       "x": 560,
+       "y": 1330,
+       "h": 640,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "Pip is TCP. She connects first, and gets a signature for every parcel.",
+   "shots": [
+    {
+     "bg": "bgdoors",
+     "z": [
+      1.25,
+      1.1
+     ],
+     "who": [
+      {
+       "p": "pip-parcel",
+       "x": 400,
+       "y": 1330,
+       "h": 700,
+       "in": "l"
+      }
+     ]
+    },
+    {
+     "bg": "bgdoors",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "tag": "TCP",
+     "who": [
+      {
+       "p": "pip-sign",
+       "x": 420,
+       "y": 1330,
+       "h": 700,
+       "in": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "Something’s missing? TCP sends it again. That’s right for files and web pages.",
+   "shots": [
+    {
+     "bg": "bgfiles",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Sent again",
+     "who": [
+      {
+       "p": "pip-parcel",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "Max is UDP. He throws and rides on. No signature, no second try.",
+   "shots": [
+    {
+     "bg": "bgdoors",
+     "z": [
+      1.1,
+      1.3
+     ],
+     "x": [
+      60,
+      -60
+     ],
+     "who": [
+      {
+       "p": "max-bike",
+       "x": 560,
+       "y": 1330,
+       "h": 700,
+       "in": "r"
+      }
+     ]
+    },
+    {
+     "bg": "bgdoors",
+     "z": [
+      1.3,
+      1.15
+     ],
+     "tag": "UDP",
+     "who": [
+      {
+       "p": "max-toss",
+       "x": 560,
+       "y": 1330,
+       "h": 700,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "Perfect for calls and games, where late is worse than lost.",
+   "shots": [
+    {
+     "bg": "bgtv",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Speed first",
+     "who": [
+      {
+       "p": "max-game",
+       "x": 640,
+       "y": 1330,
+       "h": 700,
+       "in": "r"
+      }
+     ]
+    },
+    {
+     "bg": "bgtv",
+     "z": [
+      1.25,
+      1.15
+     ],
+     "who": [
+      {
+       "p": "pip-phone",
+       "x": 420,
+       "y": 1330,
+       "h": 700,
+       "in": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "Now file sharing. FTP uses TCP ports 20 and 21.",
+   "shots": [
+    {
+     "bg": "bgfiles",
+     "z": [
+      1.2,
+      1.05
+     ],
+     "tag": "FTP: 20 and 21",
+     "who": [
+      {
+       "p": "pip-point",
+       "x": 400,
+       "y": 1330,
+       "h": 700,
+       "in": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "Windows shares use SMB on port 445. Older ones used NetBIOS, 137 to 139.",
+   "shots": [
+    {
+     "bg": "bgfiles",
+     "z": [
+      1.05,
+      1.15
+     ],
+     "tag": "SMB: 445",
+     "who": [
+      {
+       "p": "max-me",
+       "x": 640,
+       "y": 1330,
+       "h": 700,
+       "in": "r"
+      }
+     ]
+    },
+    {
+     "bg": "bgfiles",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "tag": "NetBIOS: 137 to 139"
+    }
+   ]
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. Plain FTP isn’t encrypted, so passwords can be read.",
+   "shots": [
+    {
+     "bg": "bgfiles",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "crook-grin",
+       "x": 560,
+       "y": 1330,
+       "h": 640,
+       "in": "r"
+      }
+     ]
+    },
+    {
+     "bg": "bgfiles",
+     "z": [
+      1.35,
+      1.25
+     ],
+     "shake": 18,
+     "tag": "Use SFTP: port 22",
+     "who": [
+      {
+       "p": "crook-caught",
+       "x": 560,
+       "y": 1330,
+       "h": 640,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "end",
+   "x": "TCP checks every delivery, UDP just sends, and SMB is 445."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Name",
+   "Port",
+   "What to know"
+  ],
+  "r": [
+   [
+    "TCP",
+    "",
+    "Connects first with a three-way handshake, checks delivery and resends"
+   ],
+   [
+    "UDP",
+    "",
+    "No connection and no resending. Calls, live video, games, most DNS lookups, DHCP"
+   ],
+   [
+    "FTP",
+    "TCP 20 and 21",
+    "21 for commands, 20 for data in active mode. Not encrypted"
+   ],
+   [
+    "NetBIOS over TCP/IP (NetBT)",
+    "137 to 139",
+    "Old Windows names and sharing. UDP 137 and 138, TCP 139"
+   ],
+   [
+    "SMB, also called CIFS",
+    "TCP 445",
+    "Windows file and printer sharing"
+   ]
+  ],
+  "t": [
+   "SFTP runs over SSH on port 22, so the login and files are encrypted.",
+   "Never open port 445 to the internet.",
+   "The three-way handshake is SYN, SYN-ACK, ACK.",
+   "An app that uses UDP can still add its own checks."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A voice call drops a few packets. Why does it use UDP instead of resending them?",
+   "o": [
+    "UDP encrypts the call",
+    "UDP uses fewer ports",
+    "Late sound is worse than a tiny gap",
+    "UDP checks every packet"
+   ],
+   "a": 2,
+   "w": "A resent packet would arrive too late to be useful."
+  },
+  {
+   "q": "PCs can’t open a shared Windows folder through a firewall. Which port should you check?",
+   "o": [
+    "TCP 445",
+    "UDP 67",
+    "TCP 143",
+    "TCP 3389"
+   ],
+   "a": 0,
+   "w": "SMB file sharing uses TCP 445."
+  },
+  {
+   "q": "Which two ports does FTP use?",
+   "o": [
+    "67 and 68",
+    "20 and 21",
+    "110 and 143",
+    "80 and 443"
+   ],
+   "a": 1,
+   "w": "21 carries commands and 20 carries data in active mode."
+  }
+ ]
+}

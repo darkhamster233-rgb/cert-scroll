@@ -14,6 +14,13 @@ core1-2.5-devices: Switch, Router, Access point, PoE, ONT
 core1-2.6-addresses: Private IP, Public IP, APIPA, Loopback, Subnet mask
 core1-2.7-internet: Fiber, DSL, WISP, LAN, WAN
 core1-2.8-tools: Crimper, Punchdown tool, Toner probe, Loopback plug, Network tap
+core1-2.1-tcpudp: TCP, UDP, FTP, NetBIOS, SMB
+core1-2.2-standards: 802.11ax, Channel, Channel width, Wi-Fi 6E
+core1-2.3-servers: NTP, Database server, Spam gateway, UTM, IoT
+core1-2.4-dns: DNS, A record, CNAME, MX record, TXT record
+core1-2.4-spam: SPF, DKIM, DMARC, Spoofing
+core1-2.4-vlan: VLAN, VPN, Switch, Router
+core1-2.6-ipv6: IPv6, Link-local, APIPA, DHCP
 core1-3.1-panels: IPS, TN, VA, OLED, Digitizer
 core1-3.1-specs: Resolution, Pixel density, Refresh rate, Color gamut
 core1-3.2-copper: Cat 6a, Plenum, STP, RJ45, T568B
@@ -233,3 +240,28 @@ Egress | Data leaving the cloud. It often costs money. Data going in is ingress.
 Metered use | You pay for what you use, like water or electricity.
 Multitenancy | Many customers share one cloud system, and each one’s data is kept apart.
 Availability | How much of the time a service is up and working, like 99.9 percent.
+TCP | Transmission Control Protocol. Connects first, checks that everything arrives, and resends what’s lost.
+UDP | User Datagram Protocol. Sends without checking. Fast, so it’s good for calls, games and live video.
+FTP | File Transfer Protocol. Moves files on TCP ports 20 and 21. It isn’t encrypted.
+NetBIOS | An old Windows way to find names and share files on a local network. Ports 137 to 139.
+802.11ax | Wi-Fi 6. Works well in crowded places, with a top speed of 9.6 Gbps on paper.
+Channel | A slice of a Wi-Fi band. Networks nearby should use channels that don’t overlap.
+Channel width | How much of the band one channel uses. Wider is faster, but clashes more.
+Wi-Fi 6E | Wi-Fi 6 with the extra 6 GHz band, which has more room and fewer old devices.
+NTP | Network Time Protocol. Keeps the clocks on a network in step. UDP port 123.
+Database server | A computer that stores records and finds them for apps and websites.
+Spam gateway | Checks email for junk and threats before it reaches the mail server.
+UTM | Unified threat management. One device with a firewall, antivirus, web filtering and more.
+IoT | Internet of Things. Everyday things that go online, like bulbs, cameras and thermostats.
+A record | A DNS record that links a name to an IPv4 address. AAAA does the same for IPv6.
+CNAME | A DNS record that points one name to another name, like a nickname.
+MX record | A DNS record that says which servers receive email for a domain.
+TXT record | A DNS record that holds text, such as proof that you own a domain.
+SPF | Sender Policy Framework. A list in DNS of the servers allowed to send email for a domain.
+DKIM | DomainKeys Identified Mail. A digital signature that shows which domain signed an email, and that it’s unchanged.
+DMARC | A rule in DNS that says what to do with email that fails the SPF and DKIM checks.
+Spoofing | Pretending to be someone else, for example by faking the sender’s address.
+VLAN | Virtual LAN. Splits one physical network into separate ones, using a managed switch.
+VPN | Virtual private network. An encrypted tunnel through a public network, like the internet.
+IPv6 | The newer kind of IP address, 128 bits long. Example: 2001:db8::10.
+Link-local | An address that only works on the local network. In IPv6 it starts with fe80.

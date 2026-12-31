@@ -1,0 +1,254 @@
+{
+ "id": "core1-2.2-standards",
+ "exam": 1,
+ "s": "2.2",
+ "title": "Wi-Fi generations and channels",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "The Wi-Fi race",
+   "items": [
+    {
+     "t": "Old",
+     "icon": "@wifiold"
+    },
+    {
+     "t": "New",
+     "icon": "@wifinew"
+    },
+    {
+     "t": "Crowded",
+     "icon": "@wificrowd"
+    }
+   ]
+  },
+  "a": {
+   "type": "race",
+   "h": "Top speed",
+   "items": [
+    {
+     "t": "b",
+     "d": "11 Mbps",
+     "w": 0.01
+    },
+    {
+     "t": "a and g",
+     "d": "54 Mbps",
+     "w": 0.05
+    },
+    {
+     "t": "n  Wi-Fi 4",
+     "d": "600 Mbps",
+     "w": 0.16
+    },
+    {
+     "t": "ac  Wi-Fi 5",
+     "d": "6.9 Gbps",
+     "w": 0.32
+    },
+    {
+     "t": "ax  Wi-Fi 6",
+     "d": "9.6 Gbps",
+     "w": 0.45
+    },
+    {
+     "t": "be  Wi-Fi 7",
+     "d": "46 Gbps",
+     "w": 1
+    }
+   ]
+  },
+  "b": {
+   "type": "duo",
+   "h": "Channel width",
+   "items": [
+    {
+     "t": "Narrow",
+     "icon": "@narrow",
+     "d": "Slower, less clashing"
+    },
+    {
+     "t": "Wide",
+     "icon": "@wide",
+     "d": "Faster, more clashing"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Slow at home?",
+   "items": [
+    {
+     "t": "Channels 1, 6, 11",
+     "icon": "@wificrowd",
+     "d": "On 2.4 gigahertz"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "ac: 5 GHz only"
+    },
+    {
+     "t": "6 GHz: Wi-Fi 6E and 7"
+    },
+    {
+     "t": "2.4 GHz: use 1, 6 or 11"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Seven Wi-Fi standards, one race. Which letter wins?"
+  },
+  {
+   "s": "a",
+   "x": "In 1999, 802.11b starts at 11 megabits. That’s its best day.",
+   "say": "In nineteen ninety nine, eight oh two dot eleven B starts at 11 megabits. That’s its best day."
+  },
+  {
+   "s": "a",
+   "x": "A and G reach 54. A uses 5 gigahertz, and G uses 2.4.",
+   "say": "eigh and G reach 54. eigh uses 5 gigahertz, and G uses 2 point 4."
+  },
+  {
+   "s": "a",
+   "x": "N is Wi-Fi 4. It’s the first to use both bands."
+  },
+  {
+   "s": "a",
+   "x": "AC is Wi-Fi 5. It’s much faster, but only on 5 gigahertz.",
+   "say": "eigh C is Wi-Fi 5. It’s much faster, but only on 5 gigahertz."
+  },
+  {
+   "s": "a",
+   "x": "AX is Wi-Fi 6, built for crowds. Wi-Fi 6E adds the 6 gigahertz band.",
+   "say": "eigh X is Wi-Fi 6, built for crowds. Wi-Fi 6 E adds the 6 gigahertz band."
+  },
+  {
+   "s": "a",
+   "x": "And BE, Wi-Fi 7, flies past everyone, on all three bands.",
+   "say": "And B E, Wi-Fi 7, flies past everyone, on all three bands."
+  },
+  {
+   "s": "b",
+   "x": "A channel is a lane. A narrow one is slower, but avoids the neighbors."
+  },
+  {
+   "s": "b",
+   "x": "A wide one carries more, but it’s easier to clash."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. On 2.4 gigahertz, most channels overlap."
+  },
+  {
+   "s": "trap",
+   "x": "Pick 1, 6 or 11. The allowed channels also depend on your country."
+  },
+  {
+   "s": "end",
+   "x": "AC is 5 gigahertz only, 6E and 7 add 6, and pick 1, 6 or 11.",
+   "say": "eigh C is 5 gigahertz only, 6 E and 7 add 6, and pick 1, 6 or 11."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Standard",
+   "Also called",
+   "Bands (GHz)",
+   "Top speed on paper"
+  ],
+  "r": [
+   [
+    "802.11b",
+    "",
+    "2.4",
+    "11 Mbps"
+   ],
+   [
+    "802.11a",
+    "",
+    "5",
+    "54 Mbps"
+   ],
+   [
+    "802.11g",
+    "",
+    "2.4",
+    "54 Mbps"
+   ],
+   [
+    "802.11n",
+    "Wi-Fi 4",
+    "2.4 and 5",
+    "600 Mbps"
+   ],
+   [
+    "802.11ac",
+    "Wi-Fi 5",
+    "5",
+    "6.9 Gbps"
+   ],
+   [
+    "802.11ax",
+    "Wi-Fi 6 and 6E",
+    "2.4 and 5. 6E adds 6",
+    "9.6 Gbps"
+   ],
+   [
+    "802.11be",
+    "Wi-Fi 7",
+    "2.4, 5 and 6",
+    "46 Gbps"
+   ]
+  ],
+  "t": [
+   "Real speeds are far lower than the numbers on paper.",
+   "Channel widths: 20, 40, 80 and 160 MHz. Wi-Fi 7 adds 320 MHz on the 6 GHz band.",
+   "On 2.4 GHz, stay with 20 MHz. Channels 1, 6 and 11 don’t overlap.",
+   "Each country decides which channels and power levels are allowed. Set the right country on the router.",
+   "Some 5 GHz channels are shared with radar, so the router may have to change channel."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Which standard works only on the 5 GHz band and is also called Wi-Fi 5?",
+   "o": [
+    "802.11n",
+    "802.11g",
+    "802.11ax",
+    "802.11ac"
+   ],
+   "a": 3,
+   "w": "802.11ac is Wi-Fi 5, and it uses only 5 GHz."
+  },
+  {
+   "q": "Three access points on 2.4 GHz are close together. Which channels should they use?",
+   "o": [
+    "1, 6 and 11",
+    "1, 2 and 3",
+    "All on 6",
+    "5, 6 and 7"
+   ],
+   "a": 0,
+   "w": "Those three don’t overlap, so they don’t disturb each other."
+  },
+  {
+   "q": "An apartment block is full of Wi-Fi networks. What can make a 5 GHz network more reliable?",
+   "o": [
+    "A wider channel",
+    "A narrower channel",
+    "Switching to 802.11b",
+    "Hiding the network name"
+   ],
+   "a": 1,
+   "w": "A narrower channel overlaps with fewer neighbors, but its top speed is lower."
+  }
+ ]
+}

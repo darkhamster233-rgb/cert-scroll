@@ -1,0 +1,223 @@
+{
+ "id": "core1-2.4-dns",
+ "exam": 1,
+ "s": "2.4",
+ "title": "DNS records",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Where is that website?",
+   "items": [
+    {
+     "t": "Name",
+     "icon": "@srvweb"
+    },
+    {
+     "t": "Address",
+     "icon": "@dnshouse"
+    },
+    {
+     "t": "Mail",
+     "icon": "@mailsign"
+    }
+   ]
+  },
+  "a": {
+   "type": "board",
+   "h": "DNS departures",
+   "items": [
+    {
+     "t": "A",
+     "d": "Name to IPv4"
+    },
+    {
+     "t": "AAAA",
+     "d": "Name to IPv6"
+    },
+    {
+     "t": "CNAME",
+     "d": "Name to another name"
+    },
+    {
+     "t": "MX",
+     "d": "Where email goes"
+    },
+    {
+     "t": "TXT",
+     "d": "Notes and proof"
+    }
+   ]
+  },
+  "b": {
+   "type": "duo",
+   "h": "Real examples",
+   "items": [
+    {
+     "t": "CNAME",
+     "icon": "@alias",
+     "d": "www points to the main name"
+    },
+    {
+     "t": "TXT",
+     "icon": "@txtnote",
+     "d": "Proves you own it"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Site up, mail down",
+   "items": [
+    {
+     "t": "MX record",
+     "icon": "@mailsign",
+     "d": "Points to the mail server"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "A: IPv4, AAAA: IPv6"
+    },
+    {
+     "t": "CNAME: another name"
+    },
+    {
+     "t": "MX: mail"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "You type a name. Your computer needs a number. DNS has the board."
+  },
+  {
+   "s": "a",
+   "x": "An A record turns a name into an IPv4 address.",
+   "say": "An eigh record turns a name into an I P version 4 address."
+  },
+  {
+   "s": "a",
+   "x": "Four As? That’s an IPv6 address, four times as long.",
+   "say": "Four eighs? That’s an I P version 6 address, four times as long."
+  },
+  {
+   "s": "a",
+   "x": "CNAME is a nickname. It points one name to another name.",
+   "say": "C name is a nickname. It points one name to another name."
+  },
+  {
+   "s": "a",
+   "x": "MX says which server takes the email."
+  },
+  {
+   "s": "a",
+   "x": "And TXT holds plain text, often as proof.",
+   "say": "And text records hold plain text, often as proof."
+  },
+  {
+   "s": "b",
+   "x": "So “www” can be a CNAME for the main site.",
+   "say": "So double-u double-u double-u can be a C name for the main site."
+  },
+  {
+   "s": "b",
+   "x": "A TXT record can prove that you own the domain.",
+   "say": "A text record can prove that you own the domain."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. The website works, but no email arrives."
+  },
+  {
+   "s": "trap",
+   "x": "The website’s A record is fine. Check the MX record.",
+   "say": "The website’s eigh record is fine. Check the M X record."
+  },
+  {
+   "s": "end",
+   "x": "A is IPv4, four As is IPv6, CNAME is a nickname, and MX is mail.",
+   "say": "eigh is I P version 4, four eighs is version 6, C name is a nickname, and M X is mail."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Record",
+   "What it does",
+   "Example"
+  ],
+  "r": [
+   [
+    "A",
+    "Name to IPv4 address",
+    "example.com to 192.0.2.10"
+   ],
+   [
+    "AAAA",
+    "Name to IPv6 address",
+    "example.com to 2001:db8::10"
+   ],
+   [
+    "CNAME",
+    "Name to another name",
+    "www.example.com to example.com"
+   ],
+   [
+    "MX",
+    "Mail servers for a domain",
+    "10 mail.example.com"
+   ],
+   [
+    "TXT",
+    "Text, often for proof or email safety",
+    "SPF, DKIM, DMARC, ownership codes"
+   ]
+  ],
+  "t": [
+   "An MX record has a number. The lowest number is tried first.",
+   "A changed record can take a while to show, because other servers remember the old answer. That time is the TTL.",
+   "Use nslookup to see which records a name has.",
+   "A CNAME points to a name, never to an IP address."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A website moved to a new server with a new IPv4 address. Which record must change?",
+   "o": [
+    "MX",
+    "A",
+    "TXT",
+    "CNAME"
+   ],
+   "a": 1,
+   "w": "An A record links a name to an IPv4 address."
+  },
+  {
+   "q": "A company’s site loads, but it gets no email from outside. Which record do you check first?",
+   "o": [
+    "AAAA",
+    "CNAME",
+    "A",
+    "MX"
+   ],
+   "a": 3,
+   "w": "MX records say which servers receive email for the domain."
+  },
+  {
+   "q": "You want shop.example.com to point to the name store.example.net. Which record fits?",
+   "o": [
+    "CNAME",
+    "MX",
+    "AAAA",
+    "TXT"
+   ],
+   "a": 0,
+   "w": "A CNAME points one name to another name."
+  }
+ ]
+}

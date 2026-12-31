@@ -1,0 +1,250 @@
+{
+ "id": "core1-2.3-servers",
+ "exam": 1,
+ "s": "2.3",
+ "title": "Mail, web, data and time",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Guess the server",
+   "items": [
+    {
+     "t": "Mail",
+     "icon": "@srvmail"
+    },
+    {
+     "t": "Web",
+     "icon": "@srvweb"
+    },
+    {
+     "t": "Time",
+     "icon": "@srvtime"
+    }
+   ]
+  },
+  "a": {
+   "type": "guess",
+   "h": "It shows you pages",
+   "a": 1,
+   "w": "Sends pages to browsers",
+   "items": [
+    {
+     "t": "Mail server",
+     "icon": "@srvmail"
+    },
+    {
+     "t": "Web server",
+     "icon": "@srvweb"
+    }
+   ]
+  },
+  "b": {
+   "type": "guess",
+   "h": "It keeps the records",
+   "a": 0,
+   "w": "Stores and finds data",
+   "items": [
+    {
+     "t": "Database",
+     "icon": "@srvdata"
+    },
+    {
+     "t": "Time server",
+     "icon": "@srvtime"
+    }
+   ]
+  },
+  "c": {
+   "type": "guess",
+   "h": "Every clock agrees",
+   "a": 1,
+   "w": "Network Time Protocol",
+   "items": [
+    {
+     "t": "Mail server",
+     "icon": "@srvmail"
+    },
+    {
+     "t": "NTP server",
+     "icon": "@srvtime"
+    }
+   ]
+  },
+  "d": {
+   "type": "swipe",
+   "h": "Guards",
+   "items": [
+    {
+     "t": "Spam gateway",
+     "icon": "@spamgate",
+     "d": "Stops junk before it reaches the mail server",
+     "tag": "Picky",
+     "stamp": "CLEAN"
+    },
+    {
+     "t": "UTM",
+     "icon": "@utm",
+     "d": "Firewall, antivirus and filtering in one box",
+     "tag": "Does it all",
+     "stamp": "SAFE"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Smart, not safe",
+   "items": [
+    {
+     "t": "Smart gadgets",
+     "icon": "@iot",
+     "d": "Own network, new password"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "NTP: same time"
+    },
+    {
+     "t": "UTM: many guards, one box"
+    },
+    {
+     "t": "IoT: keep it separate"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Guess the server before the timer runs out."
+  },
+  {
+   "s": "a",
+   "x": "You open a website. Who sends you the page? Mail, or web?",
+   "wait": 2
+  },
+  {
+   "s": "a",
+   "x": "The web server. A mail server sends, receives and stores email."
+  },
+  {
+   "s": "b",
+   "x": "A shop looks up your order. Database, or time server?",
+   "wait": 2
+  },
+  {
+   "s": "b",
+   "x": "The database server. It stores records, and finds them fast."
+  },
+  {
+   "s": "c",
+   "x": "Sign-ins fail because a clock is wrong. Mail, or NTP?",
+   "wait": 2
+  },
+  {
+   "s": "c",
+   "x": "NTP. It keeps every clock on the network the same."
+  },
+  {
+   "s": "d",
+   "x": "A spam gateway catches junk email before it gets to you."
+  },
+  {
+   "s": "d",
+   "x": "A UTM packs many security tools into one box."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. Smart bulbs and cameras are computers too."
+  },
+  {
+   "s": "trap",
+   "x": "Change the default password, and keep IoT devices on their own network."
+  },
+  {
+   "s": "end",
+   "x": "NTP sets the time, a UTM combines the guards, and IoT stays separate."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Name",
+   "What it does"
+  ],
+  "r": [
+   [
+    "Mail server",
+    "Sends, receives and stores email. SMTP, IMAP and POP3"
+   ],
+   [
+    "Web server",
+    "Sends web pages to browsers. HTTP 80 and HTTPS 443"
+   ],
+   [
+    "Database server",
+    "Stores records for apps and websites"
+   ],
+   [
+    "NTP server",
+    "Keeps clocks in step. UDP port 123"
+   ],
+   [
+    "Spam gateway",
+    "Checks email for junk and threats before the mail server"
+   ],
+   [
+    "UTM",
+    "Unified threat management: firewall, antivirus, web filtering and more in one device"
+   ],
+   [
+    "IoT devices",
+    "Internet of Things: smart bulbs, cameras, thermostats and locks"
+   ]
+  ],
+  "t": [
+   "Wrong clocks break sign-ins, certificates and the order of events in logs.",
+   "A UTM is easy to manage, but if it fails, every protection in it fails too.",
+   "Update IoT devices. Replace ones that no longer get updates.",
+   "One computer can play several server roles at once."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Users can’t sign in to the domain, and their PC clocks are ten minutes off. What should you check?",
+   "o": [
+    "The spam gateway",
+    "The web server",
+    "The NTP server",
+    "The print server"
+   ],
+   "a": 2,
+   "w": "Domain sign-ins need clocks that agree. NTP keeps them in step."
+  },
+  {
+   "q": "A small office wants a firewall, antivirus and web filtering in one device. What fits?",
+   "o": [
+    "A UTM",
+    "A database server",
+    "A load balancer",
+    "An NTP server"
+   ],
+   "a": 0,
+   "w": "Unified threat management combines several security tools."
+  },
+  {
+   "q": "Where should a company connect its new smart cameras?",
+   "o": [
+    "On the same network as the servers",
+    "Straight to the internet",
+    "On the finance network",
+    "On a separate network"
+   ],
+   "a": 3,
+   "w": "If a camera is hacked, a separate network helps keep the attacker away from everything else."
+  }
+ ]
+}

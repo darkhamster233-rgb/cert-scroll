@@ -1,0 +1,208 @@
+{
+ "id": "core1-2.4-vlan",
+ "exam": 1,
+ "s": "2.4",
+ "title": "VLANs and VPNs",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Easy to mix up",
+   "items": [
+    {
+     "t": "VLAN",
+     "icon": "@vlanports"
+    },
+    {
+     "t": "VPN",
+     "icon": "@vpntunnel"
+    }
+   ]
+  },
+  "a": {
+   "type": "inside",
+   "h": "VLAN",
+   "items": [
+    {
+     "t": "One switch",
+     "icon": "@vlanports",
+     "d": "Real hardware"
+    },
+    {
+     "t": "Guests and staff",
+     "icon": "person",
+     "split": 2
+    },
+    {
+     "t": "Router",
+     "icon": "shield",
+     "d": "Decides who may cross"
+    }
+   ]
+  },
+  "b": {
+   "type": "inside",
+   "h": "VPN",
+   "items": [
+    {
+     "t": "The internet",
+     "icon": "globe",
+     "d": "Anyone may listen"
+    },
+    {
+     "t": "Locked tunnel",
+     "icon": "@vpntunnel",
+     "d": "Encrypted"
+    },
+    {
+     "t": "Your office",
+     "icon": "@cafe",
+     "d": "From anywhere"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Can’t print?",
+   "items": [
+    {
+     "t": "Other VLAN",
+     "icon": "@vlanports",
+     "d": "Needs a router or layer 3 switch"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "VLAN: splits a network"
+    },
+    {
+     "t": "VPN: private tunnel"
+    },
+    {
+     "t": "Between VLANs: route"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "VLAN or VPN? They look alike, but they do two very different jobs."
+  },
+  {
+   "s": "a",
+   "x": "Look inside one switch. Everybody plugged in can reach everybody.",
+   "show": 1
+  },
+  {
+   "s": "a",
+   "x": "A VLAN splits it into separate networks. Same box, no new cables.",
+   "show": 2
+  },
+  {
+   "s": "a",
+   "x": "Guests here, staff there. To cross over, traffic goes through a router.",
+   "show": 3
+  },
+  {
+   "s": "b",
+   "x": "Now you’re in a café. Between you and work is the whole internet.",
+   "show": 1
+  },
+  {
+   "s": "b",
+   "x": "A VPN builds an encrypted tunnel through it.",
+   "show": 2
+  },
+  {
+   "s": "b",
+   "x": "Now you can use office files, as if you were at your desk.",
+   "show": 3
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. A PC moves to a new VLAN, and can’t find the printer."
+  },
+  {
+   "s": "trap",
+   "x": "The printer isn’t broken. It’s on another VLAN, with no route to it."
+  },
+  {
+   "s": "end",
+   "x": "A VLAN splits a network, and a VPN is a private tunnel into one."
+  }
+ ],
+ "notes": {
+  "c": [
+   "",
+   "VLAN",
+   "VPN"
+  ],
+  "r": [
+   [
+    "Stands for",
+    "Virtual LAN",
+    "Virtual private network"
+   ],
+   [
+    "Job",
+    "Splits one physical network into separate ones",
+    "Encrypted tunnel over a public network"
+   ],
+   [
+    "Set up on",
+    "Managed switch",
+    "VPN app, router or firewall"
+   ],
+   [
+    "Good for",
+    "Guests, phones, cameras, departments",
+    "Working from home, linking two offices"
+   ]
+  ],
+  "t": [
+   "VLANs need a managed switch. An unmanaged one can’t do it.",
+   "Devices on different VLANs need a router or a layer 3 switch to talk.",
+   "A VLAN separates traffic, but it doesn’t encrypt it.",
+   "A full tunnel sends all traffic through the VPN. A split tunnel sends only work traffic."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Guests must use the same switches as staff, but not reach staff computers. What do you set up?",
+   "o": [
+    "A VPN",
+    "A separate VLAN",
+    "A longer DHCP lease",
+    "A CNAME record"
+   ],
+   "a": 1,
+   "w": "A guest VLAN keeps the traffic separate on the same hardware."
+  },
+  {
+   "q": "An employee in a hotel needs safe access to office files. What fits best?",
+   "o": [
+    "A new VLAN",
+    "A loopback plug",
+    "A VPN",
+    "An MX record"
+   ],
+   "a": 2,
+   "w": "A VPN encrypts traffic across the internet and connects them to the office network."
+  },
+  {
+   "q": "What do two VLANs need before their devices can talk to each other?",
+   "o": [
+    "A router or layer 3 switch",
+    "A second internet line",
+    "A crossover cable",
+    "Matching computer names"
+   ],
+   "a": 0,
+   "w": "Each VLAN is its own network, so traffic between them must be routed."
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "id": "core1-2.6-ipv6",
+ "exam": 1,
+ "s": "2.6",
+ "title": "IPv6 and self-made addresses",
+ "scenes": {
+  "hook": {
+   "type": "chalk",
+   "h": "We ran out!",
+   "pic": "@dnsstreet",
+   "items": [
+    {
+     "t": "IPv4: 4 billion",
+     "size": 110
+    },
+    {
+     "t": "IPv6:\n340 undecillion",
+     "size": 130,
+     "color": "#ffe08a"
+    }
+   ]
+  },
+  "a": {
+   "type": "chalk",
+   "h": "Make it shorter",
+   "items": [
+    {
+     "t": "2001:0db8:0000:0000:\n0000:0000:0000:0010",
+     "size": 90,
+     "d": "8 groups, 128 bits"
+    },
+    {
+     "t": "2001:db8:0:0:0:0:0:10",
+     "size": 96,
+     "d": "Drop the zeros in front"
+    },
+    {
+     "t": "2001:db8::10",
+     "size": 140,
+     "color": "#ffe08a",
+     "d": "One double colon for a run of zeros",
+     "under": [
+      0.7,
+      0.82
+     ]
+    }
+   ]
+  },
+  "b": {
+   "type": "chalk",
+   "h": "Self-made addresses",
+   "pic": "@selfname",
+   "py": 1180,
+   "ps": 330,
+   "items": [
+    {
+     "t": "fe80::",
+     "size": 150,
+     "color": "#9fd8ff",
+     "d": "IPv6 link-local. Normal!"
+    },
+    {
+     "t": "169.254.x.x",
+     "size": 150,
+     "color": "#ff8fa3",
+     "d": "IPv4 APIPA. No DHCP answer"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "No internet?",
+   "items": [
+    {
+     "t": "169.254",
+     "icon": "@selfname",
+     "d": "DHCP didn’t answer"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "IPv6: 128 bits"
+    },
+    {
+     "t": "fe80: normal"
+    },
+    {
+     "t": "169.254: DHCP problem"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "IPv4 has about four billion addresses. We ran out.",
+   "show": 1
+  },
+  {
+   "s": "hook",
+   "x": "So IPv6 has enough for every grain of sand on Earth, and more.",
+   "show": 2
+  },
+  {
+   "s": "a",
+   "x": "It’s eight groups of numbers and letters. That’s 128 bits."
+  },
+  {
+   "s": "a",
+   "x": "Drop the zeros in front of each group."
+  },
+  {
+   "s": "a",
+   "x": "And one double colon replaces a run of zeros. Only once, though!"
+  },
+  {
+   "s": "b",
+   "x": "FE80 is a link-local address. A device makes it for itself, and that’s normal.",
+   "say": "F E eighty is a link local address. A device makes it for itself, and that’s normal."
+  },
+  {
+   "s": "b",
+   "x": "169.254 is APIPA. A PC picks it when no DHCP server answers.",
+   "say": "One sixty nine dot two fifty four is eh pippa. A P C picks it when no D H C P server answers."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. Neither one can reach the internet."
+  },
+  {
+   "s": "trap",
+   "x": "So if you see 169.254, don’t blame the website. Check the cable and DHCP.",
+   "say": "So if you see one sixty nine dot two fifty four, don’t blame the website. Check the cable and D H C P."
+  },
+  {
+   "s": "end",
+   "x": "IPv6 is long, FE80 is normal, and 169.254 means no DHCP.",
+   "say": "I P version 6 is long, F E eighty is normal, and one sixty nine dot two fifty four means no D H C P."
+  }
+ ],
+ "notes": {
+  "c": [
+   "",
+   "IPv4",
+   "IPv6"
+  ],
+  "r": [
+   [
+    "Length",
+    "32 bits",
+    "128 bits"
+   ],
+   [
+    "Looks like",
+    "192.0.2.10",
+    "2001:db8::10"
+   ],
+   [
+    "Written as",
+    "Four numbers, 0 to 255",
+    "Eight groups of hexadecimal"
+   ],
+   [
+    "Self-made address",
+    "APIPA: 169.254.x.x",
+    "Link-local: starts with fe80"
+   ],
+   [
+    "Loopback",
+    "127.0.0.1",
+    "::1"
+   ]
+  ],
+  "t": [
+   "APIPA stands for Automatic Private IP Addressing. Its devices can only talk on the same local network.",
+   "Every working IPv6 device has a link-local address, next to its other addresses.",
+   "Seeing 169.254? Check the cable or Wi-Fi, then the DHCP server, then run ipconfig /renew.",
+   "You may use :: only once, or nobody can tell how many zeros each one hides."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A PC has the address 169.254.12.7 and no internet. What is the most likely cause?",
+   "o": [
+    "The website is down",
+    "IPv6 is turned off",
+    "It couldn’t reach a DHCP server",
+    "The DNS name is wrong"
+   ],
+   "a": 2,
+   "w": "Windows gives itself an APIPA address when no DHCP server answers."
+  },
+  {
+   "q": "Which is a correct short form of 2001:0db8:0000:0000:0000:0000:0000:0010?",
+   "o": [
+    "2001:db8::1",
+    "2001:db8::10",
+    "2001::db8::10",
+    "2001:db8:10"
+   ],
+   "a": 1,
+   "w": "Drop leading zeros and use one double colon. The last zero in 0010 must stay."
+  },
+  {
+   "q": "ipconfig shows an address that starts with fe80. What does it mean?",
+   "o": [
+    "The PC has a virus",
+    "DHCP has failed",
+    "The cable is unplugged",
+    "It’s a normal IPv6 link-local address"
+   ],
+   "a": 3,
+   "w": "Every IPv6 device makes a link-local address for its own network."
+  }
+ ]
+}

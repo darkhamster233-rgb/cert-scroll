@@ -1,0 +1,381 @@
+{
+ "id": "core1-2.4-spam",
+ "exam": 1,
+ "s": "2.4",
+ "title": "Stopping fake email",
+ "scenes": {
+  "hook": {
+   "type": "story"
+  },
+  "a": {
+   "type": "story"
+  },
+  "b": {
+   "type": "story"
+  },
+  "trap": {
+   "type": "story"
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "SPF: who may send"
+    },
+    {
+     "t": "DKIM: a signature"
+    },
+    {
+     "t": "DMARC: what to do"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Max emails Pip: “Send money now!” But Max never wrote it.",
+   "shots": [
+    {
+     "bg": "bginbox",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "pip-phone",
+       "x": 400,
+       "y": 1330,
+       "h": 700,
+       "in": "l"
+      }
+     ]
+    },
+    {
+     "bg": "bginbox",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "shake": 18,
+     "who": [
+      {
+       "p": "crook-disguise",
+       "x": 600,
+       "y": 1330,
+       "h": 680,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "Anyone can write any name on an email. That’s called spoofing.",
+   "shots": [
+    {
+     "bg": "bginbox",
+     "z": [
+      1.2,
+      1.05
+     ],
+     "tag": "Spoofing",
+     "who": [
+      {
+       "p": "crook-grin",
+       "x": 600,
+       "y": 1330,
+       "h": 660,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "So Max’s domain gets three guards, and they live in DNS.",
+   "shots": [
+    {
+     "bg": "bgmailroom",
+     "z": [
+      1.3,
+      1.05
+     ]
+    },
+    {
+     "bg": "bgmailroom",
+     "z": [
+      1.05,
+      1.15
+     ],
+     "who": [
+      {
+       "p": "guard",
+       "x": 540,
+       "y": 1330,
+       "h": 640,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "SPF is a guest list. It names the servers allowed to send.",
+   "shots": [
+    {
+     "bg": "bgmailroom",
+     "z": [
+      1.1,
+      1.2
+     ],
+     "tag": "SPF: the guest list",
+     "who": [
+      {
+       "p": "guard",
+       "x": 320,
+       "y": 1330,
+       "h": 600,
+       "in": "r"
+      },
+      {
+       "p": "max-proud",
+       "x": 800,
+       "y": 1330,
+       "h": 700,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "DKIM is a wax seal. It shows which domain signed, and that nothing changed.",
+   "shots": [
+    {
+     "bg": "bgmailroom",
+     "z": [
+      1.25,
+      1.15
+     ],
+     "tag": "DKIM: the seal",
+     "who": [
+      {
+       "p": "pip-detect",
+       "x": 420,
+       "y": 1330,
+       "h": 700,
+       "in": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "DMARC is the boss. It says what to do when the checks fail.",
+   "shots": [
+    {
+     "bg": "bgmailroom",
+     "z": [
+      1.1,
+      1.3
+     ],
+     "tag": "DMARC: the rules",
+     "who": [
+      {
+       "p": "guard",
+       "x": 540,
+       "y": 1330,
+       "h": 720,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "Let it in, send it to spam, or reject it. And it asks for reports.",
+   "shots": [
+    {
+     "bg": "bgmailroom",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "shake": 20,
+     "who": [
+      {
+       "p": "crook-caught",
+       "x": 600,
+       "y": 1330,
+       "h": 680,
+       "in": "r"
+      }
+     ]
+    },
+    {
+     "bg": "bgmailroom",
+     "z": [
+      1.2,
+      1.1
+     ],
+     "tag": "Reject!",
+     "who": [
+      {
+       "p": "guard",
+       "x": 340,
+       "y": 1330,
+       "h": 600,
+       "in": "r"
+      },
+      {
+       "p": "crook-caught",
+       "x": 800,
+       "y": 1330,
+       "h": 600,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "trap",
+   "x": "Problem solved? Then the crook buys a name with one letter changed.",
+   "shots": [
+    {
+     "bg": "bginbox",
+     "z": [
+      1.05,
+      1.15
+     ],
+     "who": [
+      {
+       "p": "max-proud",
+       "x": 600,
+       "y": 1330,
+       "h": 700,
+       "in": "r"
+      }
+     ]
+    },
+    {
+     "bg": "bginbox",
+     "z": [
+      1.25,
+      1.4
+     ],
+     "who": [
+      {
+       "p": "crook-disguise",
+       "x": 560,
+       "y": 1330,
+       "h": 680,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "trap",
+   "x": "His own domain can pass every check. So always read the address.",
+   "shots": [
+    {
+     "bg": "bginbox",
+     "z": [
+      1.2,
+      1.05
+     ],
+     "tag": "Read the address",
+     "who": [
+      {
+       "p": "pip-detect",
+       "x": 480,
+       "y": 1330,
+       "h": 700,
+       "in": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "end",
+   "x": "SPF is the guest list, DKIM is the seal, and DMARC makes the rules."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Name",
+   "What it does"
+  ],
+  "r": [
+   [
+    "SPF",
+    "Sender Policy Framework. Lists the servers allowed to send for a domain"
+   ],
+   [
+    "DKIM",
+    "DomainKeys Identified Mail. A digital signature that shows which domain signed, and that the email wasn’t changed"
+   ],
+   [
+    "DMARC",
+    "Says what to do with email that fails: none, quarantine or reject. Asks for reports"
+   ],
+   [
+    "Spoofing",
+    "Faking the sender’s address"
+   ]
+  ],
+  "t": [
+   "All three are published in DNS, usually as TXT records.",
+   "DMARC passes when SPF or DKIM passes and matches the domain in the From address.",
+   "If you start using a new email service, add it to SPF, or your real email may land in spam.",
+   "These checks don’t stop lookalike domains or hacked accounts."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Customers get fake invoices that seem to come from your exact domain. What tells other mail servers to reject them?",
+   "o": [
+    "DHCP",
+    "A CNAME record",
+    "DMARC",
+    "An A record"
+   ],
+   "a": 2,
+   "w": "A DMARC policy of reject tells receivers to refuse email that fails the checks."
+  },
+  {
+   "q": "A company starts sending newsletters through a new service, and they land in spam. What was probably forgotten?",
+   "o": [
+    "Adding the service to SPF",
+    "Opening port 445",
+    "Changing the A record",
+    "Renewing a DHCP lease"
+   ],
+   "a": 0,
+   "w": "SPF must list every service that sends email for the domain."
+  },
+  {
+   "q": "What does DKIM add to an email?",
+   "o": [
+    "A password",
+    "A list of allowed servers",
+    "A new IP address",
+    "A digital signature"
+   ],
+   "a": 3,
+   "w": "The receiver checks the signature with a public key in DNS."
+  }
+ ]
+}
