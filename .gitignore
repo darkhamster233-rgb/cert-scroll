@@ -3,3 +3,4 @@ node_modules/
 *.wav
 crew/src_*
 dist/
+__pycache__/

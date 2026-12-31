@@ -1,0 +1,80 @@
+# Work order: Cert Scroll on the PC, with Codex for images
+
+You are the Guru for Cert Scroll. Read `README.md` and `STUDIO.md` first, then this. This repository is public, so nothing private goes in it: no names, emails, keys, computer paths or study files from outside.
+
+## What it is
+A study app for the CompTIA A+ exams, Core 1 (220-1201) and Core 2 (220-1202), for the owner and their friends. It should feel like a game and like scrolling short videos, and it should still teach.
+
+Live: https://darkhamster233-rgb.github.io/cert-scroll/ (every push to `main` goes live within a couple of minutes)
+
+## What exists
+- Feed of 500+ Core 1 cards, five bosses, a port drill, a mock exam, friend challenges by link, offline use, install on phone and computer
+- Nine narrated lessons of 30 to 41 seconds, five for Core 1 and four for Core 2, each with notes and three questions
+- One pipeline that makes every video look and sound the same: `make-lesson.sh`
+
+## What the owner has decided
+- Videos run 30 to 60 seconds, with big pop-up word captions and the spoken word lit up
+- Output is consistent. Every lesson comes from the shared template in `video/`
+- Making lessons steadily is approved, with no question per lesson
+- The name is Cert Scroll
+- Codex may be used for interface graphics
+
+## Set up the PC (Windows)
+1. Work in a clone of this repository in its own folder, outside any other project. Don't touch other projects on this computer.
+2. Check for Git, Node, Python, ffmpeg and Git Bash (the `.sh` files need it). Say what is missing and ask before installing.
+3. Run `npm install`, `npx playwright install chromium` and `pip install -r requirements.txt`.
+4. Check that you can push: `git push --dry-run`.
+5. Prove the pipeline works before changing it. Rebuild one lesson that exists, look at the frames, then restore the committed file.
+
+The pipeline has only run on Linux so far. Expect a small Windows problem or two, and fix them in the shared scripts.
+
+## Job 1: images with Codex
+1. Run `codex --version` and `codex login status`. If Codex is missing or signed out, stop and tell the owner what to do.
+2. Find out how this version makes images. Third-party guides describe a built-in `$imagegen` skill. They also report that images use up plan limits faster than text, and that some Windows versions leave the file under the `.codex/generated_images` folder in the user's home folder. None of that is confirmed, so check it on this computer.
+3. Use the owner's existing Codex plan. Don't set up an API key or anything else that costs money without a yes.
+4. **Make one image first:** The Lag Lord, the networking boss. Show it beside the current drawing and wait for the owner's yes on the style.
+5. After the yes, in this order: the other four bosses, a cover picture for each lesson, the welcome screen, and the parts for the PC.
+
+Style: flat, bright, bold cartoon hardware with simple faces. Dark ink `#1b1423`. Domain colors: pink `#ff8fa3`, blue `#5cb8ff`, yellow `#ffc93c`, purple `#c3a6ff`, orange `#ff8a57`. The current characters are in `art.js`.
+
+Rules for images:
+- No text inside pictures. The app adds text itself.
+- No logos, brand names, real people or characters from elsewhere, and nothing that looks official from CompTIA
+- Transparent background for characters. Save as WebP in `images/`, under 150 KB each
+- Keep each prompt in `images/PROMPTS.md`, so the next picture matches
+- Bosses move and change expression today. If a picture replaces a drawing, make neutral, angry and beaten versions, or keep the drawing
+- Diagrams that teach a fact stay as code. Image models get ports, labels and wiring wrong
+
+## Job 2: more lessons
+Next up, in this order:
+1. Core 1: 2.5, 2.6, 2.7, 2.8
+2. Core 2: the rest of Security (domain 2)
+3. Core 1: domains 1, 3, 4 and 5
+4. Core 2: domains 1, 3 and 4
+
+For each batch of about four:
+1. Write `lessons/<id>.json` like the ones there.
+2. A separate Skeptic checks every line, table row and answer against the official CompTIA objectives. Earlier checks could not open that document, so check the first nine lessons against it too.
+3. Run `./make-lesson.sh <id>`, look at the frames, and listen to it.
+4. Test at phone and desktop size, then push.
+
+## Job 3: gaps to close
+- The feed, bosses and mock exam have no Core 2 cards.
+- The laser printer episode has no voice.
+- `cards.js` was built from source files that are not in this repository, so `crew/build.mjs` can't run here. Move the cards into an editable file in the repository, and keep every card `id` the same.
+- Nobody has tested a real iPhone yet. Ask the owner how it went.
+
+## Don't break
+- Progress lives in each person's browser under the key `core1-scroll`. Never rename that key, a card `id` or a lesson `id`, or people lose their progress.
+- Friend links carry question ids. Removing a question breaks old links.
+- Add new app files to the list in `sw.js`, or they won't work offline. Add them to `dist.sh` too.
+
+## Working rules
+- One finished example before a set.
+- The one who made it never checks it. At most three helpers at once.
+- Test before you push, because a push is live for friends.
+- Never spend money, post publicly elsewhere, or message people without the owner's yes.
+- Say plainly what you didn't test.
+
+## Report back
+Short and in plain words: what's live, what the owner should look at, what's blocked, and one question at most.
