@@ -1,7 +1,7 @@
 {
-  "name": "cert-scroll",
+  "name": "uptime",
   "private": true,
-  "description": "Tools for making Cert Scroll lessons. The app itself needs no build.",
+  "description": "Tools for making Uptime lessons. The app itself needs no build.",
   "scripts": {
     "start": "npx -y http-server . -c-1",
     "check": "node crew/lessons.mjs",

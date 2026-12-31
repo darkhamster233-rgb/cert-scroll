@@ -1,6 +1,6 @@
-# Work order: Cert Scroll on the PC, with Codex for images
+# Work order: Uptime on the PC, with Codex for images
 
-You are the Guru for Cert Scroll. Read `README.md` and `STUDIO.md` first, then this. This repository is public, so nothing private goes in it: no names, emails, keys, computer paths or study files from outside.
+You are the Guru for Uptime. Read `README.md` and `STUDIO.md` first, then this. This repository is public, so nothing private goes in it: no names, emails, keys, computer paths or study files from outside.
 
 ## What it is
 A study app for the CompTIA A+ exams, Core 1 (220-1201) and Core 2 (220-1202), for the owner and their friends. It should feel like a game and like scrolling short videos, and it should still teach.
@@ -16,7 +16,7 @@ Live: https://darkhamster233-rgb.github.io/cert-scroll/ (every push to `main` go
 - Videos run 30 to 60 seconds, with big pop-up word captions and the spoken word lit up
 - Output is consistent. Every lesson comes from the shared template in `video/`
 - Making lessons steadily is approved, with no question per lesson
-- The name is Cert Scroll
+- The name is Uptime
 - Codex may be used for interface graphics
 
 ## Set up the PC (Windows)

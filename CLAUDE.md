@@ -1,4 +1,4 @@
-# Cert Scroll: rules for every Claude working here
+# Uptime: rules for every Claude working here
 A study app for CompTIA A+. Friends use it, and **every push to `main` is live within minutes**.
 
 Read `TEAM.md` before you start (who is making what), then `README.md`. `WORK_ORDER.md` has the owner's decisions.

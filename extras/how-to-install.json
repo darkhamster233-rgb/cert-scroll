@@ -2,11 +2,11 @@
  "id": "how-to-install",
  "exam": 1,
  "s": "3",
- "title": "How to install Cert Scroll",
+ "title": "How to install Uptime",
  "scenes": {
   "hook": {
    "type": "hook",
-   "h": "Get Cert Scroll",
+   "h": "Get Uptime",
    "items": [
     {
      "t": "iPhone",
@@ -106,7 +106,7 @@
  "lines": [
   {
    "s": "hook",
-   "x": "Here’s how to get Cert Scroll on your phone. It’s free, and it takes a minute."
+   "x": "Here’s how to get Uptime on your phone. It’s free, and it takes a minute."
   },
   {
    "s": "a",
