@@ -1,0 +1,232 @@
+{
+ "id": "core1-2.6-addresses",
+ "exam": 1,
+ "s": "2.6",
+ "title": "Reading an IP address",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Private or public?",
+   "items": [
+    {
+     "t": "Private",
+     "icon": "lock"
+    },
+    {
+     "t": "Public",
+     "icon": "globe"
+    }
+   ]
+  },
+  "a": {
+   "type": "list",
+   "h": "Private ranges",
+   "items": [
+    {
+     "t": "10.x.x.x",
+     "icon": "lock",
+     "d": "Common in big companies"
+    },
+    {
+     "t": "172.16 to 172.31",
+     "icon": "lock",
+     "d": "The one people forget"
+    },
+    {
+     "t": "192.168.x.x",
+     "icon": "lock",
+     "d": "Most home networks"
+    }
+   ]
+  },
+  "b": {
+   "type": "duo",
+   "h": "The other two settings",
+   "items": [
+    {
+     "t": "Subnet mask",
+     "icon": "eye",
+     "d": "Shows which addresses are local"
+    },
+    {
+     "t": "Gateway",
+     "icon": "up",
+     "d": "The router, your way out"
+    }
+   ]
+  },
+  "c": {
+   "type": "duo",
+   "h": "Set or given?",
+   "items": [
+    {
+     "t": "Static",
+     "icon": "lock",
+     "d": "Typed in by hand"
+    },
+    {
+     "t": "Dynamic",
+     "icon": "clock",
+     "d": "Handed out by DHCP"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Stop at 31",
+   "items": [
+    {
+     "t": "172.32",
+     "icon": "warn",
+     "d": "Public, not private"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Private means",
+   "items": [
+    {
+     "t": "10"
+    },
+    {
+     "t": "172.16 to 172.31"
+    },
+    {
+     "t": "192.168"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "You can tell a lot about an IP address from its first numbers."
+  },
+  {
+   "s": "a",
+   "x": "Anything that starts with 10 is private."
+  },
+  {
+   "s": "a",
+   "x": "So is 172.16 through 172.31.",
+   "say": "So is one seventy-two dot sixteen, through one seventy-two dot thirty-one."
+  },
+  {
+   "s": "a",
+   "x": "And 192.168, which most homes use.",
+   "say": "And one ninety-two dot one sixty-eight, which most homes use."
+  },
+  {
+   "s": "b",
+   "x": "The subnet mask shows which addresses are on your own network."
+  },
+  {
+   "s": "b",
+   "x": "The gateway is your router, the way out to everything else."
+  },
+  {
+   "s": "c",
+   "x": "A static address is typed in by hand."
+  },
+  {
+   "s": "c",
+   "x": "A dynamic one comes from DHCP."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. 172.32 looks private, but it’s public.",
+   "say": "Here’s the trap. One seventy-two dot thirty-two looks private, but it’s public."
+  },
+  {
+   "s": "trap",
+   "x": "That range stops at 31."
+  },
+  {
+   "s": "end",
+   "x": "10, 172.16 to 31, and 192.168. Those are the private ones.",
+   "say": "Ten. One seventy-two dot sixteen, to thirty-one. And one ninety-two dot one sixty-eight. Those are the private ones."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Address",
+   "What it is"
+  ],
+  "r": [
+   [
+    "10.0.0.0 to 10.255.255.255",
+    "Private"
+   ],
+   [
+    "172.16.0.0 to 172.31.255.255",
+    "Private"
+   ],
+   [
+    "192.168.0.0 to 192.168.255.255",
+    "Private"
+   ],
+   [
+    "Most others, like 8.8.8.8",
+    "Public. Reachable across the internet"
+   ],
+   [
+    "169.254.x.x",
+    "APIPA. Self-assigned, because DHCP didn’t answer"
+   ],
+   [
+    "127.0.0.1",
+    "Loopback. The computer itself"
+   ],
+   [
+    "fe80::",
+    "IPv6 link-local. Works only on the local network"
+   ],
+   [
+    "255.255.255.0",
+    "A common home subnet mask, also written /24"
+   ]
+  ],
+  "t": [
+   "Private addresses don’t travel across the internet. Your router swaps in its public address, which is called NAT.",
+   "A device needs an address, a mask and a gateway to get online, plus DNS to use names.",
+   "IPv4 is 32 bits, written as four numbers. IPv6 is 128 bits, written in hex with colons.",
+   "Wrong gateway: local devices still work, but the internet doesn’t."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Which of these is a private address?",
+   "o": [
+    "172.32.4.9",
+    "172.20.4.9",
+    "192.169.4.9",
+    "11.0.4.9"
+   ],
+   "a": 1,
+   "w": "172.16 through 172.31 is private, and 20 is inside that range."
+  },
+  {
+   "q": "A PC can print to the office printer but can’t open any website, even by IP address. Which setting do you check first?",
+   "o": [
+    "The computer name",
+    "The printer driver",
+    "The default gateway",
+    "The screen resolution"
+   ],
+   "a": 2,
+   "w": "Local traffic works without a gateway. Everything beyond the network goes through it."
+  },
+  {
+   "q": "Which address should a small office’s file server have?",
+   "o": [
+    "A static private one",
+    "A 169.254 one",
+    "127.0.0.1",
+    "A new one each day"
+   ],
+   "a": 0,
+   "w": "Users need to find the server in the same place every time, inside the network."
+  }
+ ]
+}

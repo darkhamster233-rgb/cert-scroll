@@ -28,7 +28,7 @@ function scene(sc,t,st,shown,D){// shown: seconds each item has been visible
  else throw Error('scene type '+sc.type);
  return o}
 // captions like the big short-video apps: a few words at a time, thick outline, the spoken word lit up
-const LONG={'169.254':22,'802.11':20,'ipconfig':12,'chkdsk':10,'3389':20,'389':14,'445':13,'443':13,'143':13,'110':7,'gigahertz':9,'DHCP':14,'DNS':10,'SSH':9,'HTTP':13,'HTTPS':16,'RFID':12,'NFC':9,'LDAP':12,'RDP':10,'AAA':8,'SMS':10,'2.4':11,'22':9,'23':11,'25':10,'53':10,'67':12,'68':11,'80':5,'10':3,'11':6};
+const LONG={'169.254':22,'802.11':20,'ipconfig':12,'chkdsk':10,'3389':20,'389':14,'445':13,'443':13,'143':13,'110':7,'gigahertz':9,'DHCP':14,'DNS':10,'SSH':9,'HTTP':13,'HTTPS':16,'RFID':12,'NFC':9,'LDAP':12,'RDP':10,'AAA':8,'SMS':10,'PoE':8,'ONT':8,'DSL':8,'172.16':20,'172.31':20,'172.32':20,'192.168':22,'31':9,'2.4':11,'22':9,'23':11,'25':10,'53':10,'67':12,'68':11,'80':5,'10':3,'11':6};
 const weigh=w=>{const b=w.replace(/[^\w.]|\.$/g,'');return (LONG[b]||Math.max(2,b.length))+(/[.?!]$/.test(w)?5:/[,:]$/.test(w)?3:0)+1};
 function caps(l,t){const W=l.x.split(' ');let G=[[]];W.forEach((w,i)=>{const g=G[G.length-1];if(g.length&&(g.length>=3||g.map(q=>q.w).join(' ').length+w.length>17||/[.,?!:]$/.test(g[g.length-1].w)))G.push([]);G[G.length-1].push({w,i})});
  const m=W.map(weigh),sum=m.reduce((a,b)=>a+b,0),at=[];let c=l.a;m.forEach(x=>{at.push(c);c+=x/sum*(l.b-l.a)});let g=G[0];for(const q of G)if(t>=at[q[0].i]-.04)g=q;let on=g[0].i;for(const q of g)if(t>=at[q.i]-.04)on=q.i;

@@ -1,0 +1,277 @@
+{
+ "id": "core1-2.7-internet",
+ "exam": 1,
+ "s": "2.7",
+ "title": "Six ways to get online",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Every line has a catch",
+   "items": [
+    {
+     "t": "Wire",
+     "icon": "plant"
+    },
+    {
+     "t": "Air",
+     "icon": "radio"
+    },
+    {
+     "t": "Space",
+     "icon": "globe"
+    }
+   ]
+  },
+  "a": {
+   "type": "list",
+   "h": "Through a wire",
+   "items": [
+    {
+     "t": "Fiber",
+     "icon": "up",
+     "d": "Light. The fastest"
+    },
+    {
+     "t": "Cable",
+     "icon": "screen",
+     "d": "The TV line, shared nearby"
+    },
+    {
+     "t": "DSL",
+     "icon": "phone",
+     "d": "The phone line, short reach"
+    }
+   ]
+  },
+  "b": {
+   "type": "list",
+   "h": "Through the air",
+   "items": [
+    {
+     "t": "Satellite",
+     "icon": "globe",
+     "d": "Almost anywhere"
+    },
+    {
+     "t": "Cellular",
+     "icon": "phone",
+     "d": "The mobile phone network"
+    },
+    {
+     "t": "WISP",
+     "icon": "radio",
+     "d": "Radio to a fixed antenna"
+    }
+   ]
+  },
+  "c": {
+   "type": "duo",
+   "h": "How big is it?",
+   "items": [
+    {
+     "t": "LAN",
+     "icon": "screen",
+     "d": "One home or office"
+    },
+    {
+     "t": "MAN",
+     "icon": "plant",
+     "d": "One city"
+    },
+    {
+     "t": "WAN",
+     "icon": "globe",
+     "d": "Far apart"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Fast can still lag",
+   "items": [
+    {
+     "t": "Satellite",
+     "icon": "clock",
+     "d": "The trip takes time"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Fiber is fastest"
+    },
+    {
+     "t": "DSL fades with distance"
+    },
+    {
+     "t": "Satellite can lag"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "There are six ways to get online, and each one has a catch."
+  },
+  {
+   "s": "a",
+   "x": "Fiber sends light. It’s the fastest, if your street has it."
+  },
+  {
+   "s": "a",
+   "x": "Cable uses the TV line, and you share it with the neighbors."
+  },
+  {
+   "s": "a",
+   "x": "DSL uses the phone line, and gets slower with distance."
+  },
+  {
+   "s": "b",
+   "x": "Satellite works almost anywhere with a clear view of the sky."
+  },
+  {
+   "s": "b",
+   "x": "Cellular uses the mobile network, like a phone hotspot."
+  },
+  {
+   "s": "b",
+   "x": "A WISP sends it by radio to an antenna on your building."
+  },
+  {
+   "s": "c",
+   "x": "Networks have sizes, too. A LAN covers one home or office."
+  },
+  {
+   "s": "c",
+   "x": "A MAN covers a city."
+  },
+  {
+   "s": "c",
+   "x": "A WAN links places far apart."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. A satellite link can be fast and still lag."
+  },
+  {
+   "s": "trap",
+   "x": "The signal goes to space and back, so calls feel slow."
+  },
+  {
+   "s": "end",
+   "x": "Fiber is fastest, DSL fades with distance, and satellite can lag."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Name",
+   "What it is",
+   "Watch for"
+  ],
+  "r": [
+   [
+    "Fiber",
+    "Light through glass",
+    "Not available everywhere"
+   ],
+   [
+    "Cable",
+    "The cable TV line",
+    "Can slow down when neighbors are busy"
+   ],
+   [
+    "DSL",
+    "The phone line",
+    "Slower the farther you are from the provider"
+   ],
+   [
+    "Satellite",
+    "A dish and a clear sky",
+    "Delay, and bad weather"
+   ],
+   [
+    "Cellular",
+    "4G or 5G mobile network",
+    "Signal and data limits"
+   ],
+   [
+    "WISP",
+    "Radio from a local provider",
+    "Usually needs a clear line to the tower"
+   ],
+   [
+    "PAN",
+    "Personal network, like Bluetooth",
+    "A few meters"
+   ],
+   [
+    "LAN",
+    "Local network",
+    "One home or building"
+   ],
+   [
+    "WLAN",
+    "A LAN over Wi-Fi",
+    "Same area, no wires"
+   ],
+   [
+    "MAN",
+    "City-wide network",
+    "Several sites in one city"
+   ],
+   [
+    "WAN",
+    "Wide network",
+    "The internet is the biggest one"
+   ],
+   [
+    "SAN",
+    "Storage network",
+    "Links servers to shared storage"
+   ]
+  ],
+  "t": [
+   "Speed is how much arrives per second. Delay (latency) is how long the trip takes.",
+   "High-orbit satellites have the most delay. Newer low-orbit ones have much less."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A remote cabin has no cable, no phone line and no mobile signal, but an open sky. What will work?",
+   "o": [
+    "DSL",
+    "Satellite",
+    "Cable",
+    "Cellular"
+   ],
+   "a": 1,
+   "w": "Satellite only needs a dish and a clear view of the sky."
+  },
+  {
+   "q": "A user far from the provider’s building gets slow speeds over an old phone line. Which connection is it?",
+   "o": [
+    "Fiber",
+    "Cable",
+    "DSL",
+    "WISP"
+   ],
+   "a": 2,
+   "w": "DSL runs over phone lines and weakens with distance."
+  },
+  {
+   "q": "A company links its offices in three countries. What kind of network is that?",
+   "o": [
+    "WAN",
+    "LAN",
+    "PAN",
+    "SAN"
+   ],
+   "a": 0,
+   "w": "A wide area network links places that are far apart."
+  }
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "id": "core1-2.5-devices",
+ "exam": 1,
+ "s": "2.5",
+ "title": "Which box does what",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Same lights, different jobs",
+   "items": [
+    {
+     "t": "Switch",
+     "icon": "server"
+    },
+    {
+     "t": "Router",
+     "icon": "globe"
+    },
+    {
+     "t": "Firewall",
+     "icon": "shield"
+    }
+   ]
+  },
+  "a": {
+   "type": "list",
+   "h": "The main four",
+   "items": [
+    {
+     "t": "Switch",
+     "icon": "server",
+     "d": "Connects wired devices"
+    },
+    {
+     "t": "Router",
+     "icon": "globe",
+     "d": "Joins different networks"
+    },
+    {
+     "t": "Access point",
+     "icon": "wifi",
+     "d": "Adds Wi-Fi to the network"
+    },
+    {
+     "t": "Firewall",
+     "icon": "shield",
+     "d": "Allows or blocks by rules"
+    }
+   ]
+  },
+  "b": {
+   "type": "duo",
+   "h": "Getting online",
+   "items": [
+    {
+     "t": "Modem",
+     "icon": "box",
+     "d": "For cable or DSL lines"
+    },
+    {
+     "t": "ONT",
+     "icon": "up",
+     "d": "For fiber lines"
+    }
+   ]
+  },
+  "c": {
+   "type": "duo",
+   "h": "Power over Ethernet",
+   "items": [
+    {
+     "t": "PoE",
+     "icon": "power",
+     "d": "Power and data, one cable"
+    },
+    {
+     "t": "Injector",
+     "icon": "down",
+     "d": "Adds power to the cable"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Not every switch",
+   "items": [
+    {
+     "t": "VLANs",
+     "icon": "server",
+     "d": "Buy a managed switch"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Switch: inside"
+    },
+    {
+     "t": "Router: between"
+    },
+    {
+     "t": "Access point: Wi-Fi"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "They all have blinking lights, but each box has its own job."
+  },
+  {
+   "s": "a",
+   "x": "A switch connects wired devices inside one network."
+  },
+  {
+   "s": "a",
+   "x": "A router joins different networks, like yours and the internet."
+  },
+  {
+   "s": "a",
+   "x": "An access point lets Wi-Fi devices onto the network."
+  },
+  {
+   "s": "a",
+   "x": "A firewall allows or blocks traffic by rules."
+  },
+  {
+   "s": "b",
+   "x": "A modem connects you over a cable or DSL line."
+  },
+  {
+   "s": "b",
+   "x": "With fiber, that box is called an ONT."
+  },
+  {
+   "s": "c",
+   "x": "PoE sends power and data through one network cable."
+  },
+  {
+   "s": "c",
+   "x": "If the switch can’t do that, an injector adds the power."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. An unmanaged switch has no settings."
+  },
+  {
+   "s": "trap",
+   "x": "If you need VLANs, you need a managed one."
+  },
+  {
+   "s": "end",
+   "x": "Switch inside, router between, access point for Wi-Fi."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Device",
+   "Job"
+  ],
+  "r": [
+   [
+    "Unmanaged switch",
+    "Plug in and go. No settings"
+   ],
+   [
+    "Managed switch",
+    "VLANs, port settings and monitoring"
+   ],
+   [
+    "Router",
+    "Sends traffic between networks"
+   ],
+   [
+    "Access point",
+    "Connects Wi-Fi devices to the wired network"
+   ],
+   [
+    "Firewall",
+    "Allows or blocks traffic by rules"
+   ],
+   [
+    "Patch panel",
+    "Where the building’s cables end, ready to patch to a switch"
+   ],
+   [
+    "Cable modem",
+    "Internet over the cable TV line"
+   ],
+   [
+    "DSL modem",
+    "Internet over the phone line"
+   ],
+   [
+    "ONT",
+    "Turns the light in a fiber line into Ethernet"
+   ],
+   [
+    "PoE switch",
+    "Powers phones, cameras and access points through the network cable"
+   ],
+   [
+    "PoE injector",
+    "Adds that power when the switch can’t"
+   ],
+   [
+    "Network card (NIC)",
+    "Connects a device to the network. Holds its MAC address"
+   ]
+  ],
+  "t": [
+   "PoE standards, power at the switch: 802.3af up to 15.4 watts, 802.3at (PoE+) up to 30, 802.3bt up to 90.",
+   "A home “router” is usually a router, switch, access point and firewall in one box.",
+   "A MAC address is 48 bits, written as 12 hex digits. The first half names the maker."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A camera needs to go on a ceiling with a network cable but no power outlet. The switch has no PoE. What do you add?",
+   "o": [
+    "A patch panel",
+    "A PoE injector",
+    "A cable modem",
+    "A second router"
+   ],
+   "a": 1,
+   "w": "An injector puts power on the network cable, so the camera needs no outlet."
+  },
+  {
+   "q": "An office wants guests and staff on separate VLANs using the same switch. What does it need?",
+   "o": [
+    "An unmanaged switch",
+    "An ONT",
+    "A patch panel",
+    "A managed switch"
+   ],
+   "a": 3,
+   "w": "VLANs are a setting, and only a managed switch has settings."
+  },
+  {
+   "q": "A home gets a new fiber line. Which device turns the light signal into Ethernet?",
+   "o": [
+    "ONT",
+    "DSL modem",
+    "Access point",
+    "PoE injector"
+   ],
+   "a": 0,
+   "w": "The optical network terminal is where the provider’s fiber ends."
+  }
+ ]
+}

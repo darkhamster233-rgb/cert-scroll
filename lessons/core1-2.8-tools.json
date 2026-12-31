@@ -1,0 +1,237 @@
+{
+ "id": "core1-2.8-tools",
+ "exam": 1,
+ "s": "2.8",
+ "title": "The network tool bag",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Right tool, first try",
+   "items": [
+    {
+     "t": "Make",
+     "icon": "gear"
+    },
+    {
+     "t": "Find",
+     "icon": "eye"
+    },
+    {
+     "t": "Test",
+     "icon": "power"
+    }
+   ]
+  },
+  "a": {
+   "type": "steps",
+   "h": "Make a cable",
+   "items": [
+    {
+     "t": "Strip",
+     "d": "Take off the jacket"
+    },
+    {
+     "t": "Crimp",
+     "d": "Press on the plug"
+    },
+    {
+     "t": "Test",
+     "d": "Check every wire"
+    }
+   ]
+  },
+  "b": {
+   "type": "list",
+   "h": "Fix the network",
+   "items": [
+    {
+     "t": "Punchdown tool",
+     "icon": "down",
+     "d": "Wires into jacks and panels"
+    },
+    {
+     "t": "Toner probe",
+     "icon": "radio",
+     "d": "Finds one cable in a bundle"
+    },
+    {
+     "t": "Wi-Fi analyzer",
+     "icon": "wifi",
+     "d": "Signal and busy channels"
+    }
+   ]
+  },
+  "c": {
+   "type": "duo",
+   "h": "Test and watch",
+   "items": [
+    {
+     "t": "Loopback plug",
+     "icon": "power",
+     "d": "Does this port work?"
+    },
+    {
+     "t": "Network tap",
+     "icon": "eye",
+     "d": "Copies the traffic"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Crimp or punch?",
+   "items": [
+    {
+     "t": "Look at the end",
+     "icon": "cut",
+     "d": "Plug: crimp. Jack: punch."
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Crimp the plug"
+    },
+    {
+     "t": "Punch the jack"
+    },
+    {
+     "t": "Tone the lost cable"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Pick the right tool, and a network job takes minutes."
+  },
+  {
+   "s": "a",
+   "x": "To make a cable, start with a cable stripper. It takes off the jacket."
+  },
+  {
+   "s": "a",
+   "x": "A crimper presses the plug onto the wires."
+  },
+  {
+   "s": "a",
+   "x": "Then a cable tester checks every wire."
+  },
+  {
+   "s": "b",
+   "x": "A punchdown tool pushes wires into a wall jack or patch panel."
+  },
+  {
+   "s": "b",
+   "x": "A toner probe finds one cable in a messy bundle."
+  },
+  {
+   "s": "b",
+   "x": "A Wi-Fi analyzer shows signal strength and busy channels."
+  },
+  {
+   "s": "c",
+   "x": "A loopback plug sends a port’s signal back, to prove the port works."
+  },
+  {
+   "s": "c",
+   "x": "A network tap copies traffic, so you can study it."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. Crimpers and punchdown tools both join wires."
+  },
+  {
+   "s": "trap",
+   "x": "A plug gets crimped. A jack gets punched down."
+  },
+  {
+   "s": "end",
+   "x": "Crimp the plug, punch the jack, and tone the lost cable."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Tool",
+   "Use it to"
+  ],
+  "r": [
+   [
+    "Cable stripper",
+    "Take the outer jacket off a cable"
+   ],
+   [
+    "Crimper",
+    "Press an RJ45 plug onto the wires"
+   ],
+   [
+    "Punchdown tool",
+    "Push wires into a wall jack or patch panel"
+   ],
+   [
+    "Cable tester",
+    "Check that every wire connects, in the right order"
+   ],
+   [
+    "Toner probe",
+    "Trace one cable through a wall or bundle"
+   ],
+   [
+    "Wi-Fi analyzer",
+    "See signal strength, channels and nearby networks"
+   ],
+   [
+    "Loopback plug",
+    "Test a port by sending its own signal back"
+   ],
+   [
+    "Network tap",
+    "Copy traffic for monitoring"
+   ]
+  ],
+  "t": [
+   "A toner probe has two parts: one puts a tone on the cable, the other beeps when it’s near.",
+   "Both ends of a normal cable use the same wiring order, T568A or T568B.",
+   "Unplug a cable from live equipment before you put a tone on it."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Fifty unlabeled cables end in a closet. Which tool finds the one from room 12?",
+   "o": [
+    "Crimper",
+    "Toner probe",
+    "Loopback plug",
+    "Wi-Fi analyzer"
+   ],
+   "a": 1,
+   "w": "Put a tone on the cable in room 12, then listen for it in the closet."
+  },
+  {
+   "q": "You are connecting new wall cables to the back of a patch panel. Which tool do you use?",
+   "o": [
+    "Crimper",
+    "Network tap",
+    "Cable tester",
+    "Punchdown tool"
+   ],
+   "a": 3,
+   "w": "Patch panels and wall jacks are punched down. Crimpers are for plugs."
+  },
+  {
+   "q": "You suspect a PC’s network port is dead. What proves it without another device?",
+   "o": [
+    "Loopback plug",
+    "Toner probe",
+    "Cable stripper",
+    "Punchdown tool"
+   ],
+   "a": 0,
+   "w": "The plug sends the port’s signal straight back, so the PC can test itself."
+  }
+ ]
+}
