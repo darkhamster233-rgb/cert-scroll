@@ -17,6 +17,6 @@ House format: 30 to 60 seconds, opens with a hook, has one trap, ends with "Reme
 
 The voice is Kokoro (Apache 2.0). Not affiliated with CompTIA.
 
-**Put it online:** every push to `main` goes to GitHub Pages through `.github/workflows/pages.yml`. In the repository settings, under Pages, choose GitHub Actions as the source once.
+**Online:** https://darkhamster233-rgb.github.io/cert-scroll/. GitHub Pages serves the `main` branch, so every push goes live by itself.
 
 There is no server and there are no accounts. Progress stays on each device, and friend challenges travel inside the link.
