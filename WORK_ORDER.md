@@ -46,7 +46,11 @@ Rules for images:
 - Diagrams that teach a fact stay as code. Image models get ports, labels and wiring wrong
 
 ## Job 2: more lessons
-The full plan is `course.txt`, taken from version 4.0 of both objectives documents. Make lessons in that order, one whole chapter at a time, starting with Core 1 chapter 1. A lesson must cover every term in its row. The app shows unmade lessons as "Not made yet".
+The full plan is `course.txt`, taken from version 4.0 of both objectives documents. Make lessons in that order, one whole chapter at a time, starting with Core 1 chapter 1. A lesson must cover every term in its row, and gets 3 to 5 hashtags with definitions in `tags.txt`. The app shows unmade lessons as "Not made yet".
+
+Mix the video styles inside every chapter, so the feed never looks the same twice: the normal look, `tier`, `guess` and `chat` scenes, and `"look":"space"` for a few. They live in `video/looks.js`.
+
+After the lessons are done, the owner wants a study guide area that prepares people for the real exam.
 
 For each batch of about four:
 1. Write `lessons/<id>.json` like the ones there.

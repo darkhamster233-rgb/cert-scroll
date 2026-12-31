@@ -1,0 +1,111 @@
+# The hashtags on each video and what they mean. First the lessons, then the words.
+# A lesson has 3 to 5 tags. A tag must have a definition of 160 characters or less.
+core1-1.1-laptop: SODIMM, SSD, Hard drive, Swollen battery, ESD
+core1-1.1-antenna: Biometrics, NFC, Antenna, Privacy shutter
+core1-1.2-connectors: USB-C, USB-A, MicroUSB, MiniUSB, Lightning
+core1-1.2-accessories: Docking station, Port replicator, Tethering, Stylus, NFC
+core1-1.3-connect: SIM, eSIM, 5G, GPS, Bluetooth
+core1-1.3-mdm: MDM, BYOD, Sync, Data cap
+core1-2.1-ports: Port, SSH, DNS, HTTPS, RDP
+core1-2.2-wireless: 2.4 GHz, 5 GHz, 6 GHz, NFC, RFID
+core1-2.3-services: AAA, Syslog, Proxy, Load balancer, SCADA
+core1-2.4-dhcp: DHCP, Lease, IP address, Reservation
+core1-2.5-devices: Switch, Router, Access point, PoE, ONT
+core1-2.6-addresses: Private IP, Public IP, APIPA, Loopback, Subnet mask
+core1-2.7-internet: Fiber, DSL, WISP, LAN, WAN
+core1-2.8-tools: Crimper, Punchdown tool, Toner probe, Loopback plug, Network tap
+core1-3.4-raid: RAID, Striping, Mirroring, Parity, Backup
+core2-1.5-commands: ipconfig, ping, sfc, chkdsk, gpupdate
+core2-2.4-malware: Trojan, Ransomware, Rootkit, Keylogger, Fileless malware
+core2-2.5-social: Phishing, Vishing, Tailgating, Whaling, Evil twin
+core2-2.6-removal: Quarantine, System Restore, Safe mode, Reimage
+
+SODIMM | The short kind of memory stick, made for laptops and other small computers.
+SSD | Solid-state drive. Storage with no moving parts, so it is much faster than a hard drive.
+Hard drive | Storage that keeps data on spinning disks. Cheaper per gigabyte than an SSD, but slower.
+Swollen battery | A battery that has puffed up from gas inside. A fire risk: stop using it, don’t press or charge it, and have it replaced.
+ESD | Electrostatic discharge, a small static shock. It can ruin computer parts even when you don’t feel it.
+Biometrics | Proving who you are with your body, like a fingerprint or your face.
+NFC | Near-field communication. Wireless that works at a few centimeters, used for tap to pay and badges.
+Antenna | The part that sends and receives radio signals. In a laptop, the Wi-Fi antennas are usually around the screen.
+Privacy shutter | A small slide that covers a webcam. Check it first when the picture is black.
+USB-C | A small oval plug that fits either way up. It names the shape only: speed, video and charging power can differ.
+USB-A | The classic flat, rectangular USB plug on many computers. It goes in one way only.
+MicroUSB | A small, thin USB plug from older Android phones and gadgets. It goes in one way only.
+MiniUSB | An older USB plug, thicker than MicroUSB, found on things like old cameras.
+Lightning | Apple’s own plug that fits either way up. Used on iPhones up to the iPhone 14 and on older iPads.
+Docking station | A box that turns a laptop into a full desk setup: screens, network, USB and often power through one connection.
+Port replicator | A simple add-on that copies common ports, so you plug in once. A docking station usually does more.
+Tethering | Sharing a phone’s internet with another device by USB, Bluetooth or Wi-Fi. Over Wi-Fi it’s called a hotspot.
+Stylus | A pen for touch screens and drawing pads.
+SIM | A small card that tells the mobile network which customer you are.
+eSIM | A SIM built into the phone. You add a plan by code or app, with no card to swap.
+5G | The fifth generation of mobile networks. Usually faster than 4G, and its fastest bands reach less far.
+GPS | Global Positioning System. Works out where you are from satellite signals. Best outdoors.
+Bluetooth | Short-range wireless for things like headsets, speakers, mice and keyboards.
+MDM | Mobile device management. Lets a company set rules, install apps and remotely wipe phones, tablets and laptops.
+BYOD | Bring your own device. You use your own phone or laptop for work.
+Sync | Keeping the same mail, contacts, calendar or files up to date on every device.
+Data cap | The most data a plan includes before it costs extra or slows down.
+Port | A number that tells a computer which service network traffic is for. Web pages use 80 and 443.
+SSH | Secure Shell. An encrypted command line on another computer. Port 22.
+DNS | Domain Name System. Turns names like example.com into IP addresses. Port 53.
+HTTPS | The encrypted version of HTTP, used by web pages. Port 443.
+RDP | Remote Desktop Protocol. Lets you see and control a Windows desktop from another computer. Port 3389.
+2.4 GHz | The Wi-Fi band with the longest reach. Slower and crowded. In the US, use channels 1, 6 and 11, which don’t overlap.
+5 GHz | A Wi-Fi band that’s faster than 2.4 GHz with more channels, but weaker through walls.
+6 GHz | The newest Wi-Fi band. Needs Wi-Fi 6E or Wi-Fi 7, and has the shortest reach.
+RFID | Radio-frequency identification. Tags that a reader can identify by radio, used in badges and stock tracking.
+AAA | Authentication, authorization and accounting: who you are, what you may do, and what you did.
+Syslog | A standard way for devices to send their logs to one place.
+Proxy | A server that makes requests on a user’s behalf. It can filter and log web traffic.
+Load balancer | Spreads traffic across several servers so that no single one is overloaded.
+SCADA | Systems that monitor and control industrial equipment, like in factories and power plants.
+DHCP | Gives devices an IP address and network settings automatically. Ports 67 and 68.
+Lease | How long a device may use an IP address from DHCP. It normally renews before the time runs out.
+IP address | The number that identifies a device on a network, like 192.168.1.20.
+Reservation | A DHCP setting that always gives the same IP address to one device, picked by its MAC address.
+Switch | Connects wired devices in one network and sends data to the right port.
+Router | Sends traffic between networks, like from your home to the internet.
+Access point | Connects Wi-Fi devices to the wired network.
+PoE | Power over Ethernet. One network cable carries both data and power, for things like cameras.
+ONT | Optical network terminal. Turns the light in a fiber line into Ethernet for your router.
+Private IP | An address used only inside a local network. Starts with 10, 172.16 to 172.31, or 192.168.
+Public IP | An address that can be reached across the internet.
+APIPA | An address starting with 169.254 that a PC gives itself when no DHCP server answers.
+Loopback | The address a computer uses to reach itself: 127.0.0.1.
+Subnet mask | Shows which part of an IP address is the network and which part is the device, like 255.255.255.0.
+Fiber | Internet sent as light through thin glass. Very fast, but not available everywhere.
+DSL | Internet over a phone line. Slower the farther you are from the provider.
+WISP | Wireless internet service provider. Brings internet by radio, often to places without cable or fiber.
+LAN | Local area network. The devices in one home, office or building.
+WAN | Wide area network. Joins networks over long distances. The internet is the biggest one.
+Crimper | Presses a plug, like an RJ45, onto the end of a network cable.
+Punchdown tool | Pushes network wires into a wall jack or patch panel.
+Toner probe | A two-part tool: one part puts a tone on a cable, the other beeps near it, so you can find it in a wall or bundle.
+Loopback plug | Sends a port’s own signal back to it, to test if the port works.
+Network tap | Copies network traffic so that it can be monitored.
+RAID | Several drives working as one, for speed, for protection from a failed drive, or both.
+Striping | Splitting data across drives for speed. On its own (RAID 0), one failed drive loses everything.
+Mirroring | Writing the same data to two drives (RAID 1). If one fails, the other still has it all.
+Parity | Extra data that lets a RAID set rebuild what was on a failed drive. Used in RAID 5 and 6.
+Backup | A separate copy of your data. RAID isn’t one: deleted files are gone from every drive.
+ipconfig | A Windows command that shows your IP settings. Add /renew to ask DHCP for an address again.
+ping | A command that tests if another device answers over the network, and how fast. A firewall can block the reply.
+sfc | System File Checker. Running sfc /scannow checks Windows system files and tries to repair damaged ones.
+chkdsk | Checks a drive for errors. Add /f to fix the ones it finds.
+gpupdate | Applies the latest Group Policy settings. Add /force to apply all of them again.
+Trojan | Malware that looks like something useful, so you install it yourself.
+Ransomware | Malware that locks or encrypts your files and demands money.
+Rootkit | Malware that hides deep in the system and gives an attacker high-level control.
+Keylogger | Records what you type, including passwords.
+Fileless malware | Malware that runs mostly in memory and leaves few files, so it’s harder to find.
+Phishing | A fake message that tries to get your login, money or information.
+Vishing | Phishing by phone call or voice message.
+Tailgating | Following someone through a secure door without using your own badge.
+Whaling | Phishing aimed at an executive or another powerful person.
+Evil twin | A fake Wi-Fi network with a familiar name, set up to spy on people who join.
+Quarantine | Cutting an infected computer off from the network and others, so the malware can’t spread.
+System Restore | A Windows feature that returns system files and settings to an earlier point. Malware can hide in old points.
+Safe mode | Starts Windows with only the basic drivers and services, which makes problems easier to fix.
+Reimage | Wiping a computer and putting a clean copy of the whole system on it.

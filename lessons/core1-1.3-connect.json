@@ -1,0 +1,258 @@
+{
+ "id": "core1-1.3-connect",
+ "exam": 1,
+ "s": "1.3",
+ "title": "Getting a phone online",
+ "look": "space",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Two ways online",
+   "items": [
+    {
+     "t": "Cellular",
+     "icon": "@tower"
+    },
+    {
+     "t": "Wi-Fi",
+     "icon": "@hotspot"
+    }
+   ]
+  },
+  "a": {
+   "type": "list",
+   "h": "The mobile network",
+   "items": [
+    {
+     "t": "SIM",
+     "icon": "@sim",
+     "d": "A tiny card from the carrier"
+    },
+    {
+     "t": "eSIM",
+     "icon": "@esim",
+     "d": "The same, built in"
+    },
+    {
+     "t": "3G, 4G, 5G",
+     "icon": "@tower",
+     "d": "Newer is usually faster"
+    }
+   ]
+  },
+  "b": {
+   "type": "steps",
+   "h": "Pair by Bluetooth",
+   "items": [
+    {
+     "t": "Turn it on",
+     "d": "On the phone"
+    },
+    {
+     "t": "Start pairing",
+     "d": "On the headset"
+    },
+    {
+     "t": "Find it and tap",
+     "d": "In the phone’s list"
+    },
+    {
+     "t": "Enter the PIN",
+     "d": "If it asks"
+    },
+    {
+     "t": "Test it",
+     "d": "Play a sound"
+    }
+   ]
+  },
+  "c": {
+   "type": "duo",
+   "h": "Where am I?",
+   "items": [
+    {
+     "t": "GPS",
+     "icon": "@gps",
+     "d": "Satellites, more exact"
+    },
+    {
+     "t": "Cell towers",
+     "icon": "@tower",
+     "d": "Rougher, but quick"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Nothing connects?",
+   "items": [
+    {
+     "t": "Airplane mode",
+     "icon": "@airplane",
+     "d": "Check this first"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "SIM: who you are"
+    },
+    {
+     "t": "Pair, PIN, test"
+    },
+    {
+     "t": "Check airplane mode"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "A phone gets online two ways: cellular data, or Wi-Fi. You can switch each one off."
+  },
+  {
+   "s": "a",
+   "x": "A SIM is a tiny card that tells the network who you are."
+  },
+  {
+   "s": "a",
+   "x": "An eSIM does the same job, but it’s built in."
+  },
+  {
+   "s": "a",
+   "x": "3G, 4G and 5G are generations. Newer is usually faster."
+  },
+  {
+   "s": "b",
+   "x": "To pair a headset, turn on Bluetooth."
+  },
+  {
+   "s": "b",
+   "x": "Put the headset in pairing mode."
+  },
+  {
+   "s": "b",
+   "x": "Find it in the list, and tap it."
+  },
+  {
+   "s": "b",
+   "x": "Enter the PIN, if it asks."
+  },
+  {
+   "s": "b",
+   "x": "Then test it."
+  },
+  {
+   "s": "c",
+   "x": "GPS uses satellites to find where you are."
+  },
+  {
+   "s": "c",
+   "x": "Cell towers can do it too, but less exactly."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. Nothing connects, and the phone seems broken."
+  },
+  {
+   "s": "trap",
+   "x": "Check airplane mode first. It usually turns off the radios."
+  },
+  {
+   "s": "end",
+   "x": "SIM for the network, PIN for pairing, and check airplane mode."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Setting",
+   "What it does"
+  ],
+  "r": [
+   [
+    "Cellular data",
+    "Internet from the carrier. Can be turned on or off"
+   ],
+   [
+    "Wi-Fi",
+    "Internet from a nearby access point. Can be turned on or off"
+   ],
+   [
+    "Hotspot",
+    "Shares the phone’s cellular data over Wi-Fi"
+   ],
+   [
+    "SIM",
+    "A small card that identifies you to the carrier"
+   ],
+   [
+    "eSIM",
+    "A SIM built into the phone, set up with a code or an app"
+   ],
+   [
+    "3G",
+    "Old, and shut down by many carriers"
+   ],
+   [
+    "4G",
+    "Common and fast enough for video"
+   ],
+   [
+    "5G",
+    "Newest and fastest, with shorter reach on its fastest bands"
+   ],
+   [
+    "GPS",
+    "Location from satellites. Works best outdoors"
+   ],
+   [
+    "Cellular location",
+    "Location from nearby towers. Less exact"
+   ]
+  ],
+  "t": [
+   "Bluetooth pairing in order: turn it on, enable pairing, find the device, enter the PIN, test.",
+   "A device won’t show up in the list? It may still be connected to another phone.",
+   "No data after swapping a SIM? Restart the phone, then check that cellular data is on."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A headset shows up in the phone’s Bluetooth list and the user taps it. What may they be asked for?",
+   "o": [
+    "A PIN",
+    "A SIM",
+    "A Wi-Fi password",
+    "A data plan"
+   ],
+   "a": 0,
+   "w": "Some devices show or need a PIN to confirm the pairing."
+  },
+  {
+   "q": "A user wants to change carriers without waiting for a card in the mail. What does the phone need?",
+   "o": [
+    "GPS",
+    "A hotspot",
+    "NFC",
+    "eSIM support"
+   ],
+   "a": 3,
+   "w": "An eSIM is built in, so a new plan can be loaded without a card."
+  },
+  {
+   "q": "A phone suddenly has no calls, no Wi-Fi and no Bluetooth. What do you check first?",
+   "o": [
+    "The screen",
+    "Airplane mode",
+    "The GPS setting",
+    "The charger"
+   ],
+   "a": 1,
+   "w": "Airplane mode usually turns the radios off together, and it’s one tap to check."
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "id": "core1-1.2-connectors",
+ "exam": 1,
+ "s": "1.2",
+ "title": "USB, USB-C and Lightning",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Which plug is that?",
+   "items": [
+    {
+     "t": "USB-A",
+     "icon": "@usba"
+    },
+    {
+     "t": "USB-C",
+     "icon": "@usbc"
+    },
+    {
+     "t": "Lightning",
+     "icon": "@lightning"
+    }
+   ]
+  },
+  "a": {
+   "type": "tier",
+   "h": "The plug tier list",
+   "items": [
+    {
+     "t": "USB-C",
+     "icon": "@usbc",
+     "tier": "S",
+     "d": "Fits both ways"
+    },
+    {
+     "t": "Lightning",
+     "icon": "@lightning",
+     "tier": "A",
+     "d": "Older iPhones"
+    },
+    {
+     "t": "USB-A",
+     "icon": "@usba",
+     "tier": "B",
+     "d": "On most computers"
+    },
+    {
+     "t": "MicroUSB",
+     "icon": "@microusb",
+     "tier": "C",
+     "d": "Older phones"
+    },
+    {
+     "t": "MiniUSB",
+     "icon": "@miniusb",
+     "tier": "D",
+     "d": "Old cameras"
+    }
+   ]
+  },
+  "b": {
+   "type": "duo",
+   "h": "USB-C can also",
+   "items": [
+    {
+     "t": "Charge",
+     "icon": "@laptop",
+     "d": "Even a laptop"
+    },
+    {
+     "t": "Show video",
+     "icon": "@dock",
+     "d": "On a monitor"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Same shape, not equal",
+   "items": [
+    {
+     "t": "USB-C",
+     "icon": "@usbc",
+     "d": "A shape, not a speed"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "USB-C fits both ways"
+    },
+    {
+     "t": "Micro and mini fit one way"
+    },
+    {
+     "t": "Lightning is Apple’s"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Let’s rank the plugs on your phone and laptop."
+  },
+  {
+   "s": "a",
+   "x": "USB-C fits either way up, charges, and moves files. Top tier."
+  },
+  {
+   "s": "a",
+   "x": "Lightning is Apple’s. It fits both ways too, but it’s on older iPhones and iPads."
+  },
+  {
+   "s": "a",
+   "x": "USB-A is the big flat one. It’s everywhere, but it goes in one way."
+  },
+  {
+   "s": "a",
+   "x": "MicroUSB is on older phones, and it only fits one way."
+  },
+  {
+   "s": "a",
+   "x": "MiniUSB is older and thicker, for things like old cameras."
+  },
+  {
+   "s": "b",
+   "x": "USB-C can also charge a laptop."
+  },
+  {
+   "s": "b",
+   "x": "And it can send a picture to a monitor."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. USB-C is only the shape of the plug."
+  },
+  {
+   "s": "trap",
+   "x": "Two cables can look the same, and one is much slower."
+  },
+  {
+   "s": "end",
+   "x": "USB-C fits both ways, micro and mini don’t, and Lightning is Apple’s."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Plug",
+   "Fits both ways?",
+   "Where you see it"
+  ],
+  "r": [
+   [
+    "USB-A",
+    "No",
+    "Computers, chargers, flash drives"
+   ],
+   [
+    "USB-C",
+    "Yes",
+    "Newer phones, tablets and laptops, iPhone 15 and later"
+   ],
+   [
+    "MicroUSB",
+    "No",
+    "Older Android phones, small gadgets"
+   ],
+   [
+    "MiniUSB",
+    "No",
+    "Older cameras and players"
+   ],
+   [
+    "Lightning",
+    "Yes",
+    "iPhone 5 through iPhone 14, older iPads"
+   ]
+  ],
+  "t": [
+   "Not every USB-C port can send video or charge a laptop. Check the device’s specs.",
+   "A cable that charges but won’t move files may be a power-only cable. Try another one.",
+   "If a plug won’t go in, look for lint in the port before you push."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Which of these connectors can be plugged in either way up?",
+   "o": [
+    "MicroUSB",
+    "USB-C",
+    "MiniUSB",
+    "USB-A"
+   ],
+   "a": 1,
+   "w": "USB-C is the same on both sides. The others only fit one way."
+  },
+  {
+   "q": "A user connects a laptop to a monitor by USB-C. It charges, but there is no picture. What is likely?",
+   "o": [
+    "The monitor needs Lightning",
+    "The plug is upside down",
+    "USB-C never carries video",
+    "The port or cable doesn’t support video"
+   ],
+   "a": 3,
+   "w": "USB-C is only the shape. Video has to be supported by the port and the cable."
+  },
+  {
+   "q": "Which cable charges an iPhone 12?",
+   "o": [
+    "Lightning",
+    "MiniUSB",
+    "MicroUSB",
+    "HDMI"
+   ],
+   "a": 0,
+   "w": "iPhones used Lightning up to the iPhone 14."
+  }
+ ]
+}

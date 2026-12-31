@@ -4,6 +4,9 @@ const L=fs.readdirSync('lessons').filter(f=>f.endsWith('.json')).map(f=>JSON.par
 // the course plan: chapters, and every lesson in order
 const C=[];for(const l of fs.readFileSync('course.txt','utf8').split(/\r?\n/)){if(!l||l[0]==='#')continue;if(l.startsWith('== ')){const[k,n,w]=l.slice(3).split(' | ');C.push({exam:+k[0],n:+k[2],name:n,w:+w,l:[]});continue}const p=l.split(' | '),c=C.at(-1);if(p.length!==3||+p[0][0]!==c.n)bad.push('course.txt: '+l);c.l.push({id:`core${c.exam}-${p[0]}`,s:p[0].split('-')[0],title:p[1],covers:p[2]})}
 const ORD=C.flatMap(c=>c.l.map(l=>l.id));if(new Set(ORD).size!==ORD.length)bad.push('course.txt: same id twice');
+// hashtags and their meanings
+const TAG={},TERM={};for(const l of fs.readFileSync('tags.txt','utf8').split(/\r?\n/)){if(!l||l[0]==='#')continue;const w=l.split(' | '),m=/^(core\d-\S+): (.+)$/.exec(l);if(m)TAG[m[1]]=m[2].split(', ');else if(w.length===2&&!TERM[w[0]]&&w[1].length<=160)TERM[w[0]]=w[1];else bad.push('tags.txt: '+l)}
+for(const w in TERM)if(!Object.values(TAG).flat().includes(w))bad.push('tags.txt: no lesson uses '+w);for(const i in TAG){if(!L.some(d=>d.id===i))bad.push('tags.txt: no lesson '+i);for(const w of TAG[i])if(!TERM[w])bad.push('tags.txt: no definition for '+w)}
 const need=process.argv.includes('--draft')?0:1,out=[];
 for(const d of L){const e=m=>bad.push(d.id+': '+m),v=`lib/${d.id}.mp4`;
  if(![1,2].includes(d.exam)||!/^\d\.\d+$/.test(d.s)||!d.id.startsWith(`core${d.exam}-${d.s}-`))e('id, exam and section must agree');
@@ -11,10 +14,12 @@ for(const d of L){const e=m=>bad.push(d.id+': '+m),v=`lib/${d.id}.mp4`;
  for(const k of['title','lines','notes','quiz'])if(!d[k])e('no '+k);
  for(const l of d.lines)if(l.x.length>90)e('caption over 90 characters: '+l.x);
  if(!d.film){const o=[...new Set(d.lines.map(l=>l.s))];if(o[0]!=='hook'||o.at(-1)!=='end'||!o.includes('trap'))e('must open with hook, have a trap and close with end');for(const s of o)if(!d.scenes[s])e('no scene '+s)}
+ for(const m of JSON.stringify(d.scenes||{}).matchAll(/"icon":"@([^"]+)"/g))if(!fs.existsSync(`video/pics/${m[1]}.webp`))e('no picture '+m[1]);
+ if(!(TAG[d.id]?.length>=3&&TAG[d.id].length<=5))e('needs 3 to 5 tags in tags.txt');
  if(d.quiz.length!==3)e('needs 3 questions');for(const q of d.quiz)if(q.o.length!==4||!(q.a>=0&&q.a<4)||!q.w)e('bad question: '+q.q);
  for(const r of d.notes.r)if(r.length!==d.notes.c.length)e('notes row does not fit: '+r[0]);
  if(!fs.existsSync(v)){if(need)e('no video');continue}
- out.push({id:d.id,exam:d.exam,s:d.s,title:d.title,mp4:v,text:d.lines.map(l=>l.x),notes:d.notes,quiz:d.quiz})}
+ out.push({id:d.id,exam:d.exam,s:d.s,title:d.title,mp4:v,tags:TAG[d.id],text:d.lines.map(l=>l.x),notes:d.notes,quiz:d.quiz})}
 if(bad.length){console.error(bad.join('\n'));process.exit(1)}
 out.sort((a,b)=>ORD.indexOf(a.id)-ORD.indexOf(b.id));
-fs.writeFileSync('lessons.js','// Made by crew/lessons.mjs from the lessons folder. One lesson per line.\nwindow.LESSONS=[\n'+out.map(x=>JSON.stringify(x)).join(',\n')+'\n];\nwindow.COURSE=[\n'+C.map(x=>JSON.stringify(x)).join(',\n')+'\n];\n');console.log(out.length+' of '+ORD.length+' lessons in the archive');
+fs.writeFileSync('lessons.js','// Made by crew/lessons.mjs from the lessons folder. One lesson per line.\nwindow.LESSONS=[\n'+out.map(x=>JSON.stringify(x)).join(',\n')+'\n];\nwindow.TERMS='+JSON.stringify(TERM)+';\nwindow.COURSE=[\n'+C.map(x=>JSON.stringify(x)).join(',\n')+'\n];\n');console.log(out.length+' of '+ORD.length+' lessons in the archive');

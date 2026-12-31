@@ -1,0 +1,218 @@
+{
+ "id": "core1-1.1-laptop",
+ "exam": 1,
+ "s": "1.1",
+ "title": "Swapping laptop parts",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Open it up safely",
+   "items": [
+    {
+     "t": "Battery",
+     "icon": "@battery"
+    },
+    {
+     "t": "RAM",
+     "icon": "@sodimm"
+    },
+    {
+     "t": "Drive",
+     "icon": "@ssd"
+    }
+   ]
+  },
+  "a": {
+   "type": "steps",
+   "h": "Before you start",
+   "items": [
+    {
+     "t": "Shut it down",
+     "d": "Unplug the charger"
+    },
+    {
+     "t": "Battery first",
+     "d": "Disconnect it"
+    },
+    {
+     "t": "Sort the screws",
+     "d": "Lengths can differ"
+    }
+   ]
+  },
+  "b": {
+   "type": "list",
+   "h": "Parts you can swap",
+   "items": [
+    {
+     "t": "Keyboard",
+     "icon": "@keyboard",
+     "d": "Mind the ribbon cable"
+    },
+    {
+     "t": "Laptop RAM",
+     "icon": "@sodimm",
+     "d": "SODIMM, the short kind"
+    },
+    {
+     "t": "Hard drive to SSD",
+     "icon": "@ssd",
+     "d": "The best speed boost"
+    },
+    {
+     "t": "Wireless card",
+     "icon": "@wificard",
+     "d": "Two tiny antenna wires"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Puffy battery?",
+   "items": [
+    {
+     "t": "Swollen",
+     "icon": "@swollen",
+     "d": "Stop. Don’t press it."
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Power off"
+    },
+    {
+     "t": "Battery first"
+    },
+    {
+     "t": "Then swap"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "You can fix a laptop, if you open it in the right order."
+  },
+  {
+   "s": "a",
+   "x": "Shut it down, and unplug the charger."
+  },
+  {
+   "s": "a",
+   "x": "Disconnect the battery before you touch other parts."
+  },
+  {
+   "s": "a",
+   "x": "Sort the screws. They’re often different lengths."
+  },
+  {
+   "s": "b",
+   "x": "The keyboard comes out, but mind its thin ribbon cable."
+  },
+  {
+   "s": "b",
+   "x": "Laptop RAM is SODIMM, about half the length of desktop RAM."
+  },
+  {
+   "s": "b",
+   "x": "Swap a hard drive for an SSD, and an old laptop feels new."
+  },
+  {
+   "s": "b",
+   "x": "The wireless card is small, with tiny antenna wires clipped on."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. Never press or puncture a swollen battery."
+  },
+  {
+   "s": "trap",
+   "x": "Shut it down, unplug it, and have a trained tech replace it."
+  },
+  {
+   "s": "end",
+   "x": "Power off, battery first, then swap the part."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Part",
+   "Good to know"
+  ],
+  "r": [
+   [
+    "Battery",
+    "Match the exact model. Never charge a swollen one. Take old ones to battery recycling"
+   ],
+   [
+    "Keyboard",
+    "Often held by screws and clips. A ribbon cable joins it to the board"
+   ],
+   [
+    "Single keys",
+    "A loose key cap can often be replaced on its own"
+   ],
+   [
+    "RAM",
+    "SODIMM. Some thin laptops have it soldered, so it can’t be changed"
+   ],
+   [
+    "Hard drive",
+    "2.5 inch in most older laptops"
+   ],
+   [
+    "SSD",
+    "2.5 inch SATA, or a small M.2 stick"
+   ],
+   [
+    "Wireless card",
+    "Usually M.2. Note which antenna wire goes where"
+   ]
+  ],
+  "t": [
+   "Moving to an SSD? Clone the old drive, or back up and do a clean install.",
+   "Wear an ESD strap. Static can kill parts you never see spark.",
+   "Check the maker’s service guide first. Every model opens differently."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You are about to replace the RAM in a laptop. It is shut down and unplugged. What comes next?",
+   "o": [
+    "Pull out the old RAM",
+    "Disconnect the battery",
+    "Remove the wireless card",
+    "Update the BIOS"
+   ],
+   "a": 1,
+   "w": "The battery still powers the board, even with the charger out."
+  },
+  {
+   "q": "Which memory fits a typical laptop?",
+   "o": [
+    "DIMM",
+    "M.2",
+    "mSATA",
+    "SODIMM"
+   ],
+   "a": 3,
+   "w": "SODIMM is the short version of the memory stick, made for small spaces."
+  },
+  {
+   "q": "A laptop’s touchpad is lifting and the case is bulging. What is the likely cause?",
+   "o": [
+    "A swollen battery",
+    "A loose SSD",
+    "A worn hinge",
+    "A full drive"
+   ],
+   "a": 0,
+   "w": "A battery that swells pushes the case apart. Shut it down, unplug it and have it replaced."
+  }
+ ]
+}

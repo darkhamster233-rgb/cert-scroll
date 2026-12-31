@@ -1,0 +1,213 @@
+{
+ "id": "core1-1.3-mdm",
+ "exam": 1,
+ "s": "1.3",
+ "title": "Work phones and syncing",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "IT just texted you",
+   "items": [
+    {
+     "t": "Mail",
+     "icon": "@mail"
+    },
+    {
+     "t": "Phone",
+     "icon": "@mdm"
+    },
+    {
+     "t": "Calendar",
+     "icon": "@calendar"
+    }
+   ]
+  },
+  "a": {
+   "type": "chat",
+   "h": "Dana from IT",
+   "sub": "online"
+  },
+  "trap": {
+   "type": "chat",
+   "h": "Dana from IT",
+   "sub": "online"
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "MDM sets the rules"
+    },
+    {
+     "t": "BYOD is your own phone"
+    },
+    {
+     "t": "Big syncs on Wi-Fi"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "You add work email to your own phone. Then IT texts you."
+  },
+  {
+   "s": "a",
+   "x": "Hi Sam! Is this a company phone, or your own?",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "It’s my own. Is that OK?",
+   "who": "me",
+   "v": "am_michael"
+  },
+  {
+   "s": "a",
+   "x": "Sure. That’s BYOD, bring your own device.",
+   "who": "them",
+   "card": {
+    "t": "BYOD",
+    "icon": "person"
+   }
+  },
+  {
+   "s": "a",
+   "x": "A phone we own is called a corporate device.",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "So what can you do to my phone?",
+   "who": "me",
+   "v": "am_michael"
+  },
+  {
+   "s": "a",
+   "x": "MDM lets us set rules, like a screen lock.",
+   "who": "them",
+   "card": {
+    "t": "MDM",
+    "icon": "@mdm"
+   }
+  },
+  {
+   "s": "a",
+   "x": "It can install work apps. If you lose the phone, we usually wipe just the work data.",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "Will my mail, calendar and contacts sync?",
+   "who": "me",
+   "v": "am_michael"
+  },
+  {
+   "s": "a",
+   "x": "Yes, and your cloud files. Same on every device.",
+   "who": "them"
+  },
+  {
+   "s": "trap",
+   "x": "Great! I’ll sync everything on the bus.",
+   "who": "me",
+   "v": "am_michael"
+  },
+  {
+   "s": "trap",
+   "x": "Careful! That uses mobile data, and many plans have a cap. Wait for Wi-Fi.",
+   "who": "them"
+  },
+  {
+   "s": "end",
+   "x": "MDM sets the rules, BYOD is your own phone, and big syncs go on Wi-Fi."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Term",
+   "Meaning"
+  ],
+  "r": [
+   [
+    "MDM",
+    "Mobile device management. One place to manage many phones"
+   ],
+   [
+    "Corporate device",
+    "Owned by the company, which can control much more of it"
+   ],
+   [
+    "BYOD",
+    "Bring your own device. The company usually manages only the work part"
+   ],
+   [
+    "Policy enforcement",
+    "Rules the phone must follow, like a PIN or encryption"
+   ],
+   [
+    "Corporate apps",
+    "Apps the company installs and can remove"
+   ],
+   [
+    "Mail",
+    "Set up with an address, a password and often a second sign-in step"
+   ],
+   [
+    "Calendar and contacts",
+    "Usually sync with the mail account"
+   ],
+   [
+    "Cloud storage",
+    "Keeps the same files on every device"
+   ],
+   [
+    "Data cap",
+    "The most data a plan includes before extra cost or slow speed"
+   ]
+  ],
+  "t": [
+   "A phone that breaks a rule can be blocked from company mail until it’s fixed.",
+   "Calendar missing but mail works? Check which items are switched on for that account.",
+   "Many apps have a “Wi-Fi only” setting for sync. Use it when data is limited.",
+   "Some MDM setups can erase the whole phone, so ask before you enroll your own."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A company wants every phone that gets work mail to have a PIN. What enforces that?",
+   "o": [
+    "GPS",
+    "Tethering",
+    "MDM",
+    "An eSIM"
+   ],
+   "a": 2,
+   "w": "Mobile device management pushes rules to phones and checks that they follow them."
+  },
+  {
+   "q": "An employee uses their own phone for work mail. What is this called?",
+   "o": [
+    "Corporate-owned",
+    "BYOD",
+    "Roaming",
+    "Hotspot"
+   ],
+   "a": 1,
+   "w": "BYOD stands for bring your own device."
+  },
+  {
+   "q": "A user hits their data cap every month. Photos sync to the cloud all day. What is the best fix?",
+   "o": [
+    "Turn off contacts",
+    "Buy a new phone",
+    "Remove the SIM",
+    "Sync photos on Wi-Fi only"
+   ],
+   "a": 3,
+   "w": "Constant photo uploads use a lot of data. Waiting for Wi-Fi keeps them off the data plan."
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "id": "core1-1.2-accessories",
+ "exam": 1,
+ "s": "1.2",
+ "title": "Docks, pens and wireless gear",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Guess the gadget",
+   "items": [
+    {
+     "t": "Dock",
+     "icon": "@dock"
+    },
+    {
+     "t": "Pen",
+     "icon": "@stylus"
+    },
+    {
+     "t": "Tap",
+     "icon": "@tappay"
+    }
+   ]
+  },
+  "a": {
+   "type": "guess",
+   "h": "Pay with one tap",
+   "a": 1,
+   "w": "Nearly touching",
+   "items": [
+    {
+     "t": "Bluetooth",
+     "icon": "@headset"
+    },
+    {
+     "t": "NFC",
+     "icon": "@tappay"
+    }
+   ]
+  },
+  "b": {
+   "type": "guess",
+   "h": "No Wi-Fi around",
+   "a": 0,
+   "w": "Shares your phone’s internet",
+   "items": [
+    {
+     "t": "Tethering",
+     "icon": "@hotspot"
+    },
+    {
+     "t": "Webcam",
+     "icon": "@webcam"
+    }
+   ]
+  },
+  "c": {
+   "type": "guess",
+   "h": "One plug, full desk",
+   "a": 1,
+   "w": "Screens, ports and power",
+   "items": [
+    {
+     "t": "Replicator",
+     "icon": "@replicator"
+    },
+    {
+     "t": "Dock",
+     "icon": "@dock"
+    }
+   ]
+  },
+  "d": {
+   "type": "guess",
+   "h": "Draw on a screen",
+   "a": 0,
+   "w": "A pen for screens",
+   "items": [
+    {
+     "t": "Stylus",
+     "icon": "@stylus"
+    },
+    {
+     "t": "Track point",
+     "icon": "@trackpoint"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Both are wireless",
+   "items": [
+    {
+     "t": "NFC",
+     "icon": "@tappay",
+     "d": "Not across the room"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Dock: full desk"
+    },
+    {
+     "t": "Replicator: more ports"
+    },
+    {
+     "t": "NFC: nearly touching"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Guess the gadget. Answer before the timer runs out."
+  },
+  {
+   "s": "a",
+   "x": "You pay at a store with one tap. Bluetooth, or NFC?",
+   "wait": 2
+  },
+  {
+   "s": "a",
+   "x": "NFC. The two devices nearly have to touch."
+  },
+  {
+   "s": "b",
+   "x": "There’s no Wi-Fi, but your phone has signal. Tethering, or a webcam?",
+   "wait": 2
+  },
+  {
+   "s": "b",
+   "x": "Tethering. Over Wi-Fi, it’s called a hotspot."
+  },
+  {
+   "s": "c",
+   "x": "You want a full desktop setup from one plug. Replicator, or dock?",
+   "wait": 2
+  },
+  {
+   "s": "c",
+   "x": "A docking station. A replicator is simpler. It mainly copies common ports."
+  },
+  {
+   "s": "d",
+   "x": "You want to draw on a screen. Stylus, or track point?",
+   "wait": 2
+  },
+  {
+   "s": "d",
+   "x": "A stylus. The track point is that tiny stick between the keys."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. Bluetooth and NFC are both wireless."
+  },
+  {
+   "s": "trap",
+   "x": "Bluetooth reaches across a room, for headsets and speakers. NFC doesn’t."
+  },
+  {
+   "s": "end",
+   "x": "Dock for a full desk, replicator for ports, NFC for a tap."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Accessory",
+   "What it’s for"
+  ],
+  "r": [
+   [
+    "Docking station",
+    "Turns a laptop into a desktop: screens, network, USB, often power"
+   ],
+   [
+    "Port replicator",
+    "Mainly copies common ports so you plug in once. A dock usually does more"
+   ],
+   [
+    "Stylus",
+    "A pen for a touch screen or drawing pad. Some need charging"
+   ],
+   [
+    "Headset",
+    "Sound and microphone, by Bluetooth, USB or audio jack"
+   ],
+   [
+    "Speakers",
+    "Louder sound, by Bluetooth, USB or audio jack"
+   ],
+   [
+    "Webcam",
+    "A better camera for calls, usually by USB"
+   ],
+   [
+    "Trackpad",
+    "Moves the pointer with a finger"
+   ],
+   [
+    "Track point",
+    "A small stick in the keyboard that moves the pointer"
+   ],
+   [
+    "Drawing pad",
+    "Turns pen strokes into lines on the screen"
+   ],
+   [
+    "Hotspot",
+    "Shares a phone’s cellular data over Wi-Fi"
+   ],
+   [
+    "Bluetooth",
+    "Short-range wireless for headsets, speakers, mice and keyboards"
+   ],
+   [
+    "NFC",
+    "A tap at a few centimeters: payments, badges and pairing"
+   ]
+  ],
+  "t": [
+   "Tethering can use USB, Bluetooth or Wi-Fi. Over Wi-Fi it’s called a hotspot.",
+   "Hotspots use the phone’s data plan, so watch the limit.",
+   "Stylus not working? Check its battery, its pairing and that it’s made for that screen.",
+   "Makers use the words dock and replicator loosely, so check what the product really does."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A user wants two monitors, wired network and charging when they put their laptop on the desk. What do you suggest?",
+   "o": [
+    "A drawing pad",
+    "A docking station",
+    "A hotspot",
+    "A track point"
+   ],
+   "a": 1,
+   "w": "A docking station adds screens, network and power through one connection."
+  },
+  {
+   "q": "A field worker has a laptop but no Wi-Fi. Their phone has a strong signal. What helps?",
+   "o": [
+    "NFC",
+    "A port replicator",
+    "Tethering",
+    "A stylus"
+   ],
+   "a": 2,
+   "w": "Tethering lets the laptop use the phone’s internet."
+  },
+  {
+   "q": "Which connection needs the devices to be almost touching?",
+   "o": [
+    "NFC",
+    "Bluetooth",
+    "Wi-Fi",
+    "Cellular"
+   ],
+   "a": 0,
+   "w": "NFC works at about 4 centimeters or less."
+  }
+ ]
+}

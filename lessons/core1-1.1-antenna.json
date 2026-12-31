@@ -1,0 +1,230 @@
+{
+ "id": "core1-1.1-antenna",
+ "exam": 1,
+ "s": "1.1",
+ "title": "Antennas, cameras and sensors",
+ "look": "space",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "What’s in the lid?",
+   "items": [
+    {
+     "t": "Antenna",
+     "icon": "@wificard"
+    },
+    {
+     "t": "Camera",
+     "icon": "@webcam"
+    },
+    {
+     "t": "Mic",
+     "icon": "@mic"
+    }
+   ]
+  },
+  "a": {
+   "type": "list",
+   "h": "Around the screen",
+   "items": [
+    {
+     "t": "Wi-Fi antennas",
+     "icon": "@laptop",
+     "d": "Up high for a better signal"
+    },
+    {
+     "t": "Antenna wires",
+     "icon": "@wificard",
+     "d": "Down through the hinge"
+    },
+    {
+     "t": "Webcam",
+     "icon": "@webcam",
+     "d": "On its own thin cable"
+    },
+    {
+     "t": "Microphone",
+     "icon": "@mic",
+     "d": "Often next to the webcam"
+    }
+   ]
+  },
+  "b": {
+   "type": "list",
+   "h": "Proving it’s you",
+   "items": [
+    {
+     "t": "Fingerprint reader",
+     "icon": "@finger",
+     "d": "Checks your finger"
+    },
+    {
+     "t": "Face camera",
+     "icon": "@webcam",
+     "d": "Checks your face"
+    },
+    {
+     "t": "NFC scanner",
+     "icon": "@nfcbadge",
+     "d": "Reads a badge up close"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "New screen, bad Wi-Fi",
+   "items": [
+    {
+     "t": "Weak signal",
+     "icon": "@laptop",
+     "d": "Check the antenna wires"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Antennas: usually the lid"
+    },
+    {
+     "t": "Wires run in the hinge"
+    },
+    {
+     "t": "NFC needs a tap"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "A laptop’s lid hides more than a screen."
+  },
+  {
+   "s": "a",
+   "x": "The Wi-Fi antennas usually sit up there, for a better signal."
+  },
+  {
+   "s": "a",
+   "x": "Their wires run through the hinge, down to the wireless card."
+  },
+  {
+   "s": "a",
+   "x": "The webcam has its own thin cable."
+  },
+  {
+   "s": "a",
+   "x": "The microphone is often right next to it."
+  },
+  {
+   "s": "b",
+   "x": "Some laptops check who you are. A fingerprint reader checks your finger."
+  },
+  {
+   "s": "b",
+   "x": "A special camera checks your face."
+  },
+  {
+   "s": "b",
+   "x": "And an NFC scanner reads a badge held close to it."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. You replace a screen, and now the Wi-Fi is weak."
+  },
+  {
+   "s": "trap",
+   "x": "Check the antenna wires. One may be loose or pinched."
+  },
+  {
+   "s": "end",
+   "x": "Weak Wi-Fi after a repair? Start with the antenna wires."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Part",
+   "Where it is",
+   "If it fails"
+  ],
+  "r": [
+   [
+    "Wi-Fi antenna",
+    "In the lid, around the screen",
+    "Weak or no wireless signal"
+   ],
+   [
+    "Antenna connector",
+    "Clips onto the wireless card",
+    "Press it back on gently"
+   ],
+   [
+    "Webcam",
+    "Top edge of the screen",
+    "Check the privacy shutter, then app permissions, then the cable"
+   ],
+   [
+    "Microphone",
+    "Often beside the webcam",
+    "Check mute and app permissions first"
+   ],
+   [
+    "Fingerprint reader",
+    "Near the keys or on the power button",
+    "Clean it, then set the finger up again"
+   ],
+   [
+    "Face camera",
+    "Beside the webcam",
+    "Set the face up again"
+   ],
+   [
+    "NFC scanner",
+    "Often in the palm rest",
+    "Check that NFC is turned on"
+   ]
+  ],
+  "t": [
+   "Biometrics means using your body to prove who you are.",
+   "After you change a sensor, people usually have to register again.",
+   "A privacy shutter covers the camera. It’s the first thing to check when the picture is black."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "After a screen replacement, a laptop only finds Wi-Fi when it is next to the access point. What do you check?",
+   "o": [
+    "The antenna wires",
+    "The RAM",
+    "The webcam driver",
+    "The battery"
+   ],
+   "a": 0,
+   "w": "The antennas are usually in the lid, so their wires are easy to loosen during a screen repair."
+  },
+  {
+   "q": "Which of these is a biometric sign-in?",
+   "o": [
+    "A PIN",
+    "A badge tap",
+    "A fingerprint",
+    "A password"
+   ],
+   "a": 2,
+   "w": "Biometrics use a part of you. A badge is something you have, and a PIN is something you know."
+  },
+  {
+   "q": "A webcam shows only a black picture. What is the quickest first check?",
+   "o": [
+    "Replace the webcam",
+    "The privacy shutter",
+    "Reinstall Windows",
+    "The antenna wires"
+   ],
+   "a": 1,
+   "w": "A closed shutter gives a black picture, and it takes a second to look."
+  }
+ ]
+}
