@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="en" data-look="light"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SIM harness</title>
+<style>@font-face{font-family:Gabarito;src:url(../../fonts/gabarito.woff2);font-weight:400 900}@font-face{font-family:Figtree;src:url(../../fonts/figtree.woff2);font-weight:300 900}
+:root{--bg:#fff;--fg:#1b1423;--sub:#5d5470;--surf:#fff;--soft:#efeaf4;--line:#1b142326;--pop:#1b1423;--onpop:#fff;--ink:#1b1423;--ok:#0b7a4b;--no:#b3203a;--okt:#0b7a4b;--not:#b3203a;--k1:#ff8fa3;--k2:#5cb8ff;--k3:#ffc93c;--k4:#c3a6ff;--k5:#ff8a57}
+:root[data-look=dark]{--bg:#15101c;--fg:#f4eefb;--sub:#b9aecb;--surf:#2b2239;--soft:#241c30;--line:#ffffff26;--pop:#ffc93c;--onpop:#1b1423;--okt:#5fd9a2;--not:#ff93a4}
+html,body{height:100%;margin:0}body{display:grid;grid-template-rows:minmax(0,1fr) 62px;background:var(--ink);font:500 16px/1.4 Figtree}#stage{position:relative;overflow:hidden}.view{position:absolute;inset:0;overflow-y:auto;background:#ffc93c}#nav{background:#1b1423}</style>
+<main id="stage"><section class="view" id="sim"></section></main><nav id="nav"></nav>
+<script src="../../plus.js"></script>
+<script src="../../sim/core.js"></script><script src="../../sim/art.js"></script><script src="../../sim/bench.js"></script><script src="../../sim/pc.js"></script><script src="../../sim/net.js"></script><script src="../../sim/tickets.js"></script><script src="../../sim/ports.js"></script>
+<script>const S={ports:{best:7,miss:{}},set:{exam:1}},LOG={xp:0,save:0,burst:0};const h={S:()=>S,save(){LOG.save++},hud(){},addXp(n){LOG.xp+=n},sfx:{good(){},bad(){},tap(){},win(){}},burst(){LOG.burst++},exam:()=>S.set.exam};
+const sim=makeSim(h);window.PRE=[sim.stops(1,'2.1',2),sim.info('b-ram'),sim.done('b-ram'),sim.busy()];sim.mount(document.getElementById('sim'));document.addEventListener('keydown',e=>{LOG.hostkeys=(LOG.hostkeys||0)+1});</script></html>

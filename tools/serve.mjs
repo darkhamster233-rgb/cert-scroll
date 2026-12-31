@@ -1,4 +1,4 @@
 import http from 'http';import fs from 'fs';import path from 'path';
-const T={html:'text/html',js:'text/javascript',mp4:'video/mp4',woff2:'font/woff2',webmanifest:'application/json',png:'image/png'};
+const T={html:'text/html',js:'text/javascript',css:'text/css',webp:'image/webp',mp3:'audio/mpeg',svg:'image/svg+xml',cjs:'text/plain',mp4:'video/mp4',woff2:'font/woff2',webmanifest:'application/json',png:'image/png'};
 http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]);if(p.endsWith('/'))p+='index.html';const f=path.join(process.cwd(),p);if(!f.startsWith(process.cwd())||!fs.existsSync(f)){r.writeHead(404);return r.end()}
 const z=fs.statSync(f).size,g=/bytes=(\d+)-(\d*)/.exec(q.headers.range||''),h={'Content-Type':T[f.split('.').pop()]||'text/plain','Accept-Ranges':'bytes'};if(g){const s=+g[1],e=g[2]?+g[2]:z-1;r.writeHead(206,{...h,'Content-Range':`bytes ${s}-${e}/${z}`,'Content-Length':e-s+1});fs.createReadStream(f,{start:s,end:e}).pipe(r)}else{r.writeHead(200,{...h,'Content-Length':z});fs.createReadStream(f).pipe(r)}}).listen(8123,'127.0.0.1');

@@ -1,6 +1,7 @@
 // Friends: ten questions each, sent as a link or a code. No server, no accounts: the code itself carries the result.
 window.makeFriends=({$,el,btn,shuf,S:getS,save,hud,show,mascot,COL,DN,DECK,LES,xp,lvl,streak,paint,sfx,burst,today,iso,dnum,why,WEB,box})=>{
 const Q2=LES.filter(l=>l.exam===2).flatMap(l=>l.quiz.map((q,n)=>({...q,id:l.id+'.'+n,s:l.s,k:'quiz',two:1})));
+Q2.push(...window.PLUSDECK.cards[2].filter(c=>c.k==='quiz'&&c.o.length===4).map(c=>({...c,two:1})));
 const ask=c=>['quiz','ticket'].includes(c.k)&&c.o?.length===4,POOL=DECK.filter(ask),IDS=Object.fromEntries([...POOL,...Q2].map(c=>[c.id,c]));
 const TOP={0:'Core 1 mix',...DN,9:'Core 2 mix'},bank=t=>t==9?Q2:t==0?POOL:POOL.filter(c=>+c.s[0]===+t);
 const S=getS;let topic=0,inv=null,G=null,tick=0,note='';
@@ -42,7 +43,7 @@ function turn(){const g=G,c=IDS[g.b.ids[g.i]],v=$('fight'),n=el('div',null,'in')
   const dots=el('div',null,'dots');dots.setAttribute('aria-label','Question '+(g.i+1)+' of 10');for(let i=0;i<10;i++)dots.append(el('i',null,g.m[i]==='1'?'ok':g.m[i]==='0'?'no':''));top.append(x,el('span',g.i+1+' of 10'),t);n.append(top,dots);
   const q=el('h2',c.q,'q'+(c.q.length>105?' long':''));if(c.who){const b=el('div',null,'bub');b.append(el('small',c.who),q);n.append(b)}else n.append(q);const o=el('div',null,'ops');let used=false;
   shuf([0,1,2,3]).forEach(i=>{const b=btn(c.o[i],()=>{if(used||G!==g)return;used=true;const ok=i===c.a;g.m+=ok?'1':'0';[...o.children].forEach(z=>{z.disabled=true;if(+z.dataset.i===c.a)z.classList.add('ok');else if(z===b)z.classList.add('no');else z.classList.add('gone')});dots.children[g.i].className=ok?'ok':'no';const T=today();T[0]++;if(ok){T[1]++;T[2]+=12;sfx.good(cnt(g.m));burst(14,.5,.4)}else sfx.bad();
-    if(!c.two){const s=S(),h=s.cards[c.id]||[-1,0,0,0,0],nb=ok?Math.min(5,Math.max(0,h[0])+1):0;s.cards[c.id]=[nb,dnum()+[0,1,2,4,8,16][nb],Date.now(),h[3]+(ok?1:0),h[4]+(ok?0:1)]}save();const took=sec();g.i++;setTimeout(()=>{if(G!==g)return;if(g.i<10)return turn();const s=S(),b=g.b;b.m=g.m;b.s=took;b.at=Date.now();s.bat[key(b.ids)]=b;stop();save();hud();result(b,g.p,1)},ok?650:1300)});b.dataset.i=i;o.append(b)});n.append(o)}
+    if(!c.two||c.up){const s=S(),h=s.cards[c.id]||[-1,0,0,0,0],nb=ok?Math.min(5,Math.max(0,h[0])+1):0;s.cards[c.id]=[nb,dnum()+[0,1,2,4,8,16][nb],Date.now(),h[3]+(ok?1:0),h[4]+(ok?0:1)]}save();const took=sec();g.i++;setTimeout(()=>{if(G!==g)return;if(g.i<10)return turn();const s=S(),b=g.b;b.m=g.m;b.s=took;b.at=Date.now();s.bat[key(b.ids)]=b;stop();save();hud();result(b,g.p,1)},ok?650:1300)});b.dataset.i=i;o.append(b)});n.append(o)}
 function stop(){G=null;clearInterval(tick)}
 function result(b,p,fresh){show('fight');const v=$('fight'),n=el('div',null,'pg'),s=S(),o=b.them[p],c=s.crew[p];v.replaceChildren(n);v.scrollTop=0;paint(v,3);const a=el('div',null,'duel big'),my=face(me());
   if(o){const r=beat(b,o),L=(d,nm,x,cl)=>{const w=el('div');w.append(pic(d,cl),el('b',nm),el('strong',cnt(x.m)+''),el('span',x.s+' seconds'));return w};a.append(L(my,s.set.name||'You',b,r>=0?'good':'bad'),el('b','VS'),L(face(p),c.n,o,r<=0?'good':'bad'));n.append(a,el('h1',r>0?'You beat '+c.n:r<0?c.n+' wins this one':'A perfect tie'));if(r>0&&fresh){sfx.win();burst(70)}
