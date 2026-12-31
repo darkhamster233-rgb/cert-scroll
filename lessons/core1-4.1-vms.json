@@ -1,0 +1,248 @@
+{
+ "id": "core1-4.1-vms",
+ "exam": 1,
+ "s": "4.1",
+ "title": "A computer inside a computer",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Look inside this PC",
+   "items": [
+    {
+     "t": "One PC",
+     "icon": "@vminside"
+    },
+    {
+     "t": "Many uses",
+     "icon": "@vmshare"
+    },
+    {
+     "t": "Safe tests",
+     "icon": "@sandbox"
+    }
+   ]
+  },
+  "a": {
+   "type": "zoom",
+   "h": "Keep zooming in",
+   "items": [
+    {
+     "t": "A real PC",
+     "icon": "@vminside",
+     "d": "Metal, chips and wires"
+    },
+    {
+     "t": "A virtual machine",
+     "icon": "@vmshare",
+     "d": "A computer made of software"
+    },
+    {
+     "t": "Sandbox",
+     "icon": "@sandbox",
+     "d": "Risky files stay inside"
+    },
+    {
+     "t": "Test lab",
+     "icon": "@testlab",
+     "d": "Break this one instead"
+    },
+    {
+     "t": "Old software",
+     "icon": "@oldpc",
+     "d": "Needs an old system"
+    },
+    {
+     "t": "Another system",
+     "icon": "@crossplat",
+     "d": "Linux on a Windows PC"
+    }
+   ]
+  },
+  "b": {
+   "type": "list",
+   "h": "What does it need?",
+   "items": [
+    {
+     "t": "Memory and storage",
+     "icon": "@vmshare",
+     "d": "Its own share"
+    },
+    {
+     "t": "Network",
+     "icon": "globe",
+     "d": "If it goes online"
+    },
+    {
+     "t": "Security",
+     "icon": "@vmsecure",
+     "d": "Updates and antivirus"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Everything is slow?",
+   "items": [
+    {
+     "t": "Too many VMs",
+     "icon": "@vmshare",
+     "d": "They share one PC"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "VM: a PC made of software"
+    },
+    {
+     "t": "Sandbox: test safely"
+    },
+    {
+     "t": "Protect it like a real PC"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "There’s a whole computer hiding inside this one."
+  },
+  {
+   "s": "a",
+   "x": "This is a real PC. Now, let’s zoom in."
+  },
+  {
+   "s": "a",
+   "x": "A virtual machine. It’s a full computer, made of software."
+  },
+  {
+   "s": "a",
+   "x": "Use one as a sandbox. Open a risky file, and your real PC is kept apart."
+  },
+  {
+   "s": "a",
+   "x": "Use one as a test lab, to try an update before everyone gets it."
+  },
+  {
+   "s": "a",
+   "x": "Run an old program that only works on an old system."
+  },
+  {
+   "s": "a",
+   "x": "Or run Linux on a Windows PC. That’s called cross-platform."
+  },
+  {
+   "s": "b",
+   "x": "Each one needs its own share of memory and storage."
+  },
+  {
+   "s": "b",
+   "x": "It needs a network connection, if it’s going online."
+  },
+  {
+   "s": "b",
+   "x": "And it needs updates and protection, just like a real PC."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. You start four of them, and the whole PC crawls."
+  },
+  {
+   "s": "trap",
+   "x": "They all share the same hardware. Leave enough for the real system."
+  },
+  {
+   "s": "end",
+   "x": "A virtual machine is a software PC. Test in it, and protect it."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Term",
+   "What to know"
+  ],
+  "r": [
+   [
+    "Virtual machine (VM)",
+    "A full computer made of software, with its own operating system"
+   ],
+   [
+    "Host",
+    "The real computer"
+   ],
+   [
+    "Guest",
+    "The system running inside the virtual machine"
+   ],
+   [
+    "Sandbox",
+    "A closed-off place to open risky files or programs"
+   ],
+   [
+    "Test and development",
+    "Try changes without risking real computers"
+   ],
+   [
+    "Application virtualization",
+    "Run a program apart from the main system, like an old program on a new PC"
+   ],
+   [
+    "Legacy software",
+    "Old software that needs an old system"
+   ],
+   [
+    "Cross-platform",
+    "Run software made for a different system"
+   ],
+   [
+    "Snapshot",
+    "A saved point you can go back to"
+   ]
+  ],
+  "t": [
+   "A virtual machine needs security updates and protection of its own.",
+   "Take a snapshot before a risky test, so you can undo it. A snapshot isn’t a backup.",
+   "Isolation is strong, but not perfect. Turn off shared folders and the network when you test malware.",
+   "Bridged networking puts the guest on your real network. NAT hides it behind the host."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You need to open a suspicious file and see what it does. Where is the safest place?",
+   "o": [
+    "On your work PC",
+    "On a shared server",
+    "In an isolated virtual machine",
+    "On a coworker’s laptop"
+   ],
+   "a": 2,
+   "w": "A sandboxed virtual machine keeps the file apart from real computers."
+  },
+  {
+   "q": "A company has one old program that won’t run on Windows 11. What is a good fix?",
+   "o": [
+    "Run it in a virtual machine with the old system",
+    "Buy faster RAM",
+    "Put it on a flash drive",
+    "Turn off the firewall"
+   ],
+   "a": 0,
+   "w": "A virtual machine can run the older system the program needs."
+  },
+  {
+   "q": "A PC with 8 GB of RAM runs three virtual machines and gets very slow. What is the likely cause?",
+   "o": [
+    "The monitor",
+    "The virtual machines share its memory",
+    "The wrong cable",
+    "A dead battery"
+   ],
+   "a": 1,
+   "w": "Every virtual machine takes a share of the same real hardware."
+  }
+ ]
+}

@@ -17,6 +17,7 @@ for(const d of L){const e=m=>bad.push(d.id+': '+m),v=`lib/${d.id}.mp4`;
  if(!d.film){const o=[...new Set(d.lines.map(l=>l.s))];if(o[0]!=='hook'||o.at(-1)!=='end'||!o.includes('trap'))e('must open with hook, have a trap and close with end');for(const s of o)if(!d.scenes[s])e('no scene '+s)}
  for(const m of JSON.stringify([d.scenes,d.lines]).matchAll(/"icon":"([a-z0-9]+)"/g))if(!new RegExp(`[{,]${m[1]}:'`).test(ICONS))e('no icon '+m[1]);
  for(const m of JSON.stringify([d.scenes,d.lines]).matchAll(/"icon":"@([^"]+)"/g))if(!fs.existsSync(`video/pics/${m[1]}.webp`))e('no picture '+m[1]);
+ for(const l of d.lines)for(const q of l.shots||[])for(const n of[q.bg,...(q.who||[]).map(w=>w.p)])if(!fs.existsSync(`video/pics/${n}.webp`))e('no picture '+n);
  if(!(TAG[d.id]?.length>=3&&TAG[d.id].length<=5))e('needs 3 to 5 tags in tags.txt');
  if(d.quiz.length!==3)e('needs 3 questions');for(const q of d.quiz)if(q.o.length!==4||!(q.a>=0&&q.a<4)||!q.w)e('bad question: '+q.q);
  for(const r of d.notes.r)if(r.length!==d.notes.c.length)e('notes row does not fit: '+r[0]);

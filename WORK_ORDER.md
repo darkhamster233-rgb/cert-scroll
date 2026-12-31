@@ -48,7 +48,7 @@ Rules for images:
 ## Job 2: more lessons
 The full plan is `course.txt`, taken from version 4.0 of both objectives documents. Make lessons in that order, one whole chapter at a time, starting with Core 1 chapter 1. A lesson must cover every term in its row, and gets 3 to 5 hashtags with definitions in `tags.txt`. The app shows unmade lessons as "Not made yet".
 
-Mix the video styles inside every chapter, so the feed never looks the same twice: the normal look, `tier`, `guess` and `chat` scenes, and `"look":"space"` for a few. They live in `video/looks.js`.
+Mix the video styles inside every chapter, so the feed never looks the same twice: the normal look, `tier`, `guess` and `chat` scenes, and `"look":"space"` for a few. They live in `video/looks.js`. Newer ones are in `video/fresh.js`: `zoom` (one endless zoom), `inside` (a dark cutaway with layers), `stack`, `swipe` (profile cards), `split` (who does the work), `receipt` and `story` (a cartoon with Pip and Max, see lesson 4.2). What popular shorts share: open on something odd in the first second, change the picture every 2 to 4 seconds, keep the camera moving, end on a twist. Borrow the format only; characters, art and scripts are always our own.
 
 After the lessons are done, the owner wants a study guide area that prepares people for the real exam.
 

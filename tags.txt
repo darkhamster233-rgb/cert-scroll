@@ -33,6 +33,10 @@ core1-3.7-setup: PCL, PostScript, Firmware, Duplex, Orientation
 core1-3.7-sharing: Print server, Badging, Audit log, ADF, SMB
 core1-3.8-laser: Toner, Fuser, Maintenance kit, Calibration
 core1-3.8-printers: Inkjet, Printhead, Thermal printer, Impact printer, Multipart paper
+core1-4.1-vms: Virtual machine, Sandbox, Cross-platform, Legacy software, Snapshot
+core1-4.1-hypervisors: Hypervisor, Type 1, Type 2, Container, VDI
+core1-4.2-models: Private cloud, Hybrid cloud, IaaS, PaaS, SaaS
+core1-4.2-traits: Elasticity, Egress, Metered use, Multitenancy, Availability
 core2-1.5-commands: ipconfig, ping, sfc, chkdsk, gpupdate
 core2-2.4-malware: Trojan, Ransomware, Rootkit, Keylogger, Fileless malware
 core2-2.5-social: Phishing, Vishing, Tailgating, Whaling, Evil twin
@@ -209,3 +213,23 @@ Printhead | The part that puts ink on paper. In an inkjet it sprays. In an impac
 Thermal printer | A printer that uses heat to darken special paper. Common for receipts.
 Impact printer | A printer that hits an ink ribbon with pins. It can print through several copies.
 Multipart paper | Paper with several layers, so one print makes copies.
+Virtual machine | A full computer made of software, running inside a real one with its own operating system.
+Sandbox | A closed-off place to open risky files or programs, kept apart from your real system.
+Cross-platform | Running software made for one system on a different one, like Linux on a Windows PC.
+Legacy software | Old software that still matters, but often needs an old operating system.
+Snapshot | A saved point of a virtual machine that you can go back to. It isn’t a backup.
+Hypervisor | The software that creates virtual machines and shares the real hardware between them.
+Type 1 | A hypervisor that runs right on the hardware. Fast, and common on servers.
+Type 2 | A hypervisor that runs as an app on a normal system like Windows or macOS.
+Container | A small package with an app and what it needs. Containers share the host’s operating system.
+VDI | Virtual desktop infrastructure. Your desktop runs on a server, and you open it from any screen.
+Private cloud | A cloud used by one organization only.
+Hybrid cloud | A private cloud and a public cloud linked together.
+IaaS | Infrastructure as a service. You rent servers, storage and networks, and run the rest yourself.
+PaaS | Platform as a service. A ready place to build and run your own apps.
+SaaS | Software as a service. A finished app you sign in to, like web email.
+Elasticity | Cloud resources grow when you’re busy and shrink when you’re not.
+Egress | Data leaving the cloud. It often costs money. Data going in is ingress.
+Metered use | You pay for what you use, like water or electricity.
+Multitenancy | Many customers share one cloud system, and each one’s data is kept apart.
+Availability | How much of the time a service is up and working, like 99.9 percent.

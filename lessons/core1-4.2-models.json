@@ -1,0 +1,240 @@
+{
+ "id": "core1-4.2-models",
+ "exam": 1,
+ "s": "4.2",
+ "title": "Cloud models",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Find your cloud match",
+   "items": [
+    {
+     "t": "Private",
+     "icon": "@privcloud"
+    },
+    {
+     "t": "Public",
+     "icon": "@pubcloud"
+    },
+    {
+     "t": "Hybrid",
+     "icon": "@hybrid"
+    }
+   ]
+  },
+  "a": {
+   "type": "swipe",
+   "h": "Swipe!",
+   "items": [
+    {
+     "t": "Private",
+     "icon": "@privcloud",
+     "d": "One company, all to itself",
+     "tag": "Likes control",
+     "stamp": "MINE"
+    },
+    {
+     "t": "Public",
+     "icon": "@pubcloud",
+     "d": "Open to anyone who signs up",
+     "tag": "Very social",
+     "stamp": "OPEN"
+    },
+    {
+     "t": "Hybrid",
+     "icon": "@hybrid",
+     "d": "Private and public, linked",
+     "tag": "Wants both",
+     "stamp": "BOTH"
+    },
+    {
+     "t": "Community",
+     "icon": "@community",
+     "d": "Groups with the same needs",
+     "tag": "Team player",
+     "stamp": "OURS"
+    }
+   ]
+  },
+  "b": {
+   "type": "split",
+   "h": "Who does the work?",
+   "items": [
+    {
+     "t": "IaaS",
+     "icon": "@iaas",
+     "d": "You rent the hardware",
+     "you": 4
+    },
+    {
+     "t": "PaaS",
+     "icon": "@paas",
+     "d": "You bring the app",
+     "you": 2
+    },
+    {
+     "t": "SaaS",
+     "icon": "@saas",
+     "d": "You just sign in",
+     "you": 1
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Is it all handled?",
+   "items": [
+    {
+     "t": "Your data",
+     "icon": "@saas",
+     "d": "Still your job"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Hybrid: private plus public"
+    },
+    {
+     "t": "IaaS: rent hardware"
+    },
+    {
+     "t": "SaaS: ready to use"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Swipe right on the perfect cloud. Here are your matches."
+  },
+  {
+   "s": "a",
+   "x": "Private. It belongs to one company, and it loves being in control."
+  },
+  {
+   "s": "a",
+   "x": "Public. It’s open to anyone who signs up, like AWS or Azure."
+  },
+  {
+   "s": "a",
+   "x": "Hybrid. It links private and public, so you get some of each."
+  },
+  {
+   "s": "a",
+   "x": "Community. It’s shared by groups with the same needs, like hospitals."
+  },
+  {
+   "s": "b",
+   "x": "Now, who does the work? With IaaS, you rent hardware and run the rest."
+  },
+  {
+   "s": "b",
+   "x": "PaaS adds the system and the tools. You just bring your app."
+  },
+  {
+   "s": "b",
+   "x": "SaaS is a finished app, like web email. You only sign in."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. It’s SaaS, so you think there’s nothing left to do."
+  },
+  {
+   "s": "trap",
+   "x": "Your data, your accounts and who gets in are still up to you."
+  },
+  {
+   "s": "end",
+   "x": "Private, public, hybrid, community. Then rent it, build on it, or use it."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Model",
+   "What it means",
+   "Example"
+  ],
+  "r": [
+   [
+    "Private cloud",
+    "Used by one organization",
+    "A cloud run in a company’s own data center"
+   ],
+   [
+    "Public cloud",
+    "Shared, open to any customer",
+    "AWS, Microsoft Azure, Google Cloud"
+   ],
+   [
+    "Hybrid cloud",
+    "Private and public clouds linked together",
+    "Private records at home, website in public"
+   ],
+   [
+    "Community cloud",
+    "Shared by groups with the same needs or rules",
+    "Hospitals, government offices"
+   ],
+   [
+    "IaaS",
+    "Infrastructure as a service. Rent servers, storage and networks",
+    "A virtual server in Azure"
+   ],
+   [
+    "PaaS",
+    "Platform as a service. A ready place to build and run apps",
+    "Google App Engine"
+   ],
+   [
+    "SaaS",
+    "Software as a service. A finished app you sign in to",
+    "Microsoft 365, Gmail"
+   ]
+  ],
+  "t": [
+   "A private cloud can sit in your building or be run for you by another company.",
+   "The more “as a service” does for you, the less you control.",
+   "In every model, you look after your own data and who can open it."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A small shop wants email with nothing to install or update on a server. Which model fits?",
+   "o": [
+    "IaaS",
+    "PaaS",
+    "A private cloud",
+    "SaaS"
+   ],
+   "a": 3,
+   "w": "SaaS is a finished app that the provider runs."
+  },
+  {
+   "q": "A bank keeps customer records on its own servers but runs its website in Azure, with the two linked. What is this?",
+   "o": [
+    "Community cloud",
+    "Hybrid cloud",
+    "Public cloud",
+    "SaaS"
+   ],
+   "a": 1,
+   "w": "Hybrid links a private setup with a public cloud."
+  },
+  {
+   "q": "A developer wants to upload code and not manage any operating system. Which model fits best?",
+   "o": [
+    "PaaS",
+    "IaaS",
+    "A thin client",
+    "Type 1"
+   ],
+   "a": 0,
+   "w": "PaaS gives a ready platform. You bring the app."
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "id": "core1-4.1-hypervisors",
+ "exam": 1,
+ "s": "4.1",
+ "title": "Hypervisors, containers and VDI",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Who runs all these?",
+   "items": [
+    {
+     "t": "Type 1",
+     "icon": "@type1"
+    },
+    {
+     "t": "Type 2",
+     "icon": "@type2"
+    },
+    {
+     "t": "Containers",
+     "icon": "@containers"
+    }
+   ]
+  },
+  "a": {
+   "type": "inside",
+   "h": "Type 1",
+   "items": [
+    {
+     "t": "Hardware",
+     "icon": "@tower",
+     "d": "The real computer"
+    },
+    {
+     "t": "Hypervisor",
+     "icon": "@vmshare",
+     "d": "Shares it out",
+     "hot": 1
+    },
+    {
+     "t": "VM",
+     "icon": "@vminside",
+     "split": 3
+    }
+   ]
+  },
+  "b": {
+   "type": "inside",
+   "h": "Type 2",
+   "items": [
+    {
+     "t": "Hardware",
+     "icon": "@tower"
+    },
+    {
+     "t": "Windows or macOS",
+     "icon": "@lcd"
+    },
+    {
+     "t": "Hypervisor app",
+     "icon": "@vmshare",
+     "hot": 1
+    },
+    {
+     "t": "VM",
+     "icon": "@vminside",
+     "split": 3
+    }
+   ]
+  },
+  "c": {
+   "type": "inside",
+   "h": "Containers",
+   "items": [
+    {
+     "t": "Hardware",
+     "icon": "@tower"
+    },
+    {
+     "t": "One shared OS",
+     "icon": "@lcd",
+     "hot": 1
+    },
+    {
+     "t": "App",
+     "icon": "@containers",
+     "split": 4
+    }
+   ]
+  },
+  "d": {
+   "type": "inside",
+   "h": "VDI",
+   "items": [
+    {
+     "t": "Company server",
+     "icon": "server",
+     "d": "Runs every desktop"
+    },
+    {
+     "t": "Your desktop",
+     "icon": "@lcd",
+     "d": "Sent over the network",
+     "hot": 1
+    },
+    {
+     "t": "Any screen",
+     "icon": "@thinclient",
+     "split": 2
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "VM won’t start?",
+   "items": [
+    {
+     "t": "Check the BIOS",
+     "icon": "@bios",
+     "d": "Turn on virtualization"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Type 1: on the hardware"
+    },
+    {
+     "t": "Type 2: an app"
+    },
+    {
+     "t": "Containers share one system"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Lots of virtual computers in one real one. So who’s in charge?"
+  },
+  {
+   "s": "a",
+   "x": "The hypervisor. Type 1 sits right on the hardware.",
+   "show": 2
+  },
+  {
+   "s": "a",
+   "x": "Virtual machines go on top. It’s fast, so servers use it.",
+   "show": 3
+  },
+  {
+   "s": "b",
+   "x": "Type 2 is different. First comes your normal system, like Windows.",
+   "show": 2
+  },
+  {
+   "s": "b",
+   "x": "The hypervisor is just an app on top. Great for tests on your own PC.",
+   "show": 4
+  },
+  {
+   "s": "c",
+   "x": "Containers are lighter. They all share one operating system.",
+   "show": 2
+  },
+  {
+   "s": "c",
+   "x": "Each holds one app and what it needs, so it can start in seconds.",
+   "show": 3
+  },
+  {
+   "s": "d",
+   "x": "With VDI, your whole desktop runs on a company server.",
+   "show": 2
+  },
+  {
+   "s": "d",
+   "x": "You can open it from a laptop, or a simple thin client.",
+   "show": 3
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. The app is installed, but no virtual machine will start."
+  },
+  {
+   "s": "trap",
+   "x": "Virtualization may be off in the BIOS. Turn it on, and try again."
+  },
+  {
+   "s": "end",
+   "x": "Type 1 on hardware, type 2 as an app, and containers share a system."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Name",
+   "How it works",
+   "Examples"
+  ],
+  "r": [
+   [
+    "Type 1 hypervisor",
+    "Runs right on the hardware. Also called bare metal",
+    "VMware ESXi, Microsoft Hyper-V, Proxmox VE"
+   ],
+   [
+    "Type 2 hypervisor",
+    "Runs as an app on a normal operating system",
+    "VirtualBox, VMware Workstation, Parallels Desktop"
+   ],
+   [
+    "Container",
+    "Packs an app with what it needs. Shares the host’s kernel",
+    "Docker, Podman"
+   ],
+   [
+    "VDI",
+    "Desktops run on servers and are shown on your screen",
+    "Omnissa Horizon, Citrix"
+   ],
+   [
+    "Thin client",
+    "Simple computer that shows a desktop from a server",
+    ""
+   ]
+  ],
+  "t": [
+   "Hyper-V counts as type 1, even though you turn it on inside Windows.",
+   "Virtual machines are kept apart more strongly than containers, because each has its own operating system.",
+   "With VDI, no network usually means no desktop. Check the connection first."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A company wants to run 30 virtual servers on one powerful machine. What fits best?",
+   "o": [
+    "A type 1 hypervisor",
+    "A type 2 hypervisor",
+    "A thin client",
+    "A bigger monitor"
+   ],
+   "a": 0,
+   "w": "Type 1 runs right on the hardware, so less is wasted."
+  },
+  {
+   "q": "You want to try Linux on your Windows laptop now and then. What is the simplest choice?",
+   "o": [
+    "VDI",
+    "A second motherboard",
+    "A community cloud",
+    "A type 2 hypervisor"
+   ],
+   "a": 3,
+   "w": "A type 2 hypervisor installs like any other app."
+  },
+  {
+   "q": "What do containers on the same computer share?",
+   "o": [
+    "The same files and passwords",
+    "The operating system’s kernel",
+    "One screen",
+    "One user account"
+   ],
+   "a": 1,
+   "w": "They share the host’s kernel, so they’re small and start fast."
+  }
+ ]
+}
