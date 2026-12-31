@@ -5,101 +5,54 @@
  "title": "The network tool bag",
  "scenes": {
   "hook": {
-   "type": "hook",
-   "h": "Right tool, first try",
-   "items": [
-    {
-     "t": "Make",
-     "icon": "gear"
-    },
-    {
-     "t": "Find",
-     "icon": "eye"
-    },
-    {
-     "t": "Test",
-     "icon": "power"
-    }
-   ]
+   "type": "story"
   },
   "a": {
-   "type": "steps",
-   "h": "Make a cable",
-   "items": [
-    {
-     "t": "Strip",
-     "d": "Take off the jacket"
-    },
-    {
-     "t": "Crimp",
-     "d": "Press on the plug"
-    },
-    {
-     "t": "Test",
-     "d": "Check every wire"
-    }
-   ]
+   "type": "story"
   },
   "b": {
-   "type": "list",
-   "h": "Fix the network",
-   "items": [
-    {
-     "t": "Punchdown tool",
-     "icon": "down",
-     "d": "Wires into jacks and panels"
-    },
-    {
-     "t": "Toner probe",
-     "icon": "radio",
-     "d": "Finds one cable in a bundle"
-    },
-    {
-     "t": "Wi-Fi analyzer",
-     "icon": "wifi",
-     "d": "Signal and busy channels"
-    }
-   ]
+   "type": "story"
   },
   "c": {
-   "type": "duo",
-   "h": "Test and watch",
-   "items": [
-    {
-     "t": "Loopback plug",
-     "icon": "power",
-     "d": "Does this port work?"
-    },
-    {
-     "t": "Network tap",
-     "icon": "eye",
-     "d": "Copies the traffic"
-    }
-   ]
+   "type": "story"
   },
   "trap": {
-   "type": "trap",
-   "h": "Crimp or punch?",
+   "type": "choose",
+   "h": "Same job? Not quite",
+   "a": 2,
+   "hp": [
+    60,
+    95
+   ],
    "items": [
     {
-     "t": "Look at the end",
-     "icon": "cut",
-     "d": "Plug: crimp. Jack: punch."
+     "t": "Crimp a wall jack",
+     "icon": "@crimper"
+    },
+    {
+     "t": "Punch down a plug",
+     "icon": "@punchtool"
+    },
+    {
+     "t": "Crimp plugs, punch jacks",
+     "icon": "@walljack"
     }
    ]
   },
   "end": {
-   "type": "end",
-   "h": "Remember",
+   "type": "endlock",
    "items": [
     {
-     "t": "Crimp the plug"
+     "t": "Crimper: plugs",
+     "icon": "@crimper"
     },
     {
-     "t": "Punch the jack"
+     "t": "Punchdown: jacks",
+     "icon": "@punchtool"
     },
     {
-     "t": "Tone the lost cable"
+     "t": "Toner probe: lost cables",
+     "icon": "@tonerprobe"
     }
    ]
   }
@@ -107,47 +60,256 @@
  "lines": [
   {
    "s": "hook",
-   "x": "Pick the right tool, and a network job takes minutes."
+   "x": "One desk has no network, and Max has a deadline. Pip opens her tool bag.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "max-panic",
+       "x": 620,
+       "y": 1330,
+       "h": 700,
+       "in": "r"
+      }
+     ]
+    },
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.3,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "pip-tech",
+       "x": 460,
+       "y": 1330,
+       "h": 740,
+       "in": "l"
+      }
+     ]
+    }
+   ]
   },
   {
    "s": "a",
-   "x": "To make a cable, start with a cable stripper. It takes off the jacket."
+   "x": "A loopback plug sends a port’s signal back. The port works, so suspect the cable.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "who": [
+      {
+       "p": "loopback",
+       "x": 540,
+       "y": 1330,
+       "h": 540,
+       "in": "up"
+      }
+     ],
+     "tag": "Loopback plug"
+    }
+   ]
   },
   {
    "s": "a",
-   "x": "A crimper presses the plug onto the wires."
+   "x": "But which cable? A toner probe finds the right one in the bundle.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.1,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "cablemess",
+       "x": 540,
+       "y": 1330,
+       "h": 560,
+       "in": "up"
+      }
+     ]
+    },
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "who": [
+      {
+       "p": "tonerprobe",
+       "x": 540,
+       "y": 1330,
+       "h": 580
+      }
+     ],
+     "tag": "Toner probe"
+    }
+   ]
   },
   {
    "s": "a",
-   "x": "Then a cable tester checks every wire."
+   "x": "A cable tester checks every wire. One is dead.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.3,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "cabletest",
+       "x": 540,
+       "y": 1330,
+       "h": 560,
+       "in": "r"
+      }
+     ],
+     "tag": "Cable tester"
+    }
+   ]
   },
   {
    "s": "b",
-   "x": "A punchdown tool pushes wires into a wall jack or patch panel."
+   "x": "So she makes a new one. A cable stripper takes off the jacket.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "stripper",
+       "x": 540,
+       "y": 1330,
+       "h": 560,
+       "in": "up"
+      }
+     ],
+     "tag": "Cable stripper"
+    }
+   ]
   },
   {
    "s": "b",
-   "x": "A toner probe finds one cable in a messy bundle."
+   "x": "A crimper presses the plug onto the wires.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.25,
+      1.35
+     ],
+     "who": [
+      {
+       "p": "crimper",
+       "x": 540,
+       "y": 1330,
+       "h": 580,
+       "in": "r"
+      }
+     ],
+     "tag": "Crimper"
+    }
+   ]
   },
   {
    "s": "b",
-   "x": "A Wi-Fi analyzer shows signal strength and busy channels."
+   "x": "At the wall jack, a punchdown tool pushes each wire into place.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.35,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "punchtool",
+       "x": 540,
+       "y": 1330,
+       "h": 560,
+       "in": "l"
+      }
+     ],
+     "tag": "Punchdown tool"
+    }
+   ]
   },
   {
    "s": "c",
-   "x": "A loopback plug sends a port’s signal back, to prove the port works."
+   "x": "Max is online! For his Wi-Fi, an analyzer finds a less busy channel.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.2,
+      1.1
+     ],
+     "who": [
+      {
+       "p": "max-proud",
+       "x": 760,
+       "y": 1330,
+       "h": 640,
+       "in": "r"
+      },
+      {
+       "p": "wifiscan",
+       "x": 320,
+       "y": 1330,
+       "h": 460,
+       "in": "l"
+      }
+     ],
+     "tag": "Wi-Fi analyzer"
+    }
+   ]
   },
   {
    "s": "c",
-   "x": "A network tap copies traffic, so you can study it."
+   "x": "And a network tap copies traffic, so Pip can study it.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.2,
+      1.35
+     ],
+     "who": [
+      {
+       "p": "nettap",
+       "x": 540,
+       "y": 1330,
+       "h": 520,
+       "in": "up"
+      }
+     ],
+     "tag": "Network tap"
+    }
+   ]
   },
   {
    "s": "trap",
-   "x": "Here’s the trap. Crimpers and punchdown tools both join wires."
+   "x": "Crimper or punchdown tool? Which one goes with what?",
+   "wait": 1.2
   },
   {
    "s": "trap",
-   "x": "A plug gets crimped. A jack gets punched down."
+   "x": "C. You crimp a plug. You punch down a jack."
   },
   {
    "s": "end",

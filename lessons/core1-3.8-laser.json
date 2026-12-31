@@ -5,88 +5,31 @@
  "title": "Laser printer care",
  "scenes": {
   "hook": {
-   "type": "hook",
-   "h": "Keep a laser alive",
+   "type": "er"
+  },
+  "a": {
+   "type": "er"
+  },
+  "b": {
+   "type": "er"
+  },
+  "trap": {
+   "type": "er"
+  },
+  "end": {
+   "type": "endlock",
    "items": [
     {
-     "t": "Toner",
+     "t": "Faded? New toner",
      "icon": "@toner"
     },
     {
-     "t": "Kit",
+     "t": "Kit in? Reset the counter",
      "icon": "@maintkit"
     },
     {
-     "t": "Clean",
-     "icon": "@tonervac"
-    }
-   ]
-  },
-  "a": {
-   "type": "steps",
-   "h": "The care plan",
-   "items": [
-    {
-     "t": "Replace toner",
-     "icon": "@toner",
-     "d": "When prints fade"
-    },
-    {
-     "t": "Maintenance kit",
-     "icon": "@maintkit",
-     "d": "New rollers and fuser"
-    },
-    {
-     "t": "Calibrate",
-     "icon": "@calibrate",
-     "d": "Fix colors"
-    },
-    {
-     "t": "Clean",
-     "icon": "@tonervac",
-     "d": "Toner vacuum only"
-    }
-   ]
-  },
-  "b": {
-   "type": "duo",
-   "h": "Before you open it",
-   "items": [
-    {
-     "t": "Turn it off",
-     "icon": "power",
-     "d": "And unplug it"
-    },
-    {
-     "t": "Let it cool",
-     "icon": "@fuser",
-     "d": "The fuser gets very hot"
-    }
-   ]
-  },
-  "trap": {
-   "type": "trap",
-   "h": "Spilled toner?",
-   "items": [
-    {
-     "t": "Hot water",
-     "icon": "@toner",
-     "d": "Heat makes it stick"
-    }
-   ]
-  },
-  "end": {
-   "type": "end",
-   "h": "Remember",
-   "items": [
-    {
-     "t": "Kit at the page count"
-    },
-    {
-     "t": "Let the fuser cool"
-    },
-    {
-     "t": "Cold water, toner vacuum"
+     "t": "Fuser hot? Wait",
+     "icon": "@fuser"
     }
    ]
   }
@@ -94,39 +37,80 @@
  "lines": [
   {
    "s": "hook",
-   "x": "A laser printer melts powder onto paper. Here’s how to look after it."
+   "x": "An old laser printer rolls into the emergency room. It looks very pale.",
+   "p": "laser",
+   "vit": "bad",
+   "num": "Printer",
+   "t": "Printer ER"
   },
   {
    "s": "a",
-   "x": "Prints look faded? The toner is probably low. Swap the cartridge."
+   "x": "Faded prints? The toner is probably low, so swap the cartridge.",
+   "p": "pr-faded",
+   "vit": "bad",
+   "num": "Toner",
+   "t": "Faded prints",
+   "d": "New toner cartridge"
   },
   {
    "s": "a",
-   "x": "After many pages, it asks for a maintenance kit. Fit it, then reset the counter."
+   "x": "It’s asking for a maintenance kit. Fit it, then reset the counter.",
+   "p": "maintkit",
+   "vit": "bad",
+   "num": "Kit",
+   "t": "Many, many pages",
+   "d": "Fit the kit, reset the counter"
   },
   {
    "s": "a",
-   "x": "Colors look wrong or don’t line up? Calibrate it."
+   "x": "The colors don’t line up. Calibrate it.",
+   "p": "calibrate",
+   "vit": "ok",
+   "num": "Color",
+   "t": "Colors look wrong",
+   "d": "Calibrate"
   },
   {
    "s": "a",
-   "x": "And clean out loose toner with a special toner vacuum."
+   "x": "Loose toner inside? Use a special toner vacuum.",
+   "p": "tonervac",
+   "vit": "ok",
+   "num": "Dust",
+   "t": "Spilled toner",
+   "d": "Toner vacuum"
   },
   {
    "s": "b",
-   "x": "First, turn it off and unplug it."
+   "x": "Before you open it, turn it off and unplug it.",
+   "p": "powerhold",
+   "vit": "bad",
+   "num": "Safety",
+   "d": "Off and unplugged"
   },
   {
    "s": "b",
-   "x": "Then let it cool. The fuser gets hot enough to burn you."
+   "x": "Then let it cool. The fuser gets hot enough to burn you.",
+   "p": "fuser",
+   "vit": "flat",
+   "num": "Fuser",
+   "t": "Burn risk!",
+   "d": "Let it cool"
   },
   {
    "s": "trap",
-   "x": "Here’s the trap. Toner spills on your hands, and you grab hot water."
+   "x": "Toner spills on your hands, and you reach for hot water. Stop!",
+   "p": "toner",
+   "vit": "flat",
+   "num": "Doctor!",
+   "t": "No hot water"
   },
   {
    "s": "trap",
-   "x": "Heat makes toner stick. Use cold water, and a dry cloth on the printer."
+   "x": "Heat makes toner stick. Use cold water, and a dry cloth on the printer.",
+   "p": "toner",
+   "vit": "ok",
+   "num": "Doctor",
+   "d": "Cold water, dry cloth"
   },
   {
    "s": "end",

@@ -5,8 +5,13 @@
  "title": "Reading an IP address",
  "scenes": {
   "hook": {
-   "type": "hook",
-   "h": "Private or public?",
+   "type": "choose",
+   "h": "10.4.7.9",
+   "a": 0,
+   "hp": [
+    40,
+    55
+   ],
    "items": [
     {
      "t": "Private",
@@ -15,85 +20,119 @@
     {
      "t": "Public",
      "icon": "globe"
+    },
+    {
+     "t": "Broken",
+     "icon": "warn"
     }
    ]
   },
   "a": {
-   "type": "list",
-   "h": "Private ranges",
+   "type": "choose",
+   "h": "192.168.1.20",
+   "a": 1,
+   "hp": [
+    55,
+    65
+   ],
    "items": [
     {
-     "t": "10.x.x.x",
-     "icon": "lock",
-     "d": "Common in big companies"
+     "t": "A big website",
+     "icon": "globe"
     },
     {
-     "t": "172.16 to 172.31",
-     "icon": "lock",
-     "d": "The one people forget"
+     "t": "Something at home",
+     "icon": "@routerbox"
     },
     {
-     "t": "192.168.x.x",
-     "icon": "lock",
-     "d": "Most home networks"
+     "t": "A satellite",
+     "icon": "@satdish"
     }
    ]
   },
   "b": {
-   "type": "duo",
-   "h": "The other two settings",
+   "type": "choose",
+   "h": "Is it on my network, or outside?",
+   "a": 2,
+   "hp": [
+    65,
+    75
+   ],
    "items": [
     {
-     "t": "Subnet mask",
-     "icon": "eye",
-     "d": "Shows which addresses are local"
+     "t": "The DNS server",
+     "icon": "@dnshouse"
     },
     {
-     "t": "Gateway",
-     "icon": "up",
-     "d": "The router, your way out"
+     "t": "The cable",
+     "icon": "@badplug"
+    },
+    {
+     "t": "The subnet mask",
+     "icon": "eye"
     }
    ]
   },
   "c": {
-   "type": "duo",
-   "h": "Set or given?",
+   "type": "choose",
+   "h": "The printer keeps moving!",
+   "a": 0,
+   "hp": [
+    75,
+    85
+   ],
    "items": [
     {
-     "t": "Static",
-     "icon": "lock",
-     "d": "Typed in by hand"
+     "t": "Give it a static address",
+     "icon": "lock"
     },
     {
-     "t": "Dynamic",
-     "icon": "clock",
-     "d": "Handed out by DHCP"
+     "t": "Give it a public address",
+     "icon": "globe"
+    },
+    {
+     "t": "Turn it off",
+     "icon": "@powerhold"
     }
    ]
   },
   "trap": {
-   "type": "trap",
-   "h": "Stop at 31",
+   "type": "choose",
+   "h": "172.32.5.5: is it private?",
+   "a": 1,
+   "hp": [
+    85,
+    100
+   ],
    "items": [
     {
-     "t": "172.32",
-     "icon": "warn",
-     "d": "Public, not private"
+     "t": "Yes",
+     "icon": "lock"
+    },
+    {
+     "t": "No, it’s public",
+     "icon": "globe"
+    },
+    {
+     "t": "Only at home",
+     "icon": "@routerbox"
     }
    ]
   },
   "end": {
-   "type": "end",
-   "h": "Private means",
+   "type": "endlock",
    "items": [
     {
-     "t": "10"
+     "t": "Private: 10",
+     "icon": "lock"
     },
     {
-     "t": "172.16 to 172.31"
+     "t": "Private: 172.16 to 172.31",
+     "icon": "lock"
     },
     {
-     "t": "192.168"
+     "t": "Private: 192.168",
+     "icon": "lock"
     }
    ]
   }
@@ -101,46 +140,51 @@
  "lines": [
   {
    "s": "hook",
-   "x": "You can tell a lot about an IP address from its first numbers."
+   "x": "This address starts with 10. Is it private, public, or broken?",
+   "wait": 1.2
+  },
+  {
+   "s": "hook",
+   "x": "A. Private. Anything that starts with 10 stays inside its own network."
   },
   {
    "s": "a",
-   "x": "Anything that starts with 10 is private."
+   "x": "This one starts with 192.168. What is it?",
+   "wait": 1.2,
+   "say": "This one starts with one ninety-two dot one sixty-eight. What is it?"
   },
   {
    "s": "a",
-   "x": "So is 172.16 through 172.31.",
-   "say": "So is one seventy-two dot sixteen, through one seventy-two dot thirty-one."
-  },
-  {
-   "s": "a",
-   "x": "And 192.168, which most homes use.",
-   "say": "And one ninety-two dot one sixty-eight, which most homes use."
+   "x": "B. Something at home. Most home routers use it, and it’s private too."
   },
   {
    "s": "b",
-   "x": "The subnet mask shows which addresses are on your own network."
+   "x": "How does a PC know which addresses are on its own network?",
+   "wait": 1.2
   },
   {
    "s": "b",
-   "x": "The gateway is your router, the way out to everything else."
+   "x": "C. The subnet mask. For all the others, it asks the gateway, your router."
   },
   {
    "s": "c",
-   "x": "A static address is typed in by hand."
+   "x": "The printer’s address keeps changing, so PCs lose it. What helps?",
+   "wait": 1.2
   },
   {
    "s": "c",
-   "x": "A dynamic one comes from DHCP."
+   "x": "A. A static address, set by hand. A dynamic one from DHCP can change."
   },
   {
    "s": "trap",
-   "x": "Here’s the trap. 172.32 looks private, but it’s public.",
-   "say": "Here’s the trap. One seventy-two dot thirty-two looks private, but it’s public."
+   "x": "Careful with this one. Is 172.32 private?",
+   "wait": 1.2,
+   "say": "Careful with this one. Is one seventy-two dot thirty-two private?"
   },
   {
    "s": "trap",
-   "x": "That range stops at 31."
+   "x": "B. It’s public! That private range goes from 172.16 to 172.31.",
+   "say": "B. It’s public! That private range goes from one seventy-two dot sixteen, to one seventy-two dot thirty-one."
   },
   {
    "s": "end",

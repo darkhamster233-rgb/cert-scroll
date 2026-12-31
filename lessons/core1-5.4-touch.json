@@ -1,0 +1,298 @@
+{
+ "id": "core1-5.4-touch",
+ "exam": 1,
+ "s": "5.4",
+ "title": "Phone touch and speed",
+ "scenes": {
+  "hook": {
+   "type": "choose",
+   "h": "It taps by itself!",
+   "a": 0,
+   "hp": [
+    40,
+    50
+   ],
+   "items": [
+    {
+     "t": "Restart it, clean the screen",
+     "icon": "@ph-drift"
+    },
+    {
+     "t": "Buy a stylus",
+     "icon": "@ph-pen"
+    },
+    {
+     "t": "Charge it longer",
+     "icon": "@ph-pad"
+    }
+   ]
+  },
+  "a": {
+   "type": "choose",
+   "h": "Half the screen feels nothing",
+   "a": 1,
+   "hp": [
+    50,
+    60
+   ],
+   "items": [
+    {
+     "t": "Turn on Bluetooth",
+     "icon": "@ph-pen"
+    },
+    {
+     "t": "New digitizer or screen",
+     "icon": "@ph-fix"
+    },
+    {
+     "t": "Clear the storage",
+     "icon": "@ph-full"
+    }
+   ]
+  },
+  "b": {
+   "type": "choose",
+   "h": "It’s slow, and apps won’t install",
+   "a": 2,
+   "hp": [
+    60,
+    70
+   ],
+   "items": [
+    {
+     "t": "Replace the battery",
+     "icon": "@ph-swell"
+    },
+    {
+     "t": "Dim the screen",
+     "icon": "@ph-hot"
+    },
+    {
+     "t": "Free up storage",
+     "icon": "@ph-full"
+    }
+   ]
+  },
+  "c": {
+   "type": "choose",
+   "h": "Pop-ups and strange apps",
+   "a": 1,
+   "hp": [
+    70,
+    80
+   ],
+   "items": [
+    {
+     "t": "Ignore them",
+     "icon": "@ph-pad"
+    },
+    {
+     "t": "Remove them, then scan",
+     "icon": "@ph-bug"
+    },
+    {
+     "t": "Swap the screen",
+     "icon": "@ph-crack"
+    }
+   ]
+  },
+  "d": {
+   "type": "choose",
+   "h": "The stylus does nothing",
+   "a": 0,
+   "hp": [
+    80,
+    90
+   ],
+   "items": [
+    {
+     "t": "Charge it, pair it again",
+     "icon": "@ph-pen"
+    },
+    {
+     "t": "Press harder",
+     "icon": "@ph-crack"
+    },
+    {
+     "t": "Reset the phone",
+     "icon": "@ph-drift"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "No signal, no Wi-Fi",
+   "a": 2,
+   "hp": [
+    90,
+    100
+   ],
+   "items": [
+    {
+     "t": "Factory reset it",
+     "icon": "@ph-bug"
+    },
+    {
+     "t": "Open it up",
+     "icon": "@ph-fix"
+    },
+    {
+     "t": "Airplane mode, on and off",
+     "icon": "@wifinew"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Restart first",
+     "icon": "@ph-drift"
+    },
+    {
+     "t": "Storage full? Clear it",
+     "icon": "@ph-full"
+    },
+    {
+     "t": "Reset last of all",
+     "icon": "@ph-bug"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Your phone taps things by itself. What do you try first?",
+   "wait": 1.1
+  },
+  {
+   "s": "hook",
+   "x": "A. Restart it, and clean the screen. Still drifting? Calibrate the touch."
+  },
+  {
+   "s": "a",
+   "x": "Half the screen ignores your finger. What’s broken?",
+   "wait": 1.1
+  },
+  {
+   "s": "a",
+   "x": "B. The digitizer. It’s the layer that feels your touch."
+  },
+  {
+   "s": "b",
+   "x": "It’s slow, and new apps won’t install. What do you check?",
+   "wait": 1.1
+  },
+  {
+   "s": "b",
+   "x": "C. Free up storage. Then look for a system update."
+  },
+  {
+   "s": "c",
+   "x": "Pop-ups, and apps you never added. Now what?",
+   "wait": 1.1
+  },
+  {
+   "s": "c",
+   "x": "B. That’s malware. Remove those apps, then scan."
+  },
+  {
+   "s": "d",
+   "x": "The stylus does nothing. Best guess?",
+   "wait": 1.1
+  },
+  {
+   "s": "d",
+   "x": "A. Charge it, and pair it again. Then check it works with this phone."
+  },
+  {
+   "s": "trap",
+   "x": "No signal, no Wi-Fi. Careful with this one.",
+   "wait": 1.1
+  },
+  {
+   "s": "trap",
+   "x": "Not a reset! That wipes the phone. Try airplane mode, on and off."
+  },
+  {
+   "s": "end",
+   "x": "Start small. Restart, clear, update. Reset only when all else fails."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Problem",
+   "What to try, in order"
+  ],
+  "r": [
+   [
+    "Touch drifts or taps by itself",
+    "Clean the screen, remove the protector, restart, calibrate if the device allows it, then replace the digitizer"
+   ],
+   [
+    "Part of the screen ignores touch",
+    "The digitizer has failed. It’s often replaced together with the screen"
+   ],
+   [
+    "Apps won’t install",
+    "Free up storage, update the system, check that the app supports the device"
+   ],
+   [
+    "Slow phone",
+    "Close apps, restart, clear storage, update, check battery health"
+   ],
+   [
+    "Malware",
+    "Remove unknown apps, scan, update. A factory reset is the last step"
+   ],
+   [
+    "Stylus doesn’t work",
+    "Charge or replace its battery, pair it again, check that it fits this device"
+   ],
+   [
+    "No signal or Wi-Fi",
+    "Airplane mode on and off, restart, reseat the SIM, reset network settings"
+   ]
+  ],
+  "t": [
+   "A factory reset erases everything. Back up first.",
+   "Resetting only the network settings also deletes saved Wi-Fi passwords."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A tablet’s picture looks perfect, but one strip of the screen ignores touch. Which part has failed?",
+   "o": [
+    "The digitizer",
+    "The backlight",
+    "The battery",
+    "The SIM"
+   ],
+   "a": 0,
+   "w": "The digitizer senses touch. The picture comes from the display, which still works."
+  },
+  {
+   "q": "A phone says it can’t install an app. What should you check first?",
+   "o": [
+    "The charging port",
+    "The camera",
+    "The free storage",
+    "The SIM card"
+   ],
+   "a": 2,
+   "w": "A full phone has no room for new apps. Free up storage first."
+  },
+  {
+   "q": "A phone has no signal after a flight. What’s the best first step?",
+   "o": [
+    "Factory reset it",
+    "Turn airplane mode off, or on and off again",
+    "Replace the screen",
+    "Buy a new SIM"
+   ],
+   "a": 1,
+   "w": "Airplane mode turns the radios off. Toggling it is quick and erases nothing."
+  }
+ ]
+}

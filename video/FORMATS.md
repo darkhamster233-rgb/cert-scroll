@@ -1,5 +1,5 @@
 # Video formats
-Scrolling should feel like a real feed. **Every chapter needs at least five formats, and two lessons in a row never look the same.** `npm run check` counts them.
+Scrolling should feel like a real feed. **Every chapter needs at least five formats, and two lessons in a row never look the same.** `npm run check` fails when a finished chapter has fewer than five formats, more than two plain lessons, or two alike in a row. `node crew/lessons.mjs --formats` lists them.
 
 ## Start from something that really happens
 At least half of the lessons in a chapter tell a real situation: someone's screen goes black before a meeting, a café's Wi-Fi dies every lunch, a printer jams on payday. Show the symptom first, then what a technician checks, in order, then the fix. Make the people and companies up.
@@ -20,6 +20,7 @@ Open on something odd in the first second. Change the picture every 2 to 4 secon
 | `er` | Emergency room for gadgets, with a heart monitor | Phones and hardware | `real.js` |
 | `wipe` | Broken and fixed, side by side | Anything you can see | `real.js` |
 | `ticket` | A help desk queue that fills up and clears | Many small problems | `real.js` |
+| `endnotes`, `endlock` | Sticky notes, or phone notifications | The last line, instead of the plain `end` | `real.js` |
 | `chat` | Text messages, two voices | Advice for a friend | `looks.js` |
 | `tier` | Tier list | Comparing things | `looks.js` |
 | `guess` | Guess before the timer ends | Names and shapes | `looks.js` |

@@ -5,120 +5,34 @@
  "title": "Copper network cables",
  "scenes": {
   "hook": {
-   "type": "hook",
-   "h": "What’s in the wall?",
+   "type": "story"
+  },
+  "a": {
+   "type": "story"
+  },
+  "b": {
+   "type": "story"
+  },
+  "c": {
+   "type": "story"
+  },
+  "trap": {
+   "type": "story"
+  },
+  "end": {
+   "type": "endlock",
    "items": [
     {
-     "t": "Twisted",
+     "t": "Category: speed and distance",
      "icon": "@utp"
     },
     {
-     "t": "Shielded",
+     "t": "Jacket: where it runs",
      "icon": "@stp"
     },
     {
-     "t": "Coaxial",
-     "icon": "@coax"
-    }
-   ]
-  },
-  "a": {
-   "type": "list",
-   "h": "Cable categories",
-   "items": [
-    {
-     "t": "Cat 5e",
-     "icon": "@utp",
-     "d": "1 gigabit, 100 meters"
-    },
-    {
-     "t": "Cat 6",
-     "icon": "@utp",
-     "d": "10 gigabit, about 55 meters"
-    },
-    {
-     "t": "Cat 6a",
-     "icon": "@utp",
-     "d": "10 gigabit, 100 meters"
-    }
-   ]
-  },
-  "b": {
-   "type": "duo",
-   "h": "Two kinds of pairs",
-   "items": [
-    {
-     "t": "Unshielded",
-     "icon": "@utp",
-     "d": "Fine in most places"
-    },
-    {
-     "t": "Shielded",
-     "icon": "@stp",
-     "d": "Near motors and machines"
-    }
-   ]
-  },
-  "c": {
-   "type": "list",
-   "h": "Where does it go?",
-   "items": [
-    {
-     "t": "Plenum",
-     "icon": "up",
-     "d": "Air spaces above ceilings"
-    },
-    {
-     "t": "Direct burial",
-     "icon": "down",
-     "d": "Straight into the ground"
-    }
-   ]
-  },
-  "d": {
-   "type": "list",
-   "h": "Know the ends",
-   "items": [
-    {
-     "t": "RJ45",
-     "icon": "@rj45",
-     "d": "Networks, eight contacts"
-    },
-    {
-     "t": "RJ11",
-     "icon": "@rj11",
-     "d": "Phones, smaller plug"
-    },
-    {
-     "t": "F-type",
-     "icon": "@ftype",
-     "d": "Screws onto coaxial"
-    }
-   ]
-  },
-  "trap": {
-   "type": "trap",
-   "h": "A or B?",
-   "items": [
-    {
-     "t": "T568A or B",
-     "icon": "@rj45",
-     "d": "Same at both ends"
-    }
-   ]
-  },
-  "end": {
-   "type": "end",
-   "h": "Remember",
-   "items": [
-    {
-     "t": "Cat 6a: 10 gig, 100 m"
-    },
-    {
-     "t": "Plenum: air spaces"
-    },
-    {
-     "t": "Same order, both ends"
+     "t": "Same wire order, both ends",
+     "icon": "@rj45"
     }
    ]
   }
@@ -126,59 +40,284 @@
  "lines": [
   {
    "s": "hook",
-   "x": "Most wired networks still run on copper."
+   "x": "Max wired the new office himself, to save money. Pip has to fix it.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "max-proud",
+       "x": 560,
+       "y": 1330,
+       "h": 720,
+       "in": "l"
+      }
+     ]
+    },
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "who": [
+      {
+       "p": "cablemess",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "up"
+      }
+     ],
+     "shake": 16
+    }
+   ]
   },
   {
    "s": "a",
-   "x": "Cat 5e carries 1 gigabit, up to 100 meters."
+   "x": "He bought Cat 5e. It carries 1 gigabit, up to 100 meters.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "who": [
+      {
+       "p": "utp",
+       "x": 540,
+       "y": 1330,
+       "h": 540,
+       "in": "r"
+      }
+     ],
+     "tag": "Cat 5e: 1 Gbps"
+    }
+   ]
   },
   {
    "s": "a",
-   "x": "Cat 6 can do 10, but only to about 55 meters."
+   "x": "The servers need 10. Cat 6 can do that, but only to about 55 meters.",
+   "shots": [
+    {
+     "bg": "bghall",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "utp",
+       "x": 540,
+       "y": 1330,
+       "h": 540,
+       "in": "l"
+      }
+     ],
+     "tag": "Cat 6: 10 Gbps, 55 m"
+    }
+   ]
   },
   {
    "s": "a",
-   "x": "Cat 6a does 10 gigabit the whole 100 meters."
+   "x": "Cat 6a does 10 gigabit the whole 100 meters. Pip orders that.",
+   "shots": [
+    {
+     "bg": "bghall",
+     "z": [
+      1.3,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "pip-cheer",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "up"
+      }
+     ],
+     "tag": "Cat 6a: 10 Gbps, 100 m"
+    }
+   ]
   },
   {
    "s": "b",
-   "x": "Unshielded cable is fine in most places."
+   "x": "He ran cable past a big motor, and the signal suffers. Use shielded there.",
+   "shots": [
+    {
+     "bg": "bgmeter",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "stp",
+       "x": 540,
+       "y": 1330,
+       "h": 540,
+       "in": "r"
+      }
+     ],
+     "tag": "Shielded blocks noise"
+    }
+   ]
   },
   {
    "s": "b",
-   "x": "Near motors and machines, use shielded. It blocks interference."
+   "x": "In ceiling air spaces, use plenum. In a fire, it gives off less smoke.",
+   "shots": [
+    {
+     "bg": "bgceiling",
+     "z": [
+      1.25,
+      1.1
+     ],
+     "who": [
+      {
+       "p": "pip-light",
+       "x": 420,
+       "y": 1330,
+       "h": 600,
+       "in": "l"
+      }
+     ],
+     "tag": "Plenum: air spaces"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "Outside, direct burial cable can go straight into the ground.",
+   "shots": [
+    {
+     "bg": "bgstreet",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "pip-tech",
+       "x": 480,
+       "y": 1330,
+       "h": 680,
+       "in": "l"
+      }
+     ],
+     "tag": "Direct burial"
+    }
+   ]
   },
   {
    "s": "c",
-   "x": "Plenum cable is for air spaces. In a fire, it gives off less smoke."
+   "x": "And that’s a phone plug in a network port! RJ11 is for phones.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "who": [
+      {
+       "p": "rj11",
+       "x": 540,
+       "y": 1330,
+       "h": 480,
+       "in": "up"
+      }
+     ],
+     "tag": "RJ11: phones",
+     "shake": 14
+    }
+   ]
   },
   {
    "s": "c",
-   "x": "Direct burial cable can go straight into the ground."
-  },
-  {
-   "s": "d",
-   "x": "RJ45 is the network plug."
-  },
-  {
-   "s": "d",
-   "x": "RJ11 is smaller, for phones."
-  },
-  {
-   "s": "d",
-   "x": "F-type screws onto coaxial, for cable TV and internet."
+   "x": "RJ45 is for networks. F-type is the screw-on connector for coaxial, for cable TV.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.3,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "rj45",
+       "x": 330,
+       "y": 1330,
+       "h": 440,
+       "in": "l"
+      },
+      {
+       "p": "ftype",
+       "x": 750,
+       "y": 1330,
+       "h": 440,
+       "in": "r"
+      }
+     ],
+     "tag": "RJ45 and F-type"
+    }
+   ]
   },
   {
    "s": "trap",
-   "x": "Here’s the trap. T568A and T568B put the wires in different orders."
+   "x": "One last surprise. One end is wired T568A, and the other T568B.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.2,
+      1.4
+     ],
+     "who": [
+      {
+       "p": "max-blush",
+       "x": 560,
+       "y": 1330,
+       "h": 740,
+       "in": "up"
+      }
+     ],
+     "shake": 16
+    }
+   ]
   },
   {
    "s": "trap",
-   "x": "Pick one, and use it at both ends."
+   "x": "Pick one wire order, and use it at both ends.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.3,
+      1.15
+     ],
+     "who": [
+      {
+       "p": "pip-point",
+       "x": 460,
+       "y": 1330,
+       "h": 720,
+       "in": "l"
+      }
+     ],
+     "tag": "Same at both ends"
+    }
+   ]
   },
   {
    "s": "end",
-   "x": "Check the category, the jacket, and the wire order."
+   "x": "Check the category, the jacket, and the wire order. Or just call Pip."
   }
  ],
  "notes": {

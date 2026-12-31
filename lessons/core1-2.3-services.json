@@ -5,96 +5,90 @@
  "title": "Who does what on a network",
  "scenes": {
   "hook": {
-   "type": "hook",
-   "h": "The quiet servers",
+   "type": "case",
+   "h": "Who stopped the office?",
    "items": [
     {
-     "t": "Names",
-     "icon": "globe"
-    },
-    {
-     "t": "Files",
-     "icon": "folder"
-    },
-    {
-     "t": "Logs",
-     "icon": "log"
+     "t": "Nothing works!",
+     "icon": "@bored",
+     "d": "Monday, 9 am"
     }
    ]
   },
   "a": {
-   "type": "list",
-   "h": "Server roles",
+   "type": "case",
+   "h": "The clues",
    "items": [
     {
-     "t": "DNS",
-     "icon": "globe",
-     "d": "Turns names into addresses"
+     "t": "No names",
+     "icon": "@dnshouse",
+     "d": "DNS is down"
     },
     {
-     "t": "DHCP",
-     "icon": "box",
-     "d": "Hands out addresses"
+     "t": "No addresses",
+     "icon": "@routerbox",
+     "d": "DHCP is down"
     },
     {
-     "t": "File and print",
-     "icon": "folder",
-     "d": "Shared folders and printers"
+     "t": "No folders, no printer",
+     "icon": "@smbshare",
+     "d": "File and print servers"
     },
     {
-     "t": "AAA",
-     "icon": "key",
-     "d": "Who you are, what you may do"
-    },
-    {
-     "t": "Syslog",
-     "icon": "log",
-     "d": "Collects every device’s logs"
+     "t": "No sign-ins",
+     "icon": "@nfcbadge",
+     "d": "The AAA server"
     }
    ]
   },
   "b": {
-   "type": "duo",
-   "h": "In the middle",
+   "type": "case",
+   "h": "The witnesses",
    "items": [
     {
+     "t": "Syslog",
+     "icon": "@txtnote",
+     "d": "Saw everything"
+    },
+    {
      "t": "Proxy",
-     "icon": "person",
-     "d": "Makes requests for you"
+     "icon": "@pip-parcel",
+     "d": "Fetches pages for you"
     },
     {
      "t": "Load balancer",
      "icon": "scale",
-     "d": "Shares work across servers"
+     "d": "Shares out the work"
     }
    ]
   },
   "trap": {
-   "type": "trap",
-   "h": "Factory systems",
+   "type": "case",
+   "h": "Not on this network!",
    "items": [
     {
      "t": "SCADA",
      "icon": "plant",
-     "d": "Keep it off the office network"
+     "d": "Runs factories and power plants",
+     "stamp": "KEEP IT APART",
+     "good": 1
     }
    ]
   },
   "end": {
-   "type": "end",
-   "h": "Remember",
+   "type": "endlock",
    "items": [
     {
-     "t": "DNS finds"
+     "t": "DNS finds, DHCP gives",
+     "icon": "@dnshouse"
     },
     {
-     "t": "DHCP gives"
+     "t": "AAA checks who you are",
+     "icon": "@nfcbadge"
     },
     {
-     "t": "AAA checks"
-    },
-    {
-     "t": "Syslog remembers"
+     "t": "Syslog remembers",
+     "icon": "@txtnote"
     }
    ]
   }
@@ -102,44 +96,44 @@
  "lines": [
   {
    "s": "hook",
-   "x": "Every office network runs on a few quiet servers."
+   "x": "Monday, nine o’clock. The whole office stopped working. Which server did it?"
   },
   {
    "s": "a",
-   "x": "DNS turns names into addresses."
+   "x": "Websites won’t open by name. That points to DNS."
   },
   {
    "s": "a",
-   "x": "DHCP hands those addresses out."
+   "x": "New laptops get no address. That’s DHCP."
   },
   {
    "s": "a",
-   "x": "File and print servers share folders and printers."
+   "x": "The shared folders and the printer are gone. File and print servers."
   },
   {
    "s": "a",
-   "x": "An AAA server checks who you are, and what you may do.",
-   "say": "A triple A server checks who you are, and what you may do."
-  },
-  {
-   "s": "a",
-   "x": "Syslog collects logs from every device."
+   "x": "And nobody can sign in. AAA checks who you are, and what you may do.",
+   "say": "And nobody can sign in. Triple A checks who you are, and what you may do."
   },
   {
    "s": "b",
-   "x": "Some sit in the middle. A proxy makes requests for you."
+   "x": "Every clue is in one place. Syslog collects the logs from every device."
   },
   {
    "s": "b",
-   "x": "A load balancer spreads the work across several servers."
+   "x": "The proxy makes web requests for you, so when it stops, browsing stops."
+  },
+  {
+   "s": "b",
+   "x": "A load balancer shares the work, so one dead web server won’t matter."
   },
   {
    "s": "trap",
-   "x": "SCADA systems run factories and power plants."
+   "x": "One system must stay out of this. SCADA runs factories and power plants."
   },
   {
    "s": "trap",
-   "x": "They’re often old, so keep them off the office network."
+   "x": "It’s often old, so keep it off the office network."
   },
   {
    "s": "end",

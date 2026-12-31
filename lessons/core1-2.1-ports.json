@@ -5,98 +5,95 @@
  "title": "Ports worth knowing",
  "scenes": {
   "hook": {
-   "type": "hook",
-   "h": "Ports are door numbers",
+   "type": "ticket",
+   "h": "Firewall desk",
+   "waiting": 8,
    "items": [
     {
-     "t": "Web",
-     "icon": "globe"
-    },
-    {
-     "t": "Mail",
-     "icon": "mail"
-    },
-    {
-     "t": "Remote",
-     "icon": "screen"
+     "t": "Please open my port!",
+     "icon": "@firewall"
     }
    ]
   },
   "a": {
-   "type": "list",
-   "h": "Remote and web",
+   "type": "ticket",
+   "h": "Which port?",
+   "waiting": 8,
    "items": [
     {
-     "t": "22 SSH",
-     "icon": "lock",
-     "d": "Encrypted command line"
+     "t": "A secure website",
+     "icon": "@srvweb",
+     "d": "443: HTTPS (plain web is 80)"
     },
     {
-     "t": "23 Telnet",
+     "t": "A remote command line",
      "icon": "term",
-     "d": "The same, in plain text"
+     "d": "22: SSH, encrypted"
     },
     {
-     "t": "80 HTTP",
-     "icon": "globe",
-     "d": "Web pages, not encrypted"
+     "t": "“Open Telnet for me!”",
+     "icon": "eye",
+     "d": "Denied! 23 isn’t encrypted"
     },
     {
-     "t": "443 HTTPS",
-     "icon": "shield",
-     "d": "Web pages, encrypted"
-    }
-   ]
-  },
-  "b": {
-   "type": "list",
-   "h": "Mail and network",
-   "items": [
-    {
-     "t": "25 SMTP",
-     "icon": "up",
-     "d": "Sends mail"
+     "t": "Send and fetch mail",
+     "icon": "@srvmail",
+     "d": "25 sends, 110 and 143 fetch"
     },
     {
-     "t": "110 POP3 and 143 IMAP",
-     "icon": "down",
-     "d": "Fetch mail"
+     "t": "Names don’t work",
+     "icon": "@dnshouse",
+     "d": "53: DNS"
     },
     {
-     "t": "53 DNS",
-     "icon": "tag",
-     "d": "Finds names"
+     "t": "PCs get no address",
+     "icon": "@routerbox",
+     "d": "67 and 68: DHCP"
     },
     {
-     "t": "67 and 68 DHCP",
-     "icon": "box",
-     "d": "Hand out addresses"
+     "t": "Shared Windows folders",
+     "icon": "@smbshare",
+     "d": "445: SMB"
     }
    ]
   },
   "trap": {
-   "type": "trap",
-   "h": "The look-alikes",
+   "type": "choose",
+   "h": "Remote control of a Windows desktop",
+   "a": 1,
+   "hp": [
+    60,
+    90
+   ],
    "items": [
     {
-     "t": "389 or 3389",
-     "icon": "eye",
-     "d": "389 is not 3389"
+     "t": "389",
+     "icon": "@srvdata"
+    },
+    {
+     "t": "3389",
+     "icon": "screen"
+    },
+    {
+     "t": "143",
+     "icon": "mail"
     }
    ]
   },
   "end": {
-   "type": "end",
-   "h": "Remember",
+   "type": "endlock",
    "items": [
     {
-     "t": "Learn them in pairs"
+     "t": "443 web, 22 commands",
+     "icon": "@srvweb"
     },
     {
-     "t": "22 safe, 23 not"
+     "t": "25 out, 110 and 143 in",
+     "icon": "@srvmail"
     },
     {
-     "t": "443 safe, 80 not"
+     "t": "3389 remote desktop",
+     "icon": "screen"
     }
    ]
   }
@@ -104,51 +101,48 @@
  "lines": [
   {
    "s": "hook",
-   "x": "A port is a door number. It tells a computer which service you want."
+   "x": "It’s Monday, and everyone wants a port opened. A port is a door for one service."
   },
   {
    "s": "a",
-   "x": "Port 22 is SSH, an encrypted command line."
+   "x": "The web team needs a secure site. Open 443. Plain web pages use 80."
   },
   {
    "s": "a",
-   "x": "23 is Telnet. Same job, but anyone can read it."
+   "x": "The admin wants a remote command line. That’s 22, SSH, and it’s encrypted."
   },
   {
    "s": "a",
-   "x": "80 is the plain web."
+   "x": "Someone asks for 23, Telnet. Denied! Anyone could read it."
   },
   {
    "s": "a",
-   "x": "443 is the encrypted web."
+   "x": "Mail goes out on 25. It’s fetched on 110 or 143."
   },
   {
-   "s": "b",
-   "x": "25 sends mail."
+   "s": "a",
+   "x": "Names don’t work? That’s DNS, port 53."
   },
   {
-   "s": "b",
-   "x": "110 and 143 fetch it."
+   "s": "a",
+   "x": "No addresses? DHCP needs 67 and 68."
   },
   {
-   "s": "b",
-   "x": "53 is DNS, for names."
-  },
-  {
-   "s": "b",
-   "x": "67 and 68 are DHCP, for addresses."
+   "s": "a",
+   "x": "Shared Windows folders use 445."
   },
   {
    "s": "trap",
-   "x": "Watch the look-alikes. 389 is LDAP, which looks people up."
+   "x": "Last one. Controlling a Windows desktop. 389, or 3389?",
+   "wait": 1.2
   },
   {
    "s": "trap",
-   "x": "3389 is RDP, which controls a Windows desktop."
+   "x": "B. 3389 is RDP. 389 is LDAP, which looks people up."
   },
   {
    "s": "end",
-   "x": "Learn them in pairs, safe and unsafe, and they stick."
+   "x": "That’s every door, and only one request denied."
   }
  ],
  "notes": {

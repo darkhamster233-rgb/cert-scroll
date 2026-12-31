@@ -44,6 +44,18 @@ core1-4.1-vms: Virtual machine, Sandbox, Cross-platform, Legacy software, Snapsh
 core1-4.1-hypervisors: Hypervisor, Type 1, Type 2, Container, VDI
 core1-4.2-models: Private cloud, Hybrid cloud, IaaS, PaaS, SaaS
 core1-4.2-traits: Elasticity, Egress, Metered use, Multitenancy, Availability
+core1-5.1-boot: POST, Stop code, Reseat, CMOS battery
+core1-5.1-running: Task Manager, Capacitor, Overheating, PSU
+core1-5.2-drives: S.M.A.R.T., IOPS, Bad sector, Boot order, Backup
+core1-5.2-raid: Degraded, Rebuild, RAID, Hot-swap
+core1-5.3-picture: Native resolution, Burn-in, Dead pixel, Aspect ratio, Keystone
+core1-5.3-source: Input source, Projector bulb, Sound output, HDMI
+core1-5.4-power: Swollen battery, Battery health, Liquid damage, Charging port
+core1-5.4-touch: Digitizer, Touch calibration, Malware, Factory reset, Airplane mode
+core1-5.5-wireless: Interference, Limited connectivity, 2.4 GHz, 5 GHz, APIPA
+core1-5.5-slow: Latency, Jitter, VoIP, QoS, Port flapping
+core1-5.6-quality: Drum, Printer driver, Toner, Fuser, Orientation
+core1-5.6-paper: Paper jam, Pickup roller, Print spooler, Print queue
 core2-1.5-commands: ipconfig, ping, sfc, chkdsk, gpupdate
 core2-2.4-malware: Trojan, Ransomware, Rootkit, Keylogger, Fileless malware
 core2-2.5-social: Phishing, Vishing, Tailgating, Whaling, Evil twin
@@ -265,3 +277,44 @@ VLAN | Virtual LAN. Splits one physical network into separate ones, using a mana
 VPN | Virtual private network. An encrypted tunnel through a public network, like the internet.
 IPv6 | The newer kind of IP address, 128 bits long. Example: 2001:db8::10.
 Link-local | An address that only works on the local network. In IPv6 it starts with fe80.
+POST | Power-on self-test. The check a computer runs on its own parts before it starts.
+Stop code | The code on a Windows crash screen. Look it up to find the cause.
+Reseat | To take a part or cable out and push it firmly back in.
+CMOS battery | The coin battery on a motherboard. It keeps the clock and some settings alive without power.
+Task Manager | The Windows tool that shows which programs use the CPU, memory and disk.
+Capacitor | A small part that stores and smooths power. A bulging top means it’s failing.
+Overheating | When a device gets too hot. It may slow down or switch itself off.
+S.M.A.R.T. | A drive’s own health check. It can warn you before the drive fails.
+IOPS | Input/output operations per second. How many small reads and writes a drive handles each second.
+Bad sector | A tiny part of a drive that can’t be read or written any more.
+Degraded | A RAID array that lost a drive but still works.
+Rebuild | When a RAID array fills a new drive with the data it should hold.
+Hot-swap | Changing a part, such as a drive, while the machine keeps running.
+Native resolution | The one resolution that matches a screen’s real pixels, and looks sharpest.
+Burn-in | A faint, often permanent ghost of a picture that stayed on screen too long.
+Dead pixel | A dot on a screen that no longer lights up.
+Aspect ratio | The shape of a screen: its width compared with its height, such as 16:9.
+Keystone | A projector setting that squares up a picture that’s wider at one end.
+Input source | The port a screen or projector is showing, such as HDMI 1.
+Projector bulb | The lamp inside many projectors. It dims with age and must cool before you change it.
+Sound output | The device a computer sends its sound to, such as speakers or a TV.
+Battery health | How much charge a battery can still hold compared with when it was new.
+Liquid damage | Harm from water or other liquid inside a device. Power it off and don’t charge it.
+Charging port | The socket for the charging cable. Lint and bent pins stop it from working.
+Touch calibration | Teaching a screen to match your touch to the right spot.
+Malware | Software made to do harm, such as spying, showing ads or stealing data.
+Factory reset | Erasing a device back to how it was when new. Everything on it is lost.
+Airplane mode | A switch that turns off a device’s radios. Turning it on and off can fix a lost signal.
+Interference | Other signals or devices that disturb Wi-Fi, such as a microwave.
+Limited connectivity | A Windows message. You’re joined to a network, but can’t reach the internet.
+Latency | The delay before data arrives, measured in milliseconds.
+Jitter | Delay that keeps changing. It makes calls choppy.
+VoIP | Voice over Internet Protocol. Phone calls sent over a network.
+QoS | Quality of service. Rules that send important traffic, such as calls, first.
+Port flapping | A switch port that keeps going up and down, often because of a bad cable.
+Drum | The part of a laser printer that holds the image and puts toner on the paper.
+Printer driver | Software that turns your page into a language the printer understands.
+Paper jam | Paper stuck inside a printer. Pull it out slowly along its path.
+Pickup roller | The rubber wheel that pulls paper from the tray. It wears smooth with age.
+Print spooler | The Windows service that lines up print jobs. Restart it when the queue is stuck.
+Print queue | The list of jobs waiting to print.

@@ -1,0 +1,254 @@
+{
+ "id": "core1-5.6-quality",
+ "exam": 1,
+ "s": "5.6",
+ "title": "Ugly prints",
+ "scenes": {
+  "hook": {
+   "type": "count",
+   "items": [
+    {
+     "n": "?",
+     "t": "What broke this page?",
+     "icon": "@pr-garble",
+     "d": "It’s report day"
+    }
+   ]
+  },
+  "a": {
+   "type": "guess",
+   "h": "One line, every page",
+   "a": 1,
+   "w": "Clean or replace the drum",
+   "items": [
+    {
+     "t": "Bad cable",
+     "icon": "@ph-cable"
+    },
+    {
+     "t": "Dirty drum",
+     "icon": "@pr-line"
+    }
+   ]
+  },
+  "b": {
+   "type": "guess",
+   "h": "Random symbols",
+   "a": 0,
+   "w": "Reinstall the right driver",
+   "items": [
+    {
+     "t": "Wrong driver",
+     "icon": "@pr-garble"
+    },
+    {
+     "t": "Low toner",
+     "icon": "@pr-faded"
+    }
+   ]
+  },
+  "c": {
+   "type": "swipe",
+   "h": "Page doctor",
+   "items": [
+    {
+     "t": "Faded",
+     "icon": "@pr-faded",
+     "d": "Low toner or ink, or toner save mode is on",
+     "tag": "Looks pale",
+     "stamp": "NEW TONER"
+    },
+    {
+     "t": "Speckles",
+     "icon": "@pr-speckle",
+     "d": "Loose toner inside, or a dirty drum",
+     "tag": "Dotty",
+     "stamp": "CLEAN IT"
+    },
+    {
+     "t": "Ghost images",
+     "icon": "@pr-echo",
+     "d": "The drum wasn’t wiped clean, or the fuser is failing",
+     "tag": "Sees double",
+     "stamp": "DRUM, FUSER"
+    },
+    {
+     "t": "Sideways",
+     "icon": "@pr-side",
+     "d": "Set landscape or portrait, and match the tray",
+     "tag": "Lost its way",
+     "stamp": "SETTINGS"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Before you buy any part",
+   "a": 0,
+   "hp": [
+    55,
+    90
+   ],
+   "items": [
+    {
+     "t": "Print a test page",
+     "icon": "@pr-line"
+    },
+    {
+     "t": "Order a new printer",
+     "icon": "@pr-jam"
+    },
+    {
+     "t": "Shake the paper",
+     "icon": "@pr-damp"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Lines? Drum"
+    },
+    {
+     "t": "Symbols? Driver"
+    },
+    {
+     "t": "Pale? Toner"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "It’s report day, and every page comes out ugly. What broke?"
+  },
+  {
+   "s": "a",
+   "x": "The same black line runs down every page. Bad cable, or dirty drum?",
+   "wait": 1.5
+  },
+  {
+   "s": "a",
+   "x": "The drum. A scratch or some dirt marks every page in the same place."
+  },
+  {
+   "s": "b",
+   "x": "The page is full of random symbols. Wrong driver, or low toner?",
+   "wait": 1.5
+  },
+  {
+   "s": "b",
+   "x": "The driver. The printer is getting a language it can’t read."
+  },
+  {
+   "s": "c",
+   "x": "Pale pages? The toner is low, so change the cartridge."
+  },
+  {
+   "s": "c",
+   "x": "Specks everywhere? Loose toner has spilled inside. Clean it out."
+  },
+  {
+   "s": "c",
+   "x": "A ghost of the same picture, lower down? Suspect the drum, then the fuser."
+  },
+  {
+   "s": "c",
+   "x": "Printed sideways? That’s just the orientation setting."
+  },
+  {
+   "s": "trap",
+   "x": "It’s still ugly. What do you do before you buy a part?",
+   "wait": 1.2
+  },
+  {
+   "s": "trap",
+   "x": "Print a test page from the printer. If that’s clean, blame the PC."
+  },
+  {
+   "s": "end",
+   "x": "Lines mean drum, symbols mean driver, and pale means toner."
+  }
+ ],
+ "notes": {
+  "c": [
+   "What you see",
+   "Laser printer",
+   "Inkjet printer"
+  ],
+  "r": [
+   [
+    "Lines down the page",
+    "Dirty or scratched drum, or dirty rollers",
+    "Dirty printhead: run the cleaning"
+   ],
+   [
+    "Garbled print",
+    "Wrong or damaged driver, or a bad connection",
+    "The same"
+   ],
+   [
+    "Faded print",
+    "Low toner, or toner save mode",
+    "Low ink or a clogged printhead"
+   ],
+   [
+    "Speckles",
+    "Loose toner or a dirty drum",
+    "Ink drips: clean the printhead"
+   ],
+   [
+    "Double or ghost images",
+    "Drum not wiped clean, or a worn fuser",
+    "Printhead out of line: run the alignment"
+   ],
+   [
+    "Wrong orientation",
+    "Portrait or landscape setting, or paper loaded the wrong way",
+    "The same"
+   ]
+  ],
+  "t": [
+   "Toner that smears when you rub it points to the fuser.",
+   "Spots that repeat at even gaps come from a round part, like the drum or a roller.",
+   "Use a toner vacuum. A normal one blows the fine dust around."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A laser printer prints a thin black line in the same place on every page. What’s the likely cause?",
+   "o": [
+    "A wrong IP address",
+    "A dirty or scratched drum",
+    "Landscape mode",
+    "Damp paper"
+   ],
+   "a": 1,
+   "w": "The drum touches every page, so a mark on it shows up every time."
+  },
+  {
+   "q": "After a new PC arrives, its print jobs come out as pages of random symbols. What should you fix?",
+   "o": [
+    "The toner",
+    "The paper tray",
+    "The fuser",
+    "The printer driver"
+   ],
+   "a": 3,
+   "w": "The wrong driver sends a language the printer can’t read."
+  },
+  {
+   "q": "Prints from Word look bad. The printer’s own test page looks perfect. Where’s the problem?",
+   "o": [
+    "On the PC or in its driver",
+    "In the drum",
+    "In the toner",
+    "In the fuser"
+   ],
+   "a": 0,
+   "w": "The printer’s parts work, so look at the PC, the driver or the file."
+  }
+ ]
+}

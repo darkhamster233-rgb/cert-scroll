@@ -5,42 +5,67 @@
  "title": "Choosing a power supply",
  "scenes": {
   "hook": {
-   "type": "hook",
-   "h": "What feeds your PC?",
+   "type": "case",
+   "h": "Who blew up this PC?",
    "items": [
     {
-     "t": "Power",
-     "icon": "@psu"
+     "t": "BANG!",
+     "icon": "@pcsmoke",
+     "d": "Seconds after plugging in"
+    }
+   ]
+  },
+  "trap": {
+   "type": "case",
+   "h": "The clues",
+   "items": [
+    {
+     "t": "Bought in the US",
+     "icon": "@psu",
+     "d": "110 to 120 volts there"
     },
     {
-     "t": "Plugs",
-     "icon": "@atxplug"
+     "t": "Now lives abroad",
+     "icon": "globe",
+     "d": "220 to 240 volts here"
     },
     {
-     "t": "Watts",
-     "icon": "@modular"
+     "t": "The red switch",
+     "icon": "@psu",
+     "d": "Still set to 115",
+     "stamp": "GUILTY"
     }
    ]
   },
   "a": {
-   "type": "duo",
-   "h": "From the wall",
+   "type": "case",
+   "h": "Picking a new one",
    "items": [
     {
-     "t": "110 to 120 volts",
-     "icon": "@psu",
-     "d": "US and Canada"
+     "t": "Watts",
+     "icon": "@gpu",
+     "d": "Add it up, leave room"
     },
     {
-     "t": "220 to 240 volts",
+     "t": "80 Plus",
      "icon": "@psu",
-     "d": "Much of the world"
+     "d": "Less power wasted"
+    },
+    {
+     "t": "Modular",
+     "icon": "@modular",
+     "d": "Only the cables you need"
+    },
+    {
+     "t": "Redundant",
+     "icon": "@redundant",
+     "d": "Two supplies, for servers"
     }
    ]
   },
   "b": {
-   "type": "list",
-   "h": "Inside the PC",
+   "type": "case",
+   "h": "What’s inside",
    "items": [
     {
      "t": "12 volts",
@@ -55,59 +80,21 @@
     {
      "t": "3.3 volts",
      "icon": "@m2",
-     "d": "Small chips, M.2"
-    }
-   ]
-  },
-  "c": {
-   "type": "list",
-   "h": "Pick a good one",
-   "items": [
-    {
-     "t": "Enough watts",
-     "icon": "@atxplug",
-     "d": "Add room to spare"
-    },
-    {
-     "t": "80 Plus",
-     "icon": "@psu",
-     "d": "Wastes less power"
-    },
-    {
-     "t": "Modular",
-     "icon": "@modular",
-     "d": "Use only the cables you need"
-    },
-    {
-     "t": "Redundant",
-     "icon": "@redundant",
-     "d": "One fails, one keeps going"
-    }
-   ]
-  },
-  "trap": {
-   "type": "trap",
-   "h": "Wrong switch?",
-   "items": [
-    {
-     "t": "Set to 115",
-     "icon": "@psu",
-     "d": "On a 230 volt outlet"
+     "d": "Small chips and M.2"
     }
    ]
   },
   "end": {
-   "type": "end",
-   "h": "Remember",
+   "type": "endnotes",
    "items": [
     {
-     "t": "12 volts: the big parts"
+     "t": "Right voltage"
     },
     {
-     "t": "24 pin: the board"
+     "t": "Enough watts, plus room"
     },
     {
-     "t": "Redundant: servers"
+     "t": "Two supplies for servers"
     }
    ]
   }
@@ -115,19 +102,39 @@
  "lines": [
   {
    "s": "hook",
-   "x": "Your power supply turns wall power into something your PC can use."
+   "x": "Max moved abroad, and plugged in his old PC. Bang! Who did it?"
+  },
+  {
+   "s": "trap",
+   "x": "Clue one. The PC came from the US, where the wall gives 110 to 120 volts."
+  },
+  {
+   "s": "trap",
+   "x": "Clue two. Much of the world uses 220 to 240."
+  },
+  {
+   "s": "trap",
+   "x": "Clue three. A little red voltage switch, still set to 115. Guilty!"
   },
   {
    "s": "a",
-   "x": "In the US, the wall gives 110 to 120 volts."
+   "x": "For the new one, add up the watts your parts need, and leave some room."
   },
   {
    "s": "a",
-   "x": "Much of the world uses 220 to 240."
+   "x": "An 80 Plus label means less power is wasted as heat."
+  },
+  {
+   "s": "a",
+   "x": "Modular means you attach only the cables you need."
+  },
+  {
+   "s": "a",
+   "x": "Servers use two. If one fails, the other keeps going."
   },
   {
    "s": "b",
-   "x": "Inside, 12 volts runs the hungry parts: CPU, graphics and fans."
+   "x": "Inside, 12 volts runs the CPU, the graphics card and the fans."
   },
   {
    "s": "b",
@@ -138,32 +145,8 @@
    "x": "And 3.3 feeds small chips and M.2 drives."
   },
   {
-   "s": "c",
-   "x": "Add up the watts your parts need, then leave some room."
-  },
-  {
-   "s": "c",
-   "x": "An 80 Plus label means it wastes less power as heat."
-  },
-  {
-   "s": "c",
-   "x": "Modular means you only attach the cables you need."
-  },
-  {
-   "s": "c",
-   "x": "Servers use redundant supplies. If one fails, the other keeps going."
-  },
-  {
-   "s": "trap",
-   "x": "Here’s the trap. Some supplies have a small red voltage switch."
-  },
-  {
-   "s": "trap",
-   "x": "Set to 115 in a 230 volt country, it can blow. Check before you plug in."
-  },
-  {
    "s": "end",
-   "x": "Right voltage, enough watts, and two supplies for servers."
+   "x": "Case closed. Check the voltage before you plug anything in."
   }
  ],
  "notes": {

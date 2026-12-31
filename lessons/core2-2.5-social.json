@@ -3,86 +3,32 @@
  "exam": 2,
  "s": "2.5",
  "title": "They hack people, not PCs",
+ "call": [
+  {
+   "n": "“Your bank”",
+   "p": "crook-disguise"
+  },
+  {
+   "n": "Dot",
+   "p": "dot-call"
+  }
+ ],
+ "callname": "Unknown caller",
  "scenes": {
   "hook": {
-   "type": "hook",
-   "h": "They hack people",
-   "items": [
-    {
-     "t": "Email",
-     "icon": "mail"
-    },
-    {
-     "t": "Phone",
-     "icon": "phone"
-    },
-    {
-     "t": "Text",
-     "icon": "chat"
-    }
-   ]
+   "type": "call"
   },
   "a": {
-   "type": "list",
-   "h": "The phishing family",
-   "items": [
-    {
-     "t": "Phishing",
-     "icon": "mail",
-     "d": "A fake email"
-    },
-    {
-     "t": "Vishing",
-     "icon": "phone",
-     "d": "A fake phone call"
-    },
-    {
-     "t": "Smishing",
-     "icon": "chat",
-     "d": "A fake text message"
-    },
-    {
-     "t": "Spear phishing",
-     "icon": "hook",
-     "d": "Aimed at a chosen target"
-    },
-    {
-     "t": "Whaling",
-     "icon": "person",
-     "d": "Aimed at the boss"
-    }
-   ]
+   "type": "call"
   },
   "b": {
-   "type": "duo",
-   "h": "In person",
-   "items": [
-    {
-     "t": "Tailgating",
-     "icon": "person",
-     "d": "Follows you in, unnoticed"
-    },
-    {
-     "t": "Shoulder surfing",
-     "icon": "eye",
-     "d": "Reads your screen"
-    }
-   ]
+   "type": "call"
   },
   "trap": {
-   "type": "trap",
-   "h": "The warning sign",
-   "items": [
-    {
-     "t": "Hurry!",
-     "icon": "clock",
-     "d": "Pressure means stop and check"
-    }
-   ]
+   "type": "call"
   },
   "end": {
-   "type": "end",
-   "h": "Remember",
+   "type": "endnotes",
    "items": [
     {
      "t": "Email: phishing"
@@ -91,7 +37,7 @@
      "t": "Voice: vishing"
     },
     {
-     "t": "SMS: smishing"
+     "t": "Text: smishing"
     }
    ]
   }
@@ -99,39 +45,104 @@
  "lines": [
   {
    "s": "hook",
-   "x": "It’s often easier to trick a person than to break a computer."
+   "x": "Hello, this is your bank! Hurry, read me your password!",
+   "who": "them",
+   "v": "bm_george"
   },
   {
    "s": "a",
-   "x": "Phishing is a fake email that wants your password."
+   "x": "Nice try. That’s vishing. It’s phishing by phone, V for voice.",
+   "who": "me",
+   "v": "bf_emma",
+   "note": {
+    "t": "Vishing: by phone",
+    "icon": "phone"
+   }
   },
   {
    "s": "a",
-   "x": "Vishing is the same thing by phone. V for voice."
+   "x": "Fine! Then I’ll send an email with a link.",
+   "who": "them",
+   "v": "bm_george",
+   "p": "crook-grin"
   },
   {
    "s": "a",
-   "x": "Smishing comes by text message."
+   "x": "Plain old phishing.",
+   "who": "me",
+   "v": "bf_emma",
+   "note": {
+    "t": "Phishing: by email",
+    "icon": "@spamgate"
+   }
   },
   {
    "s": "a",
-   "x": "Spear phishing is aimed at a chosen target."
+   "x": "A text message, then!",
+   "who": "them",
+   "v": "bm_george",
+   "p": "crook-grin"
   },
   {
    "s": "a",
-   "x": "And whaling goes after the boss."
+   "x": "Smishing. Like SMS.",
+   "who": "me",
+   "v": "bf_emma",
+   "note": {
+    "t": "Smishing: by text",
+    "icon": "chat"
+   }
+  },
+  {
+   "s": "a",
+   "x": "What if I write it just for you, Dot?",
+   "who": "them",
+   "v": "bm_george",
+   "p": "crook-grin"
+  },
+  {
+   "s": "a",
+   "x": "Spear phishing, aimed at one person. Aim at the boss, and it’s whaling.",
+   "who": "me",
+   "v": "bf_emma",
+   "note": {
+    "t": "Spear: one person. Whaling: the boss",
+    "icon": "@max-proud"
+   }
   },
   {
    "s": "b",
-   "x": "In person, a tailgater slips in behind you."
+   "x": "I’ll come over, and slip in behind you at the door!",
+   "who": "them",
+   "v": "bm_george",
+   "p": "crook-grin"
   },
   {
    "s": "b",
-   "x": "A shoulder surfer reads your screen."
+   "x": "Tailgating. And if you read my screen, that’s shoulder surfing.",
+   "who": "me",
+   "v": "bf_emma",
+   "note": {
+    "t": "Tailgating and shoulder surfing",
+    "icon": "@guard"
+   }
   },
   {
    "s": "trap",
-   "x": "The warning sign is pressure. If a message says hurry, stop, and check another way."
+   "x": "You always rush people. So I stop, hang up, and call my bank myself.",
+   "who": "me",
+   "v": "bf_emma",
+   "note": {
+    "t": "Pressure? Check another way",
+    "icon": "warn"
+   }
+  },
+  {
+   "s": "trap",
+   "x": "She’s too good.",
+   "who": "them",
+   "v": "bm_george",
+   "p": "crook-caught"
   },
   {
    "s": "end",

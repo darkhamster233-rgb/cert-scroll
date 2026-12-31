@@ -26,5 +26,5 @@ Before each big release, plant one false claim and one wrong number in a copy. I
 
 ## Lessons
 One narrated video of 30 to 60 seconds, notes to read, three questions. All stored in the archive under Lessons.
-Every video uses the same voice, scenes and pop-up captions from `video/`. A new idea becomes a new scene type for all, never a one-off.
+Every video uses the pop-up captions and the shared scene types from `video/`, but chapters mix at least five formats. See `video/FORMATS.md`. A new idea becomes a new scene type for all, never a one-off.
 Steps: write the lesson file, Skeptic checks it, `./make-lesson.sh <id>`, look at the frames, add it to the app. the owner has said yes to steady production, so no question per lesson.

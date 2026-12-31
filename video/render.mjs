@@ -2,7 +2,7 @@
 import {createRequire} from 'module';import fs from 'fs';import {spawn,execFileSync as X} from 'child_process';
 const {chromium}=createRequire(import.meta.url)('playwright');const[dir,out,st]=process.argv.slice(2),T=JSON.parse(fs.readFileSync(dir+'/timing.json')),F=30,N=Math.ceil(T.dur*F),W=st?1:4,b=await chromium.launch();
 // pictures must be decoded before a frame is taken, or they flicker
-const pics=/"@|"shots"/.test(JSON.stringify(T)),ready=p=>p.evaluate(()=>Promise.all([...document.querySelectorAll('image')].map(i=>i.decode())));
+const pics=true,ready=p=>p.evaluate(()=>Promise.all([...document.querySelectorAll('image')].map(i=>i.decode())));
 const pg=async()=>{const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>{throw e});await p.goto(new URL('film.html',import.meta.url).href);await p.evaluate(async t=>{T=t;draw(0);await document.fonts.load('900 50px Gabarito');await document.fonts.load('800 50px Gabarito');await document.fonts.ready},T);return p};
 if(st){const p=await pg();for(const s of st.split(',')){await p.evaluate(t=>draw(t),+s);await ready(p);await p.screenshot({path:`${dir}/s${s}.png`})}}
 else{await Promise.all([...Array(W)].map(async(_,w)=>{const p=await pg(),a=Math.floor(N*w/W),z=Math.floor(N*(w+1)/W),f=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-r',F,'-c:v','mjpeg','-i','-','-c:v','libx264','-threads','1','-preset','veryfast','-vf','scale=720:1280','-crf','21','-pix_fmt','yuv420p',`${dir}/p${w}.mp4`],{stdio:['pipe','inherit','inherit']});for(let i=a;i<z;i++){await p.evaluate(t=>draw(t),i/F);if(pics)await ready(p);if(!f.stdin.write(await p.screenshot({type:'jpeg',quality:93})))await new Promise(r=>f.stdin.once('drain',r))}f.stdin.end();await new Promise(r=>f.on('close',r))}));

@@ -23,6 +23,11 @@ for(const d of L){const e=m=>bad.push(d.id+': '+m),v=`lib/${d.id}.mp4`;
  for(const r of d.notes.r)if(r.length!==d.notes.c.length)e('notes row does not fit: '+r[0]);
  if(!fs.existsSync(v)){if(need)e('no video');continue}
  out.push({id:d.id,exam:d.exam,s:d.s,title:d.title,mp4:v,tags:TAG[d.id],text:d.lines.map(l=>l.x),notes:d.notes,quiz:d.quiz})}
+// variety: the main format of a lesson is the one most of its lines use between the hook and the ending
+const PLAIN=['list','steps','duo','hook','trap','end'],look=d=>{if(d.film)return'film';if(d.look)return d.look;const n={};for(const l of d.lines)if(!['hook','trap','end'].includes(l.s)){let f=d.scenes[l.s].type;if(PLAIN.includes(f))f='plain';n[f]=(n[f]||0)+1}return Object.entries(n).sort((a,b)=>b[1]-a[1])[0][0]};
+const dull=[];for(const c of C){const m=c.l.map(l=>L.find(d=>d.id===l.id)),F=m.map(d=>d&&look(d)),done=F.filter(Boolean),kinds=new Set(done),want=Math.min(5,c.l.length);if(process.argv.includes('--formats'))console.log(`${c.exam}.${c.n} ${kinds.size} formats: ${F.map((f,i)=>f&&c.l[i].id.replace(/^core\d-/,'')+'='+f).filter(Boolean).join(', ')}`);
+ if(done.length===c.l.length&&kinds.size<want)dull.push(`${c.exam}.${c.n} ${c.name}: only ${kinds.size} formats, needs ${want}`);F.forEach((f,i)=>{if(f&&f===F[i-1])dull.push(`${c.l[i-1].id} and ${c.l[i].id} are both "${f}"`)});const p=done.filter(f=>f==='plain').length;if(p>2)dull.push(`${c.exam}.${c.n} ${c.name}: ${p} plain lessons, at most 2`)}
+if(dull.length&&!process.argv.includes('--draft'))bad.push(...dull.map(x=>'too alike: '+x));
 if(bad.length){console.error(bad.join('\n'));process.exit(1)}
 out.sort((a,b)=>ORD.indexOf(a.id)-ORD.indexOf(b.id));
 fs.writeFileSync('lessons.js','// Made by crew/lessons.mjs from the lessons folder. One lesson per line.\nwindow.LESSONS=[\n'+out.map(x=>JSON.stringify(x)).join(',\n')+'\n];\nwindow.TERMS='+JSON.stringify(TERM)+';\nwindow.COURSE=[\n'+C.map(x=>JSON.stringify(x)).join(',\n')+'\n];\n');console.log(out.length+' of '+ORD.length+' lessons in the archive');

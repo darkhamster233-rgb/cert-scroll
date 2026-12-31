@@ -5,101 +5,25 @@
  "title": "Which box does what",
  "scenes": {
   "hook": {
-   "type": "hook",
-   "h": "Same lights, different jobs",
-   "items": [
-    {
-     "t": "Switch",
-     "icon": "server"
-    },
-    {
-     "t": "Router",
-     "icon": "globe"
-    },
-    {
-     "t": "Firewall",
-     "icon": "shield"
-    }
-   ]
+   "type": "pov"
   },
   "a": {
-   "type": "list",
-   "h": "The main four",
-   "items": [
-    {
-     "t": "Switch",
-     "icon": "server",
-     "d": "Connects wired devices"
-    },
-    {
-     "t": "Router",
-     "icon": "globe",
-     "d": "Joins different networks"
-    },
-    {
-     "t": "Access point",
-     "icon": "wifi",
-     "d": "Adds Wi-Fi to the network"
-    },
-    {
-     "t": "Firewall",
-     "icon": "shield",
-     "d": "Allows or blocks by rules"
-    }
-   ]
+   "type": "pov"
   },
   "b": {
-   "type": "duo",
-   "h": "Getting online",
-   "items": [
-    {
-     "t": "Modem",
-     "icon": "box",
-     "d": "For cable or DSL lines"
-    },
-    {
-     "t": "ONT",
-     "icon": "up",
-     "d": "For fiber lines"
-    }
-   ]
-  },
-  "c": {
-   "type": "duo",
-   "h": "Power over Ethernet",
-   "items": [
-    {
-     "t": "PoE",
-     "icon": "power",
-     "d": "Power and data, one cable"
-    },
-    {
-     "t": "Injector",
-     "icon": "down",
-     "d": "Adds power to the cable"
-    }
-   ]
+   "type": "pov"
   },
   "trap": {
-   "type": "trap",
-   "h": "Not every switch",
-   "items": [
-    {
-     "t": "VLANs",
-     "icon": "server",
-     "d": "Buy a managed switch"
-    }
-   ]
+   "type": "pov"
   },
   "end": {
-   "type": "end",
-   "h": "Remember",
+   "type": "endnotes",
    "items": [
     {
      "t": "Switch: inside"
     },
     {
-     "t": "Router: between"
+     "t": "Router: between networks"
     },
     {
      "t": "Access point: Wi-Fi"
@@ -110,51 +34,256 @@
  "lines": [
   {
    "s": "hook",
-   "x": "They all have blinking lights, but each box has its own job."
+   "x": "A new café opens today, and it has no network. Let’s build it, box by box.",
+   "shots": [
+    {
+     "bg": "bgstreet",
+     "z": [
+      1.05,
+      1.25
+     ]
+    },
+    {
+     "bg": "bgcafe",
+     "z": [
+      1.2,
+      1.1
+     ],
+     "who": [
+      {
+       "p": "dot-call",
+       "x": 700,
+       "y": 1330,
+       "h": 640,
+       "in": "r"
+      }
+     ]
+    }
+   ]
   },
   {
    "s": "a",
-   "x": "A switch connects wired devices inside one network."
+   "x": "The internet comes in here. Cable and DSL need a modem.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "modembox",
+       "x": 540,
+       "y": 1330,
+       "h": 520,
+       "in": "up"
+      }
+     ],
+     "tag": "Modem"
+    }
+   ]
   },
   {
    "s": "a",
-   "x": "A router joins different networks, like yours and the internet."
+   "x": "With fiber, that box is called an ONT.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.25,
+      1.35
+     ],
+     "who": [
+      {
+       "p": "ontbox",
+       "x": 540,
+       "y": 1330,
+       "h": 520,
+       "in": "r"
+      }
+     ],
+     "tag": "ONT: for fiber"
+    }
+   ]
   },
   {
    "s": "a",
-   "x": "An access point lets Wi-Fi devices onto the network."
+   "x": "Next, the router. It joins our network to the internet.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.3,
+      1.15
+     ],
+     "who": [
+      {
+       "p": "routerbox",
+       "x": 540,
+       "y": 1330,
+       "h": 560,
+       "in": "up"
+      }
+     ],
+     "tag": "Router"
+    }
+   ]
   },
   {
    "s": "a",
-   "x": "A firewall allows or blocks traffic by rules."
+   "x": "A firewall allows or blocks traffic by rules.",
+   "shots": [
+    {
+     "bg": "bgdoors",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "firewall",
+       "x": 540,
+       "y": 1330,
+       "h": 600,
+       "in": "up"
+      }
+     ],
+     "tag": "Firewall"
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "The register, the printer, the office PC. A switch connects them by cable.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.2,
+      1.05
+     ],
+     "who": [
+      {
+       "p": "switchbox",
+       "x": 540,
+       "y": 1330,
+       "h": 560,
+       "in": "l"
+      }
+     ],
+     "tag": "Switch"
+    }
+   ]
   },
   {
    "s": "b",
-   "x": "A modem connects you over a cable or DSL line."
+   "x": "For Wi-Fi, an access point goes up on the ceiling.",
+   "shots": [
+    {
+     "bg": "bgceiling",
+     "z": [
+      1.3,
+      1.05
+     ],
+     "tag": "Access point"
+    }
+   ]
   },
   {
    "s": "b",
-   "x": "With fiber, that box is called an ONT."
+   "x": "There’s no outlet up here! PoE sends power through the network cable.",
+   "shots": [
+    {
+     "bg": "bgceiling",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "who": [
+      {
+       "p": "poecam",
+       "x": 540,
+       "y": 1330,
+       "h": 560,
+       "in": "up"
+      }
+     ],
+     "tag": "PoE: power and data"
+    }
+   ]
   },
   {
-   "s": "c",
-   "x": "PoE sends power and data through one network cable."
-  },
-  {
-   "s": "c",
-   "x": "If the switch can’t do that, an injector adds the power."
+   "s": "b",
+   "x": "And if the switch can’t do PoE, an injector adds the power.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "who": [
+      {
+       "p": "injector",
+       "x": 540,
+       "y": 1330,
+       "h": 540,
+       "in": "r"
+      }
+     ],
+     "tag": "PoE injector"
+    }
+   ]
   },
   {
    "s": "trap",
-   "x": "Here’s the trap. An unmanaged switch has no settings."
+   "x": "The owner wants guests on their own VLAN. This cheap switch can’t do that.",
+   "shots": [
+    {
+     "bg": "bgcafe",
+     "z": [
+      1.2,
+      1.35
+     ],
+     "who": [
+      {
+       "p": "dot-confused",
+       "x": 660,
+       "y": 1330,
+       "h": 680,
+       "in": "r"
+      }
+     ]
+    }
+   ]
   },
   {
    "s": "trap",
-   "x": "If you need VLANs, you need a managed one."
+   "x": "It’s unmanaged, so it has no settings. VLANs need a managed switch.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.3,
+      1.15
+     ],
+     "who": [
+      {
+       "p": "vlanports",
+       "x": 540,
+       "y": 1330,
+       "h": 560,
+       "in": "up"
+      }
+     ],
+     "tag": "Managed switch"
+    }
+   ]
   },
   {
    "s": "end",
-   "x": "Switch inside, router between, access point for Wi-Fi."
+   "x": "Switch inside, router between, access point for Wi-Fi. We’re open!"
   }
  ],
  "notes": {

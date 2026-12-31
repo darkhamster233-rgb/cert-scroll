@@ -5,28 +5,13 @@
  "title": "Picking the right RAM",
  "scenes": {
   "hook": {
-   "type": "hook",
-   "h": "Will this RAM fit?",
-   "items": [
-    {
-     "t": "Desktop",
-     "icon": "@dimm"
-    },
-    {
-     "t": "Laptop",
-     "icon": "@sodimm2"
-    },
-    {
-     "t": "Server",
-     "icon": "@ecc"
-    }
-   ]
-  },
-  "a": {
-   "type": "guess",
-   "h": "RAM for a laptop",
+   "type": "choose",
+   "h": "A laptop needs memory",
    "a": 1,
-   "w": "The short one",
+   "hp": [
+    40,
+    55
+   ],
    "items": [
     {
      "t": "DIMM",
@@ -35,64 +20,96 @@
     {
      "t": "SODIMM",
      "icon": "@sodimm2"
+    },
+    {
+     "t": "M.2",
+     "icon": "@m2"
+    }
+   ]
+  },
+  "a": {
+   "type": "choose",
+   "h": "A bank’s server",
+   "a": 2,
+   "hp": [
+    55,
+    70
+   ],
+   "items": [
+    {
+     "t": "The prettiest RAM",
+     "icon": "@gamut"
+    },
+    {
+     "t": "Laptop RAM",
+     "icon": "@sodimm2"
+    },
+    {
+     "t": "ECC RAM",
+     "icon": "@ecc"
     }
    ]
   },
   "b": {
-   "type": "guess",
-   "h": "Memory that fixes errors",
+   "type": "choose",
+   "h": "16 GB in total. How?",
    "a": 0,
-   "w": "Common in servers",
+   "hp": [
+    70,
+    85
+   ],
    "items": [
     {
-     "t": "ECC",
-     "icon": "@ecc"
-    },
-    {
-     "t": "Non-ECC",
-     "icon": "@dimm"
-    }
-   ]
-  },
-  "c": {
-   "type": "guess",
-   "h": "Two sticks: which is faster?",
-   "a": 0,
-   "w": "Two lanes at once",
-   "items": [
-    {
-     "t": "Matched pair",
+     "t": "Two matching 8s",
      "icon": "@channels"
     },
     {
-     "t": "One big stick",
+     "t": "One 16",
      "icon": "@dimm"
+    },
+    {
+     "t": "Whatever’s in the drawer",
+     "icon": "@cablemess"
     }
    ]
   },
   "trap": {
-   "type": "trap",
-   "h": "DDR4 or DDR5?",
+   "type": "choose",
+   "h": "DDR5 won’t fit your DDR4 board",
+   "a": 2,
+   "hp": [
+    60,
+    100
+   ],
    "items": [
     {
-     "t": "It won’t fit",
-     "icon": "@dimm",
-     "d": "The notch moved"
+     "t": "Push harder",
+     "icon": "@finger"
+    },
+    {
+     "t": "File off the notch",
+     "icon": "@screws"
+    },
+    {
+     "t": "Buy the right DDR",
+     "icon": "@dimm"
     }
    ]
   },
   "end": {
-   "type": "end",
-   "h": "Remember",
+   "type": "endlock",
    "items": [
     {
-     "t": "SODIMM: laptops"
+     "t": "Laptop: SODIMM",
+     "icon": "@sodimm2"
     },
     {
-     "t": "ECC: servers"
+     "t": "Server: ECC",
+     "icon": "@ecc"
     },
     {
-     "t": "Match the DDR number"
+     "t": "Pairs run in dual channel",
+     "icon": "@channels"
     }
    ]
   }
@@ -100,42 +117,39 @@
  "lines": [
   {
    "s": "hook",
-   "x": "Buying memory? Three quick guesses will keep you out of trouble."
+   "x": "You’re upgrading a laptop. Which memory fits?",
+   "wait": 1.2
+  },
+  {
+   "s": "hook",
+   "x": "B. SODIMM. It’s about half as long. Full-size DIMMs go in desktops."
   },
   {
    "s": "a",
-   "x": "You’re upgrading a laptop. DIMM, or SODIMM?",
-   "wait": 2
+   "x": "A bank’s server must catch memory errors. What do you buy?",
+   "wait": 1.2
   },
   {
    "s": "a",
-   "x": "SODIMM. It’s about half as long. Full-size DIMMs go in desktops."
+   "x": "C. ECC finds and fixes small errors. The board and CPU must support it."
   },
   {
    "s": "b",
-   "x": "A server must catch and fix memory errors. ECC, or non-ECC?",
-   "wait": 2
+   "x": "You want 16 gigabytes in a desktop. What’s the fastest way?",
+   "wait": 1.2
   },
   {
    "s": "b",
-   "x": "ECC. That’s error-correcting code. The motherboard and CPU must support it."
-  },
-  {
-   "s": "c",
-   "x": "Same total memory. A matched pair, or one big stick?",
-   "wait": 2
-  },
-  {
-   "s": "c",
-   "x": "The pair. It runs in dual channel, so more data moves at once."
+   "x": "A. A matching pair runs in dual channel, so more data moves at once."
   },
   {
    "s": "trap",
-   "x": "Here’s the trap. DDR5 won’t go in a DDR4 slot, even if you push."
+   "x": "Your new DDR5 won’t go into a DDR4 slot. What now?",
+   "wait": 1.2
   },
   {
    "s": "trap",
-   "x": "The notch is in a different place. Check which DDR your board takes."
+   "x": "C. Never force it. The notch is in a different place for each DDR."
   },
   {
    "s": "end",

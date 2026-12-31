@@ -5,109 +5,31 @@
  "title": "Setting up a printer",
  "scenes": {
   "hook": {
-   "type": "hook",
-   "h": "New printer day",
-   "items": [
-    {
-     "t": "Unbox",
-     "icon": "@unbox"
-    },
-    {
-     "t": "Connect",
-     "icon": "@laser"
-    },
-    {
-     "t": "Settings",
-     "icon": "@trays"
-    }
-   ]
+   "type": "pov"
   },
   "a": {
-   "type": "steps",
-   "h": "Before you print",
-   "items": [
-    {
-     "t": "Find a good spot",
-     "icon": "@unbox",
-     "d": "Flat, dry, room for air"
-    },
-    {
-     "t": "Remove all tape",
-     "icon": "@unbox",
-     "d": "Inside too"
-    },
-    {
-     "t": "Connect it",
-     "icon": "@usb3",
-     "d": "USB, Ethernet or Wi-Fi"
-    },
-    {
-     "t": "Update firmware",
-     "icon": "@bios",
-     "d": "Fixes bugs and holes"
-    }
-   ]
+   "type": "pov"
   },
   "b": {
-   "type": "duo",
-   "h": "Pick the right driver",
-   "items": [
-    {
-     "t": "PCL",
-     "icon": "@laser",
-     "d": "Everyday office pages"
-    },
-    {
-     "t": "PostScript",
-     "icon": "@calibrate",
-     "d": "Design and publishing"
-    }
-   ]
+   "type": "pov"
   },
   "c": {
-   "type": "list",
-   "h": "Print settings",
-   "items": [
-    {
-     "t": "Duplex",
-     "icon": "@duplex",
-     "d": "Both sides"
-    },
-    {
-     "t": "Orientation",
-     "icon": "@duplex",
-     "d": "Tall or wide"
-    },
-    {
-     "t": "Trays",
-     "icon": "@trays",
-     "d": "Which paper to use"
-    }
-   ]
+   "type": "pov"
   },
   "trap": {
-   "type": "trap",
-   "h": "Printing nonsense?",
-   "items": [
-    {
-     "t": "Wrong driver",
-     "icon": "@laser",
-     "d": "Install the right one"
-    }
-   ]
+   "type": "pov"
   },
   "end": {
-   "type": "end",
-   "h": "Remember",
+   "type": "endnotes",
    "items": [
     {
-     "t": "Remove all the tape"
+     "t": "Clear the tape"
     },
     {
-     "t": "PCL or PostScript"
+     "t": "Pick the right driver"
     },
     {
-     "t": "Strange symbols: driver"
+     "t": "Set up the trays"
     }
    ]
   }
@@ -115,51 +37,292 @@
  "lines": [
   {
    "s": "hook",
-   "x": "A new printer just arrived. Here’s how to set it up right."
+   "x": "A new office printer just landed. Come and set it up with me.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.25
+     ]
+    },
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "who": [
+      {
+       "p": "unbox",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "up"
+      }
+     ],
+     "shake": 12
+    }
+   ]
   },
   {
    "s": "a",
-   "x": "Put it somewhere flat and dry, with space for air around it."
+   "x": "First, a good spot. Flat, dry, with space for air around it.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.3,
+      1.1
+     ],
+     "who": [
+      {
+       "p": "laser",
+       "x": 540,
+       "y": 1330,
+       "h": 580,
+       "in": "up"
+      }
+     ],
+     "tag": "Flat, dry, airy"
+    }
+   ]
   },
   {
    "s": "a",
-   "x": "Pull off all the tape and foam. Some of it hides inside."
+   "x": "Pull off all the tape and foam. Some of it hides inside!",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.2,
+      1.35
+     ],
+     "who": [
+      {
+       "p": "unbox",
+       "x": 540,
+       "y": 1330,
+       "h": 600
+      }
+     ],
+     "tag": "Remove all packing"
+    }
+   ]
   },
   {
    "s": "a",
-   "x": "Connect it by USB for one PC, or Ethernet or Wi-Fi to share it."
+   "x": "For one PC, use USB. To share it, use Ethernet or Wi-Fi.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.1,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "usb3",
+       "x": 330,
+       "y": 1330,
+       "h": 440,
+       "in": "l"
+      },
+      {
+       "p": "wifinew",
+       "x": 750,
+       "y": 1330,
+       "h": 460,
+       "in": "r"
+      }
+     ],
+     "tag": "Connect it"
+    }
+   ]
   },
   {
    "s": "a",
-   "x": "Then update its firmware."
+   "x": "Then update its firmware.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "who": [
+      {
+       "p": "bios",
+       "x": 540,
+       "y": 1330,
+       "h": 500,
+       "in": "up"
+      }
+     ],
+     "tag": "Update the firmware"
+    }
+   ]
   },
   {
    "s": "b",
-   "x": "Now the driver. PCL is quick, and great for everyday office pages."
+   "x": "Now the driver. PCL is quick, and great for everyday office pages.",
+   "shots": [
+    {
+     "bg": "bgfiles",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "laser",
+       "x": 540,
+       "y": 1330,
+       "h": 560,
+       "in": "l"
+      }
+     ],
+     "tag": "PCL: everyday"
+    }
+   ]
   },
   {
    "s": "b",
-   "x": "PostScript is for design work. It keeps the layout exact on printers that support it."
+   "x": "PostScript is for design work. It keeps the layout exact.",
+   "shots": [
+    {
+     "bg": "bgfiles",
+     "z": [
+      1.3,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "drawpad",
+       "x": 540,
+       "y": 1330,
+       "h": 560,
+       "in": "r"
+      }
+     ],
+     "tag": "PostScript: design"
+    }
+   ]
   },
   {
    "s": "c",
-   "x": "In the settings, duplex prints on both sides."
+   "x": "Duplex prints on both sides.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.1,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "duplex",
+       "x": 540,
+       "y": 1330,
+       "h": 560,
+       "in": "up"
+      }
+     ],
+     "tag": "Duplex"
+    }
+   ]
   },
   {
    "s": "c",
-   "x": "Orientation is tall, called portrait, or wide, called landscape."
+   "x": "Portrait is tall, and landscape is wide.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.25,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "pr-side",
+       "x": 540,
+       "y": 1330,
+       "h": 540,
+       "in": "r"
+      }
+     ],
+     "tag": "Orientation"
+    }
+   ]
   },
   {
    "s": "c",
-   "x": "And trays hold different paper, like letter and legal."
+   "x": "Then tell it which paper is in each tray, like letter or legal.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.2,
+      1.35
+     ],
+     "who": [
+      {
+       "p": "trays",
+       "x": 540,
+       "y": 1330,
+       "h": 560,
+       "in": "l"
+      }
+     ],
+     "tag": "Tray settings"
+    }
+   ]
   },
   {
    "s": "trap",
-   "x": "Here’s the trap. It prints pages of strange symbols."
+   "x": "Test page. Oh no, strange symbols! Did we break it?",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.2,
+      1.4
+     ],
+     "who": [
+      {
+       "p": "pr-garble",
+       "x": 540,
+       "y": 1330,
+       "h": 600,
+       "in": "up"
+      }
+     ],
+     "shake": 20
+    }
+   ]
   },
   {
    "s": "trap",
-   "x": "It’s usually not broken. It has the wrong driver."
+   "x": "No. It has the wrong driver. Install the right one, and print again.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.3,
+      1.1
+     ],
+     "who": [
+      {
+       "p": "pip-cheer",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "up"
+      }
+     ],
+     "tag": "Fix the driver"
+    }
+   ]
   },
   {
    "s": "end",

@@ -3,106 +3,44 @@
  "exam": 1,
  "s": "3.4",
  "title": "Hard drives and removable storage",
+ "call": [
+  {
+   "n": "Max",
+   "p": "max-panic"
+  },
+  {
+   "n": "Pip, help desk",
+   "p": "pip-headset"
+  }
+ ],
+ "callname": "Help desk",
  "scenes": {
   "hook": {
-   "type": "hook",
-   "h": "A tiny record player",
+   "type": "call"
+  },
+  "trap": {
+   "type": "call"
+  },
+  "a": {
+   "type": "call"
+  },
+  "b": {
+   "type": "call"
+  },
+  "end": {
+   "type": "endlock",
    "items": [
     {
-     "t": "Platter",
+     "t": "Clicking? Back up now",
+     "icon": "@drivenoise"
+    },
+    {
+     "t": "Desktop 3.5, laptop 2.5 inch",
      "icon": "@hdd35"
     },
     {
-     "t": "Flash",
-     "icon": "@flash"
-    },
-    {
-     "t": "Disc",
-     "icon": "@optical"
-    }
-   ]
-  },
-  "a": {
-   "type": "list",
-   "h": "How fast does it spin?",
-   "items": [
-    {
-     "t": "5,400 RPM",
-     "icon": "@hdd25",
-     "d": "Slower, quieter"
-    },
-    {
-     "t": "7,200 RPM",
-     "icon": "@hdd35",
-     "d": "Common in desktops"
-    },
-    {
-     "t": "10,000 and up",
-     "icon": "@hdd35",
-     "d": "Older servers"
-    }
-   ]
-  },
-  "b": {
-   "type": "duo",
-   "h": "Two sizes",
-   "items": [
-    {
-     "t": "3.5 inch",
-     "icon": "@hdd35",
-     "d": "Desktops"
-    },
-    {
-     "t": "2.5 inch",
-     "icon": "@hdd25",
-     "d": "Laptops"
-    }
-   ]
-  },
-  "c": {
-   "type": "list",
-   "h": "Storage you can carry",
-   "items": [
-    {
-     "t": "Flash drive",
-     "icon": "@flash",
-     "d": "Plugs into USB"
-    },
-    {
-     "t": "Memory card",
-     "icon": "@sdcard",
-     "d": "Cameras and phones"
-    },
-    {
-     "t": "Optical disc",
-     "icon": "@optical",
-     "d": "CD, DVD, Blu-ray"
-    }
-   ]
-  },
-  "trap": {
-   "type": "trap",
-   "h": "It’s clicking!",
-   "items": [
-    {
-     "t": "Failing drive",
-     "icon": "@hdd35",
-     "d": "Back up first"
-    }
-   ]
-  },
-  "end": {
-   "type": "end",
-   "h": "Remember",
-   "items": [
-    {
-     "t": "Higher RPM: faster"
-    },
-    {
-     "t": "3.5 desktop, 2.5 laptop"
-    },
-    {
-     "t": "Clicking: back up now"
+     "t": "More RPM, more speed",
+     "icon": "@hdd25"
     }
    ]
   }
@@ -110,47 +48,92 @@
  "lines": [
   {
    "s": "hook",
-   "x": "Inside a hard drive, a disk spins while a tiny arm reads it."
-  },
-  {
-   "s": "a",
-   "x": "5,400 RPM is slower, but quiet and cool."
-  },
-  {
-   "s": "a",
-   "x": "7,200 is common in desktops. It finds your files faster."
-  },
-  {
-   "s": "a",
-   "x": "10,000 and 15,000 were made for servers."
-  },
-  {
-   "s": "b",
-   "x": "Desktop drives are the 3.5 inch size."
-  },
-  {
-   "s": "b",
-   "x": "Laptop drives are the smaller 2.5 inch size."
-  },
-  {
-   "s": "c",
-   "x": "A flash drive plugs into USB, and has no moving parts."
-  },
-  {
-   "s": "c",
-   "x": "Memory cards go in cameras, phones and game consoles."
-  },
-  {
-   "s": "c",
-   "x": "Optical drives use a laser to read CDs, DVDs and Blu-rays."
+   "x": "Pip! My computer goes click, click, click. Is that bad?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-panic"
   },
   {
    "s": "trap",
-   "x": "Here’s the trap. The drive clicks, so you run a long repair on it."
+   "x": "That’s your hard drive. A disk spins inside, and a tiny arm reads it.",
+   "who": "me"
   },
   {
    "s": "trap",
-   "x": "Don’t. Clicking often means it’s dying. Copy the files off first."
+   "x": "So I should run a long repair on it?",
+   "who": "them",
+   "v": "am_michael"
+  },
+  {
+   "s": "trap",
+   "x": "No! It may be dying. Copy your files off first.",
+   "who": "me",
+   "note": {
+    "t": "Clicking: back up first",
+    "icon": "@drivenoise"
+   }
+  },
+  {
+   "s": "a",
+   "x": "Use a flash drive. It plugs into USB, and has no moving parts.",
+   "who": "me",
+   "note": {
+    "t": "Flash drive: no moving parts",
+    "icon": "@flash"
+   }
+  },
+  {
+   "s": "a",
+   "x": "Done! What size of drive do I buy now?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-proud"
+  },
+  {
+   "s": "a",
+   "x": "3.5 inch for your desktop. Laptops take the smaller 2.5.",
+   "who": "me",
+   "note": {
+    "t": "3.5 desktop, 2.5 laptop",
+    "icon": "@hdd35"
+   }
+  },
+  {
+   "s": "b",
+   "x": "This one says 5,400 RPM. Is that fast?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-proud"
+  },
+  {
+   "s": "b",
+   "x": "It’s slower, but quiet. Desktops mostly use 7,200.",
+   "who": "me",
+   "note": {
+    "t": "5,400 quiet, 7,200 faster",
+    "icon": "@hdd25"
+   }
+  },
+  {
+   "s": "b",
+   "x": "10,000 and 15,000 were made for servers.",
+   "who": "me"
+  },
+  {
+   "s": "b",
+   "x": "And my camera’s card? My old DVDs?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-proud"
+  },
+  {
+   "s": "b",
+   "x": "Memory cards need a card reader. DVDs need an optical drive, with a laser.",
+   "who": "me",
+   "note": {
+    "t": "Optical drives use a laser",
+    "icon": "@optical"
+   }
   },
   {
    "s": "end",

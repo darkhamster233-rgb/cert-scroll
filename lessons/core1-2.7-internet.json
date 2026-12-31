@@ -5,109 +5,116 @@
  "title": "Six ways to get online",
  "scenes": {
   "hook": {
-   "type": "hook",
-   "h": "Every line has a catch",
-   "items": [
-    {
-     "t": "Wire",
-     "icon": "plant"
-    },
-    {
-     "t": "Air",
-     "icon": "radio"
-    },
-    {
-     "t": "Space",
-     "icon": "globe"
-    }
-   ]
+   "type": "story"
   },
   "a": {
-   "type": "list",
-   "h": "Through a wire",
+   "type": "swipe",
+   "h": "Find me internet",
    "items": [
     {
      "t": "Fiber",
-     "icon": "up",
-     "d": "Light. The fastest"
+     "icon": "@ontbox",
+     "d": "Light through glass",
+     "tag": "Fastest",
+     "stamp": "NOT HERE"
     },
     {
      "t": "Cable",
-     "icon": "screen",
-     "d": "The TV line, shared nearby"
+     "icon": "@modembox",
+     "d": "The TV line, shared with neighbors",
+     "tag": "Popular",
+     "stamp": "NO LINE"
     },
     {
      "t": "DSL",
-     "icon": "phone",
-     "d": "The phone line, short reach"
+     "icon": "@phoneline",
+     "d": "The phone line. Slower with distance",
+     "tag": "Old-school",
+     "stamp": "TOO FAR"
+    },
+    {
+     "t": "Cellular",
+     "icon": "@celltower",
+     "d": "The mobile network, like a hotspot",
+     "tag": "On the go",
+     "stamp": "ONE BAR"
+    },
+    {
+     "t": "WISP",
+     "icon": "@farmwisp",
+     "d": "Radio to an antenna on your roof",
+     "tag": "Local",
+     "stamp": "MAYBE!"
+    },
+    {
+     "t": "Satellite",
+     "icon": "@satdish",
+     "d": "Needs a clear view of the sky",
+     "tag": "Anywhere",
+     "stamp": "MATCH!"
     }
    ]
   },
   "b": {
-   "type": "list",
-   "h": "Through the air",
-   "items": [
-    {
-     "t": "Satellite",
-     "icon": "globe",
-     "d": "Almost anywhere"
-    },
-    {
-     "t": "Cellular",
-     "icon": "phone",
-     "d": "The mobile phone network"
-    },
-    {
-     "t": "WISP",
-     "icon": "radio",
-     "d": "Radio to a fixed antenna"
-    }
-   ]
-  },
-  "c": {
-   "type": "duo",
-   "h": "How big is it?",
+   "type": "race",
+   "h": "How far they reach",
+   "who": [
+    "dot-call",
+    "farmwisp",
+    "satdish"
+   ],
    "items": [
     {
      "t": "LAN",
-     "icon": "screen",
-     "d": "One home or office"
+     "d": "One home",
+     "w": 0.3
     },
     {
      "t": "MAN",
-     "icon": "plant",
-     "d": "One city"
+     "d": "A city",
+     "w": 0.6
     },
     {
      "t": "WAN",
-     "icon": "globe",
-     "d": "Far apart"
+     "d": "Far apart",
+     "w": 1
     }
    ]
   },
   "trap": {
-   "type": "trap",
-   "h": "Fast can still lag",
+   "type": "choose",
+   "h": "Fast, but her calls lag. Why?",
+   "a": 1,
+   "hp": [
+    50,
+    85
+   ],
    "items": [
     {
-     "t": "Satellite",
-     "icon": "clock",
-     "d": "The trip takes time"
+     "t": "A weak password",
+     "icon": "lock"
+    },
+    {
+     "t": "The trip to space",
+     "icon": "@satdish"
+    },
+    {
+     "t": "Too many cables",
+     "icon": "@cablemess"
     }
    ]
   },
   "end": {
-   "type": "end",
-   "h": "Remember",
+   "type": "endnotes",
    "items": [
     {
-     "t": "Fiber is fastest"
+     "t": "Fiber: fastest"
     },
     {
-     "t": "DSL fades with distance"
+     "t": "DSL: fades with distance"
     },
     {
-     "t": "Satellite can lag"
+     "t": "Satellite: can lag"
     }
    ]
   }
@@ -115,51 +122,85 @@
  "lines": [
   {
    "s": "hook",
-   "x": "There are six ways to get online, and each one has a catch."
+   "x": "Dot moves to a farm, far from town. Now she needs internet. Start swiping!",
+   "shots": [
+    {
+     "bg": "bgfarm",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "dot-call",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "l"
+      }
+     ]
+    },
+    {
+     "bg": "bgfarm",
+     "z": [
+      1.3,
+      1.35
+     ],
+     "who": [
+      {
+       "p": "dot-confused",
+       "x": 540,
+       "y": 1330,
+       "h": 740
+      }
+     ]
+    }
+   ]
   },
   {
    "s": "a",
-   "x": "Fiber sends light. It’s the fastest, if your street has it."
+   "x": "Fiber sends light. It’s the fastest, but it doesn’t reach her road."
   },
   {
    "s": "a",
-   "x": "Cable uses the TV line, and you share it with the neighbors."
+   "x": "Cable uses the TV line, and neighbors share it. No line out here."
   },
   {
    "s": "a",
-   "x": "DSL uses the phone line, and gets slower with distance."
+   "x": "DSL uses the phone line. It slows down with distance, and she’s far away."
+  },
+  {
+   "s": "a",
+   "x": "Cellular works like a phone hotspot. She gets one bar."
+  },
+  {
+   "s": "a",
+   "x": "A WISP sends it by radio, to an antenna on her roof. Maybe!"
+  },
+  {
+   "s": "a",
+   "x": "Satellite works almost anywhere with a clear sky. It’s a match."
   },
   {
    "s": "b",
-   "x": "Satellite works almost anywhere with a clear view of the sky."
+   "x": "Her home network is a LAN."
   },
   {
    "s": "b",
-   "x": "Cellular uses the mobile network, like a phone hotspot."
+   "x": "One that covers a city is a MAN."
   },
   {
    "s": "b",
-   "x": "A WISP sends it by radio to an antenna on your building."
-  },
-  {
-   "s": "c",
-   "x": "Networks have sizes, too. A LAN covers one home or office."
-  },
-  {
-   "s": "c",
-   "x": "A MAN covers a city."
-  },
-  {
-   "s": "c",
-   "x": "A WAN links places far apart."
+   "x": "And a WAN links places far apart."
   },
   {
    "s": "trap",
-   "x": "Here’s the trap. A satellite link can be fast and still lag."
+   "x": "Satellite is fast, but her video calls lag. Why?",
+   "wait": 1.2
   },
   {
    "s": "trap",
-   "x": "The signal goes to space and back, so calls feel slow."
+   "x": "B. The signal goes to space and back. The higher the satellite, the longer the delay."
   },
   {
    "s": "end",

@@ -1,0 +1,233 @@
+{
+ "id": "core1-5.1-running",
+ "exam": 1,
+ "s": "5.1",
+ "title": "It starts, then fails",
+ "scenes": {
+  "hook": {
+   "type": "count",
+   "items": [
+    {
+     "n": "7",
+     "t": "signs your PC is failing",
+     "icon": "@pchot"
+    }
+   ]
+  },
+  "a": {
+   "type": "count",
+   "items": [
+    {
+     "n": "7",
+     "t": "Sluggish",
+     "icon": "@driveslow",
+     "d": "Check Task Manager"
+    },
+    {
+     "n": "6",
+     "t": "Apps crash",
+     "icon": "@appcrack",
+     "d": "Update, then test memory"
+    },
+    {
+     "n": "5",
+     "t": "Odd noises",
+     "icon": "@fancable",
+     "d": "Look for a loose cable"
+    },
+    {
+     "n": "4",
+     "t": "Too hot",
+     "icon": "@dustsink",
+     "d": "Clean out the dust"
+    },
+    {
+     "n": "3",
+     "t": "Shuts itself off",
+     "icon": "@powerhold",
+     "d": "Heat, then power supply"
+    },
+    {
+     "n": "2",
+     "t": "Bulging capacitors",
+     "icon": "@bulgecaps",
+     "d": "Replace the board"
+    },
+    {
+     "n": "1",
+     "t": "Burning smell",
+     "icon": "@pcsmoke",
+     "d": "Unplug it now"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "The power supply died. What now?",
+   "a": 1,
+   "hp": [
+    35,
+    80
+   ],
+   "items": [
+    {
+     "t": "Open it and fix it",
+     "icon": "@fancable"
+    },
+    {
+     "t": "Swap the whole unit",
+     "icon": "@stripoff"
+    },
+    {
+     "t": "Hit it",
+     "icon": "@pcsmoke"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Slow? Task Manager"
+    },
+    {
+     "t": "Hot? Dust and fans"
+    },
+    {
+     "t": "Burning? Unplug it"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Your PC starts, then lets you down. Number one means unplug it now."
+  },
+  {
+   "s": "a",
+   "x": "Seven. It’s sluggish. Open Task Manager, and see what’s using it all up."
+  },
+  {
+   "s": "a",
+   "x": "Six. Apps keep crashing. Update them, then test the memory."
+  },
+  {
+   "s": "a",
+   "x": "Five. It rattles or buzzes. A loose cable may be touching a fan."
+  },
+  {
+   "s": "a",
+   "x": "Four. It’s hot. Blow out the dust, and check that every fan spins."
+  },
+  {
+   "s": "a",
+   "x": "Three. It turns itself off. Suspect heat first, then the power supply."
+  },
+  {
+   "s": "a",
+   "x": "Two. Swollen capacitors. These little cans should be flat on top."
+  },
+  {
+   "s": "a",
+   "x": "One. A burning smell. Pull the plug, and don’t switch it back on."
+  },
+  {
+   "s": "trap",
+   "x": "The power supply is dead. Do you open it, swap it, or hit it?",
+   "wait": 1.4
+  },
+  {
+   "s": "trap",
+   "x": "Swap it. It can hold a dangerous charge, even when it’s unplugged."
+  },
+  {
+   "s": "end",
+   "x": "Slow, noisy, hot, or smelly. Your PC is telling you what’s wrong."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Sign",
+   "Likely cause",
+   "What to do"
+  ],
+  "r": [
+   [
+    "Sluggish",
+    "Too many programs, low memory, heat, malware",
+    "Open Task Manager and sort by use"
+   ],
+   [
+    "Apps crash",
+    "Bugs, bad memory, damaged files",
+    "Update or reinstall the app, then test the RAM"
+   ],
+   [
+    "Rattle, buzz or grind",
+    "Loose cable in a fan, worn fan, failing hard drive",
+    "Find the source, then fix or replace it"
+   ],
+   [
+    "Overheating",
+    "Dust, a dead fan, dried thermal paste, blocked vents",
+    "Clean it, check the fans, renew the paste"
+   ],
+   [
+    "Random shutdown",
+    "Overheating or a failing power supply",
+    "Check temperatures, then try a known good power supply"
+   ],
+   [
+    "Swollen capacitors",
+    "Age, heat or bad parts",
+    "Replace the motherboard or power supply"
+   ],
+   [
+    "Burning smell or smoke",
+    "A part is burning out",
+    "Unplug it and find the burnt part"
+   ]
+  ],
+  "t": [
+   "CPUs slow themselves down when they get too hot. Heat can look like a slow PC.",
+   "Hold fan blades still while you use compressed air.",
+   "Never open a power supply."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A PC runs fine for ten minutes, then turns itself off, mostly while gaming. What’s the most likely cause?",
+   "o": [
+    "A flat coin battery",
+    "A wrong boot order",
+    "Overheating",
+    "A bad monitor cable"
+   ],
+   "a": 2,
+   "w": "Heavy work makes heat. The PC shuts down to protect itself."
+  },
+  {
+   "q": "You see small cans with bulging tops on a motherboard. What’s the usual fix?",
+   "o": [
+    "Replace the motherboard",
+    "Clean them with alcohol",
+    "Update the BIOS",
+    "Add more RAM"
+   ],
+   "a": 0,
+   "w": "Swollen capacitors are failing. Most technicians replace the whole board."
+  },
+  {
+   "q": "You smell burning from a PC. What should you do first?",
+   "o": [
+    "Run a virus scan",
+    "Turn up the fans",
+    "Restart it",
+    "Unplug it"
+   ],
+   "a": 3,
+   "w": "Cut the power first. Look for the burnt part after that."
+  }
+ ]
+}
