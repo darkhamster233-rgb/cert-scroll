@@ -1,0 +1,197 @@
+{
+ "id": "core1-3.2-fiber",
+ "exam": 1,
+ "s": "3.2",
+ "title": "Fiber cables",
+ "look": "space",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Data made of light",
+   "items": [
+    {
+     "t": "Fiber",
+     "icon": "@fibercut"
+    },
+    {
+     "t": "Light",
+     "icon": "@single"
+    },
+    {
+     "t": "Plugs",
+     "icon": "@sc"
+    }
+   ]
+  },
+  "a": {
+   "type": "duo",
+   "h": "Two kinds of fiber",
+   "items": [
+    {
+     "t": "Single-mode",
+     "icon": "@single",
+     "d": "One path, many kilometers"
+    },
+    {
+     "t": "Multimode",
+     "icon": "@multi",
+     "d": "Many paths, shorter runs"
+    }
+   ]
+  },
+  "b": {
+   "type": "list",
+   "h": "Three connectors",
+   "items": [
+    {
+     "t": "ST",
+     "icon": "@st",
+     "d": "Stick and twist"
+    },
+    {
+     "t": "SC",
+     "icon": "@sc",
+     "d": "Stick and click"
+    },
+    {
+     "t": "LC",
+     "icon": "@lc",
+     "d": "Little connector"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Never look inside",
+   "items": [
+    {
+     "t": "Looks dark",
+     "icon": "@fibercut",
+     "d": "It can hurt your eyes"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Single-mode: far"
+    },
+    {
+     "t": "Multimode: short"
+    },
+    {
+     "t": "ST twists, SC clicks"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Some cables don’t carry electricity. They carry light."
+  },
+  {
+   "s": "a",
+   "x": "Single-mode has a very thin core. Light takes one path, for many kilometers."
+  },
+  {
+   "s": "a",
+   "x": "Multimode has a wider core. Light takes many paths, so runs are shorter."
+  },
+  {
+   "s": "b",
+   "x": "ST is round. Stick it in, and twist."
+  },
+  {
+   "s": "b",
+   "x": "SC is square. Stick it in, and it clicks."
+  },
+  {
+   "s": "b",
+   "x": "LC is the little connector, with a small latch."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. A fiber can look dark, and still be carrying light."
+  },
+  {
+   "s": "trap",
+   "x": "You can’t see it, but it can damage your eyes. Never look into the end."
+  },
+  {
+   "s": "end",
+   "x": "Single-mode goes far, multimode stays close, and LC is the little one."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Name",
+   "What to know"
+  ],
+  "r": [
+   [
+    "Single-mode",
+    "Core about 9 micrometers. Laser light, many kilometers"
+   ],
+   [
+    "Multimode",
+    "Core 50 or 62.5 micrometers. Often a few hundred meters, inside buildings"
+   ],
+   [
+    "ST",
+    "Straight tip. Round, push and twist"
+   ],
+   [
+    "SC",
+    "Subscriber connector. Square, push in and pull out"
+   ],
+   [
+    "LC",
+    "Lucent connector. Small, with a latch. Common on modern gear"
+   ]
+  ],
+  "t": [
+   "Jacket colors help: yellow is usually single-mode, orange or aqua is usually multimode.",
+   "Fiber isn’t bothered by electrical noise, so it’s good near machines and power lines.",
+   "Don’t bend fiber sharply. The glass can crack, or the light can leak out.",
+   "Both ends and the network gear must match: single-mode with single-mode, multimode with multimode."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Two offices are 10 kilometers apart. Which cable should link them?",
+   "o": [
+    "Cat 6a",
+    "Multimode fiber",
+    "Coaxial",
+    "Single-mode fiber"
+   ],
+   "a": 3,
+   "w": "Single-mode carries light many kilometers. Multimode is for shorter runs."
+  },
+  {
+   "q": "Which fiber connector is round and locks with a twist?",
+   "o": [
+    "ST",
+    "SC",
+    "LC",
+    "RJ45"
+   ],
+   "a": 0,
+   "w": "ST: stick and twist."
+  },
+  {
+   "q": "A new switch has small fiber ports with a latch. Which connector do they most likely use?",
+   "o": [
+    "F-type",
+    "ST",
+    "LC",
+    "SC"
+   ],
+   "a": 2,
+   "w": "LC is the small one, and the most common on modern network gear."
+  }
+ ]
+}

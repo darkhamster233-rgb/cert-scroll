@@ -1,0 +1,236 @@
+{
+ "id": "core1-3.1-panels",
+ "exam": 1,
+ "s": "3.1",
+ "title": "Which screen is it?",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Which screen should I buy?",
+   "items": [
+    {
+     "t": "LCD",
+     "icon": "@lcd"
+    },
+    {
+     "t": "OLED",
+     "icon": "@oled"
+    },
+    {
+     "t": "Mini-LED",
+     "icon": "@miniled"
+    }
+   ]
+  },
+  "a": {
+   "type": "chat",
+   "h": "Mia",
+   "sub": "online"
+  },
+  "trap": {
+   "type": "chat",
+   "h": "Mia",
+   "sub": "online"
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "IPS: best angles"
+    },
+    {
+     "t": "OLED: true black"
+    },
+    {
+     "t": "Digitizer: feels touch"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Your friend wants a new screen, and the names make no sense."
+  },
+  {
+   "s": "a",
+   "x": "Help! What do all these screen names mean?",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "Most are LCDs, with a light behind the picture. IPS looks good from wide angles.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "IPS",
+    "icon": "@lcd"
+   }
+  },
+  {
+   "s": "a",
+   "x": "TN is cheap and fast, but washed out from the side.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "TN",
+    "icon": "@angle"
+   }
+  },
+  {
+   "s": "a",
+   "x": "VA has deeper blacks than IPS, but fast scenes can smear.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "VA",
+    "icon": "@fast"
+   }
+  },
+  {
+   "s": "a",
+   "x": "And OLED?",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "No backlight. Every pixel lights itself, so black is really black.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "OLED",
+    "icon": "@oled"
+   }
+  },
+  {
+   "s": "a",
+   "x": "Mini-LED is still an LCD, with thousands of tiny lights behind it.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Mini-LED",
+    "icon": "@miniled"
+   }
+  },
+  {
+   "s": "a",
+   "x": "My tablet shows a picture, but ignores my finger.",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "That’s the digitizer, the layer that feels touch.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Digitizer",
+    "icon": "@digitizer"
+   }
+  },
+  {
+   "s": "trap",
+   "x": "And my very old laptop is super dim. Is the screen dead?",
+   "who": "them"
+  },
+  {
+   "s": "trap",
+   "x": "Maybe not! Old LCDs have an inverter that powers the backlight. Check that.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Inverter",
+    "icon": "@inverter"
+   }
+  },
+  {
+   "s": "end",
+   "x": "IPS for angles, OLED for true black, and the digitizer feels touch."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Screen",
+   "Good at",
+   "Weak at"
+  ],
+  "r": [
+   [
+    "IPS (LCD)",
+    "Color and wide viewing angles",
+    "Blacks look a bit gray"
+   ],
+   [
+    "TN (LCD)",
+    "Low price and fast response",
+    "Color and viewing angles"
+   ],
+   [
+    "VA (LCD)",
+    "Contrast, deeper blacks than IPS",
+    "Can smear in fast, dark scenes"
+   ],
+   [
+    "OLED",
+    "True black and very high contrast. No backlight",
+    "Burn-in: a still picture can leave a mark"
+   ],
+   [
+    "Mini-LED",
+    "Bright, with better blacks than a normal LCD",
+    "Some glow around bright objects"
+   ],
+   [
+    "Digitizer",
+    "The layer that senses touch or a pen",
+    "Can break while the picture still works"
+   ],
+   [
+    "Inverter",
+    "Powers the lamp behind older LCDs",
+    "When it fails, the screen is very dim"
+   ]
+  ],
+  "t": [
+   "LCD needs a backlight. OLED doesn’t.",
+   "To test for a bad backlight or inverter, shine a flashlight at the dark screen. A faint picture means the panel still works.",
+   "Modern LCDs use LED backlights and don’t need an inverter.",
+   "Safety: an inverter carries high voltage. Power off, unplug and take out the battery before you open a laptop."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A graphic designer needs accurate color that looks the same from the side. Which LCD type fits best?",
+   "o": [
+    "TN",
+    "IPS",
+    "VA",
+    "Any of them"
+   ],
+   "a": 1,
+   "w": "IPS has the best color and viewing angles of the common LCD types."
+  },
+  {
+   "q": "A tablet shows a normal picture but doesn’t react to touch. Which part is the likely problem?",
+   "o": [
+    "The inverter",
+    "The backlight",
+    "The battery",
+    "The digitizer"
+   ],
+   "a": 3,
+   "w": "The digitizer senses touch. The picture comes from a different layer."
+  },
+  {
+   "q": "Which screen type has no backlight?",
+   "o": [
+    "OLED",
+    "Mini-LED",
+    "VA",
+    "IPS"
+   ],
+   "a": 0,
+   "w": "Each OLED pixel makes its own light. The others are LCDs, which need a light behind them."
+  }
+ ]
+}

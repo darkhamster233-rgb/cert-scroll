@@ -1,0 +1,230 @@
+{
+ "id": "core1-3.5-bios",
+ "exam": 1,
+ "s": "3.5",
+ "title": "Inside BIOS and UEFI",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Before Windows starts",
+   "items": [
+    {
+     "t": "Settings",
+     "icon": "@bios"
+    },
+    {
+     "t": "Security",
+     "icon": "@tpm"
+    },
+    {
+     "t": "Startup",
+     "icon": "@bootkey"
+    }
+   ]
+  },
+  "a": {
+   "type": "chat",
+   "h": "Sam",
+   "sub": "online"
+  },
+  "b": {
+   "type": "chat",
+   "h": "Sam",
+   "sub": "online"
+  },
+  "trap": {
+   "type": "chat",
+   "h": "Sam",
+   "sub": "online"
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Boot order: what starts first"
+    },
+    {
+     "t": "Secure Boot: trusted only"
+    },
+    {
+     "t": "TPM: keeps keys"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Before Windows loads, a small program wakes up your computer."
+  },
+  {
+   "s": "a",
+   "x": "My PC keeps starting from a USB stick. Why?",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "Open the BIOS, or UEFI, and change the boot order. Put your drive first.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Boot order",
+    "icon": "@bios"
+   }
+  },
+  {
+   "s": "a",
+   "x": "Windows 11 says I need a TPM?",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "It’s a security chip that keeps encryption keys safe. Turn it on there.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "TPM",
+    "icon": "@tpm"
+   }
+  },
+  {
+   "s": "a",
+   "x": "And turn on Secure Boot. It only lets trusted software load at startup.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Secure Boot",
+    "icon": "@tpm"
+   }
+  },
+  {
+   "s": "b",
+   "x": "Can I stop people plugging in USB sticks?",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "Yes, you can turn USB ports off. Then set a BIOS password.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "USB permissions",
+    "icon": "@flash"
+   }
+  },
+  {
+   "s": "b",
+   "x": "You can check temperatures and set fan speeds in there too.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Fans and heat",
+    "icon": "@fan"
+   }
+  },
+  {
+   "s": "trap",
+   "x": "I set a boot password. So nobody can change my settings, right?",
+   "who": "them"
+  },
+  {
+   "s": "trap",
+   "x": "Not quite! That one is asked at startup. The BIOS password locks settings.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Two passwords",
+    "icon": "@bootkey"
+   }
+  },
+  {
+   "s": "end",
+   "x": "Boot order picks what starts, Secure Boot checks it, and the TPM keeps keys."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Setting",
+   "What it does"
+  ],
+  "r": [
+   [
+    "BIOS and UEFI",
+    "The program that starts the PC. UEFI is the modern one"
+   ],
+   [
+    "Boot options",
+    "Which device starts first: SSD, USB, network"
+   ],
+   [
+    "Secure Boot",
+    "Only lets trusted, signed startup software load"
+   ],
+   [
+    "TPM",
+    "Security chip that stores encryption keys. BitLocker uses it, and Windows 11 needs TPM 2.0"
+   ],
+   [
+    "HSM",
+    "A separate, stronger key-keeping device. Used by companies"
+   ],
+   [
+    "USB permissions",
+    "Turn ports on or off"
+   ],
+   [
+    "Boot password",
+    "Asked each time the PC starts"
+   ],
+   [
+    "BIOS password",
+    "Asked before anyone can change settings"
+   ],
+   [
+    "Fans and temperature",
+    "See the heat, set how fast fans spin"
+   ]
+  ],
+  "t": [
+   "Get in by pressing a key right after power on, often F2, Delete, F10 or Esc.",
+   "A dead coin battery on the board can reset the clock and the settings.",
+   "Before you change the TPM or Secure Boot, save the BitLocker recovery key."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A PC tries to start from a USB drive each time. What do you change?",
+   "o": [
+    "The TPM",
+    "The fan speed",
+    "The BIOS password",
+    "The boot order"
+   ],
+   "a": 3,
+   "w": "The boot order decides which device the PC tries first."
+  },
+  {
+   "q": "Which feature stops untrusted software from loading at startup?",
+   "o": [
+    "Secure Boot",
+    "A boot password",
+    "Temperature monitoring",
+    "Virtualization"
+   ],
+   "a": 0,
+   "w": "Secure Boot checks that startup software is signed and trusted."
+  },
+  {
+   "q": "A large company wants a separate, dedicated device to store encryption keys for many servers. What fits best?",
+   "o": [
+    "A TPM",
+    "An HSM",
+    "A flash drive",
+    "A BIOS password"
+   ],
+   "a": 1,
+   "w": "A TPM belongs to one computer. An HSM is a dedicated device for keys."
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "id": "core1-3.2-video",
+ "exam": 1,
+ "s": "3.2",
+ "title": "Video cables",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Rank the video cables",
+   "items": [
+    {
+     "t": "HDMI",
+     "icon": "@hdmi"
+    },
+    {
+     "t": "DVI",
+     "icon": "@dvi"
+    },
+    {
+     "t": "VGA",
+     "icon": "@vga"
+    }
+   ]
+  },
+  "a": {
+   "type": "tier",
+   "h": "The video tier list",
+   "items": [
+    {
+     "t": "DisplayPort",
+     "icon": "@dp",
+     "tier": "S",
+     "d": "Fast monitors"
+    },
+    {
+     "t": "HDMI",
+     "icon": "@hdmi",
+     "tier": "A",
+     "d": "TVs and more"
+    },
+    {
+     "t": "USB-C",
+     "icon": "@usbc",
+     "tier": "B",
+     "d": "If supported"
+    },
+    {
+     "t": "DVI",
+     "icon": "@dvi",
+     "tier": "C",
+     "d": "Usually no sound"
+    },
+    {
+     "t": "VGA",
+     "icon": "@vga",
+     "tier": "D",
+     "d": "Old and analog"
+    }
+   ]
+  },
+  "b": {
+   "type": "duo",
+   "h": "Need an adapter?",
+   "items": [
+    {
+     "t": "HDMI to DVI",
+     "icon": "@adapter",
+     "d": "Simple. Both are digital"
+    },
+    {
+     "t": "HDMI to VGA",
+     "icon": "@vga",
+     "d": "Needs a converter"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Picture, no sound?",
+   "items": [
+    {
+     "t": "DVI or VGA",
+     "icon": "@dvi",
+     "d": "Add an audio cable"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "DisplayPort and HDMI: both"
+    },
+    {
+     "t": "USB-C: check the port"
+    },
+    {
+     "t": "VGA: analog, no sound"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Let’s rank the cables that carry your picture."
+  },
+  {
+   "s": "a",
+   "x": "DisplayPort. Picture and sound, and great for fast monitors. Top tier."
+  },
+  {
+   "s": "a",
+   "x": "HDMI carries picture and sound too, and it’s on almost every TV."
+  },
+  {
+   "s": "a",
+   "x": "USB-C can do video, data and charging, if the port supports it."
+  },
+  {
+   "s": "a",
+   "x": "DVI is older. It’s sharp, but usually has no sound."
+  },
+  {
+   "s": "a",
+   "x": "VGA is the old blue one. It’s analog, and has no sound at all."
+  },
+  {
+   "s": "b",
+   "x": "HDMI to DVI is easy. Both are digital, so a simple adapter works."
+  },
+  {
+   "s": "b",
+   "x": "HDMI to VGA needs an active converter, because VGA is analog."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. The picture is perfect, but there’s no sound."
+  },
+  {
+   "s": "trap",
+   "x": "If it’s DVI or VGA, you need a separate audio cable."
+  },
+  {
+   "s": "end",
+   "x": "DisplayPort and HDMI do both, USB-C depends, and VGA is analog."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Cable",
+   "Signal",
+   "Sound?",
+   "Good to know"
+  ],
+  "r": [
+   [
+    "DisplayPort",
+    "Digital",
+    "Yes",
+    "Can chain several monitors when they support it"
+   ],
+   [
+    "HDMI",
+    "Digital",
+    "Yes",
+    "TVs, consoles, projectors, monitors"
+   ],
+   [
+    "USB-C",
+    "Digital",
+    "Yes, if video is supported",
+    "Look for a DisplayPort or Thunderbolt mark"
+   ],
+   [
+    "DVI",
+    "DVI-D digital, DVI-A analog, DVI-I both",
+    "Usually no",
+    "Big plug with two screws"
+   ],
+   [
+    "VGA",
+    "Analog",
+    "No",
+    "Blue, 15 pins, two screws"
+   ]
+  ],
+  "t": [
+   "An adapter changes the plug. A converter also changes the signal, like digital to analog. HDMI adapters work with DVI-D and DVI-I, usually without sound.",
+   "No picture at all? Check that the monitor is set to the right input.",
+   "The tier list ranks them for a new computer today. Old projectors may only have VGA."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "An old projector only has a VGA port. The laptop only has HDMI. What do you need?",
+   "o": [
+    "An active HDMI to VGA converter",
+    "A longer HDMI cable",
+    "A simple plug adapter",
+    "A DVI cable"
+   ],
+   "a": 0,
+   "w": "HDMI is digital and VGA is analog, so the signal has to be converted."
+  },
+  {
+   "q": "Which video connector never carries sound?",
+   "o": [
+    "HDMI",
+    "DisplayPort",
+    "VGA",
+    "USB-C"
+   ],
+   "a": 2,
+   "w": "VGA only carries an analog picture."
+  },
+  {
+   "q": "A laptop’s USB-C port charges but won’t show a picture on a USB-C monitor. The cable is fine. What is likely?",
+   "o": [
+    "The monitor is analog",
+    "The port doesn’t support video",
+    "USB-C needs two cables",
+    "The plug is upside down"
+   ],
+   "a": 1,
+   "w": "USB-C is only the shape. Video has to be supported by the port."
+  }
+ ]
+}

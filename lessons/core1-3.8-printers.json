@@ -1,0 +1,211 @@
+{
+ "id": "core1-3.8-printers",
+ "exam": 1,
+ "s": "3.8",
+ "title": "Inkjet, thermal and impact care",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Guess the printer",
+   "items": [
+    {
+     "t": "Inkjet",
+     "icon": "@inkhead"
+    },
+    {
+     "t": "Thermal",
+     "icon": "@receipt"
+    },
+    {
+     "t": "Impact",
+     "icon": "@dotmatrix"
+    }
+   ]
+  },
+  "a": {
+   "type": "guess",
+   "h": "Sprays tiny drops",
+   "a": 0,
+   "w": "Clean the printhead",
+   "items": [
+    {
+     "t": "Inkjet",
+     "icon": "@inkhead"
+    },
+    {
+     "t": "Thermal",
+     "icon": "@receipt"
+    }
+   ]
+  },
+  "b": {
+   "type": "guess",
+   "h": "Uses heat, no ink",
+   "a": 1,
+   "w": "Special thermal paper",
+   "items": [
+    {
+     "t": "Impact",
+     "icon": "@dotmatrix"
+    },
+    {
+     "t": "Thermal",
+     "icon": "@receipt"
+    }
+   ]
+  },
+  "c": {
+   "type": "guess",
+   "h": "Prints on carbon copies",
+   "a": 0,
+   "w": "Hits a ribbon",
+   "items": [
+    {
+     "t": "Impact",
+     "icon": "@dotmatrix"
+    },
+    {
+     "t": "Inkjet",
+     "icon": "@inkhead"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Blank receipts?",
+   "items": [
+    {
+     "t": "Paper is backwards",
+     "icon": "@receipt",
+     "d": "Flip the roll"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Inkjet: clean the head"
+    },
+    {
+     "t": "Thermal: clean the heater"
+    },
+    {
+     "t": "Impact: new ribbon"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Three printers, three clues. Can you name them all?"
+  },
+  {
+   "s": "a",
+   "x": "It sprays tiny drops of ink. Inkjet, or thermal?",
+   "wait": 2
+  },
+  {
+   "s": "a",
+   "x": "Inkjet. If you see white lines, clean the printhead, then calibrate."
+  },
+  {
+   "s": "b",
+   "x": "It prints store receipts, with no ink at all. Impact, or thermal?",
+   "wait": 2
+  },
+  {
+   "s": "b",
+   "x": "Thermal. Heat turns special paper dark. Keep the heating element clean."
+  },
+  {
+   "s": "c",
+   "x": "It hits a ribbon to print through several copies. Impact, or inkjet?",
+   "wait": 2
+  },
+  {
+   "s": "c",
+   "x": "Impact. Pages looking faint? Replace the ribbon."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. A thermal printer feeds paper, but it comes out blank."
+  },
+  {
+   "s": "trap",
+   "x": "The roll is probably in backwards. Only one side reacts to heat."
+  },
+  {
+   "s": "end",
+   "x": "Clean the head, clean the heater, or change the ribbon."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Printer",
+   "Parts",
+   "Care"
+  ],
+  "r": [
+   [
+    "Inkjet",
+    "Ink cartridge, printhead, roller, feeder",
+    "Clean printheads, replace cartridges, calibrate, clear jams"
+   ],
+   [
+    "Thermal",
+    "Feed assembly, heating element, special thermal paper",
+    "Replace paper, clean the heating element, remove debris"
+   ],
+   [
+    "Impact",
+    "Printhead, ribbon, multipart paper",
+    "Replace the ribbon, printhead and paper"
+   ]
+  ],
+  "t": [
+   "Clear a jam by pulling the paper slowly, the way it normally moves. Look for torn bits.",
+   "An inkjet that sits for months can dry out. Print a page now and then.",
+   "Clean a thermal heating element with isopropyl alcohol and a soft swab, once it’s cool.",
+   "Keep thermal paper away from heat and sunlight, or it turns dark.",
+   "An impact printhead gets hot. Let it cool before you touch it."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "An inkjet prints pages with thin white lines through the pictures. What do you try first?",
+   "o": [
+    "Replace the ribbon",
+    "Clean the printhead",
+    "Change the fuser",
+    "Flip the paper roll"
+   ],
+   "a": 1,
+   "w": "White lines often mean some nozzles are clogged."
+  },
+  {
+   "q": "A warehouse needs to print forms with carbon copies in one pass. Which printer fits?",
+   "o": [
+    "Inkjet",
+    "Laser",
+    "Thermal",
+    "Impact"
+   ],
+   "a": 3,
+   "w": "Only an impact printer hits the paper hard enough to mark every copy."
+  },
+  {
+   "q": "A receipt printer feeds paper, but nothing shows on it. What is the likely cause?",
+   "o": [
+    "The paper roll is in backwards",
+    "The toner is empty",
+    "The ribbon is dry",
+    "The ink is clogged"
+   ],
+   "a": 0,
+   "w": "Thermal paper only reacts on its coated side."
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "id": "core1-3.5-boards",
+ "exam": 1,
+ "s": "3.5",
+ "title": "Motherboard sizes and slots",
+ "look": "space",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Three boards, three sizes",
+   "items": [
+    {
+     "t": "ATX",
+     "icon": "@atx"
+    },
+    {
+     "t": "microATX",
+     "icon": "@matx"
+    },
+    {
+     "t": "Mini-ITX",
+     "icon": "@itx"
+    }
+   ]
+  },
+  "a": {
+   "type": "list",
+   "h": "Big to tiny",
+   "items": [
+    {
+     "t": "ATX",
+     "icon": "@atx",
+     "d": "Up to seven slots"
+    },
+    {
+     "t": "microATX",
+     "icon": "@matx",
+     "d": "Up to four slots"
+    },
+    {
+     "t": "Mini-ITX",
+     "icon": "@itx",
+     "d": "One slot"
+    }
+   ]
+  },
+  "b": {
+   "type": "list",
+   "h": "Plug it in",
+   "items": [
+    {
+     "t": "PCIe",
+     "icon": "@pcie",
+     "d": "Graphics and more"
+    },
+    {
+     "t": "M.2 and SATA",
+     "icon": "@m2",
+     "d": "Drives"
+    },
+    {
+     "t": "Headers",
+     "icon": "@headers",
+     "d": "Case buttons and USB"
+    }
+   ]
+  },
+  "c": {
+   "type": "duo",
+   "h": "Two power plugs",
+   "items": [
+    {
+     "t": "24 pin",
+     "icon": "@atxplug",
+     "d": "The whole board"
+    },
+    {
+     "t": "CPU power",
+     "icon": "@cpuplug",
+     "d": "4 or 8 pin"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Dead after a build?",
+   "items": [
+    {
+     "t": "CPU power",
+     "icon": "@cpuplug",
+     "d": "Did you forget it?"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "ATX, micro, then ITX"
+    },
+    {
+     "t": "PCIe: cards"
+    },
+    {
+     "t": "Two power plugs"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Every computer part lands on one board. Let’s fly over it."
+  },
+  {
+   "s": "a",
+   "x": "ATX is the big one, with room for up to seven cards."
+  },
+  {
+   "s": "a",
+   "x": "MicroATX is shorter, with up to four."
+  },
+  {
+   "s": "a",
+   "x": "Mini-ITX is tiny, with just one slot, for small cases."
+  },
+  {
+   "s": "b",
+   "x": "PCIe slots take graphics cards, network cards and more."
+  },
+  {
+   "s": "b",
+   "x": "Drives use M.2 slots, or SATA ports."
+  },
+  {
+   "s": "b",
+   "x": "Headers are small pins for the power button, front USB and fans."
+  },
+  {
+   "s": "c",
+   "x": "The big 24 pin plug powers the board."
+  },
+  {
+   "s": "c",
+   "x": "A second plug, near the CPU, powers the processor."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. You press power. Fans spin, but there’s no picture."
+  },
+  {
+   "s": "trap",
+   "x": "Check that second CPU power plug. It’s easy to forget."
+  },
+  {
+   "s": "end",
+   "x": "Pick the size that fits the case, then check the slots."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Part",
+   "What to know"
+  ],
+  "r": [
+   [
+    "ATX",
+    "305 x 244 mm. Up to seven expansion slots"
+   ],
+   [
+    "microATX",
+    "Up to 244 x 244 mm. Up to four slots. Fits most ATX cases"
+   ],
+   [
+    "Mini-ITX",
+    "170 x 170 mm. One slot"
+   ],
+   [
+    "PCIe",
+    "x1, x4, x8 and x16 slots. A short card works in a longer slot"
+   ],
+   [
+    "PCI",
+    "The old, slower slot. PCIe replaced it"
+   ],
+   [
+    "M.2",
+    "Slot for small SSDs and Wi-Fi cards"
+   ],
+   [
+    "SATA",
+    "Ports for drives inside the case"
+   ],
+   [
+    "eSATA",
+    "Port on the outside for external drives"
+   ],
+   [
+    "24-pin",
+    "Main power for the board"
+   ],
+   [
+    "4 or 8-pin CPU",
+    "Extra power for the processor"
+   ],
+   [
+    "Headers",
+    "Pins for case buttons, lights, front USB, audio and fans"
+   ]
+  ],
+  "t": [
+   "Smaller boards usually fit in bigger cases, but not the other way around.",
+   "PCI and PCIe cards don’t fit each other’s slots.",
+   "The manual shows which header pins are the power button."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A user wants a very small PC with one graphics card. Which board fits best?",
+   "o": [
+    "ATX",
+    "microATX",
+    "Mini-ITX",
+    "PCI"
+   ],
+   "a": 2,
+   "w": "Mini-ITX is the smallest of the three and has one expansion slot."
+  },
+  {
+   "q": "After a new build, the fans spin but there’s no picture. Which connector is often forgotten?",
+   "o": [
+    "The CPU power plug",
+    "The front audio header",
+    "The eSATA port",
+    "The chassis light"
+   ],
+   "a": 0,
+   "w": "The processor has its own 4 or 8-pin power plug."
+  },
+  {
+   "q": "The case’s power button does nothing on a new build. What do you check?",
+   "o": [
+    "The SATA cable",
+    "The front panel header",
+    "The PCIe slot",
+    "The M.2 screw"
+   ],
+   "a": 1,
+   "w": "The button connects to small header pins on the board."
+  }
+ ]
+}

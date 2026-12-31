@@ -1,0 +1,246 @@
+{
+ "id": "core1-3.5-cards",
+ "exam": 1,
+ "s": "3.5",
+ "title": "Expansion cards and cooling",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Which card does what?",
+   "items": [
+    {
+     "t": "Video",
+     "icon": "@gpu"
+    },
+    {
+     "t": "Sound",
+     "icon": "@soundcard"
+    },
+    {
+     "t": "Capture",
+     "icon": "@capture"
+    }
+   ]
+  },
+  "a": {
+   "type": "guess",
+   "h": "Record a game console",
+   "a": 1,
+   "w": "Video comes in",
+   "items": [
+    {
+     "t": "Video card",
+     "icon": "@gpu"
+    },
+    {
+     "t": "Capture card",
+     "icon": "@capture"
+    }
+   ]
+  },
+  "b": {
+   "type": "guess",
+   "h": "Add a second network port",
+   "a": 0,
+   "w": "Network interface card",
+   "items": [
+    {
+     "t": "Network card",
+     "icon": "@nic"
+    },
+    {
+     "t": "Sound card",
+     "icon": "@soundcard"
+    }
+   ]
+  },
+  "c": {
+   "type": "list",
+   "h": "Keep it cool",
+   "items": [
+    {
+     "t": "Thermal paste",
+     "icon": "@paste",
+     "d": "Between chip and metal"
+    },
+    {
+     "t": "Heat sink",
+     "icon": "@sink",
+     "d": "Pulls heat away"
+    },
+    {
+     "t": "Fan",
+     "icon": "@fan",
+     "d": "Blows the heat off"
+    },
+    {
+     "t": "Liquid",
+     "icon": "@liquid",
+     "d": "Carries heat to a radiator"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "CPU too hot?",
+   "items": [
+    {
+     "t": "No paste",
+     "icon": "@paste",
+     "d": "A pea-sized dot"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Capture: records video"
+    },
+    {
+     "t": "Paste, sink, fan"
+    },
+    {
+     "t": "New cooler, new paste"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Expansion cards give your PC new powers."
+  },
+  {
+   "s": "a",
+   "x": "You want to record a game console. Video card, or capture card?",
+   "wait": 2
+  },
+  {
+   "s": "a",
+   "x": "Capture card. It brings video in. A video card sends pictures out."
+  },
+  {
+   "s": "b",
+   "x": "Your PC needs another network port. Network card, or sound card?",
+   "wait": 2
+  },
+  {
+   "s": "b",
+   "x": "A network interface card, also called a NIC."
+  },
+  {
+   "s": "c",
+   "x": "Cards and CPUs get hot. Thermal paste fills the tiny gaps."
+  },
+  {
+   "s": "c",
+   "x": "The metal heat sink pulls the heat away."
+  },
+  {
+   "s": "c",
+   "x": "A fan blows it off the metal."
+  },
+  {
+   "s": "c",
+   "x": "Liquid cooling carries it to a radiator, for very hot chips."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. You swap the cooler, and now the PC shuts itself off."
+  },
+  {
+   "s": "trap",
+   "x": "Clean off the old paste, and add a fresh, pea-sized dot."
+  },
+  {
+   "s": "end",
+   "x": "Capture cards record, NICs connect, and paste comes before the cooler."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Part",
+   "What to know"
+  ],
+  "r": [
+   [
+    "Video card (GPU)",
+    "Draws the picture. Usually in a PCIe x16 slot"
+   ],
+   [
+    "Sound card",
+    "Better audio, or more audio jacks"
+   ],
+   [
+    "Capture card",
+    "Records video from a console or camera"
+   ],
+   [
+    "Network interface card (NIC)",
+    "Adds a wired or wireless network connection"
+   ],
+   [
+    "Fans",
+    "Move air in at the front and out at the back or top"
+   ],
+   [
+    "Heat sink",
+    "Metal fins that spread heat"
+   ],
+   [
+    "Thermal paste",
+    "Soft paste between the CPU and its cooler"
+   ],
+   [
+    "Thermal pad",
+    "A solid strip that does the same job. Memory chips, SSDs, laptops"
+   ],
+   [
+    "Liquid cooling",
+    "Pump, tubes and radiator"
+   ]
+  ],
+  "t": [
+   "After adding a video card, plug the monitor into the card, not the motherboard.",
+   "Big video cards need extra power cables from the power supply.",
+   "A PC that shuts off under heavy work may be overheating. Check for dust and stopped fans first."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A streamer wants to record video from a camera into a PC. Which card helps?",
+   "o": [
+    "Sound card",
+    "Capture card",
+    "Network card",
+    "Video card"
+   ],
+   "a": 1,
+   "w": "A capture card takes video in from another device."
+  },
+  {
+   "q": "A PC shuts off a few minutes after its CPU cooler was replaced. What was probably missed?",
+   "o": [
+    "New RAM",
+    "A bigger drive",
+    "Thermal paste",
+    "A sound card"
+   ],
+   "a": 2,
+   "w": "Without fresh paste, heat can’t move well from the CPU to the cooler."
+  },
+  {
+   "q": "A new graphics card is installed but the screen is blank. The cable is still in the motherboard’s port. What do you do?",
+   "o": [
+    "Move the cable to the graphics card",
+    "Add more thermal paste",
+    "Replace the monitor",
+    "Turn off Secure Boot"
+   ],
+   "a": 0,
+   "w": "The picture comes from the port on the new card."
+  }
+ ]
+}

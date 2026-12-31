@@ -1,0 +1,249 @@
+{
+ "id": "core1-3.4-hdd",
+ "exam": 1,
+ "s": "3.4",
+ "title": "Hard drives and removable storage",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "A tiny record player",
+   "items": [
+    {
+     "t": "Platter",
+     "icon": "@hdd35"
+    },
+    {
+     "t": "Flash",
+     "icon": "@flash"
+    },
+    {
+     "t": "Disc",
+     "icon": "@optical"
+    }
+   ]
+  },
+  "a": {
+   "type": "list",
+   "h": "How fast does it spin?",
+   "items": [
+    {
+     "t": "5,400 RPM",
+     "icon": "@hdd25",
+     "d": "Slower, quieter"
+    },
+    {
+     "t": "7,200 RPM",
+     "icon": "@hdd35",
+     "d": "Common in desktops"
+    },
+    {
+     "t": "10,000 and up",
+     "icon": "@hdd35",
+     "d": "Older servers"
+    }
+   ]
+  },
+  "b": {
+   "type": "duo",
+   "h": "Two sizes",
+   "items": [
+    {
+     "t": "3.5 inch",
+     "icon": "@hdd35",
+     "d": "Desktops"
+    },
+    {
+     "t": "2.5 inch",
+     "icon": "@hdd25",
+     "d": "Laptops"
+    }
+   ]
+  },
+  "c": {
+   "type": "list",
+   "h": "Storage you can carry",
+   "items": [
+    {
+     "t": "Flash drive",
+     "icon": "@flash",
+     "d": "Plugs into USB"
+    },
+    {
+     "t": "Memory card",
+     "icon": "@sdcard",
+     "d": "Cameras and phones"
+    },
+    {
+     "t": "Optical disc",
+     "icon": "@optical",
+     "d": "CD, DVD, Blu-ray"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "It’s clicking!",
+   "items": [
+    {
+     "t": "Failing drive",
+     "icon": "@hdd35",
+     "d": "Back up first"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Higher RPM: faster"
+    },
+    {
+     "t": "3.5 desktop, 2.5 laptop"
+    },
+    {
+     "t": "Clicking: back up now"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Inside a hard drive, a disk spins while a tiny arm reads it."
+  },
+  {
+   "s": "a",
+   "x": "5,400 RPM is slower, but quiet and cool."
+  },
+  {
+   "s": "a",
+   "x": "7,200 is common in desktops. It finds your files faster."
+  },
+  {
+   "s": "a",
+   "x": "10,000 and 15,000 were made for servers."
+  },
+  {
+   "s": "b",
+   "x": "Desktop drives are the 3.5 inch size."
+  },
+  {
+   "s": "b",
+   "x": "Laptop drives are the smaller 2.5 inch size."
+  },
+  {
+   "s": "c",
+   "x": "A flash drive plugs into USB, and has no moving parts."
+  },
+  {
+   "s": "c",
+   "x": "Memory cards go in cameras, phones and game consoles."
+  },
+  {
+   "s": "c",
+   "x": "Optical drives use a laser to read CDs, DVDs and Blu-rays."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. The drive clicks, so you run a long repair on it."
+  },
+  {
+   "s": "trap",
+   "x": "Don’t. Clicking often means it’s dying. Copy the files off first."
+  },
+  {
+   "s": "end",
+   "x": "Faster spin, faster drive. And if it clicks, back up."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Item",
+   "What to know"
+  ],
+  "r": [
+   [
+    "5,400 RPM",
+    "Slower, cooler and quieter. Laptops, big storage drives"
+   ],
+   [
+    "7,200 RPM",
+    "The usual desktop speed"
+   ],
+   [
+    "10,000 and 15,000 RPM",
+    "Older server drives. SSDs have mostly replaced them"
+   ],
+   [
+    "3.5-inch",
+    "Desktop and server hard drives"
+   ],
+   [
+    "2.5-inch",
+    "Laptop hard drives, and many SATA SSDs"
+   ],
+   [
+    "Flash drive",
+    "Small USB storage"
+   ],
+   [
+    "Memory card",
+    "SD, microSD. Cameras, phones, consoles"
+   ],
+   [
+    "CD",
+    "About 700 MB"
+   ],
+   [
+    "DVD",
+    "4.7 GB on one layer, 8.5 GB on two"
+   ],
+   [
+    "Blu-ray",
+    "25 GB on one layer, 50 GB on two"
+   ]
+  ],
+  "t": [
+   "RPM means revolutions per minute.",
+   "A 2.5-inch drive fits in a desktop with a small bracket.",
+   "Hard drives hate drops, most of all while they’re spinning.",
+   "Always eject a flash drive before you pull it out, or you can lose files."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Which hard drive should open files fastest?",
+   "o": [
+    "5,400 RPM",
+    "They’re all the same",
+    "4,200 RPM",
+    "7,200 RPM"
+   ],
+   "a": 3,
+   "w": "A faster spin brings your data under the arm sooner."
+  },
+  {
+   "q": "A hard drive starts clicking loudly. What do you do first?",
+   "o": [
+    "Run a full scan",
+    "Back up the files",
+    "Defragment it",
+    "Update the BIOS"
+   ],
+   "a": 1,
+   "w": "Clicking often means the drive is failing. Save the data before anything else."
+  },
+  {
+   "q": "Which size is a standard desktop hard drive?",
+   "o": [
+    "3.5-inch",
+    "2.5-inch",
+    "M.2",
+    "5.25-inch"
+   ],
+   "a": 0,
+   "w": "Desktop hard drives are 3.5-inch. Laptop drives are 2.5-inch."
+  }
+ ]
+}

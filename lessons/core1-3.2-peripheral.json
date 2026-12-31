@@ -1,0 +1,229 @@
+{
+ "id": "core1-3.2-peripheral",
+ "exam": 1,
+ "s": "3.2",
+ "title": "USB, serial and drive cables",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Name that cable",
+   "items": [
+    {
+     "t": "USB",
+     "icon": "@usb3"
+    },
+    {
+     "t": "SATA",
+     "icon": "@sata"
+    },
+    {
+     "t": "Serial",
+     "icon": "@db9"
+    }
+   ]
+  },
+  "a": {
+   "type": "guess",
+   "h": "Blue on the inside",
+   "a": 1,
+   "w": "5 gigabits per second",
+   "items": [
+    {
+     "t": "USB 2.0",
+     "icon": "@usba"
+    },
+    {
+     "t": "USB 3.0",
+     "icon": "@usb3"
+    }
+   ]
+  },
+  "b": {
+   "type": "guess",
+   "h": "Runs to your SSD",
+   "a": 0,
+   "w": "Data for drives",
+   "items": [
+    {
+     "t": "SATA",
+     "icon": "@sata"
+    },
+    {
+     "t": "Molex",
+     "icon": "@molex"
+    }
+   ]
+  },
+  "c": {
+   "type": "guess",
+   "h": "Nine pins",
+   "a": 0,
+   "w": "Old gear and switches",
+   "items": [
+    {
+     "t": "DB9 serial",
+     "icon": "@db9"
+    },
+    {
+     "t": "eSATA",
+     "icon": "@esata"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Looks like USB-C",
+   "items": [
+    {
+     "t": "Thunderbolt",
+     "icon": "@tbolt",
+     "d": "Look for the bolt"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Blue: often USB 3.0"
+    },
+    {
+     "t": "Molex: power only"
+    },
+    {
+     "t": "Bolt: Thunderbolt"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Name the cable before the timer runs out."
+  },
+  {
+   "s": "a",
+   "x": "A USB port that’s blue on the inside. USB 2.0, or USB 3.0?",
+   "wait": 2
+  },
+  {
+   "s": "a",
+   "x": "Usually 3.0. That’s 5 gigabits a second, about ten times faster than 2.0."
+  },
+  {
+   "s": "b",
+   "x": "A thin, flat cable from the motherboard to your SSD. SATA, or Molex?",
+   "wait": 2
+  },
+  {
+   "s": "b",
+   "x": "SATA. Molex is the older four-pin plug, and it only carries power."
+  },
+  {
+   "s": "c",
+   "x": "An old switch has a nine-pin port for setup. Serial, or eSATA?",
+   "wait": 2
+  },
+  {
+   "s": "c",
+   "x": "Serial, with a DB9 connector. eSATA is for drives outside the case."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. Thunderbolt 3 and 4 use the same plug as USB-C."
+  },
+  {
+   "s": "trap",
+   "x": "Look for a small lightning bolt, and use a Thunderbolt cable."
+  },
+  {
+   "s": "end",
+   "x": "Blue is often USB 3.0, Molex is power, and the bolt means Thunderbolt."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Cable",
+   "Speed or use"
+  ],
+  "r": [
+   [
+    "USB 2.0",
+    "480 Mbps. Keyboards, mice, printers"
+   ],
+   [
+    "USB 3.0",
+    "5 Gbps. Flash drives, external drives"
+   ],
+   [
+    "Thunderbolt 3 and 4",
+    "Up to 40 Gbps over a USB-C plug. Docks, fast drives, screens"
+   ],
+   [
+    "Serial (DB9)",
+    "Slow and old. Setup ports on network gear, factory machines"
+   ],
+   [
+    "SATA",
+    "6 Gbps data cable for drives inside the case"
+   ],
+   [
+    "eSATA",
+    "SATA for drives outside the case. Usually needs separate power"
+   ],
+   [
+    "Molex",
+    "Four-pin power plug for older drives and fans"
+   ],
+   [
+    "Lightning",
+    "Older iPhones and iPads"
+   ],
+   [
+    "MicroUSB and miniUSB",
+    "Older phones, cameras and small gadgets"
+   ]
+  ],
+  "t": [
+   "A USB 3.0 drive in a USB 2.0 port works, but only at 2.0 speed.",
+   "A SATA drive needs two cables: data to the motherboard and power from the power supply.",
+   "Colors are a hint, not a rule. Check the label or the manual."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A new external SSD copies files very slowly. It’s plugged into a black USB port. What do you try first?",
+   "o": [
+    "Format the drive",
+    "Replace the drive",
+    "Use a USB 3.0 port",
+    "Use a Molex cable"
+   ],
+   "a": 2,
+   "w": "A USB 2.0 port limits a fast drive to 480 Mbps."
+  },
+  {
+   "q": "You add a SATA SSD to a desktop. Which two connections does it need?",
+   "o": [
+    "SATA data and SATA power",
+    "eSATA and Molex",
+    "USB and SATA data",
+    "Only SATA data"
+   ],
+   "a": 0,
+   "w": "One cable carries data to the motherboard and one brings power from the power supply."
+  },
+  {
+   "q": "Which connector carries only power?",
+   "o": [
+    "eSATA",
+    "Thunderbolt",
+    "DB9",
+    "Molex"
+   ],
+   "a": 3,
+   "w": "Molex is a four-pin power plug for older drives and fans."
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "id": "core1-3.8-laser",
+ "exam": 1,
+ "s": "3.8",
+ "title": "Laser printer care",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Keep a laser alive",
+   "items": [
+    {
+     "t": "Toner",
+     "icon": "@toner"
+    },
+    {
+     "t": "Kit",
+     "icon": "@maintkit"
+    },
+    {
+     "t": "Clean",
+     "icon": "@tonervac"
+    }
+   ]
+  },
+  "a": {
+   "type": "steps",
+   "h": "The care plan",
+   "items": [
+    {
+     "t": "Replace toner",
+     "icon": "@toner",
+     "d": "When prints fade"
+    },
+    {
+     "t": "Maintenance kit",
+     "icon": "@maintkit",
+     "d": "New rollers and fuser"
+    },
+    {
+     "t": "Calibrate",
+     "icon": "@calibrate",
+     "d": "Fix colors"
+    },
+    {
+     "t": "Clean",
+     "icon": "@tonervac",
+     "d": "Toner vacuum only"
+    }
+   ]
+  },
+  "b": {
+   "type": "duo",
+   "h": "Before you open it",
+   "items": [
+    {
+     "t": "Turn it off",
+     "icon": "power",
+     "d": "And unplug it"
+    },
+    {
+     "t": "Let it cool",
+     "icon": "@fuser",
+     "d": "The fuser gets very hot"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Spilled toner?",
+   "items": [
+    {
+     "t": "Hot water",
+     "icon": "@toner",
+     "d": "Heat makes it stick"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Kit at the page count"
+    },
+    {
+     "t": "Let the fuser cool"
+    },
+    {
+     "t": "Cold water, toner vacuum"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "A laser printer melts powder onto paper. Here’s how to look after it."
+  },
+  {
+   "s": "a",
+   "x": "Prints look faded? The toner is probably low. Swap the cartridge."
+  },
+  {
+   "s": "a",
+   "x": "After many pages, it asks for a maintenance kit. Fit it, then reset the counter."
+  },
+  {
+   "s": "a",
+   "x": "Colors look wrong or don’t line up? Calibrate it."
+  },
+  {
+   "s": "a",
+   "x": "And clean out loose toner with a special toner vacuum."
+  },
+  {
+   "s": "b",
+   "x": "First, turn it off and unplug it."
+  },
+  {
+   "s": "b",
+   "x": "Then let it cool. The fuser gets hot enough to burn you."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. Toner spills on your hands, and you grab hot water."
+  },
+  {
+   "s": "trap",
+   "x": "Heat makes toner stick. Use cold water, and a dry cloth on the printer."
+  },
+  {
+   "s": "end",
+   "x": "Toner, kit, calibrate, clean. And always let the fuser cool."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Job",
+   "When and how"
+  ],
+  "r": [
+   [
+    "Replace toner",
+    "Prints are faded, or the printer warns you. Recycle the old cartridge"
+   ],
+   [
+    "Maintenance kit",
+    "At a set page count. Often has a fuser, transfer roller and pickup rollers"
+   ],
+   [
+    "Reset the counter",
+    "After you install the kit, or the message comes back"
+   ],
+   [
+    "Calibrate",
+    "After new toner, or when colors shift or don’t line up"
+   ],
+   [
+    "Clean",
+    "Toner vacuum with a fine filter, lint-free cloth"
+   ]
+  ],
+  "t": [
+   "A normal vacuum can blow fine toner into the air, and static can harm the printer.",
+   "Keep the drum away from bright light, and don’t touch its surface.",
+   "Smears that rub off with a finger often mean the fuser isn’t getting hot enough.",
+   "Lines or spots that repeat down the page often point to a damaged roller or drum."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Toner rubs off the page when you touch it. Which part is the likely problem?",
+   "o": [
+    "The paper tray",
+    "The network card",
+    "The fuser",
+    "The scanner glass"
+   ],
+   "a": 2,
+   "w": "The fuser melts toner onto the paper. Too little heat, and it stays loose."
+  },
+  {
+   "q": "What should you use to clean up spilled toner inside a printer?",
+   "o": [
+    "A toner vacuum",
+    "A home vacuum",
+    "Hot water",
+    "A hair dryer"
+   ],
+   "a": 0,
+   "w": "It has a filter fine enough to hold the powder."
+  },
+  {
+   "q": "You installed a maintenance kit, but the printer still asks for one. What did you forget?",
+   "o": [
+    "To buy new paper",
+    "To reset the page counter",
+    "To change the driver",
+    "To turn on duplex"
+   ],
+   "a": 1,
+   "w": "The message is based on a page counter that has to be reset."
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "id": "core1-3.2-copper",
+ "exam": 1,
+ "s": "3.2",
+ "title": "Copper network cables",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "What’s in the wall?",
+   "items": [
+    {
+     "t": "Twisted",
+     "icon": "@utp"
+    },
+    {
+     "t": "Shielded",
+     "icon": "@stp"
+    },
+    {
+     "t": "Coaxial",
+     "icon": "@coax"
+    }
+   ]
+  },
+  "a": {
+   "type": "list",
+   "h": "Cable categories",
+   "items": [
+    {
+     "t": "Cat 5e",
+     "icon": "@utp",
+     "d": "1 gigabit, 100 meters"
+    },
+    {
+     "t": "Cat 6",
+     "icon": "@utp",
+     "d": "10 gigabit, about 55 meters"
+    },
+    {
+     "t": "Cat 6a",
+     "icon": "@utp",
+     "d": "10 gigabit, 100 meters"
+    }
+   ]
+  },
+  "b": {
+   "type": "duo",
+   "h": "Two kinds of pairs",
+   "items": [
+    {
+     "t": "Unshielded",
+     "icon": "@utp",
+     "d": "Fine in most places"
+    },
+    {
+     "t": "Shielded",
+     "icon": "@stp",
+     "d": "Near motors and machines"
+    }
+   ]
+  },
+  "c": {
+   "type": "list",
+   "h": "Where does it go?",
+   "items": [
+    {
+     "t": "Plenum",
+     "icon": "up",
+     "d": "Air spaces above ceilings"
+    },
+    {
+     "t": "Direct burial",
+     "icon": "down",
+     "d": "Straight into the ground"
+    }
+   ]
+  },
+  "d": {
+   "type": "list",
+   "h": "Know the ends",
+   "items": [
+    {
+     "t": "RJ45",
+     "icon": "@rj45",
+     "d": "Networks, eight contacts"
+    },
+    {
+     "t": "RJ11",
+     "icon": "@rj11",
+     "d": "Phones, smaller plug"
+    },
+    {
+     "t": "F-type",
+     "icon": "@ftype",
+     "d": "Screws onto coaxial"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "A or B?",
+   "items": [
+    {
+     "t": "T568A or B",
+     "icon": "@rj45",
+     "d": "Same at both ends"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Cat 6a: 10 gig, 100 m"
+    },
+    {
+     "t": "Plenum: air spaces"
+    },
+    {
+     "t": "Same order, both ends"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Most wired networks still run on copper."
+  },
+  {
+   "s": "a",
+   "x": "Cat 5e carries 1 gigabit, up to 100 meters."
+  },
+  {
+   "s": "a",
+   "x": "Cat 6 can do 10, but only to about 55 meters."
+  },
+  {
+   "s": "a",
+   "x": "Cat 6a does 10 gigabit the whole 100 meters."
+  },
+  {
+   "s": "b",
+   "x": "Unshielded cable is fine in most places."
+  },
+  {
+   "s": "b",
+   "x": "Near motors and machines, use shielded. It blocks interference."
+  },
+  {
+   "s": "c",
+   "x": "Plenum cable is for air spaces. In a fire, it gives off less smoke."
+  },
+  {
+   "s": "c",
+   "x": "Direct burial cable can go straight into the ground."
+  },
+  {
+   "s": "d",
+   "x": "RJ45 is the network plug."
+  },
+  {
+   "s": "d",
+   "x": "RJ11 is smaller, for phones."
+  },
+  {
+   "s": "d",
+   "x": "F-type screws onto coaxial, for cable TV and internet."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. T568A and T568B put the wires in different orders."
+  },
+  {
+   "s": "trap",
+   "x": "Pick one, and use it at both ends."
+  },
+  {
+   "s": "end",
+   "x": "Check the category, the jacket, and the wire order."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Cable or part",
+   "What to know"
+  ],
+  "r": [
+   [
+    "Cat 5e",
+    "1 Gbps up to 100 meters"
+   ],
+   [
+    "Cat 6",
+    "1 Gbps to 100 meters, 10 Gbps to about 55 meters"
+   ],
+   [
+    "Cat 6a",
+    "10 Gbps up to 100 meters"
+   ],
+   [
+    "Unshielded (UTP)",
+    "Cheap and flexible. The usual choice"
+   ],
+   [
+    "Shielded (STP)",
+    "Foil or braid blocks electrical noise"
+   ],
+   [
+    "Coaxial",
+    "One copper core with a shield. Cable TV and cable internet"
+   ],
+   [
+    "Plenum",
+    "Special jacket for air-handling spaces, often required by fire code"
+   ],
+   [
+    "Direct burial",
+    "Tough, water-resistant jacket for underground runs"
+   ],
+   [
+    "T568A",
+    "Starts with white-green, green"
+   ],
+   [
+    "T568B",
+    "Starts with white-orange, orange. Common in US offices"
+   ],
+   [
+    "RJ45",
+    "Network plug, eight contacts"
+   ],
+   [
+    "RJ11",
+    "Phone plug, smaller"
+   ],
+   [
+    "F-type",
+    "Screw-on connector for coaxial"
+   ],
+   [
+    "Punchdown block",
+    "Rows of slots where many phone or network wires end"
+   ]
+  ],
+  "t": [
+   "A cable with T568A on one end and T568B on the other is a crossover cable.",
+   "Every part of the run must match: Cat 6a cable with Cat 5e jacks isn’t rated as Cat 6a.",
+   "Keep unshielded cable away from power lines and fluorescent lights."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You need 10 gigabit Ethernet over an 80 meter copper run. What is the lowest category that is rated for it?",
+   "o": [
+    "Cat 5e",
+    "Cat 6",
+    "Cat 6a",
+    "RJ11"
+   ],
+   "a": 2,
+   "w": "Cat 6 reaches 10 gigabit only to about 55 meters. Cat 6a does it for 100."
+  },
+  {
+   "q": "A cable must run through the air space above an office ceiling. Which kind do you need?",
+   "o": [
+    "Plenum",
+    "Direct burial",
+    "Coaxial",
+    "Multimode"
+   ],
+   "a": 0,
+   "w": "Plenum jackets give off less smoke and flame in spaces that move air."
+  },
+  {
+   "q": "A network cable runs past large motors, and the link keeps dropping. What helps?",
+   "o": [
+    "A longer cable",
+    "Shielded cable",
+    "An RJ11 plug",
+    "A flat cable"
+   ],
+   "a": 1,
+   "w": "Shielding blocks the electrical noise from motors."
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "id": "core1-3.1-specs",
+ "exam": 1,
+ "s": "3.1",
+ "title": "Reading a monitor’s specs",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "What’s on the box?",
+   "items": [
+    {
+     "t": "Pixels",
+     "icon": "@pixels"
+    },
+    {
+     "t": "Speed",
+     "icon": "@refresh"
+    },
+    {
+     "t": "Color",
+     "icon": "@gamut"
+    }
+   ]
+  },
+  "a": {
+   "type": "list",
+   "h": "Read the specs",
+   "items": [
+    {
+     "t": "Resolution",
+     "icon": "@lcd",
+     "d": "How many pixels"
+    },
+    {
+     "t": "Pixel density",
+     "icon": "@pixels",
+     "d": "Pixels per inch"
+    },
+    {
+     "t": "Refresh rate",
+     "icon": "@refresh",
+     "d": "Updates per second"
+    },
+    {
+     "t": "Color gamut",
+     "icon": "@gamut",
+     "d": "The range of colors"
+    }
+   ]
+  },
+  "b": {
+   "type": "duo",
+   "h": "Same pixels, two sizes",
+   "items": [
+    {
+     "t": "24 inch",
+     "icon": "@lcd",
+     "d": "Packed tight, looks sharp"
+    },
+    {
+     "t": "32 inch",
+     "icon": "@pixels",
+     "d": "Spread out, looks softer"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Blurry text?",
+   "items": [
+    {
+     "t": "Wrong setting",
+     "icon": "@pixels",
+     "d": "Use native resolution"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Density: sharpness"
+    },
+    {
+     "t": "Refresh: smoothness"
+    },
+    {
+     "t": "Gamut: color"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Four specs tell you what a monitor can really do."
+  },
+  {
+   "s": "a",
+   "x": "Resolution is how many pixels it has. 1920 by 1080 is Full HD."
+  },
+  {
+   "s": "a",
+   "x": "Pixel density is how tightly they’re packed, in pixels per inch."
+  },
+  {
+   "s": "a",
+   "x": "Refresh rate is how often the picture updates each second, in hertz."
+  },
+  {
+   "s": "a",
+   "x": "Color gamut is the range of colors it can show."
+  },
+  {
+   "s": "b",
+   "x": "Put Full HD on a 24 inch screen, and it looks sharp."
+  },
+  {
+   "s": "b",
+   "x": "Stretch it to 32 inches, and you start to see the pixels."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. The text is blurry, so you blame the monitor."
+  },
+  {
+   "s": "trap",
+   "x": "Set it to its native resolution, the one the panel was built for."
+  },
+  {
+   "s": "end",
+   "x": "Density for sharpness, refresh for smoothness, gamut for color."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Spec",
+   "What it means",
+   "Examples"
+  ],
+  "r": [
+   [
+    "Resolution",
+    "Pixels across by pixels down",
+    "1920 x 1080 (Full HD), 3840 x 2160 (4K UHD)"
+   ],
+   [
+    "Pixel density",
+    "Pixels per inch (PPI). Higher looks sharper",
+    "Full HD at 24 inches is about 92 PPI"
+   ],
+   [
+    "Refresh rate",
+    "Picture updates per second, in hertz (Hz)",
+    "60 Hz for office work, 144 Hz and up for games"
+   ],
+   [
+    "Color gamut",
+    "The range of colors a screen can show",
+    "sRGB, Adobe RGB, DCI-P3"
+   ]
+  ],
+  "t": [
+   "Native resolution is the panel’s real number of pixels. Anything lower gets stretched and looks soft.",
+   "A 144 Hz monitor can still run at 60 Hz until you change it in the display settings.",
+   "Higher resolution and refresh rates need a graphics card and a cable that can keep up."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Two monitors are both 1920 x 1080. One is 24 inches and one is 32 inches. Which looks sharper?",
+   "o": [
+    "The 32 inch",
+    "They look the same",
+    "The 24 inch",
+    "It depends on the refresh rate"
+   ],
+   "a": 2,
+   "w": "The same pixels on a smaller screen are packed tighter, so pixel density is higher."
+  },
+  {
+   "q": "A gamer says motion looks choppy on an office monitor. Which spec matters most?",
+   "o": [
+    "Refresh rate",
+    "Color gamut",
+    "Pixel density",
+    "Screen size"
+   ],
+   "a": 0,
+   "w": "More updates per second make motion look smoother."
+  },
+  {
+   "q": "Text looks blurry after a user changed the display settings. What do you try first?",
+   "o": [
+    "Replace the cable",
+    "Raise the refresh rate",
+    "Replace the monitor",
+    "Set the native resolution"
+   ],
+   "a": 3,
+   "w": "A setting below native resolution is stretched to fit, which looks soft."
+  }
+ ]
+}

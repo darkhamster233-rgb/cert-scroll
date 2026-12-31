@@ -1,0 +1,226 @@
+{
+ "id": "core1-3.3-ram",
+ "exam": 1,
+ "s": "3.3",
+ "title": "Picking the right RAM",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Will this RAM fit?",
+   "items": [
+    {
+     "t": "Desktop",
+     "icon": "@dimm"
+    },
+    {
+     "t": "Laptop",
+     "icon": "@sodimm2"
+    },
+    {
+     "t": "Server",
+     "icon": "@ecc"
+    }
+   ]
+  },
+  "a": {
+   "type": "guess",
+   "h": "RAM for a laptop",
+   "a": 1,
+   "w": "The short one",
+   "items": [
+    {
+     "t": "DIMM",
+     "icon": "@dimm"
+    },
+    {
+     "t": "SODIMM",
+     "icon": "@sodimm2"
+    }
+   ]
+  },
+  "b": {
+   "type": "guess",
+   "h": "Memory that fixes errors",
+   "a": 0,
+   "w": "Common in servers",
+   "items": [
+    {
+     "t": "ECC",
+     "icon": "@ecc"
+    },
+    {
+     "t": "Non-ECC",
+     "icon": "@dimm"
+    }
+   ]
+  },
+  "c": {
+   "type": "guess",
+   "h": "Two sticks: which is faster?",
+   "a": 0,
+   "w": "Two lanes at once",
+   "items": [
+    {
+     "t": "Matched pair",
+     "icon": "@channels"
+    },
+    {
+     "t": "One big stick",
+     "icon": "@dimm"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "DDR4 or DDR5?",
+   "items": [
+    {
+     "t": "It won’t fit",
+     "icon": "@dimm",
+     "d": "The notch moved"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "SODIMM: laptops"
+    },
+    {
+     "t": "ECC: servers"
+    },
+    {
+     "t": "Match the DDR number"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Buying memory? Three quick guesses will keep you out of trouble."
+  },
+  {
+   "s": "a",
+   "x": "You’re upgrading a laptop. DIMM, or SODIMM?",
+   "wait": 2
+  },
+  {
+   "s": "a",
+   "x": "SODIMM. It’s about half as long. Full-size DIMMs go in desktops."
+  },
+  {
+   "s": "b",
+   "x": "A server must catch and fix memory errors. ECC, or non-ECC?",
+   "wait": 2
+  },
+  {
+   "s": "b",
+   "x": "ECC. That’s error-correcting code. The motherboard and CPU must support it."
+  },
+  {
+   "s": "c",
+   "x": "Same total memory. A matched pair, or one big stick?",
+   "wait": 2
+  },
+  {
+   "s": "c",
+   "x": "The pair. It runs in dual channel, so more data moves at once."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. DDR5 won’t go in a DDR4 slot, even if you push."
+  },
+  {
+   "s": "trap",
+   "x": "The notch is in a different place. Check which DDR your board takes."
+  },
+  {
+   "s": "end",
+   "x": "SODIMM for laptops, ECC for servers, and always match the DDR number."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Term",
+   "What to know"
+  ],
+  "r": [
+   [
+    "DIMM",
+    "Full-size stick for desktops and servers"
+   ],
+   [
+    "SODIMM",
+    "Short stick for laptops and some mini PCs"
+   ],
+   [
+    "DDR3, DDR4, DDR5",
+    "Each generation is faster and has its notch in a different place. They don’t mix"
+   ],
+   [
+    "ECC",
+    "Finds and fixes single-bit errors. Servers and workstations"
+   ],
+   [
+    "Non-ECC",
+    "Normal memory for home and office computers"
+   ],
+   [
+    "Single channel",
+    "One path to memory"
+   ],
+   [
+    "Dual channel",
+    "Two paths. Use matched sticks in the slots the manual names"
+   ],
+   [
+    "Quad channel",
+    "Four paths. Workstations and servers"
+   ]
+  ],
+  "t": [
+   "Sticks of different speeds usually all run at the slowest one’s speed.",
+   "For dual channel with four slots, two sticks usually go in slots two and four. Check the manual.",
+   "After an upgrade, no picture or beeping often means a stick isn’t pushed in all the way.",
+   "Power off, unplug and use an anti-static strap before touching memory."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You need more memory for a laptop with DDR4 slots. What do you buy?",
+   "o": [
+    "DDR4 DIMM",
+    "DDR5 SODIMM",
+    "DDR4 SODIMM",
+    "ECC DIMM"
+   ],
+   "a": 2,
+   "w": "Laptops use SODIMMs, and the DDR number has to match the slot."
+  },
+  {
+   "q": "Why do servers often use ECC memory?",
+   "o": [
+    "It finds and fixes small errors",
+    "It uses less space",
+    "It’s always the fastest",
+    "It fits any slot"
+   ],
+   "a": 0,
+   "w": "ECC corrects single-bit errors, which helps keep servers stable."
+  },
+  {
+   "q": "A PC has two identical sticks but runs in single channel. What is the most likely cause?",
+   "o": [
+    "The sticks are too new",
+    "The power supply is weak",
+    "The drive is full",
+    "The sticks are in the wrong slots"
+   ],
+   "a": 3,
+   "w": "Dual channel needs the pair in the slots the manual names, often two and four."
+  }
+ ]
+}

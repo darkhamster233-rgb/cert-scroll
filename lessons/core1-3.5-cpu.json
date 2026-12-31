@@ -1,0 +1,241 @@
+{
+ "id": "core1-3.5-cpu",
+ "exam": 1,
+ "s": "3.5",
+ "title": "CPUs that fit",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Will this CPU fit?",
+   "items": [
+    {
+     "t": "Intel",
+     "icon": "@lga"
+    },
+    {
+     "t": "AMD",
+     "icon": "@pga"
+    },
+    {
+     "t": "ARM",
+     "icon": "@armchip"
+    }
+   ]
+  },
+  "a": {
+   "type": "duo",
+   "h": "Match the socket",
+   "items": [
+    {
+     "t": "Intel",
+     "icon": "@lga",
+     "d": "Like LGA 1700"
+    },
+    {
+     "t": "AMD",
+     "icon": "@pga",
+     "d": "Like AM4 or AM5"
+    }
+   ]
+  },
+  "b": {
+   "type": "list",
+   "h": "What language?",
+   "items": [
+    {
+     "t": "x86",
+     "icon": "@lga",
+     "d": "32-bit, old PCs"
+    },
+    {
+     "t": "x64",
+     "icon": "@lga",
+     "d": "64-bit, most PCs"
+    },
+    {
+     "t": "ARM",
+     "icon": "@armchip",
+     "d": "Phones and some laptops"
+    }
+   ]
+  },
+  "c": {
+   "type": "list",
+   "h": "More power",
+   "items": [
+    {
+     "t": "More cores",
+     "icon": "@cores",
+     "d": "More jobs at once"
+    },
+    {
+     "t": "Multisocket",
+     "icon": "@dual",
+     "d": "Two CPUs, in servers"
+    },
+    {
+     "t": "Virtualization",
+     "icon": "@bios",
+     "d": "Run extra computers"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Only 4 GB of RAM?",
+   "items": [
+    {
+     "t": "32-bit system",
+     "icon": "@dimm",
+     "d": "Install a 64-bit one"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Match the socket"
+    },
+    {
+     "t": "x64 and ARM differ"
+    },
+    {
+     "t": "More cores, more jobs"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "A processor has to fit two things: the socket, and the software."
+  },
+  {
+   "s": "a",
+   "x": "Intel chips need an Intel socket, like LGA 1700."
+  },
+  {
+   "s": "a",
+   "x": "AMD chips need an AMD socket, like AM4 or AM5. They never swap."
+  },
+  {
+   "s": "b",
+   "x": "x86 is the old 32-bit kind."
+  },
+  {
+   "s": "b",
+   "x": "x64 is 64-bit. It runs in most PCs today."
+  },
+  {
+   "s": "b",
+   "x": "ARM uses little power. It’s in phones, tablets and some laptops."
+  },
+  {
+   "s": "c",
+   "x": "Each core works on its own job, so more cores do more at once."
+  },
+  {
+   "s": "c",
+   "x": "Some server boards have two sockets, for two processors."
+  },
+  {
+   "s": "c",
+   "x": "Virtualization support lets one PC run other computers inside it."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. You put in 16 gigs of RAM, but Windows uses under 4."
+  },
+  {
+   "s": "trap",
+   "x": "That’s a 32-bit Windows. You need the 64-bit version."
+  },
+  {
+   "s": "end",
+   "x": "Match the socket, match the software, then count the cores."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Term",
+   "What to know"
+  ],
+  "r": [
+   [
+    "LGA",
+    "Pins are in the socket, flat pads on the chip. Intel desktops, AMD AM5"
+   ],
+   [
+    "PGA",
+    "Pins are on the chip. AMD AM4 and older"
+   ],
+   [
+    "x86",
+    "32-bit. Can use about 4 GB of memory"
+   ],
+   [
+    "x64",
+    "64-bit. Also runs most 32-bit programs"
+   ],
+   [
+    "ARM",
+    "Saves power. Phones, tablets, Apple silicon Macs, some Windows laptops"
+   ],
+   [
+    "Core",
+    "One worker inside the CPU"
+   ],
+   [
+    "Multisocket",
+    "Server or workstation board with two or more CPUs"
+   ],
+   [
+    "Virtualization support",
+    "Intel VT-x or AMD-V. Turn it on in BIOS or UEFI"
+   ]
+  ],
+  "t": [
+   "The right socket isn’t always enough. The board may need a BIOS update for a newer CPU.",
+   "Moving from 32-bit to 64-bit Windows needs a 64-bit CPU and a clean install, so back up first.",
+   "Never force a CPU. Line up the small triangle on the chip with the one on the socket.",
+   "If a virtual machine won’t start, check that virtualization is turned on in the BIOS."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You have an AMD AM5 processor. Which motherboard do you need?",
+   "o": [
+    "One with an LGA 1700 socket",
+    "One with an AM4 socket",
+    "Any ATX board",
+    "One with an AM5 socket"
+   ],
+   "a": 3,
+   "w": "The socket has to match exactly."
+  },
+  {
+   "q": "A PC with 16 GB of RAM shows less than 4 GB usable. What is the likely reason?",
+   "o": [
+    "A 32-bit operating system",
+    "A slow hard drive",
+    "Too many cores",
+    "An ARM keyboard"
+   ],
+   "a": 0,
+   "w": "32-bit Windows can use only about 4 GB."
+  },
+  {
+   "q": "Virtual machines won’t start on a new PC. What do you check in the BIOS?",
+   "o": [
+    "The boot password",
+    "Fan speed",
+    "Virtualization support",
+    "The date"
+   ],
+   "a": 2,
+   "w": "Intel VT-x or AMD-V often has to be turned on first."
+  }
+ ]
+}

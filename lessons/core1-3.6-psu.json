@@ -1,0 +1,253 @@
+{
+ "id": "core1-3.6-psu",
+ "exam": 1,
+ "s": "3.6",
+ "title": "Choosing a power supply",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "What feeds your PC?",
+   "items": [
+    {
+     "t": "Power",
+     "icon": "@psu"
+    },
+    {
+     "t": "Plugs",
+     "icon": "@atxplug"
+    },
+    {
+     "t": "Watts",
+     "icon": "@modular"
+    }
+   ]
+  },
+  "a": {
+   "type": "duo",
+   "h": "From the wall",
+   "items": [
+    {
+     "t": "110 to 120 volts",
+     "icon": "@psu",
+     "d": "US and Canada"
+    },
+    {
+     "t": "220 to 240 volts",
+     "icon": "@psu",
+     "d": "Much of the world"
+    }
+   ]
+  },
+  "b": {
+   "type": "list",
+   "h": "Inside the PC",
+   "items": [
+    {
+     "t": "12 volts",
+     "icon": "@gpu",
+     "d": "CPU, graphics, fans"
+    },
+    {
+     "t": "5 volts",
+     "icon": "@usb3",
+     "d": "USB and drives"
+    },
+    {
+     "t": "3.3 volts",
+     "icon": "@m2",
+     "d": "Small chips, M.2"
+    }
+   ]
+  },
+  "c": {
+   "type": "list",
+   "h": "Pick a good one",
+   "items": [
+    {
+     "t": "Enough watts",
+     "icon": "@atxplug",
+     "d": "Add room to spare"
+    },
+    {
+     "t": "80 Plus",
+     "icon": "@psu",
+     "d": "Wastes less power"
+    },
+    {
+     "t": "Modular",
+     "icon": "@modular",
+     "d": "Use only the cables you need"
+    },
+    {
+     "t": "Redundant",
+     "icon": "@redundant",
+     "d": "One fails, one keeps going"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Wrong switch?",
+   "items": [
+    {
+     "t": "Set to 115",
+     "icon": "@psu",
+     "d": "On a 230 volt outlet"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "12 volts: the big parts"
+    },
+    {
+     "t": "24 pin: the board"
+    },
+    {
+     "t": "Redundant: servers"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Your power supply turns wall power into something your PC can use."
+  },
+  {
+   "s": "a",
+   "x": "In the US, the wall gives 110 to 120 volts."
+  },
+  {
+   "s": "a",
+   "x": "Much of the world uses 220 to 240."
+  },
+  {
+   "s": "b",
+   "x": "Inside, 12 volts runs the hungry parts: CPU, graphics and fans."
+  },
+  {
+   "s": "b",
+   "x": "5 volts feeds USB and drives."
+  },
+  {
+   "s": "b",
+   "x": "And 3.3 feeds small chips and M.2 drives."
+  },
+  {
+   "s": "c",
+   "x": "Add up the watts your parts need, then leave some room."
+  },
+  {
+   "s": "c",
+   "x": "An 80 Plus label means it wastes less power as heat."
+  },
+  {
+   "s": "c",
+   "x": "Modular means you only attach the cables you need."
+  },
+  {
+   "s": "c",
+   "x": "Servers use redundant supplies. If one fails, the other keeps going."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. Some supplies have a small red voltage switch."
+  },
+  {
+   "s": "trap",
+   "x": "Set to 115 in a 230 volt country, it can blow. Check before you plug in."
+  },
+  {
+   "s": "end",
+   "x": "Right voltage, enough watts, and two supplies for servers."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Term",
+   "What to know"
+  ],
+  "r": [
+   [
+    "Input",
+    "110 to 120 or 220 to 240 volts AC. Many supplies switch by themselves"
+   ],
+   [
+    "+12 V",
+    "CPU, graphics card, fans, drive motors"
+   ],
+   [
+    "+5 V",
+    "USB and drive electronics"
+   ],
+   [
+    "+3.3 V",
+    "M.2 drives and small chips"
+   ],
+   [
+    "20+4 pin",
+    "Main board plug. The extra 4 pins split off for old 20-pin boards"
+   ],
+   [
+    "Wattage",
+    "Total power it can supply"
+   ],
+   [
+    "Efficiency",
+    "80 Plus levels: basic, Bronze, Silver, Gold, Platinum, Titanium"
+   ],
+   [
+    "Modular",
+    "Cables detach"
+   ],
+   [
+    "Redundant",
+    "Two supplies, so one can fail or be swapped"
+   ]
+  ],
+  "t": [
+   "Never open a power supply. It can hold a dangerous charge, even unplugged.",
+   "Only use modular cables made for that exact supply. Others can fit but destroy parts.",
+   "Random restarts under heavy load can mean the power supply is too weak or failing."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A PC restarts when a new, bigger graphics card works hard. What is the likely cause?",
+   "o": [
+    "A small monitor",
+    "Not enough watts",
+    "Too much RAM",
+    "A slow drive"
+   ],
+   "a": 1,
+   "w": "The new card needs more power than the supply can give."
+  },
+  {
+   "q": "A server must keep running when a power supply fails. What does it need?",
+   "o": [
+    "A modular power supply",
+    "A higher efficiency rating",
+    "Redundant power supplies",
+    "A 20-pin plug"
+   ],
+   "a": 2,
+   "w": "With redundant supplies, the second one keeps the server on."
+  },
+  {
+   "q": "Which voltage mainly feeds the CPU and graphics card?",
+   "o": [
+    "12 volts",
+    "5 volts",
+    "3.3 volts",
+    "120 volts"
+   ],
+   "a": 0,
+   "w": "The big parts draw their power from the 12 volt lines."
+  }
+ ]
+}

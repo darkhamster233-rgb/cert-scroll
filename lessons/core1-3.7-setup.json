@@ -1,0 +1,261 @@
+{
+ "id": "core1-3.7-setup",
+ "exam": 1,
+ "s": "3.7",
+ "title": "Setting up a printer",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "New printer day",
+   "items": [
+    {
+     "t": "Unbox",
+     "icon": "@unbox"
+    },
+    {
+     "t": "Connect",
+     "icon": "@laser"
+    },
+    {
+     "t": "Settings",
+     "icon": "@trays"
+    }
+   ]
+  },
+  "a": {
+   "type": "steps",
+   "h": "Before you print",
+   "items": [
+    {
+     "t": "Find a good spot",
+     "icon": "@unbox",
+     "d": "Flat, dry, room for air"
+    },
+    {
+     "t": "Remove all tape",
+     "icon": "@unbox",
+     "d": "Inside too"
+    },
+    {
+     "t": "Connect it",
+     "icon": "@usb3",
+     "d": "USB, Ethernet or Wi-Fi"
+    },
+    {
+     "t": "Update firmware",
+     "icon": "@bios",
+     "d": "Fixes bugs and holes"
+    }
+   ]
+  },
+  "b": {
+   "type": "duo",
+   "h": "Pick the right driver",
+   "items": [
+    {
+     "t": "PCL",
+     "icon": "@laser",
+     "d": "Everyday office pages"
+    },
+    {
+     "t": "PostScript",
+     "icon": "@calibrate",
+     "d": "Design and publishing"
+    }
+   ]
+  },
+  "c": {
+   "type": "list",
+   "h": "Print settings",
+   "items": [
+    {
+     "t": "Duplex",
+     "icon": "@duplex",
+     "d": "Both sides"
+    },
+    {
+     "t": "Orientation",
+     "icon": "@duplex",
+     "d": "Tall or wide"
+    },
+    {
+     "t": "Trays",
+     "icon": "@trays",
+     "d": "Which paper to use"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "Printing nonsense?",
+   "items": [
+    {
+     "t": "Wrong driver",
+     "icon": "@laser",
+     "d": "Install the right one"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Remove all the tape"
+    },
+    {
+     "t": "PCL or PostScript"
+    },
+    {
+     "t": "Strange symbols: driver"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "A new printer just arrived. Here’s how to set it up right."
+  },
+  {
+   "s": "a",
+   "x": "Put it somewhere flat and dry, with space for air around it."
+  },
+  {
+   "s": "a",
+   "x": "Pull off all the tape and foam. Some of it hides inside."
+  },
+  {
+   "s": "a",
+   "x": "Connect it by USB for one PC, or Ethernet or Wi-Fi to share it."
+  },
+  {
+   "s": "a",
+   "x": "Then update its firmware."
+  },
+  {
+   "s": "b",
+   "x": "Now the driver. PCL is quick, and great for everyday office pages."
+  },
+  {
+   "s": "b",
+   "x": "PostScript is for design work. It keeps the layout exact on printers that support it."
+  },
+  {
+   "s": "c",
+   "x": "In the settings, duplex prints on both sides."
+  },
+  {
+   "s": "c",
+   "x": "Orientation is tall, called portrait, or wide, called landscape."
+  },
+  {
+   "s": "c",
+   "x": "And trays hold different paper, like letter and legal."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. It prints pages of strange symbols."
+  },
+  {
+   "s": "trap",
+   "x": "It’s usually not broken. It has the wrong driver."
+  },
+  {
+   "s": "end",
+   "x": "Clear the tape, pick the right driver, then set up the trays."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Item",
+   "What to know"
+  ],
+  "r": [
+   [
+    "Location",
+    "Flat, dry, near power and network, with space around the vents"
+   ],
+   [
+    "PCL",
+    "Printer Control Language. Fast, common in offices"
+   ],
+   [
+    "PostScript",
+    "Made by Adobe. Exact layout and graphics for design work"
+   ],
+   [
+    "Firmware",
+    "Software inside the printer. Get updates from the maker"
+   ],
+   [
+    "USB",
+    "Simple, for one computer"
+   ],
+   [
+    "Ethernet",
+    "Steady connection, good for sharing"
+   ],
+   [
+    "Wireless",
+    "Wi-Fi or Bluetooth, no cable"
+   ],
+   [
+    "Duplex",
+    "Prints on both sides"
+   ],
+   [
+    "Orientation",
+    "Portrait is tall, landscape is wide"
+   ],
+   [
+    "Tray settings",
+    "Match the paper size and type to each tray"
+   ],
+   [
+    "Quality",
+    "Draft saves ink. High looks best but is slower"
+   ]
+  ],
+  "t": [
+   "The driver must match both the printer and the operating system, like 64-bit Windows.",
+   "Asks for paper with a full tray? Check that the tray’s paper size matches the print job.",
+   "Big office printers are heavy. Get help to lift them."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A printer prints pages of random symbols after a new PC is set up. What is the likely cause?",
+   "o": [
+    "Low toner",
+    "Wrong paper",
+    "The wrong driver",
+    "A bad power cable"
+   ],
+   "a": 2,
+   "w": "The PC is sending a language the printer doesn’t understand."
+  },
+  {
+   "q": "An office wants to save paper. Which setting helps most?",
+   "o": [
+    "Duplex",
+    "Landscape",
+    "High quality",
+    "A second tray"
+   ],
+   "a": 0,
+   "w": "Duplex prints on both sides of each sheet."
+  },
+  {
+   "q": "A design studio needs pages to look exactly the same on different printers. Which driver type fits?",
+   "o": [
+    "PCL",
+    "SMB",
+    "Firmware",
+    "PostScript"
+   ],
+   "a": 3,
+   "w": "PostScript keeps the layout the same on printers that support it."
+  }
+ ]
+}

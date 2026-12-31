@@ -1,5 +1,6 @@
 // Checks every lesson and writes lessons.js, the archive the app reads. Fails on anything that breaks the house format.
 import fs from 'fs';
+const ICONS=fs.readFileSync('video/scenes.js','utf8').split('const IC=')[1].split('};')[0];
 const L=fs.readdirSync('lessons').filter(f=>f.endsWith('.json')).map(f=>JSON.parse(fs.readFileSync('lessons/'+f)));const bad=[];
 // the course plan: chapters, and every lesson in order
 const C=[];for(const l of fs.readFileSync('course.txt','utf8').split(/\r?\n/)){if(!l||l[0]==='#')continue;if(l.startsWith('== ')){const[k,n,w]=l.slice(3).split(' | ');C.push({exam:+k[0],n:+k[2],name:n,w:+w,l:[]});continue}const p=l.split(' | '),c=C.at(-1);if(p.length!==3||+p[0][0]!==c.n)bad.push('course.txt: '+l);c.l.push({id:`core${c.exam}-${p[0]}`,s:p[0].split('-')[0],title:p[1],covers:p[2]})}
@@ -14,7 +15,8 @@ for(const d of L){const e=m=>bad.push(d.id+': '+m),v=`lib/${d.id}.mp4`;
  for(const k of['title','lines','notes','quiz'])if(!d[k])e('no '+k);
  for(const l of d.lines)if(l.x.length>90)e('caption over 90 characters: '+l.x);
  if(!d.film){const o=[...new Set(d.lines.map(l=>l.s))];if(o[0]!=='hook'||o.at(-1)!=='end'||!o.includes('trap'))e('must open with hook, have a trap and close with end');for(const s of o)if(!d.scenes[s])e('no scene '+s)}
- for(const m of JSON.stringify(d.scenes||{}).matchAll(/"icon":"@([^"]+)"/g))if(!fs.existsSync(`video/pics/${m[1]}.webp`))e('no picture '+m[1]);
+ for(const m of JSON.stringify([d.scenes,d.lines]).matchAll(/"icon":"([a-z0-9]+)"/g))if(!new RegExp(`[{,]${m[1]}:'`).test(ICONS))e('no icon '+m[1]);
+ for(const m of JSON.stringify([d.scenes,d.lines]).matchAll(/"icon":"@([^"]+)"/g))if(!fs.existsSync(`video/pics/${m[1]}.webp`))e('no picture '+m[1]);
  if(!(TAG[d.id]?.length>=3&&TAG[d.id].length<=5))e('needs 3 to 5 tags in tags.txt');
  if(d.quiz.length!==3)e('needs 3 questions');for(const q of d.quiz)if(q.o.length!==4||!(q.a>=0&&q.a<4)||!q.w)e('bad question: '+q.q);
  for(const r of d.notes.r)if(r.length!==d.notes.c.length)e('notes row does not fit: '+r[0]);

@@ -1,0 +1,238 @@
+{
+ "id": "core1-3.7-sharing",
+ "exam": 1,
+ "s": "3.7",
+ "title": "Shared printers and scanning",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "One printer, 40 people",
+   "items": [
+    {
+     "t": "Share",
+     "icon": "@printserver"
+    },
+    {
+     "t": "Badge",
+     "icon": "@badge"
+    },
+    {
+     "t": "Scan",
+     "icon": "@scanfly"
+    }
+   ]
+  },
+  "a": {
+   "type": "chat",
+   "h": "Priya",
+   "sub": "online"
+  },
+  "b": {
+   "type": "chat",
+   "h": "Priya",
+   "sub": "online"
+  },
+  "trap": {
+   "type": "chat",
+   "h": "Priya",
+   "sub": "online"
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "Print server: many users"
+    },
+    {
+     "t": "Badge: prints wait for you"
+    },
+    {
+     "t": "SMB: scan to a folder"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "One printer, forty people. Let’s keep it fair and private."
+  },
+  {
+   "s": "a",
+   "x": "Can everyone use the printer that’s plugged into my PC?",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "Yes, share it. But your PC has to stay on.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Printer share",
+    "icon": "@laser"
+   }
+  },
+  {
+   "s": "a",
+   "x": "For a whole office, use a print server. It handles everyone’s jobs.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Print server",
+    "icon": "@printserver"
+   }
+  },
+  {
+   "s": "b",
+   "x": "People keep taking my pages by mistake!",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "Use secured prints. Your job waits until you sign in or tap your badge.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Badging",
+    "icon": "@badge"
+   }
+  },
+  {
+   "s": "b",
+   "x": "Audit logs also show who printed what, and when.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Audit logs",
+    "icon": "@lockpage"
+   }
+  },
+  {
+   "s": "b",
+   "x": "Can I scan a big stack of pages to our shared folder?",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "Yes. Load them in the document feeder, and scan to SMB.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Feeder and SMB",
+    "icon": "@adf"
+   }
+  },
+  {
+   "s": "trap",
+   "x": "Great! So I’ll put my old photos and a book in the feeder too.",
+   "who": "them"
+  },
+  {
+   "s": "trap",
+   "x": "Please don’t! It can jam or tear them. Lay those on the flat glass.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Flatbed",
+    "icon": "@flatbed"
+   }
+  },
+  {
+   "s": "end",
+   "x": "Share with a print server, protect with badges, and scan with care."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Feature",
+   "What to know"
+  ],
+  "r": [
+   [
+    "Printer share",
+    "One PC shares its printer. That PC must be on"
+   ],
+   [
+    "Print server",
+    "A server or device that manages printers and jobs for many people"
+   ],
+   [
+    "User authentication",
+    "Sign in with a PIN or password before printing"
+   ],
+   [
+    "Badging",
+    "Tap an ID card to sign in"
+   ],
+   [
+    "Audit logs",
+    "A record of who printed, copied or scanned"
+   ],
+   [
+    "Secured prints",
+    "Jobs are held until you’re at the printer"
+   ],
+   [
+    "Scan to email",
+    "Sends the scan as an attachment"
+   ],
+   [
+    "Scan to SMB",
+    "Saves the scan in a shared network folder"
+   ],
+   [
+    "Scan to cloud",
+    "Saves to an online storage service"
+   ],
+   [
+    "ADF",
+    "Automatic document feeder. Takes a stack of loose pages"
+   ],
+   [
+    "Flatbed",
+    "Glass plate for books, photos and fragile pages"
+   ]
+  ],
+  "t": [
+   "If scan to SMB stops working, check whether the password on the scanner’s account changed.",
+   "Take out staples and clips before using the feeder.",
+   "Office printers can store copies of pages. Wipe the storage before you get rid of one."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Staff print private papers, and others pick them up by mistake. What helps most?",
+   "o": [
+    "A faster printer",
+    "Badge release for print jobs",
+    "Duplex printing",
+    "A second tray"
+   ],
+   "a": 1,
+   "w": "Jobs wait until the owner is at the printer and signs in."
+  },
+  {
+   "q": "A user shares a USB printer from a PC. In the evening, nobody can print. What is the most likely cause?",
+   "o": [
+    "The toner is cold",
+    "The feeder is empty",
+    "The scan folder is full",
+    "The PC is turned off"
+   ],
+   "a": 3,
+   "w": "A printer shared from a PC only works while that PC is on."
+  },
+  {
+   "q": "Where should you scan an old, fragile photo?",
+   "o": [
+    "On the flatbed",
+    "In the ADF",
+    "In the paper tray",
+    "Through the duplexer"
+   ],
+   "a": 0,
+   "w": "The feeder’s rollers can bend or tear it. The glass is safe."
+  }
+ ]
+}

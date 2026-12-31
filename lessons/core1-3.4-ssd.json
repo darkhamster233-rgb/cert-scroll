@@ -1,0 +1,224 @@
+{
+ "id": "core1-3.4-ssd",
+ "exam": 1,
+ "s": "3.4",
+ "title": "SSDs without the confusion",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "M.2, SATA or NVMe?",
+   "items": [
+    {
+     "t": "M.2",
+     "icon": "@m2"
+    },
+    {
+     "t": "2.5 inch",
+     "icon": "@ssd25"
+    },
+    {
+     "t": "mSATA",
+     "icon": "@msata"
+    }
+   ]
+  },
+  "a": {
+   "type": "tier",
+   "h": "Fastest drives",
+   "items": [
+    {
+     "t": "NVMe on PCIe",
+     "icon": "@m2",
+     "tier": "S",
+     "d": "Gigabytes a second"
+    },
+    {
+     "t": "SAS",
+     "icon": "@ssd25",
+     "tier": "A",
+     "d": "SAS SSDs, in servers"
+    },
+    {
+     "t": "SATA SSD",
+     "icon": "@ssd25",
+     "tier": "B",
+     "d": "About 550 MB/s"
+    },
+    {
+     "t": "Hard drive",
+     "icon": "@hdd35",
+     "tier": "D",
+     "d": "Moving parts"
+    }
+   ]
+  },
+  "b": {
+   "type": "duo",
+   "h": "Shape is not speed",
+   "items": [
+    {
+     "t": "M.2",
+     "icon": "@m2",
+     "d": "NVMe or SATA inside"
+    },
+    {
+     "t": "mSATA",
+     "icon": "@msata",
+     "d": "Older, SATA only"
+    }
+   ]
+  },
+  "trap": {
+   "type": "trap",
+   "h": "It fits, but no drive?",
+   "items": [
+    {
+     "t": "Wrong type",
+     "icon": "@m2",
+     "d": "Check the slot"
+    }
+   ]
+  },
+  "end": {
+   "type": "end",
+   "h": "Remember",
+   "items": [
+    {
+     "t": "NVMe: fast language"
+    },
+    {
+     "t": "M.2: just a shape"
+    },
+    {
+     "t": "Check what the slot takes"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "SSD names are confusing. Let’s rank them, then clear it up."
+  },
+  {
+   "s": "a",
+   "x": "NVMe uses PCIe lanes, straight to the CPU or chipset. Fastest by far."
+  },
+  {
+   "s": "a",
+   "x": "SAS is made for servers. It’s quick, tough, and works around the clock."
+  },
+  {
+   "s": "a",
+   "x": "SATA SSDs reach about 550 megabytes a second. Still great for old PCs."
+  },
+  {
+   "s": "a",
+   "x": "And the hard drive, with its spinning parts, comes last."
+  },
+  {
+   "s": "b",
+   "x": "Now, M.2 is only a shape. Inside, it can be NVMe or SATA."
+  },
+  {
+   "s": "b",
+   "x": "mSATA is an older card shape, and it’s SATA only."
+  },
+  {
+   "s": "trap",
+   "x": "Here’s the trap. Your M.2 drive fits, but the computer can’t see it."
+  },
+  {
+   "s": "trap",
+   "x": "The slot may only take NVMe, or only SATA. Check the manual first."
+  },
+  {
+   "s": "end",
+   "x": "NVMe is the speed, M.2 is the shape, and the slot decides."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Name",
+   "What it is",
+   "Good to know"
+  ],
+  "r": [
+   [
+    "SATA",
+    "Interface",
+    "Up to 6 Gbps, about 550 MB/s in real use"
+   ],
+   [
+    "NVMe",
+    "Protocol made for SSDs",
+    "Runs over PCIe. Several times faster than SATA"
+   ],
+   [
+    "PCIe",
+    "The lanes that carry the data",
+    "Each new generation about doubles the speed"
+   ],
+   [
+    "SAS",
+    "Interface for servers",
+    "SAS ports usually accept SATA drives. SATA ports don’t accept SAS drives"
+   ],
+   [
+    "M.2",
+    "Form factor (shape)",
+    "Can be SATA or NVMe"
+   ],
+   [
+    "mSATA",
+    "Form factor (shape)",
+    "Older than M.2. SATA only"
+   ],
+   [
+    "2.5-inch",
+    "Form factor (shape)",
+    "Usually a SATA SSD with two cables"
+   ]
+  ],
+  "t": [
+   "M.2 sizes are named by width and length: 2280 is 22 mm wide and 80 mm long.",
+   "Notches, called keys, help show what a card supports. M key is common for NVMe.",
+   "Swapping a hard drive for any SSD is one of the best upgrades for an old PC."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "An old laptop has only a 2.5-inch SATA bay. Which drive can replace its hard drive?",
+   "o": [
+    "An M.2 NVMe SSD",
+    "A 2.5-inch SATA SSD",
+    "A SAS drive",
+    "A 3.5-inch drive"
+   ],
+   "a": 1,
+   "w": "The shape and the interface both have to match the bay."
+  },
+  {
+   "q": "Which statement about M.2 is true?",
+   "o": [
+    "It’s always NVMe",
+    "It’s a kind of RAM",
+    "It’s a shape, and can be SATA or NVMe",
+    "It only works in servers"
+   ],
+   "a": 2,
+   "w": "M.2 is a form factor. The drive inside can use either interface."
+  },
+  {
+   "q": "Which one gives the highest speed in a modern PC?",
+   "o": [
+    "NVMe SSD",
+    "SATA SSD",
+    "mSATA SSD",
+    "7,200 RPM hard drive"
+   ],
+   "a": 0,
+   "w": "NVMe uses PCIe lanes, so it isn’t held back by SATA’s limit."
+  }
+ ]
+}

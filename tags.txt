@@ -14,7 +14,25 @@ core1-2.5-devices: Switch, Router, Access point, PoE, ONT
 core1-2.6-addresses: Private IP, Public IP, APIPA, Loopback, Subnet mask
 core1-2.7-internet: Fiber, DSL, WISP, LAN, WAN
 core1-2.8-tools: Crimper, Punchdown tool, Toner probe, Loopback plug, Network tap
+core1-3.1-panels: IPS, TN, VA, OLED, Digitizer
+core1-3.1-specs: Resolution, Pixel density, Refresh rate, Color gamut
+core1-3.2-copper: Cat 6a, Plenum, STP, RJ45, T568B
+core1-3.2-fiber: Single-mode, Multimode, ST, SC, LC
+core1-3.2-video: DisplayPort, HDMI, DVI, VGA, USB-C
+core1-3.2-peripheral: USB 3.0, SATA, Molex, DB9, Thunderbolt
+core1-3.3-ram: DIMM, SODIMM, DDR5, ECC, Dual channel
+core1-3.4-hdd: RPM, 2.5-inch, 3.5-inch, Optical drive
+core1-3.4-ssd: NVMe, M.2, mSATA, SAS, PCIe
 core1-3.4-raid: RAID, Striping, Mirroring, Parity, Backup
+core1-3.5-boards: ATX, Mini-ITX, PCIe, Header
+core1-3.5-cpu: Socket, x64, ARM, Core, Virtualization
+core1-3.5-bios: UEFI, Secure Boot, TPM, HSM, Boot order
+core1-3.5-cards: Capture card, NIC, Heat sink, Thermal paste
+core1-3.6-psu: PSU, Wattage, 80 Plus, Modular, Redundant PSU
+core1-3.7-setup: PCL, PostScript, Firmware, Duplex, Orientation
+core1-3.7-sharing: Print server, Badging, Audit log, ADF, SMB
+core1-3.8-laser: Toner, Fuser, Maintenance kit, Calibration
+core1-3.8-printers: Inkjet, Printhead, Thermal printer, Impact printer, Multipart paper
 core2-1.5-commands: ipconfig, ping, sfc, chkdsk, gpupdate
 core2-2.4-malware: Trojan, Ransomware, Rootkit, Keylogger, Fileless malware
 core2-2.5-social: Phishing, Vishing, Tailgating, Whaling, Evil twin
@@ -109,3 +127,85 @@ Quarantine | Cutting an infected computer off from the network and others, so th
 System Restore | A Windows feature that returns system files and settings to an earlier point. Malware can hide in old points.
 Safe mode | Starts Windows with only the basic drivers and services, which makes problems easier to fix.
 Reimage | Wiping a computer and putting a clean copy of the whole system on it.
+IPS | In-plane switching. An LCD type with good color that looks right from wide angles.
+TN | Twisted nematic. An LCD type that’s cheap and fast, but looks washed out from the side.
+VA | Vertical alignment. An LCD type with deeper blacks than IPS. Fast, dark scenes can smear.
+OLED | Organic light-emitting diode. Every pixel makes its own light, so black is really black.
+Digitizer | The layer in a touch screen that senses your finger or pen. It can fail while the picture still works.
+Resolution | How many pixels a screen has, across by down, like 1920 x 1080.
+Pixel density | How tightly pixels are packed, in pixels per inch. Higher looks sharper.
+Refresh rate | How many times a second a screen updates its picture, in hertz (Hz).
+Color gamut | The range of colors a screen can show, like sRGB.
+Cat 6a | Copper network cable that carries 10 gigabits per second up to 100 meters.
+Plenum | Cable with a jacket that gives off less smoke and flame, for spaces that move air above ceilings.
+STP | Shielded twisted pair. Network cable with foil or braid that blocks electrical noise.
+RJ45 | The common plug on network cables, with eight contacts.
+T568B | One of two standard wire orders for network plugs. Use the same one at both ends.
+Single-mode | Fiber with a very thin core. Light takes one path, so it reaches many kilometers.
+Multimode | Fiber with a wider core. Light takes many paths, so it suits shorter runs inside buildings.
+ST | Straight tip. A round fiber connector that you push in and twist.
+SC | Subscriber connector. A square fiber connector that clicks in.
+LC | Lucent connector. A small fiber connector with a latch, common on modern gear.
+DisplayPort | A digital cable for picture and sound, common on computer monitors.
+HDMI | A digital cable for picture and sound, found on nearly every TV.
+DVI | An older video plug with two screws. Can be digital or analog, and usually has no sound.
+VGA | An old analog video plug, usually blue, with 15 pins. No sound.
+USB 3.0 | USB at up to 5 gigabits per second. Ports are often blue on the inside.
+SATA | The common way to connect hard drives and many SSDs inside a computer.
+Molex | A four-pin plug that brings power to older drives and fans. It carries no data.
+DB9 | A nine-pin connector for serial cables, found on older gear and some network devices.
+Thunderbolt | A very fast connection. Version 3 and later use the USB-C plug, marked with a small lightning bolt.
+DIMM | A full-size memory stick for desktops and servers.
+DDR5 | The fifth generation of DDR memory. Each generation has its notch in a different place, so they don’t mix.
+ECC | Error-correcting code. Memory that finds and fixes small errors, common in servers.
+Dual channel | Two memory sticks working side by side, so more data moves at once.
+RPM | Revolutions per minute. How fast a hard drive’s disks spin.
+2.5-inch | The drive size used in laptops, and by many SATA SSDs.
+3.5-inch | The standard size of a desktop hard drive.
+Optical drive | A drive that uses a laser to read discs like CDs, DVDs and Blu-rays.
+NVMe | A fast way for SSDs to talk to the computer, using PCIe lanes. Several times faster than SATA.
+M.2 | A small card shape for SSDs and Wi-Fi cards. An M.2 SSD can be SATA or NVMe.
+mSATA | An older SSD card shape that only uses SATA.
+SAS | Serial Attached SCSI. A drive connection made for servers that run all day.
+PCIe | Fast slots and lanes on a motherboard for graphics cards, SSDs and other cards.
+ATX | The full-size motherboard shape, with up to seven expansion slots.
+Mini-ITX | A tiny motherboard, 170 mm on each side, with one expansion slot.
+Header | A small group of pins on a motherboard for case buttons, lights, front USB or fans.
+Socket | The place on a motherboard where the CPU sits. The CPU and socket must match.
+x64 | 64-bit processors, found in most PCs today. They can use far more than 4 GB of memory.
+ARM | A power-saving kind of processor, found in phones, tablets and some laptops.
+Core | One worker inside a CPU. More cores can do more jobs at once.
+Virtualization | Running extra computers, called virtual machines, inside one real computer.
+UEFI | The modern replacement for BIOS. It starts the computer before the operating system loads.
+Secure Boot | A UEFI setting that only lets trusted, signed software load at startup.
+TPM | Trusted Platform Module. A security chip in a computer that keeps encryption keys safe.
+HSM | Hardware security module. A dedicated device that stores encryption keys, often for a whole company.
+Boot order | The list of devices a computer tries to start from, in order.
+Capture card | A card or box that records video coming in from a console or camera.
+NIC | Network interface card. It connects a computer to a wired or wireless network.
+Heat sink | Metal fins that pull heat away from a chip.
+Thermal paste | Soft paste between a chip and its cooler. It fills tiny gaps so heat can escape.
+PSU | Power supply unit. It turns wall power into the 12, 5 and 3.3 volts a PC needs.
+Wattage | How much power a supply can give. Add up your parts, then leave some room.
+80 Plus | A label for power supplies that waste less power as heat. Levels go from basic to Titanium.
+Modular | A power supply with cables you can detach, so you only use the ones you need.
+Redundant PSU | Two power supplies in one server, so it stays on if one fails.
+PCL | Printer Control Language. A common, fast printer language for everyday office pages.
+PostScript | A printer language made by Adobe. It keeps design pages looking the same on different printers.
+Firmware | Software stored inside a device, like a printer or router. Updates fix bugs and security holes.
+Duplex | Printing on both sides of the paper.
+Orientation | Which way a page is turned. Portrait is tall and landscape is wide.
+Print server | A server or device that manages printers and print jobs for many people.
+Badging | Tapping an ID card to sign in, so your pages only print when you’re there.
+Audit log | A record of who did what, and when. On a printer, who printed, copied or scanned.
+ADF | Automatic document feeder. It pulls a stack of loose pages through a scanner.
+SMB | Server Message Block. The way Windows shares folders and printers on a network.
+Toner | The fine powder a laser printer melts onto paper.
+Fuser | The hot rollers in a laser printer that melt toner onto the page. Let it cool before you touch it.
+Maintenance kit | Replacement parts for a laser printer, such as a fuser and rollers, fitted after many pages.
+Calibration | Adjusting a printer so its colors look right and line up.
+Inkjet | A printer that sprays tiny drops of liquid ink.
+Printhead | The part that puts ink on paper. In an inkjet it sprays. In an impact printer it hits a ribbon.
+Thermal printer | A printer that uses heat to darken special paper. Common for receipts.
+Impact printer | A printer that hits an ink ribbon with pins. It can print through several copies.
+Multipart paper | Paper with several layers, so one print makes copies.

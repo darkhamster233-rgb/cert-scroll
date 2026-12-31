@@ -25,7 +25,7 @@
 2.8-tools | The network tool bag | crimper; stripper; Wi-Fi analyzer; toner probe; punchdown tool; cable tester; loopback plug; network tap
 == 1.3 | Hardware | 25
 3.1-panels | Which screen is it? | LCD: IPS, TN and VA; OLED; Mini-LED; touch screen and digitizer; inverter
-3.1-specs | Reading a monitor's specs | pixel density; refresh rate; resolution; color gamut
+3.1-specs | Reading a monitor’s specs | pixel density; refresh rate; resolution; color gamut
 3.2-copper | Copper network cables | cable categories; T568A and T568B; coaxial; shielded and unshielded; direct burial; plenum; RJ11, RJ45, F-type and punchdown block
 3.2-fiber | Fiber cables | single-mode; multimode; ST, SC and LC connectors
 3.2-video | Video cables | HDMI; DisplayPort; DVI; VGA; USB-C; adapters
