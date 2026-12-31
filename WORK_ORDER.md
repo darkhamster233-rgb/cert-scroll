@@ -9,7 +9,7 @@ Live: https://darkhamster233-rgb.github.io/cert-scroll/ (every push to `main` go
 
 ## What exists
 - Feed of 500+ Core 1 cards, five bosses, a port drill, a mock exam, friend challenges by link, offline use, install on phone and computer
-- Nine narrated lessons of 30 to 41 seconds, five for Core 1 and four for Core 2, each with notes and three questions
+- Narrated lessons of 30 to 60 seconds, each with notes and three questions. `npm run check` says how many are done
 - One pipeline that makes every video look and sound the same: `make-lesson.sh`
 
 ## What the owner has decided
@@ -22,7 +22,7 @@ Live: https://darkhamster233-rgb.github.io/cert-scroll/ (every push to `main` go
 ## Set up the PC (Windows)
 1. Work in a clone of this repository in its own folder, outside any other project. Don't touch other projects on this computer.
 2. Check for Git, Node, Python, ffmpeg and Git Bash (the `.sh` files need it). Say what is missing and ask before installing.
-3. Run `npm install`, `npx playwright install chromium` and `pip install -r requirements.txt`.
+3. Run `./setup.sh`.
 4. Check that you can push: `git push --dry-run`.
 5. Prove the pipeline works before changing it. Rebuild one lesson that exists, look at the frames, then restore the committed file.
 
@@ -48,7 +48,7 @@ Rules for images:
 ## Job 2: more lessons
 The full plan is `course.txt`, taken from version 4.0 of both objectives documents. Make lessons in that order, one whole chapter at a time, starting with Core 1 chapter 1. A lesson must cover every term in its row, and gets 3 to 5 hashtags with definitions in `tags.txt`. The app shows unmade lessons as "Not made yet".
 
-Mix the video styles inside every chapter, so the feed never looks the same twice: the normal look, `tier`, `guess` and `chat` scenes, and `"look":"space"` for a few. They live in `video/looks.js`. Newer ones are in `video/fresh.js`: `zoom` (one endless zoom), `inside` (a dark cutaway with layers), `stack`, `swipe` (profile cards), `split` (who does the work), `receipt`, `race` (bars on a track), `board` (airport board), `chalk` (a blackboard) and `story` (a cartoon with Pip, Max and the crook, see lessons 4.2 and 2.4). What popular shorts share: open on something odd in the first second, change the picture every 2 to 4 seconds, keep the camera moving, end on a twist. Borrow the format only; characters, art and scripts are always our own.
+Every chapter needs at least five video formats, and many lessons should tell a real situation. The formats and rules are in `video/FORMATS.md`.
 
 After the lessons are done, the owner wants a study guide area that prepares people for the real exam.
 

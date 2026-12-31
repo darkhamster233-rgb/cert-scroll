@@ -3,3 +3,5 @@
 *.png binary
 *.webp binary
 *.woff2 binary
+# both sides add lines to the end of this file, so keep both
+tags.txt merge=union
