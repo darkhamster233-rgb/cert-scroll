@@ -307,7 +307,7 @@ const BOARD={
 cards(S){const it=S.it,n=it.length,B=bar(S),pk=!B.h,y=pk?(n>2?500:470):B.y,H=pk?(n>2?360:400):Math.min(n>2?420:480,B.H),g=n>2?12:20,w=Math.min(n==1?360:320,(588-g*(n-1))/n),x0=360-(w*n+g*(n-1))/2,off=S.off;
  return cam((pk?peek(S,y+20):B.h)+it.map((o,i)=>pop(o.at,bob(face(x0+i*(w+g),y,w,H,tone(o,i,off),o),4,2.500,i*1.500),x0+i*(w+g)+w/2,y+H/2,'up')).join('')+(S.chain?it.slice(1).map((o,i)=>arrow(x0+(i+1)*(w+g)-g/2,y+H*.5,0,o.at+.1)).join(''):''),.3)},
 rows(S){const it=S.it,n=it.length,B=bar(S),pk=!B.h&&S.v2,y0=pk?470:B.h?B.y:n>3?210:250,Hh=(pk?400:B.h?Math.min(B.H,n*190):n>3?650:560),g=14,h=Math.min(178,(Hh-g*(n-1))/n);
- return cam((pk?peek(S,y0+16):B.h)+it.map((o,i)=>{const y=y0+i*(h+g),ic=h-20,x=66+ic+30,m=588-ic-30-24,tb=block(o.t,m,o.d?h*.5:h*.8,o.d?60:64),db=o.d?block(o.d,m,h*.38,38,700,1):null,ty=o.d?y+h*.3:y+h/2;const on=f=>`<rect x="66" y="${y}" width="588" height="${h}" rx="${Math.min(34,h*.28)}" fill="${f?I:'#fff'}"/><rect x="76" y="${y+10}" width="${ic}" height="${ic}" rx="24" fill="${tone(o,i,S.off)}"/>${art(o.i,76+ic/2,y+10+ic/2,ic*.84,o.f)}${lines(tb,x,ty,900,f?'#fff':I,'start')}${db?lines(db,x,y+h*.72,700,f?'#fff':I,'start'):''}`;
+ return cam((pk?peek(S,y0+16)+`<rect x="48" y="${y0-16}" width="624" height="${it.length*(h+g)-g+32}" rx="44" fill="#ece4f4" stroke="${I}" stroke-width="10"/>`:B.h)+it.map((o,i)=>{const y=y0+i*(h+g),ic=h-20,x=66+ic+30,m=588-ic-30-24,tb=block(o.t,m,o.d?h*.5:h*.8,o.d?60:64),db=o.d?block(o.d,m,h*.38,38,700,1):null,ty=o.d?y+h*.3:y+h/2;const on=f=>`<rect x="66" y="${y}" width="588" height="${h}" rx="${Math.min(34,h*.28)}" fill="${f?I:'#fff'}"/><rect x="76" y="${y+10}" width="${ic}" height="${ic}" rx="24" fill="${tone(o,i,S.off)}"/>${art(o.i,76+ic/2,y+10+ic/2,ic*.84,o.f)}${lines(tb,x,ty,900,f?'#fff':I,'start')}${db?lines(db,x,y+h*.72,700,f?'#fff':I,'start'):''}`;
   return pop(o.at,`<g data-on="${o.at.toFixed(2)},${(it[i+1]?it[i+1].at:1e6).toFixed(2)}">${on(1)}</g><g data-off="${o.at.toFixed(2)},${(it[i+1]?it[i+1].at:1e6).toFixed(2)}">${on(0)}</g>`,360,y+h/2,'left')+(S.chain&&i?arrow(66+10+ic/2,y-g/2,90,o.at+.1).replace(/r="34"/,'r="24"').replace('stroke-width="8"','stroke-width="6"').replace('M-14 0H12M2-12L14 0 2 12','M-10 0H8M0-9L9 0 0 9'):'')}).join(''),.3)},
 // two halves of the screen
 split(S){const it=S.it,q=S.q,off=S.off,mid=505,f=[tone(it[0],0,off),tone(it[1],1,off)];if(f[0]==f[1])f[1]='#fff';return it.map((o,i)=>{const cy_=i?700:318,L=i%2,ix=L?510:206,tb=block(o.t,310,o.d?110:170,76),db=o.d?block(o.d,310,100,40,700,1.040):null,tx0=L?66:344,H=tb.L.length*tb.z+(db?db.L.length*db.z*1.040+10:0),y=cy_-H/2,edge=i?`M-3000 ${mid+200}L3720 ${mid-200}V2800H-3000Z`:`M-3000-1500H3720V${mid-200}L-3000 ${mid+200}Z`;
@@ -464,5 +464,7 @@ const LI=new Map(Toon.list.map(q=>[q.id,q]));Toon.get=id=>LI.get(id)||null;
 Toon.files=FILES;// every sound file, for saving offline
 Toon.pics=(window.TOONS&&TOONS.pics||[]).map(q=>`video/pics/${q}.webp`);// every picture the clips use
 Toon.draw=(id,o)=>pics(BY.get(id),BY.get(id).plan[o]);
+// head and shoulders of one character, for the rest of the app
+Toon.bust=(id,m='ok')=>{if(id!='ohm'&&!CAST[id])return'';const y=hyOf(id)-172;return `<svg class="bust tn" viewBox="-138 ${y+6} 276 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${chr(id,m)}</svg>`};
 window.Toon=Toon;
 })();

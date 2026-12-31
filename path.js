@@ -104,7 +104,7 @@ window.makePath=h=>{
     const nx=after(c,n,x.key),opt={nextLabel:nx.label.replace(/^Next: /,'')};
     remember(c,n);const from=back,list=!!pan;drop();
     // the host has drawn a new map by the time this runs. No value means they went back without finishing
-    opt.onDone=v=>{if(x.k==='sim')h.show('learn');back=from;if(v!=null)after(c,n,x.key).go();else if(list)sheet(c,n);else refocus()};
+    opt.onDone=v=>{h.show('learn');back=from;if(v!=null)after(c,n,x.key).go();else if(list)sheet(c,n);else refocus()};
     if(x.k==='lesson')h.openLesson(x.id,opt);else h.openSim(x.id,opt)}
   const beaten=(c,d)=>!!(S().boss||{})[gd(c,d)];
   const who=(c,d)=>((h.BOSS||{})[gd(c,d)]||['Chapter boss'])[0];
@@ -112,7 +112,7 @@ window.makePath=h=>{
 
   /* ---------- the map ---------- */
   function hero(c,td){
-    const wk=Object.keys(MISS()).length,left=!td&&DATA(c).some(s=>steps(c,s).some(x=>!x.done)),e=document.createElement('section');e.className='rm-hero';
+    const wk=Object.values(MISS()).filter(x=>x.c==h.exam()).length,left=!td&&DATA(c).some(s=>steps(c,s).some(x=>!x.done)),e=document.createElement('section');e.className='rm-hero';
     const sub=!td?(left?'The stops you skipped are still on the map.':'Keep sharp with the boss fights and the mock exam.'):td.k==='sim'?'Try what you just learned with your own hands.':td.k==='round'?'New words, then quick questions.':td.sub+'.';
     e.innerHTML=`<div class="rm-hin"><p class="rm-hk">${td?`<b class="rm-tag">${esc(td.tag)}</b><span>${td.s.n} ${esc(td.s.t)}</span>`:`<b class="rm-tag">Core ${c}</b>`}</p><div class="rm-htx"><h2 class="rm-h1">${td?esc(td.t):'You finished Core '+c}</h2><p class="rm-hs">${esc(sub)}</p></div><div class="rm-hm">${h.mascot(td?gd(c,td.s.n[0]):3,td?'':'good')}</div><div class="rm-hb">${td?'<button class="rm-btn rm-ink" data-a="cont">Continue</button>':''}${td&&td.k==='sim'?'<button class="rm-btn" data-a="skip">Skip for now</button>':''}${wk?`<button class="rm-btn" data-a="weak">Fix ${plural(wk,'weak spot')}</button>`:''}</div></div>`;
     return e}
@@ -251,7 +251,7 @@ window.makePath=h=>{
     const g=G,p=g.total?Math.round(g.right/g.total*100):100,win=g.mode!=='quiz'||g.lives>0,P=PR();let head,msg,nx,re='Go again';stopClip();
     if(g.mode==='round'){P[g.key]=1;g.xp+=15;h.addXp(15);head='Round done';msg=!g.wrong.length?'No misses. Clean run.':g.fixed?`You fixed ${g.fixed} of ${plural(g.wrong.length,'miss').replace('misss','misses')} on the second try.`:'The ones you missed are saved in your weak spots.'}
     else if(g.mode==='quiz'){const best=win?p:0;P[g.key]=Math.max(+P[g.key]||0,best);head=win?'Quiz passed':'Not yet';msg=win?`You kept ${plural(g.lives,g.lives===1?'life':'live')}.`:'You lost all three lives. Look over the misses, then try again.'}
-    else{const left=Object.keys(MISS()).length;head=left?'Good work':'All fixed';msg=left?`${plural(left,'weak spot')} left to fix.`:'You have no weak spots left.';nx=left?{label:'Fix more',go:weak}:{label:'Back to the map',go:()=>leave()};re=''}
+    else{const left=Object.values(MISS()).filter(x=>x.c==h.exam()).length;head=left?'Good work':'All fixed';msg=left?`${plural(left,'weak spot')} left to fix.`:'You have no weak spots left.';nx=left?{label:'Fix more',go:weak}:{label:'Back to the map',go:()=>leave()};re=''}
     h.save();h.hud&&h.hud();nx=nx||after(g.c,g.n,g.key);
     const main=win?nx:{label:'Try again',go:g.redo},two=win?(nx.alt||(re&&{label:re,go:g.redo})):nx,W=g.wrong;
     const e=panel('rm-play rm-end',head,g.c,g.n);G=null;
