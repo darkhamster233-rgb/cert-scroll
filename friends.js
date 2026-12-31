@@ -1,6 +1,7 @@
 // Friends: ten questions each, sent as a link or a code. No server, no accounts: the code itself carries the result.
 window.makeFriends=({$,el,btn,shuf,S:getS,save,hud,show,mascot,COL,DN,DECK,LES,xp,lvl,streak,paint,sfx,burst,today,iso,dnum,why,WEB,box})=>{
 const Q2=LES.filter(l=>l.exam===2).flatMap(l=>l.quiz.map((q,n)=>({...q,id:l.id+'.'+n,s:l.s,k:'quiz',two:1})));
+Q2.push(...window.PLUSDECK.cards[2].filter(c=>c.k==='quiz'&&c.o.length===4).map(c=>({...c,two:1})));
 const ask=c=>['quiz','ticket'].includes(c.k)&&c.o?.length===4,POOL=DECK.filter(ask),IDS=Object.fromEntries([...POOL,...Q2].map(c=>[c.id,c]));
 const TOP={0:'Core 1 mix',...DN,9:'Core 2 mix'},bank=t=>t==9?Q2:t==0?POOL:POOL.filter(c=>+c.s[0]===+t);
 const S=getS;let topic=0,inv=null,G=null,tick=0,note='';
