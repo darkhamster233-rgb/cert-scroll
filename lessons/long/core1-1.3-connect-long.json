@@ -66,6 +66,24 @@
   "net": {
    "type": "call"
   },
+  "data": {
+   "type": "steps",
+   "h": "Why switch data off?",
+   "items": [
+    {
+     "t": "Settings",
+     "d": "Under mobile or cellular"
+    },
+    {
+     "t": "Abroad",
+     "d": "Roaming can cost extra"
+    },
+    {
+     "t": "One app",
+     "d": "Each can have its own switch"
+    }
+   ]
+  },
   "pair": {
    "type": "steps",
    "h": "Pair a headset",
@@ -113,6 +131,20 @@
   },
   "map": {
    "type": "call"
+  },
+  "loc": {
+   "type": "steps",
+   "h": "Who may know where you are?",
+   "items": [
+    {
+     "t": "The whole phone",
+     "d": "One location switch"
+    },
+    {
+     "t": "Each app",
+     "d": "Always, while using, or never"
+    }
+   ]
   },
   "trap": {
    "type": "guess",
@@ -236,6 +268,21 @@
    "who": "me"
   },
   {
+   "s": "data",
+   "x": "Where’s the cellular one? Often under mobile network, or cellular.",
+   "show": 1
+  },
+  {
+   "s": "data",
+   "x": "Why turn it off? Abroad, you use another carrier’s network. That roaming can cost extra.",
+   "show": 2
+  },
+  {
+   "s": "data",
+   "x": "On many phones, you can also switch it off for just one hungry app.",
+   "show": 3
+  },
+  {
    "s": "pair",
    "x": "Next, his new headset. Step one, turn on Bluetooth on the phone."
   },
@@ -288,6 +335,16 @@
     "t": "Towers: quick, less exact",
     "icon": "@celltower"
    }
+  },
+  {
+   "s": "loc",
+   "x": "Location has its own switch, too. Turn it off, and the map can’t follow you.",
+   "show": 1
+  },
+  {
+   "s": "loc",
+   "x": "And every app has to ask. You can say always, only while using it, or never.",
+   "show": 2
   },
   {
    "s": "trap",
@@ -348,6 +405,14 @@
    [
     "Cellular location",
     "Location from nearby towers. Less exact"
+   ],
+   [
+    "Roaming",
+    "Using another carrier’s network, for example abroad. It can cost extra"
+   ],
+   [
+    "Location access",
+    "On or off for the whole phone, and for each app"
    ]
   ],
   "t": [

@@ -1,0 +1,443 @@
+{
+ "id": "core2-4.8-words",
+ "exam": 2,
+ "s": "4.8",
+ "title": "Script words: you can read code",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Can you cook?",
+   "items": [
+    {
+     "t": "A recipe",
+     "icon": "@d-recipe"
+    },
+    {
+     "t": "A script",
+     "icon": "@y-script"
+    }
+   ]
+  },
+  "a": {
+   "type": "guess",
+   "h": "What is a script?",
+   "a": 0,
+   "w": "Steps, from top to bottom",
+   "items": [
+    {
+     "t": "A list of steps",
+     "icon": "@d-recipe"
+    },
+    {
+     "t": "A movie",
+     "icon": "@lcd"
+    }
+   ]
+  },
+  "b": {
+   "type": "guess",
+   "h": "A box with a name on it",
+   "a": 1,
+   "w": "A variable keeps a value",
+   "items": [
+    {
+     "t": "A loop",
+     "icon": "@r-update"
+    },
+    {
+     "t": "A variable",
+     "icon": "@d-tag"
+    }
+   ]
+  },
+  "c": {
+   "type": "guess",
+   "h": "“Do this 100 times”",
+   "a": 0,
+   "w": "A loop repeats",
+   "items": [
+    {
+     "t": "A loop",
+     "icon": "@r-update"
+    },
+    {
+     "t": "A comment",
+     "icon": "@txtnote"
+    }
+   ]
+  },
+  "d": {
+   "type": "guess",
+   "h": "“If it rains, take a coat”",
+   "a": 1,
+   "w": "A condition decides",
+   "items": [
+    {
+     "t": "A variable",
+     "icon": "@d-tag"
+    },
+    {
+     "t": "A condition",
+     "icon": "@r-allow"
+    }
+   ]
+  },
+  "e": {
+   "type": "guess",
+   "h": "A note for people",
+   "a": 1,
+   "w": "The computer skips it",
+   "items": [
+    {
+     "t": "A command",
+     "icon": "@keyboard"
+    },
+    {
+     "t": "A comment",
+     "icon": "@txtnote"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "The script never stops",
+   "a": 2,
+   "items": [
+    {
+     "t": "A comment that’s too long",
+     "icon": "@txtnote"
+    },
+    {
+     "t": "A file with no name",
+     "icon": "@d-vague"
+    },
+    {
+     "t": "A loop with no end",
+     "icon": "@r-update"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Variable: a box with a name"
+    },
+    {
+     "t": "Loop: again and again"
+    },
+    {
+     "t": "Condition: if, then"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "If you can follow a recipe, you can read a script. Seven words, and you’re there."
+  },
+  {
+   "s": "a",
+   "x": "What is a script, really?",
+   "wait": 2
+  },
+  {
+   "s": "a",
+   "x": "A text file with a list of steps. The computer does them from top to bottom."
+  },
+  {
+   "s": "a",
+   "x": "Automation means the computer does a job by itself. Scripts make that happen."
+  },
+  {
+   "s": "b",
+   "x": "A box with a name on it, and something inside. What do we call it?",
+   "wait": 2
+  },
+  {
+   "s": "b",
+   "x": "A variable. It keeps a value, like a name or a number, so the script can use it later."
+  },
+  {
+   "s": "c",
+   "x": "A hundred files, and the same step for each one. What do you use?",
+   "wait": 2
+  },
+  {
+   "s": "c",
+   "x": "A loop. It repeats the same steps, again and again, until it’s done."
+  },
+  {
+   "s": "d",
+   "x": "If it rains, take a coat. What is that in a script?",
+   "wait": 2
+  },
+  {
+   "s": "d",
+   "x": "A condition. The script checks if something is true, and then it decides."
+  },
+  {
+   "s": "e",
+   "x": "Some lines are only for people. What are they?",
+   "wait": 2
+  },
+  {
+   "s": "e",
+   "x": "Comments. The computer skips them. They explain what the script does."
+  },
+  {
+   "s": "trap",
+   "x": "A script runs, and runs, and never stops. What did somebody forget?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "The end of a loop. That’s a bug: a mistake in a script. This one goes round forever."
+  },
+  {
+   "s": "end",
+   "x": "Steps, boxes, loops, ifs and notes. That’s what scripts are made of."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Script",
+    "A text file with steps for the computer"
+   ],
+   [
+    "Automation",
+    "The computer does a job by itself"
+   ],
+   [
+    "Variable",
+    "A named box that keeps a value"
+   ],
+   [
+    "Loop",
+    "Repeats the same steps"
+   ],
+   [
+    "Condition",
+    "If something is true, do this"
+   ],
+   [
+    "Comment",
+    "A note for people. The computer skips it"
+   ],
+   [
+    "Run",
+    "Start a script"
+   ],
+   [
+    "Bug",
+    "A mistake in a script or program"
+   ],
+   [
+    "Code",
+    "What a script or program is written in"
+   ]
+  ],
+  "t": [
+   "Comments often start with # or //. In a .bat file, they start with REM.",
+   "Never run a script you don’t understand or trust.",
+   "Test a script on one PC first, not on a hundred."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What does a variable do?",
+   "o": [
+    "Repeats steps",
+    "Keeps a value",
+    "Stops the PC",
+    "Prints a page"
+   ],
+   "a": 1,
+   "w": "It’s like a box with a name on it."
+  },
+  {
+   "q": "What does a loop do?",
+   "o": [
+    "Deletes files",
+    "Explains the script",
+    "Keeps a name",
+    "Repeats the same steps"
+   ],
+   "a": 3,
+   "w": "Until it’s done."
+  },
+  {
+   "q": "Who are comments for?",
+   "o": [
+    "People",
+    "The printer",
+    "The computer",
+    "The network"
+   ],
+   "a": 0,
+   "w": "The computer skips them."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the word to its meaning.",
+   "p": [
+    [
+     "Variable",
+     "A box with a name"
+    ],
+    [
+     "Loop",
+     "Again and again"
+    ],
+    [
+     "Condition",
+     "If, then"
+    ],
+    [
+     "Comment",
+     "A note for people"
+    ]
+   ],
+   "w": "Four words, and you can read a script."
+  },
+  {
+   "k": "swipe",
+   "q": "The computer does what the comments in a script say.",
+   "a": false,
+   "w": "It skips them. They’re for people."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "You already know what a loop is",
+   "use": [
+    "c",
+    "d"
+   ],
+   "hook": {
+    "x": "If it rains, take a coat. Brush every tooth. You already think in code.",
+    "scene": {
+     "type": "hook",
+     "h": "Is this code?",
+     "items": [
+      {
+       "t": "A coat?",
+       "icon": "@max-proud"
+      },
+      {
+       "t": "A loop?",
+       "icon": "@r-update"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Loops repeat. Conditions decide.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Loop: again and again"
+      },
+      {
+       "t": "Condition: if, then"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "A [loop] repeats steps. A [condition] decides.",
+     "d": [
+      "cable",
+      "printer"
+     ],
+     "w": "Again and again, and if, then."
+    },
+    {
+     "k": "swipe",
+     "q": "“If it rains, take a coat” works like a condition.",
+     "a": true,
+     "w": "It checks something, and then it decides."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "A box with a name on it",
+   "use": [
+    "a",
+    "b"
+   ],
+   "hook": {
+    "x": "A script is like a recipe. And it needs boxes with names on them.",
+    "scene": {
+     "type": "hook",
+     "h": "What’s in the box?",
+     "items": [
+      {
+       "t": "A name?",
+       "icon": "@d-tag"
+      },
+      {
+       "t": "A number?",
+       "icon": "@calibrate"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "A script is the recipe. Variables are the boxes.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Script: a list of steps"
+      },
+      {
+       "t": "Variable: a box with a name"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the word to its meaning.",
+     "p": [
+      [
+       "Script",
+       "A list of steps"
+      ],
+      [
+       "Variable",
+       "A box with a name"
+      ],
+      [
+       "Automation",
+       "It works by itself"
+      ]
+     ],
+     "w": "Three words from one recipe."
+    },
+    {
+     "k": "swipe",
+     "q": "A variable keeps a value the script can use later.",
+     "a": true,
+     "w": "Like a name or a number."
+    }
+   ]
+  }
+ ]
+}

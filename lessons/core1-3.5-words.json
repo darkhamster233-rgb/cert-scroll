@@ -1,0 +1,446 @@
+{
+ "id": "core1-3.5-words",
+ "exam": 1,
+ "s": "3.5",
+ "title": "Open the PC: the words inside",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Ready to look inside?",
+   "items": [
+    {
+     "t": "The PC",
+     "icon": "@oldpc"
+    },
+    {
+     "t": "The board",
+     "icon": "@atx"
+    }
+   ]
+  },
+  "a": {
+   "type": "zoom",
+   "h": "Inside a PC",
+   "items": [
+    {
+     "t": "Case",
+     "icon": "@oldpc",
+     "d": "The box around it all"
+    },
+    {
+     "t": "Motherboard",
+     "icon": "@atx",
+     "d": "Every part plugs in here"
+    },
+    {
+     "t": "Socket",
+     "icon": "@lga",
+     "d": "The seat of the CPU"
+    },
+    {
+     "t": "Slot",
+     "icon": "@pcie",
+     "d": "A long, thin opening"
+    }
+   ]
+  },
+  "b": {
+   "type": "swipe",
+   "h": "Words on the board",
+   "items": [
+    {
+     "t": "Header",
+     "icon": "@headers",
+     "d": "Small pins for cables",
+     "tag": "Pins",
+     "stamp": "PINS"
+    },
+    {
+     "t": "Expansion card",
+     "icon": "@soundcard",
+     "d": "Adds something new",
+     "tag": "Extra",
+     "stamp": "ADD-ON"
+    },
+    {
+     "t": "Graphics card",
+     "icon": "@gpu",
+     "d": "Draws the picture",
+     "tag": "GPU",
+     "stamp": "PICTURE"
+    }
+   ]
+  },
+  "c": {
+   "type": "swipe",
+   "h": "Keep it cool",
+   "items": [
+    {
+     "t": "Core",
+     "icon": "@cores",
+     "d": "A worker inside the CPU",
+     "tag": "Busy",
+     "stamp": "WORKER"
+    },
+    {
+     "t": "Heat sink",
+     "icon": "@dustsink",
+     "d": "Metal that takes the heat",
+     "tag": "Cool",
+     "stamp": "METAL"
+    },
+    {
+     "t": "Firmware",
+     "icon": "@bios",
+     "d": "Wakes the PC up",
+     "tag": "First",
+     "stamp": "START"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "You want better pictures in games",
+   "a": 0,
+   "items": [
+    {
+     "t": "A graphics card, in a slot",
+     "icon": "@gpu"
+    },
+    {
+     "t": "A CPU, in a slot",
+     "icon": "@cpuplug"
+    },
+    {
+     "t": "A heat sink, in a socket",
+     "icon": "@dustsink"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Socket: for the CPU",
+     "icon": "@lga"
+    },
+    {
+     "t": "Slot: for cards",
+     "icon": "@pcie"
+    },
+    {
+     "t": "Header: pins for cables",
+     "icon": "@headers"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Unplug the PC, and take the side off. Don’t worry, you only need ten words.",
+   "say": "Unplug the P C, and take the side off. Don’t worry, you only need ten words."
+  },
+  {
+   "s": "a",
+   "x": "The case is the box that holds everything."
+  },
+  {
+   "s": "a",
+   "x": "Inside is the motherboard, a big flat board. Every part plugs into it."
+  },
+  {
+   "s": "a",
+   "x": "The socket is the seat for the CPU, the brain. Only a CPU that matches will fit.",
+   "say": "The socket is the seat for the C P U, the brain. Only a C P U that matches will fit."
+  },
+  {
+   "s": "a",
+   "x": "A slot is a long, thin opening. Cards and memory sit in slots."
+  },
+  {
+   "s": "b",
+   "x": "A header is a group of small pins. Cables from the case and the fans go there."
+  },
+  {
+   "s": "b",
+   "x": "An expansion card adds something the PC didn’t have, like better sound.",
+   "say": "An expansion card adds something the P C didn’t have, like better sound."
+  },
+  {
+   "s": "b",
+   "x": "The best-known one is the graphics card. It draws the picture for your screen."
+  },
+  {
+   "s": "c",
+   "x": "A core is a worker inside the CPU. More cores can do more jobs at once.",
+   "say": "A core is a worker inside the C P U. More cores can do more jobs at once."
+  },
+  {
+   "s": "c",
+   "x": "All that work makes heat. The heat sink is a block of metal that carries it away."
+  },
+  {
+   "s": "c",
+   "x": "And when you press the button, firmware on the motherboard wakes up every part."
+  },
+  {
+   "s": "trap",
+   "x": "You want better pictures in games. What do you add, and where does it go?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "A graphics card, in a slot. The socket is only for the CPU.",
+   "say": "A graphics card, in a slot. The socket is only for the C P U."
+  },
+  {
+   "s": "end",
+   "x": "Socket, slot, header. Now it’s not a mess of parts anymore. It’s a map."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Case",
+    "The box that holds every part"
+   ],
+   [
+    "Motherboard",
+    "The big board every part plugs into"
+   ],
+   [
+    "Socket",
+    "The seat for the CPU"
+   ],
+   [
+    "Slot",
+    "A long, thin opening for cards or memory"
+   ],
+   [
+    "Header",
+    "Small pins on the board, for cables"
+   ],
+   [
+    "Expansion card",
+    "Adds something new to a PC"
+   ],
+   [
+    "Graphics card",
+    "Draws the picture. Its chip is the GPU"
+   ],
+   [
+    "Core",
+    "A worker inside the CPU"
+   ],
+   [
+    "Heat sink",
+    "Metal that carries heat away"
+   ],
+   [
+    "Firmware",
+    "The first software that runs. On a PC, it’s called BIOS or UEFI"
+   ]
+  ],
+  "t": [
+   "Before you open a PC: switch it off, and pull the plug.",
+   "GPU is short for graphics processing unit.",
+   "Many CPUs draw the picture themselves, so not every PC has a graphics card."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where does the CPU go?",
+   "o": [
+    "Into a slot",
+    "Onto a header",
+    "Into the socket",
+    "Into the case door"
+   ],
+   "a": 2,
+   "w": "The socket is the seat for the CPU."
+  },
+  {
+   "q": "What is a header on a motherboard?",
+   "o": [
+    "Small pins for cables",
+    "A hat for the PC",
+    "The name of the board",
+    "A kind of fan"
+   ],
+   "a": 0,
+   "w": "Cables from the case and the fans go there."
+  },
+  {
+   "q": "What does a heat sink do?",
+   "o": [
+    "Saves files",
+    "Draws pictures",
+    "Makes sound",
+    "Carries heat away"
+   ],
+   "a": 3,
+   "w": "It’s a block of metal."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the part to its place.",
+   "p": [
+    [
+     "CPU",
+     "Socket"
+    ],
+    [
+     "Graphics card",
+     "Slot"
+    ],
+    [
+     "Fan cable",
+     "Header"
+    ]
+   ],
+   "w": "Three places on one board."
+  },
+  {
+   "k": "swipe",
+   "q": "A core is a worker inside the CPU.",
+   "a": true,
+   "w": "More cores can do more jobs at once."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Socket or slot?",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "Socket, slot. They sound the same. One of them is only for the brain.",
+    "scene": {
+     "type": "hook",
+     "h": "Socket or slot?",
+     "items": [
+      {
+       "t": "Socket",
+       "icon": "@lga"
+      },
+      {
+       "t": "Slot",
+       "icon": "@pcie"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "The socket is for the CPU. Slots are for cards and memory.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Socket: the CPU"
+      },
+      {
+       "t": "Slot: cards, memory"
+      }
+     ]
+    },
+    "say": "The socket is for the C P U. Slots are for cards and memory."
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "The CPU goes into the [socket]. A card goes into a [slot].",
+     "d": [
+      "case door",
+      "screen"
+     ],
+     "w": "Only a matching CPU fits."
+    },
+    {
+     "k": "swipe",
+     "q": "Any CPU fits into any socket.",
+     "a": false,
+     "w": "It has to match."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Who draws the picture?",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "Something inside your PC draws everything you see right now.",
+    "say": "Something inside your P C draws everything you see right now.",
+    "scene": {
+     "type": "hook",
+     "h": "Who draws this?",
+     "items": [
+      {
+       "t": "This card",
+       "icon": "@gpu"
+      },
+      {
+       "t": "These pins",
+       "icon": "@headers"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "In many PCs, it’s the graphics card. And that’s an expansion card.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Header: small pins"
+      },
+      {
+       "t": "Expansion card: adds something"
+      },
+      {
+       "t": "Graphics card: the picture"
+      }
+     ]
+    },
+    "say": "In many P Cs, it’s the graphics card. And that’s an expansion card."
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the word to its meaning.",
+     "p": [
+      [
+       "Header",
+       "Small pins for cables"
+      ],
+      [
+       "Expansion card",
+       "Adds something new"
+      ],
+      [
+       "Graphics card",
+       "Draws the picture"
+      ]
+     ],
+     "w": "Three words from the board."
+    },
+    {
+     "k": "swipe",
+     "q": "A sound card is an expansion card.",
+     "a": true,
+     "w": "It adds something the PC didn’t have, like better sound."
+    }
+   ]
+  }
+ ]
+}

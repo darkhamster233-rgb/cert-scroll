@@ -1,0 +1,423 @@
+{
+ "id": "core2-2.1-words",
+ "exam": 2,
+ "s": "2.1",
+ "title": "Security words without the fear",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "case",
+   "h": "The case of the open window",
+   "items": [
+    {
+     "t": "Your house",
+     "icon": "@tenants",
+     "d": "Someone left a window open"
+    }
+   ]
+  },
+  "a": {
+   "type": "case",
+   "h": "What could go wrong?",
+   "items": [
+    {
+     "t": "Vulnerability",
+     "icon": "@w-rusty",
+     "d": "A weak spot"
+    },
+    {
+     "t": "Threat",
+     "icon": "@crook-grin",
+     "d": "Somebody who could use it"
+    },
+    {
+     "t": "Risk",
+     "icon": "@c-risk",
+     "d": "How likely, and how bad"
+    },
+    {
+     "t": "Attack",
+     "icon": "@crook-hole",
+     "d": "Somebody tries it"
+    }
+   ]
+  },
+  "b": {
+   "type": "case",
+   "h": "What protects you?",
+   "items": [
+    {
+     "t": "Patch",
+     "icon": "@w-patched",
+     "d": "Closes a weak spot"
+    },
+    {
+     "t": "Permission",
+     "icon": "@r-allow",
+     "d": "What you may open"
+    },
+    {
+     "t": "Policy",
+     "icon": "@d-library",
+     "d": "The written rules"
+    }
+   ]
+  },
+  "c": {
+   "type": "case",
+   "h": "Two kinds of locks",
+   "items": [
+    {
+     "t": "Physical",
+     "icon": "lock",
+     "d": "You can touch it"
+    },
+    {
+     "t": "Logical",
+     "icon": "@k-vaultbot",
+     "d": "It’s in the software"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "The maker closes a weak spot",
+   "a": 1,
+   "items": [
+    {
+     "t": "A threat",
+     "icon": "@crook-grin"
+    },
+    {
+     "t": "A patch",
+     "icon": "@w-patched"
+    },
+    {
+     "t": "A risk",
+     "icon": "@c-risk"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Vulnerability: the weak spot"
+    },
+    {
+     "t": "Threat: who could use it"
+    },
+    {
+     "t": "Patch: closes it"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Think of a house with an open window. Computer security works the same way."
+  },
+  {
+   "s": "a",
+   "x": "The open window is a vulnerability: a weak spot that somebody could use."
+  },
+  {
+   "s": "a",
+   "x": "The burglar down the street is a threat: somebody, or something, that could do harm."
+  },
+  {
+   "s": "a",
+   "x": "Risk is how likely it is, and how bad it would be."
+  },
+  {
+   "s": "a",
+   "x": "And when the burglar climbs in, that’s an attack."
+  },
+  {
+   "s": "b",
+   "x": "A patch is a small update that closes a weak spot. It’s like locking the window."
+  },
+  {
+   "s": "b",
+   "x": "A permission says what you may open or change. Not everybody gets every key."
+  },
+  {
+   "s": "b",
+   "x": "A policy is a written rule for everybody, like “lock your screen when you leave”."
+  },
+  {
+   "s": "c",
+   "x": "Physical security is what you can touch: doors, locks, guards and cameras.",
+   "show": 1
+  },
+  {
+   "s": "c",
+   "x": "Logical security is in the software, like passwords and permissions.",
+   "show": 2
+  },
+  {
+   "s": "c",
+   "x": "You need both. A strong password can’t stop a thief who carries the laptop away.",
+   "show": 2
+  },
+  {
+   "s": "trap",
+   "x": "A maker finds a weak spot in its app and sends an update that closes it. What is it?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "A patch. The weak spot was the vulnerability, and the patch closes it."
+  },
+  {
+   "s": "end",
+   "x": "Find the open windows, and close them. That’s the job."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Vulnerability",
+    "A weak spot"
+   ],
+   [
+    "Threat",
+    "Somebody or something that could do harm"
+   ],
+   [
+    "Risk",
+    "How likely, and how bad"
+   ],
+   [
+    "Attack",
+    "Somebody tries to use a weak spot"
+   ],
+   [
+    "Exploit",
+    "The trick or code that uses a weak spot"
+   ],
+   [
+    "Patch",
+    "An update that closes a weak spot"
+   ],
+   [
+    "Permission",
+    "What you may open or change"
+   ],
+   [
+    "Policy",
+    "A written rule"
+   ],
+   [
+    "Physical security",
+    "Doors, locks, guards, cameras"
+   ],
+   [
+    "Logical security",
+    "Passwords, permissions, firewalls"
+   ],
+   [
+    "Firewall",
+    "Blocks network traffic that isn’t allowed"
+   ]
+  ],
+  "t": [
+   "Not every threat is a person. A flood is one, too.",
+   "You can’t remove every risk. You make it smaller.",
+   "A patch only helps if you install it."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What is a vulnerability?",
+   "o": [
+    "A weak spot",
+    "A burglar",
+    "A strong password",
+    "A camera"
+   ],
+   "a": 0,
+   "w": "It’s like an open window."
+  },
+  {
+   "q": "Which one is physical security?",
+   "o": [
+    "A password",
+    "A permission",
+    "A door lock",
+    "A firewall"
+   ],
+   "a": 2,
+   "w": "You can touch it."
+  },
+  {
+   "q": "What does a patch do?",
+   "o": [
+    "Opens a port",
+    "Steals a password",
+    "Writes a policy",
+    "Closes a weak spot"
+   ],
+   "a": 3,
+   "w": "But only if you install it."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the word to the house.",
+   "p": [
+    [
+     "Vulnerability",
+     "The open window"
+    ],
+    [
+     "Threat",
+     "The burglar"
+    ],
+    [
+     "Attack",
+     "The burglar climbs in"
+    ],
+    [
+     "Patch",
+     "Locking the window"
+    ]
+   ],
+   "w": "Security is like looking after a house."
+  },
+  {
+   "k": "swipe",
+   "q": "A password is an example of logical security.",
+   "a": true,
+   "w": "It’s in the software. You can’t touch it."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Threat, risk, vulnerability",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "Threat, risk, vulnerability. Everybody says them, and almost everybody mixes them up.",
+    "scene": {
+     "type": "case",
+     "h": "One house, three words",
+     "items": [
+      {
+       "t": "An open window",
+       "icon": "@tenants",
+       "d": "What could happen?"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "The window, the burglar, and how bad it could get.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Vulnerability: the window"
+      },
+      {
+       "t": "Threat: the burglar"
+      },
+      {
+       "t": "Risk: how likely, how bad"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the word to the house.",
+     "p": [
+      [
+       "Vulnerability",
+       "The open window"
+      ],
+      [
+       "Threat",
+       "The burglar"
+      ],
+      [
+       "Risk",
+       "How likely, and how bad"
+      ]
+     ],
+     "w": "One house, three words."
+    },
+    {
+     "k": "swipe",
+     "q": "A vulnerability is a person who attacks you.",
+     "a": false,
+     "w": "It’s a weak spot. The person is a threat."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "What protects a computer?",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "Three words that keep a computer safe. One of them is only paper.",
+    "scene": {
+     "type": "case",
+     "h": "What protects you?",
+     "items": [
+      {
+       "t": "Three words",
+       "icon": "@guardman",
+       "d": "Which one is paper?"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "A patch, a permission, and a policy.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Patch: closes weak spots"
+      },
+      {
+       "t": "Permission: what you may do"
+      },
+      {
+       "t": "Policy: the rules"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "A [patch] closes a weak spot. A [policy] is a written rule.",
+     "d": [
+      "burglar",
+      "window"
+     ],
+     "w": "Install the patch, follow the policy."
+    },
+    {
+     "k": "swipe",
+     "q": "A permission says what you may open or change.",
+     "a": true,
+     "w": "Not everybody gets every key."
+    }
+   ]
+  }
+ ]
+}

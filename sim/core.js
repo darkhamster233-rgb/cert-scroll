@@ -40,12 +40,12 @@ K.after=(f,ms)=>{const t=tok,i=setTimeout(()=>{if(t==tok)f()},ms);timers.push(i)
 const wipe=()=>{tok++;timers.forEach(i=>{clearTimeout(i);clearInterval(i)});timers=[];K.key=null};
 // ---- player
 K.open=html=>{play.hidden=false;hub.inert=true;play.innerHTML=html;play.scrollTop=0};
-function start(id,o){wipe();cur={id,o:o||{}};play.className='play '+({tk:'tk',port:'pt',lab:'lb'})[slot(id)];play.style.setProperty('--k',tint(id));isT(id)?K.ticket(id):isP(id)?K.startPort(id):K.startLab(id)}
+function start(id,o){window.Usage?.add('p|'+id+'|s');wipe();cur={id,o:o||{}};play.className='play '+({tk:'tk',port:'pt',lab:'lb'})[slot(id)];play.style.setProperty('--k',tint(id));isT(id)?K.ticket(id):isP(id)?K.startPort(id):K.startLab(id)}
 K.again=()=>start(cur.id,cur.o);K.restart=K.again;
 function shut(){wipe();const id=cur?.id;cur=null;if(!play)return;play.hidden=true;play.innerHTML='';hub.inert=false;page();const b=id&&hub.querySelector(`[data-id="${id}"]`);b&&b.focus({preventScroll:true})}
 function leave(v=null){const f=cur?.o.onDone;shut();if(f)f(v)}
 // the one win screen. why is html
-K.win=({n,title,line,pts,why,who,whyT})=>{const id=cur.id,o=cur.o,p=P()[slot(id)];p[id]=Math.max(p[id]||0,n);const v=K.xp(pts),L=listOf(id),nx=L[L.findIndex(x=>x.id==id)+1];wipe();H.sfx.win();row=0;K.burst(50,.5,.35);
+K.win=({n,title,line,pts,why,who,whyT})=>{const id=cur.id,o=cur.o,p=P()[slot(id)];window.Usage?.add('p|'+id+'|f');p[id]=Math.max(p[id]||0,n);const v=K.xp(pts),L=listOf(id),nx=L[L.findIndex(x=>x.id==id)+1];wipe();H.sfx.win();row=0;K.burst(50,.5,.35);
  K.open(`${K.top('')}<div class="pbody done"><div class="cheer">${who||K.pic(n>1?'pip-cheer':'pip-wave')}</div><h1>${esc(title)}</h1>${K.stars(n,'big')}<p class="line">${esc(line)} <b>+${v} XP</b></p>${why?`<section class="whyb"><h2>${whyT||"Why it worked"}</h2>${why}</section>`:''}<div class="row"><button class="btn" id="re">Do it again</button><button class="btn p" id="nx">${esc(o.nextLabel||(o.onDone?'Continue':nx?'Next: '+nx.t:'Done'))}</button></div></div>`);
  $('#re').onclick=K.again;$('#nx').onclick=()=>o.onDone?leave(n):nx?start(nx.id,o):shut();$('#nx').focus({preventScroll:true})};
 // ---- lab shell

@@ -1,0 +1,423 @@
+{
+ "id": "core1-3.6-words",
+ "exam": 1,
+ "s": "3.6",
+ "title": "Electricity words, with water",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Will it hurt?",
+   "items": [
+    {
+     "t": "Power",
+     "icon": "@psu"
+    },
+    {
+     "t": "Water",
+     "icon": "@liquid"
+    }
+   ]
+  },
+  "a": {
+   "type": "count",
+   "items": [
+    {
+     "n": "7",
+     "t": "Voltage",
+     "icon": "@drivegauge",
+     "d": "The pressure in the pipe"
+    },
+    {
+     "n": "6",
+     "t": "Current",
+     "icon": "@liquid",
+     "d": "How much flows"
+    },
+    {
+     "n": "5",
+     "t": "Watt",
+     "icon": "@floodlight",
+     "d": "The power you get"
+    }
+   ]
+  },
+  "ex": {
+   "type": "guess",
+   "h": "12 volts, 10 amps",
+   "a": 1,
+   "w": "Volts times amps",
+   "items": [
+    {
+     "t": "22 watts",
+     "icon": "@floodlight"
+    },
+    {
+     "t": "120 watts",
+     "icon": "@gpu"
+    }
+   ]
+  },
+  "b": {
+   "type": "count",
+   "items": [
+    {
+     "n": "4",
+     "t": "AC",
+     "icon": "@x-surge",
+     "d": "From the wall"
+    },
+    {
+     "n": "3",
+     "t": "DC",
+     "icon": "@battery",
+     "d": "For the parts"
+    },
+    {
+     "n": "2",
+     "t": "PSU",
+     "icon": "@psu",
+     "d": "Turns one into the other"
+    },
+    {
+     "n": "1",
+     "t": "Efficiency",
+     "icon": "@molex",
+     "d": "How much gets through"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "The parts need 500 watts",
+   "a": 1,
+   "items": [
+    {
+     "t": "A 400-watt PSU",
+     "icon": "@psu"
+    },
+    {
+     "t": "A 650-watt PSU",
+     "icon": "@psu"
+    },
+    {
+     "t": "A longer cable",
+     "icon": "@cablemess"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Volts: the pressure"
+    },
+    {
+     "t": "Amps: the flow"
+    },
+    {
+     "t": "Watts: the power"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Electricity is easier when you think of water in a pipe. Seven words, here we go."
+  },
+  {
+   "s": "a",
+   "x": "Seven. Voltage is the pressure in the pipe. We count it in volts."
+  },
+  {
+   "s": "a",
+   "x": "Six. Current is how much flows through. We count it in amps."
+  },
+  {
+   "s": "a",
+   "x": "Five. Power is both together: pressure times flow. We count it in watts."
+  },
+  {
+   "s": "ex",
+   "x": "Try it. A graphics card gets 12 volts and 10 amps. How many watts is that?",
+   "wait": 2
+  },
+  {
+   "s": "ex",
+   "x": "120 watts: 12 times 10. That’s how you know what your power supply has to give."
+  },
+  {
+   "s": "b",
+   "x": "Four. AC is the electricity in your wall. It changes direction many times a second.",
+   "say": "Four. A C is the electricity in your wall. It changes direction many times a second."
+  },
+  {
+   "s": "b",
+   "x": "Three. DC flows in one direction only. That’s what computer parts need.",
+   "say": "Three. D C flows in one direction only. That’s what computer parts need."
+  },
+  {
+   "s": "b",
+   "x": "Two. The PSU, or power supply unit, turns AC from the wall into DC for the parts.",
+   "say": "Two. The P S U, or power supply unit, turns A C from the wall into D C for the parts."
+  },
+  {
+   "s": "b",
+   "x": "One. Efficiency is how much gets through. The rest is lost, and turns into heat."
+  },
+  {
+   "s": "trap",
+   "x": "Your parts need up to 500 watts. Which power supply do you take?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "The 650. You want more than you need, so it never runs at its limit."
+  },
+  {
+   "s": "end",
+   "x": "Pressure, flow, power. And never, ever open a power supply."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Voltage",
+    "The pressure. Counted in volts (V)"
+   ],
+   [
+    "Current",
+    "The flow. Counted in amps (A)"
+   ],
+   [
+    "Power",
+    "Volts times amps. Counted in watts (W)"
+   ],
+   [
+    "AC",
+    "Alternating current. From the wall"
+   ],
+   [
+    "DC",
+    "Direct current. For computer parts"
+   ],
+   [
+    "PSU",
+    "Power supply unit. Turns AC into DC"
+   ],
+   [
+    "Efficiency",
+    "How much of the power reaches the parts"
+   ],
+   [
+    "Connector",
+    "The plug at the end of a PSU cable"
+   ]
+  ],
+  "t": [
+   "Example: 12 volts times 10 amps is 120 watts.",
+   "Never open a power supply. It can hold a dangerous charge, even when it’s unplugged.",
+   "A 650-watt PSU doesn’t always use 650 watts. It only gives what the parts ask for."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What do we count in watts?",
+   "o": [
+    "Pressure",
+    "Power",
+    "Weight",
+    "Length"
+   ],
+   "a": 1,
+   "w": "It’s pressure times flow."
+  },
+  {
+   "q": "What does a PSU do?",
+   "o": [
+    "Turns AC into DC",
+    "Cools the CPU",
+    "Saves files",
+    "Connects to Wi-Fi"
+   ],
+   "a": 0,
+   "w": "The wall gives AC, and the parts need DC."
+  },
+  {
+   "q": "Which electricity comes from the wall?",
+   "o": [
+    "DC",
+    "Wi-Fi",
+    "Static",
+    "AC"
+   ],
+   "a": 3,
+   "w": "It changes direction many times a second."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the word to the water.",
+   "p": [
+    [
+     "Voltage",
+     "The pressure"
+    ],
+    [
+     "Current",
+     "How much flows"
+    ],
+    [
+     "Power",
+     "Pressure times flow"
+    ]
+   ],
+   "w": "Electricity works like a water pipe."
+  },
+  {
+   "k": "fill",
+   "q": "The PSU turns [AC] from the wall into [DC] for the parts.",
+   "d": [
+    "RAM",
+    "water"
+   ],
+   "w": "Computer parts need DC."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Volts, amps and watts",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "Volts, amps, watts. Think of water, and you’ll never mix them up again.",
+    "scene": {
+     "type": "hook",
+     "h": "Like water?",
+     "items": [
+      {
+       "t": "Volts",
+       "icon": "@drivegauge"
+      },
+      {
+       "t": "Watts",
+       "icon": "@floodlight"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Volts push, amps flow, watts do the work.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Volts: pressure"
+      },
+      {
+       "t": "Amps: flow"
+      },
+      {
+       "t": "Watts: power"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the word to the water.",
+     "p": [
+      [
+       "Volts",
+       "The pressure"
+      ],
+      [
+       "Amps",
+       "How much flows"
+      ],
+      [
+       "Watts",
+       "Both together"
+      ]
+     ],
+     "w": "Three words, one pipe."
+    },
+    {
+     "k": "swipe",
+     "q": "Power is volts times amps.",
+     "a": true,
+     "w": "Pressure times flow."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "AC or DC?",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "The wall gives one kind of electricity. Your PC needs the other one.",
+    "say": "The wall gives one kind of electricity. Your P C needs the other one.",
+    "scene": {
+     "type": "hook",
+     "h": "Which is which?",
+     "items": [
+      {
+       "t": "The wall",
+       "icon": "@x-surge"
+      },
+      {
+       "t": "The PC",
+       "icon": "@oldpc"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "AC from the wall, DC for the parts, and a PSU in between.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "AC: the wall"
+      },
+      {
+       "t": "DC: the parts"
+      },
+      {
+       "t": "PSU: in between"
+      }
+     ]
+    },
+    "say": "A C from the wall, D C for the parts, and a P S U in between."
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "[AC] comes from the wall. [DC] is for the parts.",
+     "d": [
+      "USB",
+      "Wi-Fi"
+     ],
+     "w": "The PSU turns one into the other."
+    },
+    {
+     "k": "swipe",
+     "q": "Power that gets lost in a PSU turns into heat.",
+     "a": true,
+     "w": "An efficient one loses less."
+    }
+   ]
+  }
+ ]
+}

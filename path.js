@@ -155,7 +155,7 @@ window.makePath=h=>{
   function refocus(){const e=back&&map&&map.querySelector(back);if(e){e.focus({preventScroll:true});const r=e.getBoundingClientRect(),w=root.closest('.view'),v=w?w.getBoundingClientRect():{top:0,bottom:innerHeight};if(r.top<v.top+8||r.bottom>v.bottom-8)e.scrollIntoView({block:'center'})}}
 
   /* ---------- panels: one at a time, on top of everything ---------- */
-  function stopClip(){if(!clip)return;const v=clip;clip=null;try{v.pause()}catch(e){}v.remove()}
+  function stopClip(){if(!clip)return;const v=clip;clip=null;window.Usage?.end();try{v.pause()}catch(e){}v.remove()}
   function drop(){stopClip();G=null;if(pan){pan.remove();pan=null}if(map)map.inert=false}
   function leave(){drop();render();refocus()}
   function panel(cls,label,c,n){
@@ -180,7 +180,7 @@ window.makePath=h=>{
     const v=h.Toon(id);clip=v;if(muted===null)muted=(S().set||{}).snd===false;let told=false;
     box.innerHTML=`<div class="rm-tv"><div class="rm-frame"><button class="rm-bigplay" aria-label="Play" hidden>${ICON.play}</button></div></div><div class="rm-ctl"><button data-v="pp" aria-label="Pause">${ICON.pause}</button><input type="range" min="0" max="1000" value="0" step="1" aria-label="Move through the video"><span>0:00</span><button data-v="snd"></button></div>`;
     const fr=box.querySelector('.rm-frame'),big=fr.firstChild,pp=box.querySelector('[data-v=pp]'),sn=box.querySelector('[data-v=snd]'),rg=box.querySelector('input'),tm=box.querySelector('.rm-ctl span'),mmss=t=>Math.floor(t/60)+':'+String(Math.floor(t)%60).padStart(2,'0'),D=()=>+v.duration||(toonOf(id)||{}).d||0;
-    v.classList.add('rm-clip');fr.prepend(v);
+    v.classList.add('rm-clip');fr.prepend(v);v.addEventListener('play',()=>window.Usage?.watch('l',id));v.addEventListener('timeupdate',()=>window.Usage?.at('l',id,v.currentTime,v.duration));
     const face=()=>{const off=v.paused||v.ended;pp.innerHTML=off?ICON.play:ICON.pause;pp.setAttribute('aria-label',off?'Play':'Pause');big.hidden=!off},
       sound=()=>{v.muted=muted;sn.innerHTML=muted?ICON.mute:ICON.snd;sn.setAttribute('aria-label',muted?'Turn sound on':'Turn sound off')},
       done=()=>{if(told||clip!==v)return;told=true;LS()[id]=LS()[id]||Date.now();h.save();near()},
@@ -238,7 +238,7 @@ window.makePath=h=>{
     $('.rm-pool').innerHTML=q.pool.filter(i=>!G.seq.includes(i)).map(i=>`<button data-step="${i}">${esc(q.steps[i])}</button>`).join('');ready(G.seq.length===q.steps.length?G.seq:null)}
   function judge(q){if(q.k==='mc')return G.ans===q.o[0];if(q.k==='fill')return window.Drop.judge(q.p.split('____'),q.a,G.ans).every(Boolean);if(q.k==='order')return G.seq.every((x,i)=>q.steps[x]===q.steps[i]);return G.m.bad<2}
   function check(){
-    const q=G.qs[G.i],ok=judge(q),redo=q.again,M=MISS();G.checked=true;
+    const q=G.qs[G.i],ok=judge(q),redo=q.again,M=MISS();G.checked=true;if(!redo)window.Usage?.ask('R:'+q.id,ok);
     if(ok){G.row++;G.xp+=10;h.addXp(10);if(redo)G.fixed++;else G.right++;if(redo||G.mode==='weak')delete M[q.id];h.sfx.good(G.row)}
     else{G.row=0;if(!redo){G.wrong.push(q);M[q.id]={c:q.c,n:q.n,k:q.k,p:q.p};if(G.mode!=='quiz')G.qs.push({...q,again:1})}if(G.mode==='quiz')G.lives--;h.sfx.bad()}
     h.save();hearts();

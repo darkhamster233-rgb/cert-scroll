@@ -1,0 +1,444 @@
+{
+ "id": "core1-2.2-words",
+ "exam": 1,
+ "s": "2.2",
+ "title": "Wi-Fi words on the box",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "chat",
+   "h": "Dot, café owner",
+   "sub": "online"
+  },
+  "a": {
+   "type": "chat",
+   "h": "Dot, café owner",
+   "sub": "online"
+  },
+  "b": {
+   "type": "chat",
+   "h": "Dot, café owner",
+   "sub": "online"
+  },
+  "c": {
+   "type": "chat",
+   "h": "Dot, café owner",
+   "sub": "online"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "The far room has no signal",
+   "a": 0,
+   "items": [
+    {
+     "t": "Try the 2.4 GHz band",
+     "icon": "@tower"
+    },
+    {
+     "t": "Try the 6 GHz band",
+     "icon": "@fast"
+    },
+    {
+     "t": "Change the SSID",
+     "icon": "@d-tag"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Band: low goes far",
+     "icon": "wifi"
+    },
+    {
+     "t": "Channel: a lane",
+     "icon": "@channels"
+    },
+    {
+     "t": "Mbps: the speed",
+     "icon": "@fast"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "I bought new Wi-Fi for the café. The box is full of words I don’t know!",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "Let’s translate. Wi-Fi is radio. It sends data through the air, in waves.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Wi-Fi is radio",
+    "icon": "wifi"
+   }
+  },
+  {
+   "s": "a",
+   "x": "It says 2.4 and 5 GHz. Is that the speed?",
+   "who": "them",
+   "say": "It says two point four and five gigahertz. Is that the speed?"
+  },
+  {
+   "s": "a",
+   "x": "No, that’s the band: the group of radio waves it uses. GHz is short for gigahertz.",
+   "who": "me",
+   "v": "am_michael",
+   "say": "No, that’s the band: the group of radio waves it uses. G H Z is short for gigahertz.",
+   "card": {
+    "t": "Band",
+    "icon": "wifi"
+   }
+  },
+  {
+   "s": "a",
+   "x": "Which band is better?",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "2.4 has more range: it reaches farther. 5 and 6 are faster, but walls stop them sooner.",
+   "who": "me",
+   "v": "am_michael",
+   "say": "Two point four has more range: it reaches farther. Five and six are faster, but walls stop them sooner.",
+   "card": {
+    "t": "Far, or fast",
+    "icon": "@tower"
+   }
+  },
+  {
+   "s": "b",
+   "x": "And what’s a channel?",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "A lane inside the band. If everyone’s in one lane, it gets slow.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Channel: a lane",
+    "icon": "@channels"
+   }
+  },
+  {
+   "s": "b",
+   "x": "So my neighbor’s Wi-Fi can slow mine down?",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "Yes. That’s interference: other signals in the way. Microwave ovens do it, too.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Interference",
+    "icon": "@wificrowd"
+   }
+  },
+  {
+   "s": "c",
+   "x": "What does Mbps mean?",
+   "who": "them",
+   "say": "What does M B P S mean?"
+  },
+  {
+   "s": "c",
+   "x": "That’s the speed. Megabits per second: how much data gets through.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Mbps: speed",
+    "icon": "@fast"
+   }
+  },
+  {
+   "s": "c",
+   "x": "And 802.11? Is that the price?",
+   "who": "them",
+   "say": "And eight oh two dot eleven? Is that the price?"
+  },
+  {
+   "s": "c",
+   "x": "Ha! That’s the Wi-Fi standard: shared rules, so every brand works together.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Standard: shared rules",
+    "icon": "@crossplat"
+   }
+  },
+  {
+   "s": "c",
+   "x": "It wants an access point name. Help!",
+   "who": "them"
+  },
+  {
+   "s": "c",
+   "x": "The access point sends the Wi-Fi. At home, it’s in the router, your internet box.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Access point",
+    "icon": "@routerbox"
+   }
+  },
+  {
+   "s": "c",
+   "x": "Its name is called the SSID. It’s what people see in the Wi-Fi list.",
+   "who": "me",
+   "v": "am_michael",
+   "say": "Its name is called the S S I D. It’s what people see in the Wi-Fi list.",
+   "card": {
+    "t": "SSID: the name",
+    "icon": "@d-tag"
+   }
+  },
+  {
+   "s": "trap",
+   "x": "One table is far away, behind two walls. There’s no signal. What could help?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "The 2.4 band. It’s slower, but it reaches farther and gets through walls better.",
+   "say": "The two point four band. It’s slower, but it reaches farther and gets through walls better."
+  },
+  {
+   "s": "end",
+   "x": "Band, channel, speed, standard. Dot can read the box now, and so can you."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Band",
+    "A group of radio waves: 2.4, 5 or 6 GHz"
+   ],
+   [
+    "GHz",
+    "Gigahertz. Billions of waves per second"
+   ],
+   [
+    "Channel",
+    "A lane inside a band"
+   ],
+   [
+    "Interference",
+    "Other signals in the way"
+   ],
+   [
+    "Mbps",
+    "Megabits per second. The speed"
+   ],
+   [
+    "Standard",
+    "Shared rules. 802.11 is the one for Wi-Fi"
+   ],
+   [
+    "Access point",
+    "Sends the Wi-Fi. At home, it’s often inside the router"
+   ],
+   [
+    "SSID",
+    "The name of a Wi-Fi network"
+   ],
+   [
+    "Range",
+    "How far the signal reaches"
+   ]
+  ],
+  "t": [
+   "GHz is not the speed. 5 GHz Wi-Fi and 5G phones are different things.",
+   "8 megabits make 1 megabyte. So 80 Mbps is about 10 megabytes per second.",
+   "Microwave ovens mostly disturb the 2.4 GHz band.",
+   "The Mbps on the box is the most it can do. Real speed is lower.",
+   "SSID stands for service set identifier. You only need to know it’s the name."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What does 2.4 GHz on a Wi-Fi box tell you?",
+   "o": [
+    "The speed",
+    "The price",
+    "The band",
+    "The password"
+   ],
+   "a": 2,
+   "w": "The band is the group of radio waves it uses."
+  },
+  {
+   "q": "What’s the name of a Wi-Fi network called?",
+   "o": [
+    "The SSID",
+    "The channel",
+    "The band",
+    "The Mbps"
+   ],
+   "a": 0,
+   "w": "It’s what you see in the Wi-Fi list."
+  },
+  {
+   "q": "Too many neighbors use the same lane, and the Wi-Fi gets slow. What is that lane called?",
+   "o": [
+    "A standard",
+    "A router",
+    "A gigahertz",
+    "A channel"
+   ],
+   "a": 3,
+   "w": "Each band is split into channels."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the word to its meaning.",
+   "p": [
+    [
+     "Band",
+     "A group of radio waves"
+    ],
+    [
+     "Channel",
+     "A lane"
+    ],
+    [
+     "Mbps",
+     "The speed"
+    ],
+    [
+     "SSID",
+     "The name"
+    ]
+   ],
+   "w": "Four words from one box."
+  },
+  {
+   "k": "swipe",
+   "q": "5 GHz Wi-Fi gets through walls better than 2.4 GHz.",
+   "a": false,
+   "w": "2.4 reaches farther. 5 is faster."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "2.4 or 5 GHz?",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "My new Wi-Fi box says 2.4 and 5. Five is more, so it’s better, right?",
+    "who": "them",
+    "say": "My new Wi-Fi box says two point four and five. Five is more, so it’s better, right?",
+    "scene": {
+     "type": "chat",
+     "h": "Dot, café owner",
+     "sub": "online"
+    }
+   },
+   "end": {
+    "x": "Low band: far. High band: fast. Pick what you need.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "2.4 GHz: far"
+      },
+      {
+       "t": "5 and 6 GHz: fast"
+      },
+      {
+       "t": "GHz isn’t the speed"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "GHz on a Wi-Fi box tells you the speed.",
+     "a": false,
+     "w": "It tells you the band."
+    },
+    {
+     "k": "fill",
+     "q": "The [2.4] GHz band reaches farther. The [5] GHz band is faster.",
+     "d": [
+      "100",
+      "0"
+     ],
+     "w": "Far or fast. Pick what you need."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Why is my Wi-Fi slow at night?",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "Every night, when the neighbors come home, my Wi-Fi gets slow. Why?",
+    "who": "them",
+    "scene": {
+     "type": "chat",
+     "h": "Dot, café owner",
+     "sub": "online"
+    }
+   },
+   "end": {
+    "x": "Same lane, too many people. Another channel can help.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Channel: a lane"
+      },
+      {
+       "t": "Interference: others in the way"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the word to the road.",
+     "p": [
+      [
+       "Channel",
+       "A lane"
+      ],
+      [
+       "Band",
+       "The whole road"
+      ],
+      [
+       "Interference",
+       "Others in the way"
+      ]
+     ],
+     "w": "Wi-Fi has traffic, too."
+    },
+    {
+     "k": "swipe",
+     "q": "A microwave oven can disturb Wi-Fi.",
+     "a": true,
+     "w": "That’s interference."
+    }
+   ]
+  }
+ ]
+}
