@@ -1,0 +1,440 @@
+{
+ "id": "core1-2.1-ports-long",
+ "of": "core1-2.1-ports",
+ "exam": 1,
+ "s": "2.1",
+ "title": "Ports worth knowing",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Port Airport",
+   "items": [
+    {
+     "t": "Web",
+     "icon": "@srvweb"
+    },
+    {
+     "t": "Mail",
+     "icon": "@srvmail"
+    },
+    {
+     "t": "Security",
+     "icon": "@firewall"
+    }
+   ]
+  },
+  "web": {
+   "type": "board",
+   "h": "Web departures",
+   "items": [
+    {
+     "t": "80",
+     "d": "HTTP: plain web"
+    },
+    {
+     "t": "443",
+     "d": "HTTPS: encrypted web"
+    },
+    {
+     "t": "53",
+     "d": "DNS: names to addresses"
+    }
+   ]
+  },
+  "bank": {
+   "type": "guess",
+   "h": "You open your bank’s site",
+   "a": 1,
+   "w": "S is for secure",
+   "items": [
+    {
+     "t": "80",
+     "icon": "@w-open"
+    },
+    {
+     "t": "443",
+     "icon": "@lockpage"
+    }
+   ]
+  },
+  "mail": {
+   "type": "board",
+   "h": "Mail departures",
+   "items": [
+    {
+     "t": "25",
+     "d": "SMTP: sends mail"
+    },
+    {
+     "t": "110",
+     "d": "POP3: fetches mail"
+    },
+    {
+     "t": "143",
+     "d": "IMAP: keeps mail in sync"
+    }
+   ]
+  },
+  "inbox": {
+   "type": "choose",
+   "h": "Same inbox on phone and laptop",
+   "a": 2,
+   "items": [
+    {
+     "t": "25",
+     "icon": "@mail"
+    },
+    {
+     "t": "110",
+     "icon": "@laptop"
+    },
+    {
+     "t": "143",
+     "icon": "@srvmail"
+    }
+   ]
+  },
+  "staff": {
+   "type": "board",
+   "h": "Staff only",
+   "items": [
+    {
+     "t": "22",
+     "d": "SSH: encrypted commands"
+    },
+    {
+     "t": "23",
+     "d": "Telnet: anyone can read it"
+    },
+    {
+     "t": "3389",
+     "d": "RDP: a Windows desktop"
+    }
+   ]
+  },
+  "safe": {
+   "type": "duo",
+   "h": "Take the safe gate",
+   "items": [
+    {
+     "t": "22, not 23",
+     "icon": "@lockpage",
+     "d": "SSH replaces Telnet"
+    },
+    {
+     "t": "443, not 80",
+     "icon": "@srvweb",
+     "d": "HTTPS replaces HTTP"
+    }
+   ]
+  },
+  "info": {
+   "type": "board",
+   "h": "Arrivals and info",
+   "items": [
+    {
+     "t": "67",
+     "d": "DHCP: the server listens"
+    },
+    {
+     "t": "68",
+     "d": "DHCP: your PC listens"
+    },
+    {
+     "t": "389",
+     "d": "LDAP: looks people up"
+    }
+   ]
+  },
+  "trap": {
+   "type": "guess",
+   "h": "The name doesn’t open",
+   "a": 0,
+   "w": "Names are the job of DNS",
+   "items": [
+    {
+     "t": "53 is blocked",
+     "icon": "@dnshouse"
+    },
+    {
+     "t": "443 is blocked",
+     "icon": "@srvweb"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "22 commands, 443 web",
+     "icon": "@lockpage"
+    },
+    {
+     "t": "25 sends, 110 and 143 fetch",
+     "icon": "@mail"
+    },
+    {
+     "t": "53 names, 67 and 68 addresses",
+     "icon": "@dnshouse"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Welcome to Port Airport! Every service has its own gate. Wrong gate, no flight."
+  },
+  {
+   "s": "web",
+   "x": "Gate 80 is HTTP, the plain web. Anyone on the way can read along."
+  },
+  {
+   "s": "web",
+   "x": "Gate 443 is HTTPS. It’s the same web, but encrypted."
+  },
+  {
+   "s": "web",
+   "x": "Gate 53 is DNS. You say a name, and it tells you the address."
+  },
+  {
+   "s": "bank",
+   "x": "You’re checking your bank account. Gate 80, or gate 443?",
+   "wait": 2
+  },
+  {
+   "s": "bank",
+   "x": "443! With HTTPS, your password travels in a locked bag."
+  },
+  {
+   "s": "mail",
+   "x": "Mail has three gates. SMTP on 25 sends it out. Think S, for send."
+  },
+  {
+   "s": "mail",
+   "x": "POP3 on 110 fetches mail. Usually, it downloads it to one device."
+  },
+  {
+   "s": "mail",
+   "x": "IMAP on 143 leaves mail on the server, so every device shows the same."
+  },
+  {
+   "s": "inbox",
+   "x": "Dot reads mail on her phone and her laptop. Both should match. Which gate?",
+   "wait": 2.5
+  },
+  {
+   "s": "inbox",
+   "x": "143, IMAP. Read a mail on the phone, and it’s read on the laptop, too."
+  },
+  {
+   "s": "staff",
+   "x": "Now the staff gates. SSH on 22 is a remote command line, and it’s encrypted.",
+   "show": 1
+  },
+  {
+   "s": "staff",
+   "x": "Telnet on 23 does the same job in plain text. Even the password can be read.",
+   "show": 2
+  },
+  {
+   "s": "staff",
+   "x": "3389 is RDP. It shows you a whole Windows desktop from far away.",
+   "show": 3
+  },
+  {
+   "s": "staff",
+   "x": "A long number, for a long distance. That’s how I remember it.",
+   "show": 3
+  },
+  {
+   "s": "safe",
+   "x": "So two old gates have a safer twin. Instead of 23, take 22."
+  },
+  {
+   "s": "safe",
+   "x": "And instead of 80, take 443."
+  },
+  {
+   "s": "info",
+   "x": "Arrivals! DHCP hands out addresses. The server listens on 67."
+  },
+  {
+   "s": "info",
+   "x": "Your PC waits for the answer on 68."
+  },
+  {
+   "s": "info",
+   "x": "And 389 is LDAP, the information desk. It looks up users in a directory."
+  },
+  {
+   "s": "trap",
+   "x": "A site opens by its IP address, but not by its name. Which gate is blocked?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "53, DNS. The site works fine. Your PC just can’t look up the name."
+  },
+  {
+   "s": "end",
+   "x": "Right service, right gate. And nobody flies with Telnet. Have a nice trip!"
+  }
+ ],
+ "notes": {
+  "c": [
+   "Port",
+   "Name",
+   "What it does"
+  ],
+  "r": [
+   [
+    "20, 21",
+    "FTP",
+    "Moves files (20 data, 21 control)"
+   ],
+   [
+    "22",
+    "SSH",
+    "Encrypted command line"
+   ],
+   [
+    "23",
+    "Telnet",
+    "Command line in plain text"
+   ],
+   [
+    "25",
+    "SMTP",
+    "Sends mail"
+   ],
+   [
+    "53",
+    "DNS",
+    "Turns names into addresses"
+   ],
+   [
+    "67, 68",
+    "DHCP",
+    "Hands out addresses (67 server, 68 client)"
+   ],
+   [
+    "80",
+    "HTTP",
+    "Web, not encrypted"
+   ],
+   [
+    "110",
+    "POP3",
+    "Fetches mail"
+   ],
+   [
+    "143",
+    "IMAP",
+    "Fetches mail and keeps it in sync"
+   ],
+   [
+    "137–139",
+    "NetBIOS",
+    "Older Windows sharing"
+   ],
+   [
+    "389",
+    "LDAP",
+    "Looks up users in a directory"
+   ],
+   [
+    "443",
+    "HTTPS",
+    "Web, encrypted"
+   ],
+   [
+    "445",
+    "SMB",
+    "Windows file sharing"
+   ],
+   [
+    "3389",
+    "RDP",
+    "Controls a Windows desktop"
+   ]
+  ],
+  "t": [
+   "TCP checks that data arrived. UDP just sends it, which suits calls and streaming.",
+   "Encrypted means private on the way. It doesn’t prove the site is honest.",
+   "Practice typing them in the Ports tab.",
+   "POP3 usually downloads mail to one device. IMAP keeps it on the server for all devices.",
+   "On secure mail, you’ll also see other port numbers, like 993 for encrypted IMAP."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A firewall should let admins type commands on a Linux server, safely encrypted. Which port do you open?",
+   "o": [
+    "23",
+    "80",
+    "22",
+    "110"
+   ],
+   "a": 2,
+   "w": "SSH on port 22 is the encrypted remote command line."
+  },
+  {
+   "q": "The mail program receives messages but can’t send any. Which port do you check first?",
+   "o": [
+    "25",
+    "143",
+    "53",
+    "389"
+   ],
+   "a": 0,
+   "w": "SMTP sends mail on port 25. The ports for fetching clearly work."
+  },
+  {
+   "q": "An app has to look up employees in the company directory. Which port does it need?",
+   "o": [
+    "68",
+    "443",
+    "3389",
+    "389"
+   ],
+   "a": 3,
+   "w": "LDAP on 389 looks up users in a directory. 3389 would show a Windows desktop."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Send each passenger to the right gate.",
+   "p": [
+    [
+     "Fetch mail and keep it in sync",
+     "143"
+    ],
+    [
+     "See a far-away Windows desktop",
+     "3389"
+    ],
+    [
+     "Turn a name into an address",
+     "53"
+    ],
+    [
+     "Open a web page without encryption",
+     "80"
+    ]
+   ],
+   "w": "IMAP, RDP, DNS and HTTP."
+  },
+  {
+   "k": "fill",
+   "q": "DHCP uses two ports. The server listens on [67], and your PC listens on [68].",
+   "d": [
+    "80",
+    "53"
+   ],
+   "w": "The address request goes to 67, and the answer comes back on 68."
+  }
+ ]
+}

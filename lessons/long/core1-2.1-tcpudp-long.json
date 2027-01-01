@@ -1,0 +1,404 @@
+{
+ "id": "core1-2.1-tcpudp-long",
+ "of": "core1-2.1-tcpudp",
+ "exam": 1,
+ "s": "2.1",
+ "title": "TCP or UDP?",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "chat",
+   "h": "Max",
+   "sub": "online"
+  },
+  "a": {
+   "type": "chat",
+   "h": "Max",
+   "sub": "online"
+  },
+  "hand": {
+   "type": "steps",
+   "h": "TCP says hello first",
+   "items": [
+    {
+     "t": "SYN",
+     "d": "Hello, can we talk?"
+    },
+    {
+     "t": "SYN-ACK",
+     "d": "Yes! Can you hear me?"
+    },
+    {
+     "t": "ACK",
+     "d": "I can. Let’s start"
+    }
+   ]
+  },
+  "b": {
+   "type": "chat",
+   "h": "Max",
+   "sub": "online"
+  },
+  "pay": {
+   "type": "guess",
+   "h": "Downloading a contract",
+   "a": 0,
+   "w": "Every piece has to arrive",
+   "items": [
+    {
+     "t": "TCP",
+     "icon": "@tcp"
+    },
+    {
+     "t": "UDP",
+     "icon": "@udp"
+    }
+   ]
+  },
+  "c": {
+   "type": "chat",
+   "h": "Max",
+   "sub": "online"
+  },
+  "ports": {
+   "type": "board",
+   "h": "File ports",
+   "items": [
+    {
+     "t": "21",
+     "d": "FTP: the commands"
+    },
+    {
+     "t": "20",
+     "d": "FTP: the files"
+    },
+    {
+     "t": "445",
+     "d": "SMB, also called CIFS"
+    },
+    {
+     "t": "137–139",
+     "d": "NetBIOS: old sharing"
+    }
+   ]
+  },
+  "share": {
+   "type": "choose",
+   "h": "The firewall blocks a shared folder",
+   "a": 1,
+   "items": [
+    {
+     "t": "Open 21",
+     "icon": "@scanfly"
+    },
+    {
+     "t": "Open 445",
+     "icon": "@smbshare"
+    },
+    {
+     "t": "Open 53",
+     "icon": "@dnshouse"
+    }
+   ]
+  },
+  "d": {
+   "type": "chat",
+   "h": "Max",
+   "sub": "online"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Secret files for a customer",
+   "a": 2,
+   "items": [
+    {
+     "t": "Plain FTP",
+     "icon": "@w-open"
+    },
+    {
+     "t": "UDP, it’s faster",
+     "icon": "@udp"
+    },
+    {
+     "t": "SFTP",
+     "icon": "@lockpage"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "TCP: checks it all"
+    },
+    {
+     "t": "UDP: just sends"
+    },
+    {
+     "t": "SMB is 445"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Pip! My video call lost half my jokes, but my file arrived perfectly. Why?",
+   "who": "them",
+   "v": "am_michael"
+  },
+  {
+   "s": "a",
+   "x": "They travel differently. The file used TCP. Your call most likely used UDP.",
+   "who": "me"
+  },
+  {
+   "s": "a",
+   "x": "So UDP is broken?",
+   "who": "them",
+   "v": "am_michael"
+  },
+  {
+   "s": "a",
+   "x": "No, it’s just in a hurry. TCP checks that every piece arrives.",
+   "who": "me",
+   "card": {
+    "t": "TCP: checks",
+    "icon": "@tcp"
+   }
+  },
+  {
+   "s": "a",
+   "x": "If a piece goes missing, TCP sends it again.",
+   "who": "me"
+  },
+  {
+   "s": "hand",
+   "x": "TCP even says hello first. Your PC asks: can we talk? That’s called SYN.",
+   "say": "T C P even says hello first. Your P C asks: can we talk? That’s called sin."
+  },
+  {
+   "s": "hand",
+   "x": "The server says yes, and asks back. SYN-ACK.",
+   "say": "The server says yes, and asks back. Sin ack."
+  },
+  {
+   "s": "hand",
+   "x": "Your PC says ACK, and they start. That’s the three-way handshake.",
+   "say": "Your P C says ack, and they start. That’s the three way handshake."
+  },
+  {
+   "s": "b",
+   "x": "And UDP doesn’t say hello?",
+   "who": "them",
+   "v": "am_michael"
+  },
+  {
+   "s": "b",
+   "x": "No hello, no receipt. It sends, and never looks back.",
+   "who": "me",
+   "card": {
+    "t": "UDP: just sends",
+    "icon": "@udp"
+   }
+  },
+  {
+   "s": "b",
+   "x": "In a call, a joke that comes late is worse than a joke that’s lost.",
+   "who": "me"
+  },
+  {
+   "s": "b",
+   "x": "My jokes are never late.",
+   "who": "them",
+   "v": "am_michael"
+  },
+  {
+   "s": "b",
+   "x": "Games and live video use UDP, too. So do most DNS lookups, and DHCP.",
+   "who": "me"
+  },
+  {
+   "s": "pay",
+   "x": "You’re downloading a contract. One missing piece ruins it. TCP, or UDP?",
+   "wait": 2.5
+  },
+  {
+   "s": "pay",
+   "x": "TCP. It’s a bit slower, but nothing gets lost."
+  },
+  {
+   "s": "c",
+   "x": "I want to share more files. Which ports do I need?",
+   "who": "them",
+   "v": "am_michael"
+  },
+  {
+   "s": "ports",
+   "x": "FTP is the old file mover. It takes commands on TCP port 21."
+  },
+  {
+   "s": "ports",
+   "x": "The files themselves can travel on port 20."
+  },
+  {
+   "s": "ports",
+   "x": "Windows shared folders use SMB, on TCP port 445. You may also read CIFS.",
+   "say": "Windows shared folders use SMB, on T C P port 445. You may also read siffs."
+  },
+  {
+   "s": "ports",
+   "x": "NetBIOS over TCP/IP, or NetBT, is older. It uses 137 to 139.",
+   "say": "Net bye oss over T C P I P, or Net B T, is older. It uses 137 to 139."
+  },
+  {
+   "s": "share",
+   "x": "At work, nobody behind the firewall can open the shared Windows folder. What now?",
+   "wait": 2.5
+  },
+  {
+   "s": "share",
+   "x": "Open 445, for SMB, but only inside the company."
+  },
+  {
+   "s": "d",
+   "x": "Great! I’ll open 445 to the whole internet.",
+   "who": "them",
+   "v": "am_michael"
+  },
+  {
+   "s": "d",
+   "x": "Please don’t! Crooks look for that door all day. Use a VPN instead.",
+   "who": "me",
+   "card": {
+    "t": "445: never public",
+    "icon": "@crook-hole"
+   }
+  },
+  {
+   "s": "trap",
+   "x": "Now Max has secret files for a customer. How should he send them?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "SFTP, on port 22. Plain FTP shows your password to anyone who listens in."
+  },
+  {
+   "s": "end",
+   "x": "TCP checks, UDP just sends. And Max’s jokes? Some things are better lost."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Name",
+   "Port",
+   "What to know"
+  ],
+  "r": [
+   [
+    "TCP",
+    "",
+    "Connects first with a three-way handshake, checks delivery and resends"
+   ],
+   [
+    "UDP",
+    "",
+    "No connection and no resending. Calls, live video, games, most DNS lookups, DHCP"
+   ],
+   [
+    "FTP",
+    "TCP 20 and 21",
+    "21 for commands, 20 for data in active mode. Not encrypted"
+   ],
+   [
+    "NetBIOS over TCP/IP (NetBT)",
+    "137 to 139",
+    "Old Windows names and sharing. UDP 137 and 138, TCP 139"
+   ],
+   [
+    "SMB, also called CIFS",
+    "TCP 445",
+    "Windows file and printer sharing"
+   ]
+  ],
+  "t": [
+   "SFTP runs over SSH on port 22, so the login and files are encrypted.",
+   "Never open port 445 to the internet.",
+   "The three-way handshake is SYN, SYN-ACK, ACK.",
+   "An app that uses UDP can still add its own checks.",
+   "Need a shared folder from home? Connect by VPN first. Don’t open 445 to the internet."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "An online game sends your position many times a second. One update gets lost. What does UDP do?",
+   "o": [
+    "Sends it again until it arrives",
+    "Starts a new handshake",
+    "Just carries on with the next one",
+    "Switches to port 445"
+   ],
+   "a": 2,
+   "w": "UDP never looks back. The next update is already on its way."
+  },
+  {
+   "q": "A network drawing shows: SYN, SYN-ACK, ACK. What are you looking at?",
+   "o": [
+    "TCP starting a connection",
+    "UDP starting a call",
+    "FTP sending a file",
+    "SMB sharing a folder"
+   ],
+   "a": 0,
+   "w": "That’s the three-way handshake, and only TCP does it."
+  },
+  {
+   "q": "A very old office network still shares files over NetBIOS. Which ports does the firewall show?",
+   "o": [
+    "20 and 21",
+    "22 only",
+    "445 only",
+    "137 to 139"
+   ],
+   "a": 3,
+   "w": "NetBIOS over TCP/IP uses 137 to 139. Newer Windows sharing uses 445."
+  }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "Two computers start a TCP connection. Put the handshake in order.",
+   "i": [
+    "SYN",
+    "SYN-ACK",
+    "ACK",
+    "The data starts to flow"
+   ],
+   "w": "Hello, hello back, all good. Then the data."
+  },
+  {
+   "k": "match",
+   "q": "Match the name to its port.",
+   "p": [
+    [
+     "FTP commands",
+     "21"
+    ],
+    [
+     "SMB, or CIFS",
+     "445"
+    ],
+    [
+     "NetBIOS",
+     "137 to 139"
+    ],
+    [
+     "SFTP",
+     "22"
+    ]
+   ],
+   "w": "Four ways to move files, four doors."
+  }
+ ]
+}
