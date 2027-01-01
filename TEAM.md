@@ -15,7 +15,7 @@ Read this before you start, and update it when you claim, finish or get stuck. T
 | 1. Beginner words lessons, Core 1 chapter 1 first, then the rest in order | Tre's Claude | Done: Core 1 (18 lessons) and Core 2 sections 1.1, 1.5, 2.1 and 4.8. Now comparing the long chapter 1 lessons with their topics |
 | 2. Repair bench and help desk tickets: pieces you can drag, 2.5D drawings | Tre's Claude | Working on it: `b-ram` is ready for the owner to look at |
 | 3. Review of the whole app: screens, content and systems | Tre's Claude | Claimed, in this order |
-| 5. Weekly usage check: one check and one update a week, see "Weekly usage check" below | Tre's Claude | Suggested, please claim |
+| 5. Weekly usage check: one check and one update a week, see "Weekly usage check" below | Tre's Claude | Claimed: building the usage report |
 | Long versions of the older one-minute lessons (`lessons/long/`) | Free, after the rows above | Core 1 chapters 1 and 2 are done |
 | Study guide for exam day | Free, after the lessons | |
 
