@@ -12,6 +12,7 @@ jobs.push(['bench',[],o=>o.includes('ALL GOOD errors []')]);
 jobs.push(['usage',[],o=>clean(o)&&both(o,/ALL GOOD/g,2)]);
 jobs.push(['reset',[],o=>o.includes('ALL GOOD errors []')]);
 jobs.push(['drop',[],o=>clean(o)&&both(o,/ALL GOOD/g,2)]);
+jobs.push(['lab',[],o=>o.includes('ALL GOOD 130 labs played errors []')]);
 jobs.push(['curate',[],o=>o.includes('ALL GOOD errors []')]);
 jobs.push(['break',[],o=>o.includes('nothing broke in ')]);
 jobs.push(['course',[],o=>clean(o)&&o.includes('next -> ')],['feed',[],o=>clean(o)&&both(o,/overflow false/g,2)&&!/playing:false|loop:false|NOT ANSWERED/.test(o)],['saving',[],o=>clean(o)&&both(o,/overflow false/g,2)&&both(o,/escape closes true/g,2)&&both(o,/lesson: loop true/g,2)]);
