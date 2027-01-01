@@ -112,7 +112,7 @@ g.gone{opacity:0!important}
 @media(prefers-reduced-motion:reduce){.snap .stk{animation:none}.ghost>*{transition:none}}
 /* desk scenes in tickets */
 #tk.dk{position:relative}
-.tdesk{border-radius:26px;overflow:hidden;background:#c98d5a}
+.tdesk{border-radius:26px;overflow:hidden;background:#ffe9bd}
 .tdesk svg{display:block;width:100%;height:auto;user-select:none;-webkit-user-select:none;font-family:Gabarito,sans-serif;font-weight:800}
 .tdesk [data-d],.tdesk [data-s]{cursor:pointer;outline:none}
 .tdesk [data-d]{touch-action:none;cursor:grab}
@@ -121,6 +121,6 @@ g.gone{opacity:0!important}
 .tdesk .hot>.hl{stroke:#fff;stroke-width:8;fill:#ffc93c55}
 @media(hover:hover){.tdesk [data-d]:hover>.hl,.tdesk [data-s]:hover>.hl{stroke:#fff}}
 .dghost{position:absolute;z-index:5;pointer-events:none;width:0;height:0}
-.dghost svg{position:absolute;transform:translate(-50%,-78%) rotate(-4deg);filter:drop-shadow(0 18px 8px #0006)}
+.dghost svg{position:absolute;transform:translate(-50%,-78%) rotate(-4deg);filter:drop-shadow(16px 20px 3px #0005)}
 #tk.dk #dk{margin:12px 0}
 #tk.dk .tip:not(.g,.b){background:var(--soft);color:var(--fg)}
