@@ -1,0 +1,559 @@
+{
+ "id": "core2-4.1-tickets",
+ "exam": 2,
+ "s": "4.1",
+ "title": "A ticket people can use",
+ "long": true,
+ "call": [
+  {
+   "n": "Dot",
+   "p": "dot-call"
+  },
+  {
+   "n": "Pip, help desk",
+   "p": "pip-headset"
+  }
+ ],
+ "callname": "Help desk",
+ "scenes": {
+  "hook": {
+   "type": "call"
+  },
+  "a": {
+   "type": "call"
+  },
+  "g": {
+   "type": "guess",
+   "h": "Which one helps more?",
+   "a": 1,
+   "w": "What happens, and since when",
+   "items": [
+    {
+     "t": "“Broken”",
+     "icon": "@d-vague"
+    },
+    {
+     "t": "“Blank pages”",
+     "icon": "@d-ticket"
+    }
+   ]
+  },
+  "b": {
+   "type": "call"
+  },
+  "up": {
+   "type": "swipe",
+   "h": "Level up!",
+   "items": [
+    {
+     "t": "Level 1",
+     "icon": "@pip-headset",
+     "d": "The help desk, for everyday problems",
+     "tag": "First stop",
+     "stamp": "TRY"
+    },
+    {
+     "t": "Level 2",
+     "icon": "@pip-tech",
+     "d": "Knows that system in depth",
+     "tag": "Specialist",
+     "stamp": "DIG IN"
+    },
+    {
+     "t": "Level 3",
+     "icon": "@admincrown",
+     "d": "The top expert, or the maker",
+     "tag": "Last stop",
+     "stamp": "SOLVE"
+    }
+   ]
+  },
+  "n": {
+   "type": "call"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "What goes on the ticket?",
+   "a": 1,
+   "items": [
+    {
+     "t": "“Fixed it”",
+     "icon": "@d-vague"
+    },
+    {
+     "t": "“Took off the toner seal”",
+     "icon": "@d-ticket"
+    },
+    {
+     "t": "“Dot did it”",
+     "icon": "@dot-confused"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Who, and which device?",
+     "icon": "@d-tag"
+    },
+    {
+     "t": "What happens, since when?",
+     "icon": "@d-ticket"
+    },
+    {
+     "t": "What fixed it?",
+     "icon": "@pip-tech"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Hello, help desk? It’s broken. Please fix it. Thank you, bye!",
+   "who": "them",
+   "v": "bf_emma",
+   "p": "dot-call"
+  },
+  {
+   "s": "a",
+   "x": "Don’t hang up, Dot! Let’s open a ticket. That’s the record of your problem.",
+   "who": "me",
+   "note": {
+    "t": "Ticket: the record",
+    "icon": "@d-ticket"
+   }
+  },
+  {
+   "s": "a",
+   "x": "First, the user. Your name, where you sit, and how I can reach you.",
+   "who": "me",
+   "note": {
+    "t": "User: who and where",
+    "icon": "@badge"
+   }
+  },
+  {
+   "s": "a",
+   "x": "You know me, dear. I’m Dot from the front desk. I bring the cookies.",
+   "who": "them",
+   "v": "bf_emma"
+  },
+  {
+   "s": "a",
+   "x": "The next technician may not know that. Now the device. What does its sticker say?",
+   "who": "me",
+   "note": {
+    "t": "Device: what and which one",
+    "icon": "@d-tag"
+   }
+  },
+  {
+   "s": "a",
+   "x": "It’s the printer. The sticker says PR-12.",
+   "who": "them",
+   "v": "bf_emma",
+   "say": "It's the printer. The sticker says P R twelve."
+  },
+  {
+   "s": "g",
+   "x": "Now the description. What helps more: “it’s broken”, or “blank pages since nine”?",
+   "wait": 2
+  },
+  {
+   "s": "g",
+   "x": "Blank pages since nine! Say what happens, since when, and what the screen shows."
+  },
+  {
+   "s": "b",
+   "x": "Blank since nine, then. And everyone’s paychecks print at noon!",
+   "who": "them",
+   "v": "bf_emma",
+   "p": "dot-confused"
+  },
+  {
+   "s": "b",
+   "x": "Category: printer. That’s the kind of problem, so it goes to the right team.",
+   "who": "me",
+   "note": {
+    "t": "Category: what kind",
+    "icon": "@feedroller"
+   }
+  },
+  {
+   "s": "b",
+   "x": "Severity: high. How bad is it, and how many people does it stop?",
+   "who": "me",
+   "note": {
+    "t": "Severity: how bad",
+    "icon": "@c-risk"
+   }
+  },
+  {
+   "s": "up",
+   "x": "And if I can’t fix it? I escalate. Level one is me, for everyday problems."
+  },
+  {
+   "s": "up",
+   "x": "Level two knows that system in depth. They read my notes, so you don’t repeat it all."
+  },
+  {
+   "s": "up",
+   "x": "Level three is the top expert, or the company that made the thing."
+  },
+  {
+   "s": "n",
+   "x": "While I work, I write progress notes: what I tried, and what happened.",
+   "who": "me",
+   "note": {
+    "t": "Progress notes",
+    "icon": "@pip-sign"
+   }
+  },
+  {
+   "s": "n",
+   "x": "“Printed a test page: blank. Opened the toner: its plastic seal is still on.”",
+   "who": "me",
+   "note": {
+    "t": "Tried it, found it",
+    "icon": "@toner"
+   }
+  },
+  {
+   "s": "n",
+   "x": "Oh dear. I put that toner in myself. At nine.",
+   "who": "them",
+   "v": "bf_emma",
+   "p": "dot-confused"
+  },
+  {
+   "s": "trap",
+   "x": "Seal off, and it prints! What do you write as the resolution?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "What was wrong, and what fixed it. The next person can use that. And blame nobody."
+  },
+  {
+   "s": "end",
+   "x": "So skip “it’s broken”. Say what it does, and since when. And thanks for the cookies, Dot."
+  }
+ ],
+ "notes": {
+  "c": [
+   "On the ticket",
+   "What to write"
+  ],
+  "r": [
+   [
+    "User",
+    "Name, place, and how to reach them"
+   ],
+   [
+    "Device",
+    "What it is and the number on its sticker"
+   ],
+   [
+    "Description",
+    "What happens, since when, and what the screen shows"
+   ],
+   [
+    "Category",
+    "The kind of problem, so the right team gets it"
+   ],
+   [
+    "Severity",
+    "How bad it is and how many people it stops"
+   ],
+   [
+    "Escalation",
+    "Level 1: help desk. Level 2: specialist. Level 3: top expert or the maker"
+   ],
+   [
+    "Progress notes",
+    "What you tried and what happened"
+   ],
+   [
+    "Resolution",
+    "What was wrong and what fixed it"
+   ]
+  ],
+  "t": [
+   "Write so that someone who never met the user can take over. Clear, short, and no blame.",
+   "Level names differ between companies, but each step up means deeper knowledge."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "The problem is beyond the help desk. What happens to the ticket?",
+   "o": [
+    "It gets deleted",
+    "It gets a new sticker",
+    "It goes up a level",
+    "It goes back to the user"
+   ],
+   "a": 2,
+   "w": "That’s escalation. The next level knows the system in more depth."
+  },
+  {
+   "q": "Which description would make Pip happiest?",
+   "o": [
+    "“Help!!!”",
+    "“No sound since Monday, and the screen says: no device”",
+    "“My computer hates me”",
+    "“Same as last time”"
+   ],
+   "a": 1,
+   "w": "What happens, since when, and what the screen shows."
+  },
+  {
+   "q": "One broken mouse, or a whole office that can’t work. Which field on the ticket shows the difference?",
+   "o": [
+    "Device",
+    "Category",
+    "User",
+    "Severity"
+   ],
+   "a": 3,
+   "w": "Severity says how bad it is and how many people it stops."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Fill in Dot’s ticket! Where does each note go?",
+   "p": [
+    [
+     "Dot, front desk",
+     "User"
+    ],
+    [
+     "PR-12",
+     "Device"
+    ],
+    [
+     "Blank pages since nine",
+     "Description"
+    ],
+    [
+     "Printer",
+     "Category"
+    ],
+    [
+     "Seal removed, prints again",
+     "Resolution"
+    ]
+   ],
+   "w": "Five fields, and nobody has to call Dot again."
+  },
+  {
+   "k": "swipe",
+   "q": "“Dot did it” is a good resolution.",
+   "a": false,
+   "w": "Write what was wrong and what fixed it, and blame nobody."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "“It’s broken” isn’t a ticket",
+   "use": [
+    "g"
+   ],
+   "hook": {
+    "x": "“It’s broken. Fix it. Bye!” That’s a real call. What’s broken? Nobody knows.",
+    "scene": {
+     "type": "story"
+    },
+    "shots": [
+     {
+      "bg": "bgcallroom",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "tag": "It’s broken!",
+      "who": [
+       {
+        "p": "dot-call",
+        "x": 540,
+        "y": 1330,
+        "h": 660,
+        "in": "l"
+       }
+      ]
+     },
+     {
+      "bg": "bgcallroom",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "tag": "What is?",
+      "who": [
+       {
+        "p": "d-vague",
+        "x": 540,
+        "y": 1330,
+        "h": 520,
+        "in": "up"
+       }
+      ]
+     }
+    ]
+   },
+   "end": {
+    "x": "Dot’s printer makes blank pages. Now someone can help her.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "What happens?"
+      },
+      {
+       "t": "Since when?"
+      },
+      {
+       "t": "What’s on the screen?"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "“The printer is acting weird” tells the technician all they need.",
+     "a": false,
+     "w": "Say what happens, since when, and what the screen shows."
+    },
+    {
+     "k": "fill",
+     "q": "A good description says what [happens], since [when], and what the [screen] shows.",
+     "d": [
+      "cookies",
+      "weather"
+     ],
+     "w": "Three facts beat one “it’s broken”."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Who gets your problem next?",
+   "use": [
+    "up"
+   ],
+   "hook": {
+    "x": "The help desk is stuck on your problem. So who gets it next?",
+    "scene": {
+     "type": "hook",
+     "h": "Going up!",
+     "items": [
+      {
+       "t": "Your ticket",
+       "icon": "@d-escalate"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Each level knows more. And good notes travel along with the ticket.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": "1: help desk",
+       "icon": "@pip-headset"
+      },
+      {
+       "t": "2: specialist",
+       "icon": "@pip-tech"
+      },
+      {
+       "t": "3: top expert or maker",
+       "icon": "@admincrown"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "order",
+     "q": "Put the escalation levels in order, first stop on top.",
+     "i": [
+      "The help desk",
+      "A specialist for that system",
+      "The top expert or the maker"
+     ],
+     "w": "Level one, two, three."
+    },
+    {
+     "k": "swipe",
+     "q": "When a ticket moves to level two, you have to explain everything again.",
+     "a": false,
+     "w": "They read the notes from level one."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "The worst way to close a ticket",
+   "use": [
+    "trap"
+   ],
+   "hook": {
+    "x": "The printer’s toner still had its plastic seal on. Blank pages! Now close the ticket.",
+    "scene": {
+     "type": "hook",
+     "h": "Solved! Now write it",
+     "items": [
+      {
+       "t": "The printer",
+       "icon": "@pr-tray"
+      },
+      {
+       "t": "The ticket",
+       "icon": "@d-ticket"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "“Fixed it” helps nobody. Write down the problem and the fix.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "What was wrong?"
+      },
+      {
+       "t": "What fixed it?"
+      },
+      {
+       "t": "No blame"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "A good resolution says what was [wrong] and what [fixed] it.",
+     "d": [
+      "expensive",
+      "blamed"
+     ],
+     "w": "Then the next person can use it."
+    },
+    {
+     "k": "swipe",
+     "q": "“Fixed it” is all the next technician needs to know.",
+     "a": false,
+     "w": "They need to know what was wrong and what fixed it."
+    }
+   ]
+  }
+ ]
+}

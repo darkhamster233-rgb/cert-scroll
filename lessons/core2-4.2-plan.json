@@ -1,0 +1,936 @@
+{
+ "id": "core2-4.2-plan",
+ "exam": 2,
+ "s": "4.2",
+ "title": "Planning a change",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "story"
+  },
+  "bad": {
+   "type": "story"
+  },
+  "bill": {
+   "type": "receipt",
+   "h": "No way back",
+   "top": "WEEKEND BILL",
+   "items": [
+    {
+     "t": "Lost sales",
+     "icon": "@cafe",
+     "d": "Registers down, two days",
+     "p": "$9,000",
+     "bad": 1
+    },
+    {
+     "t": "Overtime",
+     "icon": "@pip-tech",
+     "d": "Saturday and Sunday",
+     "p": "$1,200",
+     "bad": 1
+    },
+    {
+     "t": "Free coffee",
+     "icon": "@dot-confused",
+     "d": "For everyone in line",
+     "p": "$300",
+     "bad": 1
+    },
+    {
+     "t": "Total",
+     "icon": "@siren",
+     "d": "For one click",
+     "p": "$10,500",
+     "bad": 1
+    }
+   ]
+  },
+  "plan": {
+   "type": "story"
+  },
+  "test": {
+   "type": "guess",
+   "h": "Where do you try it?",
+   "a": 1,
+   "w": "A test copy, kept apart",
+   "items": [
+    {
+     "t": "Real registers",
+     "icon": "@cafe"
+    },
+    {
+     "t": "Sandbox",
+     "icon": "@sandbox"
+    }
+   ]
+  },
+  "found": {
+   "type": "story"
+  },
+  "back": {
+   "type": "story"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "10 p.m. It still fails",
+   "a": 0,
+   "items": [
+    {
+     "t": "Roll back",
+     "icon": "@c-rollback"
+    },
+    {
+     "t": "Keep trying all night",
+     "icon": "@max-panic"
+    },
+    {
+     "t": "Go home and hope",
+     "icon": "@pip-relax"
+    }
+   ]
+  },
+  "won": {
+   "type": "story"
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Why, what, and who?",
+     "icon": "@pip-sign"
+    },
+    {
+     "t": "Test it in a sandbox",
+     "icon": "@sandbox"
+    },
+    {
+     "t": "Know the way back",
+     "icon": "@c-rollback"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Friday, 4:55 p.m. Max updates the café’s registers. One click, and then weekend!",
+   "shots": [
+    {
+     "bg": "bgcafe",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "max-proud",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "l"
+      }
+     ]
+    },
+    {
+     "bg": "bgcafe",
+     "z": [
+      1.1,
+      1.2
+     ],
+     "tag": "One click…",
+     "who": [
+      {
+       "p": "max-me",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "up"
+      }
+     ]
+    }
+   ],
+   "say": "Friday, four fifty-five P M Max updates the café's registers. One click, and then weekend!"
+  },
+  {
+   "s": "bad",
+   "x": "Saturday morning. Every register is frozen, and the line goes out the door.",
+   "shots": [
+    {
+     "bg": "bgcafe",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Frozen",
+     "shake": 16,
+     "who": [
+      {
+       "p": "bluescreen",
+       "x": 540,
+       "y": 1330,
+       "h": 560,
+       "in": "up"
+      }
+     ]
+    },
+    {
+     "bg": "bgstreet",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "The line",
+     "who": [
+      {
+       "p": "bored",
+       "x": 540,
+       "y": 1330,
+       "h": 760,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "bad",
+   "x": "Can Max go back to the old version? He never planned how. He finds out on Sunday night.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "No way back",
+     "who": [
+      {
+       "p": "max-panic",
+       "x": 540,
+       "y": 1330,
+       "h": 720,
+       "in": "l"
+      }
+     ]
+    },
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.3,
+      1.15
+     ],
+     "who": [
+      {
+       "p": "max-cry",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "bill",
+   "x": "Two days of lost sales: nine thousand dollars."
+  },
+  {
+   "s": "bill",
+   "x": "Weekend overtime: twelve hundred."
+  },
+  {
+   "s": "bill",
+   "x": "Free coffee for every angry customer: three hundred."
+  },
+  {
+   "s": "bill",
+   "x": "Ten thousand five hundred dollars. That was one expensive click."
+  },
+  {
+   "s": "plan",
+   "x": "Before the next try, Pip wants a plan. It starts on paper, with a request form.",
+   "shots": [
+    {
+     "bg": "bgmeeting",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Request form",
+     "who": [
+      {
+       "p": "pip-sign",
+       "x": 540,
+       "y": 1330,
+       "h": 720,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "plan",
+   "x": "The purpose: why do it? The old version can’t take the new bank cards. Good reason.",
+   "shots": [
+    {
+     "bg": "bgcafe",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Purpose: why?",
+     "who": [
+      {
+       "p": "pip-point",
+       "x": 330,
+       "y": 1330,
+       "h": 660,
+       "in": "l"
+      },
+      {
+       "p": "tappay",
+       "x": 760,
+       "y": 1330,
+       "h": 420,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "plan",
+   "x": "The scope: what’s in, and what’s out? Six registers. Not the website.",
+   "shots": [
+    {
+     "bg": "bgcafe",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "In: six registers",
+     "who": [
+      {
+       "p": "pip-stand",
+       "x": 540,
+       "y": 1330,
+       "h": 720,
+       "in": "l"
+      }
+     ]
+    },
+    {
+     "bg": "bgwebshop",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Out: the website",
+     "who": [
+      {
+       "p": "pip-shrug",
+       "x": 540,
+       "y": 1330,
+       "h": 720,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "plan",
+   "x": "Responsible staff: Max installs it, Dot tests it, and Pip stays on call.",
+   "shots": [
+    {
+     "bg": "bgcafe",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Who does what?",
+     "who": [
+      {
+       "p": "max-present",
+       "x": 250,
+       "y": 1330,
+       "h": 580,
+       "in": "l"
+      },
+      {
+       "p": "dot-call",
+       "x": 810,
+       "y": 1330,
+       "h": 580,
+       "in": "r"
+      }
+     ]
+    },
+    {
+     "bg": "bgcallroom",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "On call",
+     "who": [
+      {
+       "p": "pip-phone",
+       "x": 540,
+       "y": 1330,
+       "h": 720,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "test",
+   "x": "Where do you try the update first: on the real registers, or in a sandbox?",
+   "wait": 2
+  },
+  {
+   "s": "test",
+   "x": "In a sandbox! It’s a test copy, kept apart from the real thing. Nobody waits in line."
+  },
+  {
+   "s": "found",
+   "x": "And look: in the sandbox, the update stops the receipt printer. Good to know today!",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Found in the test",
+     "who": [
+      {
+       "p": "testlab",
+       "x": 290,
+       "y": 1330,
+       "h": 400,
+       "in": "l"
+      },
+      {
+       "p": "pip-detect",
+       "x": 760,
+       "y": 1330,
+       "h": 660,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "back",
+   "x": "Next, the rollback plan: the exact steps back to the old version.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Rollback plan",
+     "who": [
+      {
+       "p": "c-rollback",
+       "x": 540,
+       "y": 1330,
+       "h": 640,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "back",
+   "x": "It also says when to use it. Not working by ten? Then we go back.",
+   "shots": [
+    {
+     "bg": "bgmeeting",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Not by 10? Go back",
+     "who": [
+      {
+       "p": "pip-point",
+       "x": 540,
+       "y": 1330,
+       "h": 720,
+       "in": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "back",
+   "x": "And the backup plan: save all the data first, and know how to get it back.",
+   "shots": [
+    {
+     "bg": "bgfiles",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Backup plan",
+     "who": [
+      {
+       "p": "z-restore",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "trap",
+   "x": "Tuesday night, the café is closed. It’s ten, and two registers still fail. What now?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Roll back. The café opens with the old version, and you try again another day."
+  },
+  {
+   "s": "won",
+   "x": "A week later, all six work. Nobody in line noticed a thing. That’s a perfect change.",
+   "shots": [
+    {
+     "bg": "bgcafe",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "All six work",
+     "who": [
+      {
+       "p": "pip-cheer",
+       "x": 300,
+       "y": 1330,
+       "h": 620,
+       "in": "l"
+      },
+      {
+       "p": "max-toss",
+       "x": 780,
+       "y": 1330,
+       "h": 620,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "end",
+   "x": "Know why, know who, test it, and know the way back. And Max? No more Fridays."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Part of the plan",
+   "The question it answers"
+  ],
+  "r": [
+   [
+    "Request form",
+    "What do you want to change? It starts the process"
+   ],
+   [
+    "Purpose",
+    "Why do it?"
+   ],
+   [
+    "Scope",
+    "What’s included, and what isn’t?"
+   ],
+   [
+    "Responsible staff",
+    "Who does what, and who is on call?"
+   ],
+   [
+    "Sandbox test",
+    "What breaks when you try it on a separate test copy?"
+   ],
+   [
+    "Rollback plan",
+    "How do you get back to the old version, and when?"
+   ],
+   [
+    "Backup plan",
+    "Is the data saved, and can you get it back?"
+   ]
+  ],
+  "t": [
+   "Decide on the moment to go back before you start. At night, everyone wants to try “one more thing”.",
+   "A rollback undoes the change. A backup brings back the data. You want both. Some courses also say “backup plan” for a plan B, in case the rollback fails."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A plan says: “Ten laptops in Sales. Not the tablets.” Which part of the plan is that?",
+   "o": [
+    "The purpose",
+    "The scope",
+    "The rollback plan",
+    "The backup plan"
+   ],
+   "a": 1,
+   "w": "The scope says what’s in, and what’s out."
+  },
+  {
+   "q": "Why was Max’s Friday update such a disaster?",
+   "o": [
+    "He tested it too long",
+    "He filled in too many forms",
+    "Six people helped him",
+    "He had no plan for going back"
+   ],
+   "a": 3,
+   "w": "The registers froze, and he didn’t know how to get the old version back."
+  },
+  {
+   "q": "The update broke the receipt printer, but no customer ever noticed. Why not?",
+   "o": [
+    "It happened in a sandbox",
+    "Dot fixed it by hand",
+    "The café had no printer",
+    "It was a Friday"
+   ],
+   "a": 0,
+   "w": "A sandbox is a test copy, kept apart from the real thing."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Build the plan! Match the part to the question.",
+   "p": [
+    [
+     "Purpose",
+     "Why do it?"
+    ],
+    [
+     "Scope",
+     "What’s in, and what’s out?"
+    ],
+    [
+     "Responsible staff",
+     "Who does what?"
+    ],
+    [
+     "Rollback plan",
+     "How do we go back?"
+    ]
+   ],
+   "w": "Answer these before you click."
+  },
+  {
+   "k": "fill",
+   "q": "Try the update in a [sandbox] first. Save all the [data], and know the steps back to the old [version].",
+   "d": [
+    "Friday",
+    "coffee machine"
+   ],
+   "w": "Test, backup, rollback."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "The $10,500 click",
+   "use": [
+    "bad",
+    "bill"
+   ],
+   "hook": {
+    "x": "It’s Friday, almost five. Max clicks Update on every register. What could go wrong?",
+    "scene": {
+     "type": "story"
+    },
+    "shots": [
+     {
+      "bg": "bgcafe",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "who": [
+       {
+        "p": "max-proud",
+        "x": 540,
+        "y": 1330,
+        "h": 700,
+        "in": "l"
+       }
+      ]
+     },
+     {
+      "bg": "bgcafe",
+      "z": [
+       1.1,
+       1.2
+      ],
+      "tag": "One click…",
+      "who": [
+       {
+        "p": "max-me",
+        "x": 540,
+        "y": 1330,
+        "h": 620,
+        "in": "up"
+       }
+      ]
+     }
+    ]
+   },
+   "end": {
+    "x": "No way back means no weekend. Plan the way back before you click.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Friday? No"
+      },
+      {
+       "t": "Plan the way back"
+      },
+      {
+       "t": "Then click"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "Max got the old version back in five minutes.",
+     "a": false,
+     "w": "He never planned how. It took him until Sunday night."
+    },
+    {
+     "k": "fill",
+     "q": "Before you update, plan how to go [back] to the old [version].",
+     "d": [
+      "home",
+      "customer"
+     ],
+     "w": "One click cost the café its weekend."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Four things to write before a change",
+   "use": [
+    "plan"
+   ],
+   "hook": {
+    "x": "Don’t click Update yet. Write down four things first.",
+    "scene": {
+     "type": "hook",
+     "h": "Before you click",
+     "items": [
+      {
+       "t": "Form",
+       "icon": "@pip-sign"
+      },
+      {
+       "t": "Plan",
+       "icon": "@c-calendar"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "The request, the purpose, the scope, and the people. Now you have a plan.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": "Why?",
+       "icon": "@pip-point"
+      },
+      {
+       "t": "What’s in, what’s out?",
+       "icon": "@d-recipe"
+      },
+      {
+       "t": "Who does what?",
+       "icon": "@pip-sign"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the word to the café’s plan.",
+     "p": [
+      [
+       "Purpose",
+       "Take the new bank cards"
+      ],
+      [
+       "Scope",
+       "Six registers, not the website"
+      ],
+      [
+       "Responsible staff",
+       "Max installs, Dot tests"
+      ]
+     ],
+     "w": "Why, what, and who."
+    },
+    {
+     "k": "swipe",
+     "q": "The scope also says what you won’t change.",
+     "a": true,
+     "w": "What’s in, and what’s out."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Break it where nobody sees it",
+   "use": [
+    "test",
+    "found"
+   ],
+   "hook": {
+    "x": "This update breaks the printer. Lucky for us, it’s not a real printer.",
+    "scene": {
+     "type": "hook",
+     "h": "Try it here first",
+     "items": [
+      {
+       "t": "Sandbox",
+       "icon": "@sandbox"
+      },
+      {
+       "t": "Pip",
+       "icon": "@pip-detect"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Break it in the sandbox, so it doesn’t break at the counter.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "A test copy"
+      },
+      {
+       "t": "Kept apart"
+      },
+      {
+       "t": "Break it there"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "A [sandbox] is a test copy, kept [apart] from the real thing.",
+     "d": [
+      "register",
+      "online"
+     ],
+     "w": "Nobody waits in line when it breaks."
+    },
+    {
+     "k": "swipe",
+     "q": "The best place to try an update first is on the real registers.",
+     "a": false,
+     "w": "Try it in a sandbox. Then nobody has to wait."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "When do you give up on an update?",
+   "use": [
+    "back",
+    "trap"
+   ],
+   "hook": {
+    "x": "The update isn’t working, and it’s getting late. When do you stop trying?",
+    "scene": {
+     "type": "hook",
+     "h": "Stop, or keep going?",
+     "items": [
+      {
+       "t": "The update",
+       "icon": "@bluescreen"
+      },
+      {
+       "t": "The clock",
+       "icon": "@c-calendar"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Decide on the time before you start. Then going back is easy.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Steps back"
+      },
+      {
+       "t": "A time to stop"
+      },
+      {
+       "t": "Data saved"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "A rollback plan should say when to go back, not just how.",
+     "a": true,
+     "w": "Not working by ten? Then we go back."
+    },
+    {
+     "k": "match",
+     "q": "Match the plan to its job.",
+     "p": [
+      [
+       "Rollback plan",
+       "Back to the old version"
+      ],
+      [
+       "Backup plan",
+       "Saves the data first"
+      ],
+      [
+       "No plan",
+       "A very long night"
+      ]
+     ],
+     "w": "You want the first two."
+    }
+   ]
+  }
+ ]
+}

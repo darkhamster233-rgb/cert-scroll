@@ -1,0 +1,671 @@
+{
+ "id": "core2-4.2-approve",
+ "exam": 2,
+ "s": "4.2",
+ "title": "Approving a change",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Ready for takeoff?",
+   "items": [
+    {
+     "t": "The change",
+     "icon": "@d-ticket"
+    },
+    {
+     "t": "The time",
+     "icon": "@c-calendar"
+    },
+    {
+     "t": "The yes",
+     "icon": "@c-stamp"
+    }
+   ]
+  },
+  "types": {
+   "type": "board",
+   "h": "Three kinds of change",
+   "items": [
+    {
+     "t": "STANDARD",
+     "d": "Approved already"
+    },
+    {
+     "t": "NORMAL",
+     "d": "Needs a yes first"
+    },
+    {
+     "t": "EMERGENCY",
+     "d": "Fast lane"
+    }
+   ]
+  },
+  "g": {
+   "type": "guess",
+   "h": "Under attack!",
+   "a": 1,
+   "w": "Fix it now, finish the forms after",
+   "items": [
+    {
+     "t": "Normal",
+     "icon": "@c-calendar"
+    },
+    {
+     "t": "Emergency",
+     "icon": "@siren"
+    }
+   ]
+  },
+  "when": {
+   "type": "board",
+   "h": "When does it leave?",
+   "items": [
+    {
+     "t": "DATE",
+     "d": "Tuesday, March 9"
+    },
+    {
+     "t": "WINDOW",
+     "d": "10 p.m. to 2 a.m."
+    },
+    {
+     "t": "FREEZE",
+     "d": "All changes on hold"
+    }
+   ]
+  },
+  "ask": {
+   "type": "board",
+   "h": "Before you ask",
+   "items": [
+    {
+     "t": "SYSTEMS",
+     "d": "What does it touch?"
+    },
+    {
+     "t": "IMPACT",
+     "d": "Who will notice?"
+    },
+    {
+     "t": "RISK",
+     "d": "Low, medium, high"
+    }
+   ]
+  },
+  "cab": {
+   "type": "story"
+  },
+  "go": {
+   "type": "story"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Freeze until January",
+   "a": 1,
+   "items": [
+    {
+     "t": "Install it at night",
+     "icon": "@k-nightguard"
+    },
+    {
+     "t": "Wait until the freeze ends",
+     "icon": "@c-freeze"
+    },
+    {
+     "t": "Call it an emergency",
+     "icon": "@siren"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Right type"
+    },
+    {
+     "t": "Right time"
+    },
+    {
+     "t": "Right people say yes"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "A change is like a flight. It needs a plan, a time, and permission to take off."
+  },
+  {
+   "s": "types",
+   "x": "There are three kinds. A standard change is routine and low risk. It’s approved already.",
+   "show": 1
+  },
+  {
+   "s": "types",
+   "x": "Swapping a keyboard, for example. Same steps as always, so nobody holds a meeting.",
+   "show": 1
+  },
+  {
+   "s": "types",
+   "x": "A normal change isn’t routine. Like a new mail server. People review it and approve it.",
+   "show": 2
+  },
+  {
+   "s": "types",
+   "x": "An emergency change can’t wait. It gets a quick yes, and you still write it all down.",
+   "show": 3
+  },
+  {
+   "s": "g",
+   "x": "Attackers are getting into the mail server right now. Normal, or emergency change?",
+   "wait": 2
+  },
+  {
+   "s": "g",
+   "x": "Emergency! Get a quick yes, close the hole now, and finish the forms after."
+  },
+  {
+   "s": "when",
+   "x": "Next, when does it happen? Choose a date and time, and tell people early.",
+   "show": 1
+  },
+  {
+   "s": "when",
+   "x": "Best is a maintenance window: planned hours for work, when few people need the system.",
+   "show": 2
+  },
+  {
+   "s": "when",
+   "x": "And a change freeze? No changes, please. Shops do that in the holiday season.",
+   "show": 3
+  },
+  {
+   "s": "when",
+   "x": "During a freeze, usually only an emergency gets through.",
+   "show": 3
+  },
+  {
+   "s": "ask",
+   "x": "Now list the affected systems. Touch the login server, and email stops, too.",
+   "show": 1
+  },
+  {
+   "s": "ask",
+   "x": "The impact: who can’t work, and for how long? “Everyone, all day” needs a better plan.",
+   "show": 2
+  },
+  {
+   "s": "ask",
+   "x": "Then the risk analysis. What could go wrong, how likely is it, and how bad? Set a level.",
+   "show": 3
+  },
+  {
+   "s": "cab",
+   "x": "The change board reads it all. They say yes, no, or not yet. Look at those faces.",
+   "shots": [
+    {
+     "bg": "bgmeeting",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "The change board",
+     "who": [
+      {
+       "p": "c-board",
+       "x": 540,
+       "y": 1330,
+       "h": 800,
+       "in": "up"
+      }
+     ]
+    },
+    {
+     "bg": "bgmeeting",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Approved!",
+     "shake": 12,
+     "who": [
+      {
+       "p": "c-stamp",
+       "x": 540,
+       "y": 1330,
+       "h": 600,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "go",
+   "x": "Approved! Now the implementation. Pip follows the plan, and adds no surprises.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Implementation",
+     "who": [
+      {
+       "p": "pip-tech",
+       "x": 540,
+       "y": 1330,
+       "h": 660,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "go",
+   "x": "A coworker checks the plan and the work. That’s peer review. Fresh eyes see more.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Peer review",
+     "who": [
+      {
+       "p": "pip-stand",
+       "x": 300,
+       "y": 1330,
+       "h": 620,
+       "in": "l"
+      },
+      {
+       "p": "max-present",
+       "x": 760,
+       "y": 1330,
+       "h": 560,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "go",
+   "x": "Last, the people who use it try it out. It works for them? That’s user acceptance.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "User acceptance",
+     "who": [
+      {
+       "p": "dot-call",
+       "x": 540,
+       "y": 1330,
+       "h": 660,
+       "in": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "trap",
+   "x": "It’s December 20th, and there’s a freeze. Max wants a prettier login page. What now?",
+   "wait": 2.5,
+   "say": "It's December twentieth, and there's a freeze. Max wants a prettier login page. What now?"
+  },
+  {
+   "s": "trap",
+   "x": "Wait. Pretty isn’t an emergency. In January, it gets its turn like everyone else."
+  },
+  {
+   "s": "end",
+   "x": "The right type, the right time, and a yes from the right people. Ready for takeoff!"
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Standard change",
+    "Routine, low risk, approved in advance"
+   ],
+   [
+    "Normal change",
+    "Not routine. People review it and approve it first"
+   ],
+   [
+    "Emergency change",
+    "Can’t wait. A quick yes now, and the forms after"
+   ],
+   [
+    "Maintenance window",
+    "Planned hours for work, when few people need the system"
+   ],
+   [
+    "Change freeze",
+    "A time with no changes, except emergencies"
+   ],
+   [
+    "Affected systems and impact",
+    "What it touches, who can’t work, and for how long"
+   ],
+   [
+    "Risk analysis",
+    "What could go wrong, how likely, how bad. Gives a risk level"
+   ],
+   [
+    "Change board",
+    "The group that says yes, no, or not yet"
+   ],
+   [
+    "Peer review",
+    "A coworker checks the plan and the work"
+   ],
+   [
+    "End-user acceptance",
+    "The people who use it confirm that it works"
+   ]
+  ],
+  "t": [
+   "The change board is also called the CAB, the change advisory board.",
+   "An emergency change skips the wait. It doesn’t skip the paperwork."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "IT swaps a worn-out keyboard, with the same steps as always. What kind of change is it?",
+   "o": [
+    "Emergency",
+    "Normal",
+    "Standard",
+    "Frozen"
+   ],
+   "a": 2,
+   "w": "Routine and low risk, so it’s approved already."
+  },
+  {
+   "q": "The new system is installed, and a coworker has checked it. Who has the last word?",
+   "o": [
+    "The people who use it",
+    "The attackers",
+    "The airport",
+    "Nobody"
+   ],
+   "a": 0,
+   "w": "They try it out and say that it works. That’s user acceptance."
+  },
+  {
+   "q": "The server needs a restart. What’s the friendliest moment?",
+   "o": [
+    "Monday at ten in the morning",
+    "In the maintenance window",
+    "In the middle of the payday rush",
+    "Right now, as a surprise"
+   ],
+   "a": 1,
+   "w": "Those are planned hours, when few people need the system."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Read the departure board! Match the word to its meaning.",
+   "p": [
+    [
+     "Maintenance window",
+     "Planned hours for work"
+    ],
+    [
+     "Change freeze",
+     "No changes, please"
+    ],
+    [
+     "Risk analysis",
+     "What could go wrong?"
+    ],
+    [
+     "Peer review",
+     "A coworker checks it"
+    ],
+    [
+     "Change board",
+     "Yes, no, or not yet"
+    ]
+   ],
+   "w": "Now you can read the whole board."
+  },
+  {
+   "k": "order",
+   "q": "Put this normal change in order.",
+   "i": [
+    "List the affected systems and the risk",
+    "The change board says yes",
+    "Pip does the work",
+    "The users say it works"
+   ],
+   "w": "Ask, approve, do, accept."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Normal change or emergency?",
+   "use": [
+    "types",
+    "g"
+   ],
+   "hook": {
+    "x": "Some changes need a meeting. One kind is approved before you even ask.",
+    "scene": {
+     "type": "hook",
+     "h": "Who says yes?",
+     "items": [
+      {
+       "t": "Standard",
+       "icon": "@keyboard"
+      },
+      {
+       "t": "Normal",
+       "icon": "@c-calendar"
+      },
+      {
+       "t": "Emergency",
+       "icon": "@siren"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Routine, reviewed, or right now. Those are your three kinds.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Standard: routine"
+      },
+      {
+       "t": "Normal: reviewed"
+      },
+      {
+       "t": "Emergency: now"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Which kind of change is it?",
+     "p": [
+      [
+       "Swap a keyboard",
+       "Standard"
+      ],
+      [
+       "Build a new mail server",
+       "Normal"
+      ],
+      [
+       "Stop an attack right now",
+       "Emergency"
+      ]
+     ],
+     "w": "Routine, reviewed, or right now."
+    },
+    {
+     "k": "swipe",
+     "q": "In an emergency, you never have to write anything down.",
+     "a": false,
+     "w": "You finish the forms after the fix."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Why nobody may touch the servers",
+   "use": [
+    "when",
+    "trap"
+   ],
+   "hook": {
+    "x": "It’s the busiest month of the year. Touch that server, and everyone will look at you.",
+    "scene": {
+     "type": "hook",
+     "h": "Hands off!",
+     "items": [
+      {
+       "t": "Freeze",
+       "icon": "@c-freeze"
+      },
+      {
+       "t": "Window",
+       "icon": "@c-calendar"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Work in the window. Wait out the freeze. Your login page can be ugly until January.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": "Pick a date",
+       "icon": "@calendar"
+      },
+      {
+       "t": "Use the window",
+       "icon": "@c-calendar"
+      },
+      {
+       "t": "Respect the freeze",
+       "icon": "@c-freeze"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "A maintenance [window] is planned time for work. A change [freeze] means no changes.",
+     "d": [
+      "door",
+      "party"
+     ],
+     "w": "One says go, the other says stop."
+    },
+    {
+     "k": "swipe",
+     "q": "A prettier login page is a good reason to break a freeze.",
+     "a": false,
+     "w": "Usually, only an emergency gets through."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "From “may I?” to “it works!”",
+   "use": [
+    "ask",
+    "cab",
+    "go"
+   ],
+   "hook": {
+    "x": "An owl, a dog and a cat decide if your change may happen. Here’s how you win them over.",
+    "scene": {
+     "type": "story"
+    },
+    "shots": [
+     {
+      "bg": "bgmeeting",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "tag": "The change board",
+      "who": [
+       {
+        "p": "c-board",
+        "x": 540,
+        "y": 1330,
+        "h": 760,
+        "in": "up"
+       }
+      ]
+     }
+    ]
+   },
+   "end": {
+    "x": "Know what it touches, get the yes, do the work, and let the users try it.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Touch, impact, risk"
+      },
+      {
+       "t": "Get the yes"
+      },
+      {
+       "t": "Users try it"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "order",
+     "q": "Put it in order.",
+     "i": [
+      "Risk analysis",
+      "The change board says yes",
+      "Implementation",
+      "User acceptance"
+     ],
+     "w": "Ask, approve, do, accept."
+    },
+    {
+     "k": "swipe",
+     "q": "Peer review means a coworker checks the plan and the work.",
+     "a": true,
+     "w": "Fresh eyes see more."
+    }
+   ]
+  }
+ ]
+}

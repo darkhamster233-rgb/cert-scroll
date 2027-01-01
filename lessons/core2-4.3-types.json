@@ -1,0 +1,718 @@
+{
+ "id": "core2-4.3-types",
+ "exam": 2,
+ "s": "4.3",
+ "title": "Backup types",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "story"
+  },
+  "r1": {
+   "type": "race",
+   "h": "Who’s done first tonight?",
+   "who": [
+    "z-full",
+    "z-diff",
+    "z-incr"
+   ],
+   "items": [
+    {
+     "t": "Full",
+     "d": "Slowest",
+     "w": 0.06
+    },
+    {
+     "t": "Differential",
+     "d": "In between",
+     "w": 0.5
+    },
+    {
+     "t": "Incremental",
+     "d": "Done!",
+     "w": 1
+    }
+   ]
+  },
+  "r2": {
+   "type": "race",
+   "h": "Who brings it back first?",
+   "who": [
+    "z-incr",
+    "z-diff",
+    "z-full"
+   ],
+   "items": [
+    {
+     "t": "Incremental",
+     "d": "Many pieces",
+     "w": 0.06
+    },
+    {
+     "t": "Differential",
+     "d": "Two pieces",
+     "w": 0.5
+    },
+    {
+     "t": "Full",
+     "d": "One piece",
+     "w": 1
+    }
+   ]
+  },
+  "g": {
+   "type": "guess",
+   "h": "It died on Thursday",
+   "a": 1,
+   "w": "The full, plus three nights",
+   "items": [
+    {
+     "t": "2 pieces",
+     "icon": "@z-diff"
+    },
+    {
+     "t": "4 pieces",
+     "icon": "@z-incr"
+    }
+   ]
+  },
+  "syn": {
+   "type": "story"
+  },
+  "rec": {
+   "type": "swipe",
+   "h": "Where to?",
+   "items": [
+    {
+     "t": "In-place",
+     "icon": "@z-restore",
+     "d": "Back to the same spot, over what’s there",
+     "tag": "Overwrite",
+     "stamp": "REPLACE"
+    },
+    {
+     "t": "Other location",
+     "icon": "@cloudfiles",
+     "d": "Another folder or another PC",
+     "tag": "Safe",
+     "stamp": "KEEP BOTH"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Two menus, one name",
+   "a": 2,
+   "items": [
+    {
+     "t": "Restore in-place",
+     "icon": "@z-restore"
+    },
+    {
+     "t": "Make a full backup",
+     "icon": "@z-full"
+    },
+    {
+     "t": "Restore to another folder",
+     "icon": "@cloudfiles"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Full: everything"
+    },
+    {
+     "t": "Differential: since the full"
+    },
+    {
+     "t": "Incremental: since the last one"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Three movers save Dot’s files every night. One is strong, and two are smart.",
+   "shots": [
+    {
+     "bg": "bgstreet",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Strong",
+     "who": [
+      {
+       "p": "z-full",
+       "x": 540,
+       "y": 1330,
+       "h": 760,
+       "in": "l"
+      }
+     ]
+    },
+    {
+     "bg": "bgstreet",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Smart",
+     "who": [
+      {
+       "p": "z-diff",
+       "x": 300,
+       "y": 1330,
+       "h": 390,
+       "in": "l"
+      },
+      {
+       "p": "z-incr",
+       "x": 780,
+       "y": 1330,
+       "h": 370,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "r1",
+   "x": "The full backup takes everything, every time. Simple and safe, but it’s the slowest.",
+   "show": 1
+  },
+  {
+   "s": "r1",
+   "x": "The differential takes everything that changed since the last full backup.",
+   "show": 2
+  },
+  {
+   "s": "r1",
+   "x": "So its load grows. Monday is light, Friday is heavy, until the next full backup.",
+   "show": 2
+  },
+  {
+   "s": "r1",
+   "x": "The incremental takes only what changed since the last backup of any kind. Done first!",
+   "show": 3
+  },
+  {
+   "s": "r2",
+   "x": "Then the drive dies. Now the race runs the other way. The incremental comes in last.",
+   "show": 1
+  },
+  {
+   "s": "r2",
+   "x": "You need the last full, plus every incremental since then, in order. Don’t lose one!",
+   "show": 1
+  },
+  {
+   "s": "r2",
+   "x": "The differential needs two pieces: the last full, and the newest differential.",
+   "show": 2
+  },
+  {
+   "s": "r2",
+   "x": "And the full backup? One piece, and you’re done. The slow truck wins!",
+   "show": 3
+  },
+  {
+   "s": "g",
+   "x": "A full on Sunday, incrementals every night. It dies Thursday morning. How many pieces?",
+   "wait": 3
+  },
+  {
+   "s": "g",
+   "x": "Four! Sunday’s full, then Monday, Tuesday and Wednesday. In that order."
+  },
+  {
+   "s": "syn",
+   "x": "Want a fresh full backup without the slow copy? Build one. That’s a synthetic full.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Synthetic full",
+     "who": [
+      {
+       "p": "z-synth",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "syn",
+   "x": "The backup server glues the last full and the newer incrementals together.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Full + incrementals",
+     "who": [
+      {
+       "p": "z-full",
+       "x": 300,
+       "y": 1330,
+       "h": 390,
+       "in": "l"
+      },
+      {
+       "p": "z-incr",
+       "x": 780,
+       "y": 1330,
+       "h": 370,
+       "in": "r"
+      }
+     ]
+    },
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.25,
+      1.35
+     ],
+     "tag": "= a new full",
+     "who": [
+      {
+       "p": "z-synth",
+       "x": 540,
+       "y": 1330,
+       "h": 720,
+       "in": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "syn",
+   "x": "Dot’s PC doesn’t have to send everything again. It can get on with the baking.",
+   "shots": [
+    {
+     "bg": "bgcafe",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Back to baking",
+     "who": [
+      {
+       "p": "dot-call",
+       "x": 540,
+       "y": 1330,
+       "h": 720,
+       "in": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "rec",
+   "x": "Time to restore. In-place recovery puts the files back where they were.",
+   "show": 1
+  },
+  {
+   "s": "rec",
+   "x": "Careful: it overwrites what’s there. Fine for a dead PC, bad for newer files.",
+   "show": 1
+  },
+  {
+   "s": "rec",
+   "x": "Or use an alternative location: another folder, or another PC. Nothing gets overwritten.",
+   "show": 2
+  },
+  {
+   "s": "trap",
+   "x": "Dot wants last week’s menu back, but this week’s has the same name. What do you do?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Use another folder. In-place would put the old menu over the new one. Bye, new soup!"
+  },
+  {
+   "s": "end",
+   "x": "Quick to save often means slow to restore. Choose your mover, and protect the soup."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Backup",
+   "Copies",
+   "To restore you need"
+  ],
+  "r": [
+   [
+    "Full",
+    "Everything, every time",
+    "That one backup"
+   ],
+   [
+    "Differential",
+    "Everything since the last full",
+    "The last full and the newest differential"
+   ],
+   [
+    "Incremental",
+    "Only what changed since the last backup of any kind",
+    "The last full and every incremental since, in order"
+   ],
+   [
+    "Synthetic full",
+    "Built from the last full and the newer incrementals",
+    "That one backup"
+   ]
+  ],
+  "t": [
+   "In-place recovery overwrites what’s there. An alternative location leaves the current files alone.",
+   "If one incremental is missing, you can’t restore anything newer than that gap."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You have a full backup from Sunday and a differential from every night. The PC dies on Friday. What do you need?",
+   "o": [
+    "Only Thursday’s differential",
+    "Every differential, in order",
+    "Nothing, it’s gone",
+    "Sunday’s full and the newest differential"
+   ],
+   "a": 3,
+   "w": "A differential holds everything since the last full, so two pieces are enough."
+  },
+  {
+   "q": "It’s late, and tonight’s backup has to be as quick as possible. Which mover do you send?",
+   "o": [
+    "The incremental",
+    "The full",
+    "The differential",
+    "The dead drive"
+   ],
+   "a": 0,
+   "w": "It takes only what changed since the last backup of any kind."
+  },
+  {
+   "q": "Who does the heavy work for a synthetic full?",
+   "o": [
+    "Dot’s PC",
+    "The printer",
+    "The backup server",
+    "The soup"
+   ],
+   "a": 2,
+   "w": "It glues the last full and the newer incrementals together."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the mover to its load.",
+   "p": [
+    [
+     "Full",
+     "Everything, every time"
+    ],
+    [
+     "Differential",
+     "Changes since the last full"
+    ],
+    [
+     "Incremental",
+     "Changes since the last backup"
+    ],
+    [
+     "Synthetic full",
+     "Glued together from older backups"
+    ]
+   ],
+   "w": "Four backups, four loads."
+  },
+  {
+   "k": "order",
+   "q": "Full on Sunday, incrementals after that. Restore them in the right order!",
+   "i": [
+    "Sunday’s full",
+    "Monday’s incremental",
+    "Tuesday’s incremental",
+    "Wednesday’s incremental"
+   ],
+   "w": "The full first, then every night in order."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Three backups race. Who wins?",
+   "use": [
+    "r1"
+   ],
+   "hook": {
+    "x": "Three backups, one night, one finish line. Place your bets!",
+    "scene": {
+     "type": "hook",
+     "h": "Ready, set, save!",
+     "items": [
+      {
+       "t": "Full",
+       "icon": "@z-full"
+      },
+      {
+       "t": "Differential",
+       "icon": "@z-diff"
+      },
+      {
+       "t": "Incremental",
+       "icon": "@z-incr"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Everything, everything since the full, or only the newest bits.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Full: everything"
+      },
+      {
+       "t": "Differential: since the full"
+      },
+      {
+       "t": "Incremental: since the last one"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "order",
+     "q": "Who finishes first tonight? Fastest on top.",
+     "i": [
+      "Incremental",
+      "Differential",
+      "Full"
+     ],
+     "w": "Less to copy means done sooner."
+    },
+    {
+     "k": "swipe",
+     "q": "A differential backup gets bigger every day until the next full backup.",
+     "a": true,
+     "w": "It takes everything that changed since the last full."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "The slow backup wins this race",
+   "use": [
+    "r2",
+    "g"
+   ],
+   "hook": {
+    "x": "The drive is dead. Now the slowest backup becomes the hero.",
+    "scene": {
+     "type": "hook",
+     "h": "Bring it back!",
+     "items": [
+      {
+       "t": "Dead drive",
+       "icon": "@drivegone"
+      },
+      {
+       "t": "The hero",
+       "icon": "@z-full"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "One piece, two pieces, or the whole chain. Count them before you need them.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": "Full: 1 piece",
+       "icon": "@z-full"
+      },
+      {
+       "t": "Differential: 2",
+       "icon": "@z-diff"
+      },
+      {
+       "t": "Incremental: all of them",
+       "icon": "@z-incr"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "What do you need to restore?",
+     "p": [
+      [
+       "Full",
+       "One piece"
+      ],
+      [
+       "Differential",
+       "Two pieces"
+      ],
+      [
+       "Incremental",
+       "The full and every night since"
+      ]
+     ],
+     "w": "More pieces, more work."
+    },
+    {
+     "k": "swipe",
+     "q": "You can restore incremental backups in any order you like.",
+     "a": false,
+     "w": "The full first, then each one in order."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "A full backup, but built by a robot",
+   "use": [
+    "syn"
+   ],
+   "hook": {
+    "x": "This robot makes a new full backup without copying your whole PC again.",
+    "scene": {
+     "type": "story"
+    },
+    "shots": [
+     {
+      "bg": "bgcloset",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "tag": "Some glue, please",
+      "who": [
+       {
+        "p": "z-synth",
+        "x": 540,
+        "y": 1330,
+        "h": 620,
+        "in": "up"
+       }
+      ]
+     }
+    ]
+   },
+   "end": {
+    "x": "Old full, plus the newer pieces, makes a new full. Clever robot.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Last full"
+      },
+      {
+       "t": "+ incrementals"
+      },
+      {
+       "t": "= new full"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "A synthetic full is the last [full] backup plus the newer [incrementals], put together.",
+     "d": [
+      "printers",
+      "passwords"
+     ],
+     "w": "The backup server does the work."
+    },
+    {
+     "k": "swipe",
+     "q": "For a synthetic full, the PC has to send all its files again.",
+     "a": false,
+     "w": "The server builds it from backups it already has."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Don’t restore over the new soup",
+   "use": [
+    "rec",
+    "trap"
+   ],
+   "hook": {
+    "x": "You can lose files by restoring files. Here’s how to avoid that.",
+    "scene": {
+     "type": "hook",
+     "h": "Same name. Uh-oh.",
+     "items": [
+      {
+       "t": "Old menu",
+       "icon": "@z-restore"
+      },
+      {
+       "t": "Dot",
+       "icon": "@dot-confused"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Still need what’s there? Then restore somewhere else.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "In-place: overwrites"
+      },
+      {
+       "t": "Other place: keeps both"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "In-place recovery overwrites the files that are there now.",
+     "a": true,
+     "w": "Fine for a dead PC, bad for newer files."
+    },
+    {
+     "k": "fill",
+     "q": "To keep the newer files, restore to an [alternative] location, like another [folder].",
+     "d": [
+      "in-place",
+      "soup"
+     ],
+     "w": "Nothing gets overwritten."
+    }
+   ]
+  }
+ ]
+}

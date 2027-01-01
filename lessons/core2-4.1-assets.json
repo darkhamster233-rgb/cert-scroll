@@ -1,0 +1,606 @@
+{
+ "id": "core2-4.1-assets",
+ "exam": 2,
+ "s": "4.1",
+ "title": "Tracking equipment",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "case",
+   "h": "The missing laptop",
+   "items": [
+    {
+     "t": "Laptop 207",
+     "icon": "@laptop",
+     "d": "Last seen: no idea"
+    }
+   ]
+  },
+  "clue": {
+   "type": "case",
+   "h": "Four clues",
+   "items": [
+    {
+     "t": "Inventory list",
+     "icon": "@d-inventory"
+    },
+    {
+     "t": "Asset tag",
+     "icon": "@d-tag"
+    },
+    {
+     "t": "Assigned user",
+     "icon": "@max-worry",
+     "d": "Max, sales"
+    },
+    {
+     "t": "CMDB",
+     "icon": "@srvdata",
+     "d": "What connects to what"
+    }
+   ]
+  },
+  "find": {
+   "type": "pov"
+  },
+  "g": {
+   "type": "guess",
+   "h": "Who pays for the repair?",
+   "a": 0,
+   "w": "Free repair until the end date",
+   "items": [
+    {
+     "t": "Warranty",
+     "icon": "@d-warranty"
+    },
+    {
+     "t": "License",
+     "icon": "@y-license"
+    }
+   ]
+  },
+  "life": {
+   "type": "steps",
+   "h": "The life of a laptop",
+   "items": [
+    {
+     "t": "Request",
+     "icon": "@c-stamp",
+     "d": "Someone asks, someone approves"
+    },
+    {
+     "t": "Buy and tag",
+     "icon": "@unbox",
+     "d": "Then it goes on the list"
+    },
+    {
+     "t": "Use",
+     "icon": "@laptop",
+     "d": "Update it, repair it, note it"
+    },
+    {
+     "t": "Retire",
+     "icon": "@x-recycle",
+     "d": "Wipe it, recycle it"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Max gives it to Dot",
+   "a": 2,
+   "items": [
+    {
+     "t": "The asset tag",
+     "icon": "@d-tag"
+    },
+    {
+     "t": "The warranty",
+     "icon": "@d-warranty"
+    },
+    {
+     "t": "The assigned user",
+     "icon": "@dot-call"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Tag it"
+    },
+    {
+     "t": "List it"
+    },
+    {
+     "t": "Who has it?"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Laptop 207 is missing. Nobody knows who had it. Pip takes the case.",
+   "say": "Laptop two oh seven is missing. Nobody knows who had it. Pip takes the case."
+  },
+  {
+   "s": "clue",
+   "x": "Clue one: the inventory list. It names every device the company owns.",
+   "show": 1
+  },
+  {
+   "s": "clue",
+   "x": "Laptop 207 is on it. We bought it two years ago, so it really exists.",
+   "show": 1,
+   "say": "Laptop two oh seven is on it. We bought it two years ago, so it really exists."
+  },
+  {
+   "s": "clue",
+   "x": "Clue two: its asset tag. That’s a sticker with an ID that only this laptop has.",
+   "show": 2
+  },
+  {
+   "s": "clue",
+   "x": "Scan the tag, and the record opens. Fifty gray laptops, and no mix-ups.",
+   "show": 2
+  },
+  {
+   "s": "clue",
+   "x": "Clue three: the assigned user. The record says Max.",
+   "show": 3
+  },
+  {
+   "s": "clue",
+   "x": "Max says he gave it back. He doesn’t remember to whom. Of course not.",
+   "show": 3
+  },
+  {
+   "s": "clue",
+   "x": "Clue four: the CMDB. A database of our systems, their setup, and how they connect.",
+   "show": 4,
+   "say": "Clue four: the C M D B. A database of our systems, their setup, and how they connect."
+  },
+  {
+   "s": "clue",
+   "x": "It links laptop 207 to the badge printer at the front desk. Aha!",
+   "show": 4,
+   "say": "It links laptop two oh seven to the badge printer at the front desk. Aha!"
+  },
+  {
+   "s": "find",
+   "x": "Pip follows the cable behind the badge printer. Hello, 207!",
+   "shots": [
+    {
+     "bg": "bglobby",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "pip-light",
+       "x": 540,
+       "y": 1330,
+       "h": 720,
+       "in": "r"
+      }
+     ]
+    },
+    {
+     "bg": "bglobby",
+     "z": [
+      1.2,
+      1.35
+     ],
+     "tag": "Found it!",
+     "who": [
+      {
+       "p": "laptop",
+       "x": 540,
+       "y": 1330,
+       "h": 560,
+       "in": "up"
+      }
+     ]
+    }
+   ],
+   "say": "Pip follows the cable behind the badge printer. Hello, two oh seven!"
+  },
+  {
+   "s": "find",
+   "x": "Max lent it to the front desk for one day. That was in spring. He told nobody.",
+   "shots": [
+    {
+     "bg": "bglobby",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "One day, huh?",
+     "who": [
+      {
+       "p": "max-blush",
+       "x": 540,
+       "y": 1330,
+       "h": 660,
+       "in": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "g",
+   "x": "But its screen is dead. Is the repair free? Check the warranty, or the license?",
+   "wait": 2
+  },
+  {
+   "s": "g",
+   "x": "The warranty! It says what the maker repairs for free, and until when."
+  },
+  {
+   "s": "g",
+   "x": "The license is about software. It says who may use it, and on how many devices."
+  },
+  {
+   "s": "life",
+   "x": "Every device has a life. First, someone asks for it, and someone approves it."
+  },
+  {
+   "s": "life",
+   "x": "Then you buy it, tag it, and put it on the list. Before anyone takes it home!"
+  },
+  {
+   "s": "life",
+   "x": "Then people use it. Repairs, updates, a new owner? Write it all down."
+  },
+  {
+   "s": "life",
+   "x": "One day, it retires. Wipe the data, recycle it, and mark it as gone."
+  },
+  {
+   "s": "trap",
+   "x": "New screen, good as new. Max gives laptop 207 to Dot. What changes in the record?",
+   "wait": 2.5,
+   "say": "New screen, good as new. Max gives laptop two oh seven to Dot. What changes in the record?"
+  },
+  {
+   "s": "trap",
+   "x": "The assigned user. The tag stays on the laptop for life. People come and go."
+  },
+  {
+   "s": "end",
+   "x": "Tag it, list it, and write down who has it. Case closed. Max keeps his pencil."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it tells you"
+  ],
+  "r": [
+   [
+    "Inventory list",
+    "Every device the company owns"
+   ],
+   [
+    "Asset tag and ID",
+    "A sticker with a number that only one device has"
+   ],
+   [
+    "Assigned user",
+    "Who has the device now"
+   ],
+   [
+    "CMDB",
+    "A database of systems, their setup, and how they connect"
+   ],
+   [
+    "Procurement life cycle",
+    "Request and approve, buy and tag, use and maintain, retire"
+   ],
+   [
+    "Warranty",
+    "What the maker repairs for free, and until when"
+   ],
+   [
+    "Licensing",
+    "Who may use the software, and on how many devices"
+   ]
+  ],
+  "t": [
+   "CMDB stands for configuration management database.",
+   "An inventory list tells you what you own. A CMDB also shows how things depend on each other."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "The mail server needs work tonight. Where do you look up which other systems are connected to it?",
+   "o": [
+    "The warranty",
+    "The asset tag",
+    "The CMDB",
+    "The license"
+   ],
+   "a": 2,
+   "w": "It stores systems, their setup, and how they connect."
+  },
+  {
+   "q": "New tablets just arrived, and everyone wants one. What comes before you hand them out?",
+   "o": [
+    "Tag them and put them on the list",
+    "Wipe and recycle them",
+    "Cancel the warranty",
+    "Wait for the first repair"
+   ],
+   "a": 0,
+   "w": "Buy it, tag it, list it. Then people can use it."
+  },
+  {
+   "q": "Twenty people want to use a drawing program. What tells you if that’s allowed?",
+   "o": [
+    "The asset tag",
+    "The warranty",
+    "The inventory list",
+    "The license"
+   ],
+   "a": 3,
+   "w": "It says who may use the software, and on how many devices."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Be the detective! Which record answers the question?",
+   "p": [
+    [
+     "Do we own this thing?",
+     "Inventory list"
+    ],
+    [
+     "Who has it right now?",
+     "Assigned user"
+    ],
+    [
+     "Is the repair free?",
+     "Warranty"
+    ],
+    [
+     "What is it connected to?",
+     "CMDB"
+    ]
+   ],
+   "w": "Four questions, four records."
+  },
+  {
+   "k": "order",
+   "q": "Put the life of a laptop in order.",
+   "i": [
+    "Someone asks, someone approves",
+    "Buy it, tag it, list it",
+    "Use it and repair it",
+    "Wipe it and recycle it"
+   ],
+   "w": "Request, buy, use, retire."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "The laptop nobody can find",
+   "use": [
+    "clue"
+   ],
+   "hook": {
+    "x": "A whole laptop vanished from this office. Four clues lead to it.",
+    "scene": {
+     "type": "story"
+    },
+    "shots": [
+     {
+      "bg": "bgoffice",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "tag": "Laptop 207",
+      "who": [
+       {
+        "p": "laptop",
+        "x": 540,
+        "y": 1330,
+        "h": 480,
+        "in": "up"
+       }
+      ]
+     },
+     {
+      "bg": "bgoffice",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "tag": "Gone!",
+      "who": [
+       {
+        "p": "pip-detect",
+        "x": 540,
+        "y": 1330,
+        "h": 660,
+        "in": "r"
+       }
+      ]
+     }
+    ]
+   },
+   "end": {
+    "x": "And there it was, behind the printer. Lent something out? Update the record.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "On the list?"
+      },
+      {
+       "t": "Which tag?"
+      },
+      {
+       "t": "Who has it?"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the clue to what it told Pip.",
+     "p": [
+      [
+       "Inventory list",
+       "The company owns it"
+      ],
+      [
+       "Assigned user",
+       "Max had it"
+      ],
+      [
+       "CMDB",
+       "It’s linked to the badge printer"
+      ]
+     ],
+     "w": "Three records, one laptop."
+    },
+    {
+     "k": "swipe",
+     "q": "Two laptops of the same model can share one asset tag number.",
+     "a": false,
+     "w": "Each ID belongs to only one device."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "A laptop’s whole life in four steps",
+   "use": [
+    "life"
+   ],
+   "hook": {
+    "x": "This laptop was born on a form. And one day, it will retire.",
+    "scene": {
+     "type": "hook",
+     "h": "A laptop’s life",
+     "items": [
+      {
+       "t": "Day one",
+       "icon": "@unbox"
+      },
+      {
+       "t": "The end",
+       "icon": "@x-recycle"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Request, buy, use, retire. And write down every step.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": "Ask and approve",
+       "icon": "@c-stamp"
+      },
+      {
+       "t": "Buy, tag, use",
+       "icon": "@d-tag"
+      },
+      {
+       "t": "Wipe and retire",
+       "icon": "@x-recycle"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "order",
+     "q": "Put the life of a device in order.",
+     "i": [
+      "Request",
+      "Buy and tag",
+      "Use",
+      "Retire"
+     ],
+     "w": "From the form to the recycler."
+    },
+    {
+     "k": "swipe",
+     "q": "You should tag a laptop after someone has taken it home.",
+     "a": false,
+     "w": "Tag it and list it first."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Warranty or license?",
+   "use": [
+    "g",
+    "trap"
+   ],
+   "hook": {
+    "x": "We found the missing laptop. Bad news: somebody has to pay. Or do they?",
+    "scene": {
+     "type": "hook",
+     "h": "Is the repair free?",
+     "items": [
+      {
+       "t": "Warranty",
+       "icon": "@d-warranty"
+      },
+      {
+       "t": "License",
+       "icon": "@y-license"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Warranty for repairs, license for software. And always know who has it.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Warranty: repairs"
+      },
+      {
+       "t": "License: software"
+      },
+      {
+       "t": "User: who has it"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "A [warranty] covers repairs. A [license] says who may use software.",
+     "d": [
+      "tag",
+      "password"
+     ],
+     "w": "One is for the device, the other is for the program."
+    },
+    {
+     "k": "swipe",
+     "q": "When a laptop gets a new owner, it needs a new asset tag.",
+     "a": false,
+     "w": "The tag stays for life. The assigned user changes."
+    }
+   ]
+  }
+ ]
+}

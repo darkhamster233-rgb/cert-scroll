@@ -1,0 +1,628 @@
+{
+ "id": "core2-4.1-documents",
+ "exam": 2,
+ "s": "4.1",
+ "title": "The documents you'll use",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "story"
+  },
+  "a": {
+   "type": "chat",
+   "h": "Max, new technician",
+   "sub": "online"
+  },
+  "b": {
+   "type": "chat",
+   "h": "Max, new technician",
+   "sub": "online"
+  },
+  "ppl": {
+   "type": "swipe",
+   "h": "Hi and bye",
+   "items": [
+    {
+     "t": "Onboarding",
+     "icon": "@d-welcome",
+     "d": "Account, laptop, badge, first lesson",
+     "tag": "Hi!",
+     "stamp": "WELCOME"
+    },
+    {
+     "t": "Off-boarding",
+     "icon": "@d-goodbye",
+     "d": "Account off, laptop and badge back",
+     "tag": "Bye",
+     "stamp": "GOODBYE"
+    }
+   ]
+  },
+  "c": {
+   "type": "chat",
+   "h": "Max, new technician",
+   "sub": "online"
+  },
+  "g": {
+   "type": "guess",
+   "h": "Who made the promise?",
+   "a": 1,
+   "w": "A promise from outside",
+   "items": [
+    {
+     "t": "Internal",
+     "icon": "@pip-headset"
+    },
+    {
+     "t": "Third-party",
+     "icon": "@d-handshake"
+    }
+   ]
+  },
+  "d": {
+   "type": "chat",
+   "h": "Max, new technician",
+   "sub": "online"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Same problem, third time",
+   "a": 0,
+   "items": [
+    {
+     "t": "Knowledge base article",
+     "icon": "@d-library"
+    },
+    {
+     "t": "A new SLA",
+     "icon": "@d-handshake"
+    },
+    {
+     "t": "Off-boarding checklist",
+     "icon": "@d-goodbye"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Went wrong? Incident report"
+    },
+    {
+     "t": "How to do it? SOP"
+    },
+    {
+     "t": "Known fix? Knowledge base"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Max’s first week in IT. Somebody spilled coffee on a server. Yes, it was Max.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "max-proud",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "l"
+      }
+     ]
+    },
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Oops",
+     "shake": 14,
+     "who": [
+      {
+       "p": "max-shock",
+       "x": 540,
+       "y": 1330,
+       "h": 720,
+       "in": "up"
+      }
+     ]
+    }
+   ],
+   "say": "Max's first week in I T. Somebody spilled coffee on a server. Yes, it was Max."
+  },
+  {
+   "s": "a",
+   "x": "The server is off, and it smells like coffee. What do I do?",
+   "who": "them",
+   "v": "am_michael"
+  },
+  {
+   "s": "a",
+   "x": "Call me, and don’t touch the plug with wet hands! Then write an incident report.",
+   "who": "me",
+   "card": {
+    "t": "Incident report",
+    "icon": "@d-incident"
+   }
+  },
+  {
+   "s": "a",
+   "x": "So I write “coffee happened”?",
+   "who": "them",
+   "v": "am_michael"
+  },
+  {
+   "s": "a",
+   "x": "“10:05, coffee spilled on server 2. Power off at 10:06.” What, when, what you did.",
+   "who": "me",
+   "say": "“Ten oh five, coffee spilled on server 2. Power off at ten oh six.” What, when, what you did."
+  },
+  {
+   "s": "a",
+   "x": "Just facts, and no blame. It helps us stop it from happening again.",
+   "who": "me"
+  },
+  {
+   "s": "b",
+   "x": "Okay. Now I have to install the accounting app. Where do I click?",
+   "who": "them",
+   "v": "am_michael"
+  },
+  {
+   "s": "b",
+   "x": "Open the SOP, the standard operating procedure. Same steps, every time.",
+   "who": "me",
+   "card": {
+    "t": "SOP",
+    "icon": "@d-recipe"
+   },
+   "say": "Open the S O P, the standard operating procedure. Same steps, every time."
+  },
+  {
+   "s": "b",
+   "x": "That app has its own install steps: our version, our settings, our license key.",
+   "who": "me",
+   "card": {
+    "t": "Custom install steps",
+    "icon": "@testlab"
+   }
+  },
+  {
+   "s": "b",
+   "x": "It’s a recipe! Can I add my own ideas?",
+   "who": "them",
+   "v": "am_michael"
+  },
+  {
+   "s": "b",
+   "x": "No. This is not soup, Max.",
+   "who": "me"
+  },
+  {
+   "s": "ppl",
+   "x": "Someone new on Monday? The onboarding checklist: account, laptop, badge, first lesson."
+  },
+  {
+   "s": "ppl",
+   "x": "Someone leaves? The off-boarding checklist: account off, laptop and badge back."
+  },
+  {
+   "s": "c",
+   "x": "Sales wants their printer fixed in ten minutes. Do I have to run?",
+   "who": "them",
+   "v": "am_michael"
+  },
+  {
+   "s": "c",
+   "x": "Check the SLA, the service-level agreement. It says how fast we promised to help.",
+   "who": "me",
+   "card": {
+    "t": "SLA",
+    "icon": "@d-handshake"
+   },
+   "say": "Check the S L eigh, the service-level agreement. It says how fast we promised to help."
+  },
+  {
+   "s": "c",
+   "x": "Ours says four hours for a printer. We promised that to Sales, so it’s internal.",
+   "who": "me",
+   "card": {
+    "t": "Internal SLA",
+    "icon": "@pip-headset"
+   }
+  },
+  {
+   "s": "g",
+   "x": "The internet is down. The provider promised us two hours. Which kind of SLA is that?",
+   "wait": 2.5,
+   "say": "The internet is down. The provider promised us two hours. Which kind of S L eigh is that?"
+  },
+  {
+   "s": "g",
+   "x": "Third-party! It’s a promise from an outside company. So call them, and watch the clock."
+  },
+  {
+   "s": "d",
+   "x": "The scanner says error 41, and everyone’s at lunch. Help!",
+   "who": "them",
+   "v": "am_michael",
+   "say": "The scanner says error forty-one, and everyone's at lunch. Help!"
+  },
+  {
+   "s": "d",
+   "x": "Search the knowledge base. It’s our library of articles with known problems and fixes.",
+   "who": "me",
+   "card": {
+    "t": "Knowledge base",
+    "icon": "@d-library"
+   }
+  },
+  {
+   "s": "d",
+   "x": "Found it! “Hold the green button.” It works! Who wrote this?",
+   "who": "them",
+   "v": "am_michael"
+  },
+  {
+   "s": "d",
+   "x": "I did. Last year, at lunch, alone, with error 41.",
+   "who": "me",
+   "say": "I did. Last year, at lunch, alone, with error forty-one."
+  },
+  {
+   "s": "trap",
+   "x": "You just fixed the same odd problem for the third time. What do you write?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "A knowledge base article. Next time, anyone can find the fix without you."
+  },
+  {
+   "s": "end",
+   "x": "Every document answers one question. And the SOP has a new first line: no coffee.",
+   "say": "Every document answers one question. And the S O P has a new first line: no coffee."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Document",
+   "When you need it"
+  ],
+  "r": [
+   [
+    "Incident report",
+    "Something went wrong: what, when, and what you did"
+   ],
+   [
+    "SOP",
+    "Standard operating procedure: the same steps every time"
+   ],
+   [
+    "Custom install steps",
+    "An SOP for one app: version, settings, license key"
+   ],
+   [
+    "Onboarding checklist",
+    "Someone starts: account, laptop, badge, first lesson"
+   ],
+   [
+    "Off-boarding checklist",
+    "Someone leaves: account off, laptop and badge back"
+   ],
+   [
+    "Internal SLA",
+    "A promise about service from one team to another"
+   ],
+   [
+    "Third-party SLA",
+    "A promise about service from an outside company"
+   ],
+   [
+    "Knowledge base",
+    "Articles with known problems and their fixes"
+   ]
+  ],
+  "t": [
+   "SLA stands for service-level agreement. SOP stands for standard operating procedure.",
+   "An incident report states facts and blames nobody."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Rosa’s last day is today. What does her checklist tell you to do?",
+   "o": [
+    "Give her a badge",
+    "Hold the green button",
+    "Write an incident report",
+    "Turn off her account and take back the laptop"
+   ],
+   "a": 3,
+   "w": "That’s the off-boarding checklist."
+  },
+  {
+   "q": "Three technicians install the same app in three different ways. Which document was missing?",
+   "o": [
+    "An SOP",
+    "An SLA",
+    "An incident report",
+    "An onboarding checklist"
+   ],
+   "a": 0,
+   "w": "An SOP gives the same steps, every time."
+  },
+  {
+   "q": "The repair shop across town promised your company a fix within a day. What’s that called?",
+   "o": [
+    "An internal SLA",
+    "A third-party SLA",
+    "A knowledge base",
+    "An incident report"
+   ],
+   "a": 1,
+   "w": "It’s a promise about service, from an outside company."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "What does Max need? Match the moment to the document.",
+   "p": [
+    [
+     "Coffee on the server",
+     "Incident report"
+    ],
+    [
+     "How do I install this app?",
+     "SOP"
+    ],
+    [
+     "How fast must we help?",
+     "SLA"
+    ],
+    [
+     "Has anyone seen error 41?",
+     "Knowledge base"
+    ],
+    [
+     "A new coworker on Monday",
+     "Onboarding checklist"
+    ]
+   ],
+   "w": "Every document answers one question."
+  },
+  {
+   "k": "swipe",
+   "q": "Your own help desk promises Sales a fix in four hours. That’s an internal SLA.",
+   "a": true,
+   "w": "One team promises another team in the same company."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Coffee on the server",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "Somebody poured coffee on a server. Here’s what you write, and what you don’t.",
+    "scene": {
+     "type": "story"
+    },
+    "shots": [
+     {
+      "bg": "bgcloset",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "tag": "Oops",
+      "shake": 14,
+      "who": [
+       {
+        "p": "max-shock",
+        "x": 540,
+        "y": 1330,
+        "h": 660,
+        "in": "up"
+       }
+      ]
+     },
+     {
+      "bg": "bgcloset",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "tag": "Write it down",
+      "who": [
+       {
+        "p": "d-incident",
+        "x": 540,
+        "y": 1330,
+        "h": 520,
+        "in": "r"
+       }
+      ]
+     }
+    ]
+   },
+   "end": {
+    "x": "Write down the facts while you still remember them. Then move the coffee.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "What happened?"
+      },
+      {
+       "t": "When?"
+      },
+      {
+       "t": "What did you do?"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "An incident report should say who’s to blame.",
+     "a": false,
+     "w": "Just facts: what, when, and what you did."
+    },
+    {
+     "k": "fill",
+     "q": "An incident report says [what] happened, [when], and what you [did].",
+     "d": [
+      "the weather",
+      "a guess"
+     ],
+     "w": "Facts help you stop it from happening again."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Do I have to fix it in ten minutes?",
+   "use": [
+    "c",
+    "g"
+   ],
+   "hook": {
+    "x": "“Fix my printer in ten minutes!” Can they ask for that?",
+    "scene": {
+     "type": "hook",
+     "h": "How fast is fast?",
+     "items": [
+      {
+       "t": "The printer",
+       "icon": "@pr-jam"
+      },
+      {
+       "t": "The promise",
+       "icon": "@d-handshake"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Look up the promise first. Then you know how fast to run.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": "SLA: a promise",
+       "icon": "@d-handshake"
+      },
+      {
+       "t": "Internal: our team",
+       "icon": "@pip-headset"
+      },
+      {
+       "t": "Third-party: outside",
+       "icon": "@siren"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Who made the promise?",
+     "p": [
+      [
+       "Internal SLA",
+       "Your own help desk"
+      ],
+      [
+       "Third-party SLA",
+       "An outside company"
+      ],
+      [
+       "No SLA",
+       "Nobody"
+      ]
+     ],
+     "w": "Inside, outside, or not at all."
+    },
+    {
+     "k": "swipe",
+     "q": "An SLA says how fast someone promised to help.",
+     "a": true,
+     "w": "It’s a service-level agreement."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Error 41, and nobody to ask",
+   "use": [
+    "d",
+    "trap"
+   ],
+   "hook": {
+    "x": "A strange error, and the whole team is at lunch. Who saves you?",
+    "scene": {
+     "type": "hook",
+     "h": "Nobody’s here",
+     "items": [
+      {
+       "t": "Error 41",
+       "icon": "@siren"
+      },
+      {
+       "t": "The library",
+       "icon": "@d-library"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Look there first. And when you solve something new, add it.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Search it"
+      },
+      {
+       "t": "Fix it"
+      },
+      {
+       "t": "Write it down"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "You solved a problem that keeps coming back. Keep the trick to yourself.",
+     "a": false,
+     "w": "Write an article, so anyone can find the fix."
+    },
+    {
+     "k": "fill",
+     "q": "The [knowledge base] is a library of known problems and [fixes].",
+     "d": [
+      "lunch menu",
+      "secrets"
+     ],
+     "w": "Search it first, and add what you learn."
+    }
+   ]
+  }
+ ]
+}

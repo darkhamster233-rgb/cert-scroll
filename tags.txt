@@ -127,6 +127,13 @@ core2-3.2-phone: Rotation lock, Battery health, Network reset, Airplane mode
 core2-3.3-phonesec: Spoofed app, Jailbreak, Rooting, Developer mode, Sideloading
 core2-3.4-pcsec: Ransomware, Fake antivirus alert, Browser notification, Windows Security
 core2-3.4-browsersec: Redirect, Certificate warning, Extension, Browser reset
+core2-4.1-tickets: Ticket, Severity, Escalation, Progress notes
+core2-4.1-assets: Inventory, Asset tag, CMDB, Warranty, Procurement
+core2-4.1-documents: Incident report, SOP, SLA, Onboarding, Knowledge base
+core2-4.2-plan: Change request, Scope, Sandbox, Rollback
+core2-4.2-approve: Standard change, Emergency change, Maintenance window, Change freeze, Change board
+core2-4.3-types: Full backup, Differential, Incremental, Synthetic full
+core2-4.3-rotation: Backup, Offsite, GFS, 3-2-1 rule
 
 SODIMM | The short kind of memory stick, made for laptops and other small computers.
 SSD | Solid-state drive. Storage with no moving parts, so it is much faster than a hard drive.
@@ -632,3 +639,32 @@ Windows Security | The Windows app with the real antivirus and its alerts.
 Redirect | You ask for one page and land on another. If it keeps happening, scan the PC.
 Certificate warning | The browser can’t be sure a site is real. Don’t sign in.
 Browser reset | Puts the browser’s settings back and turns off extensions.
+Ticket | The record of one problem: who has it, which device, what happens, and what fixed it.
+Severity | How bad a problem is and how many people it stops. High severity goes first.
+Escalation | Passing a ticket up to someone with deeper knowledge.
+Progress notes | What you tried on a ticket and what happened, so anyone can take over.
+Inventory | The list of every device a company owns.
+Asset tag | A sticker with an ID that belongs to only one device.
+CMDB | Configuration management database. It stores systems, their setup, and how they connect.
+Warranty | The maker’s promise to repair something for free until a certain date.
+Procurement | How a company gets equipment: someone asks, someone approves, then it’s bought and tagged.
+Incident report | Written after something goes wrong: what happened, when, and what you did. Facts only.
+SOP | Standard operating procedure. The steps for a job, done the same way every time.
+SLA | Service-level agreement. A promise about service, like how fast someone will help.
+Onboarding | Getting a new coworker ready: account, laptop, badge, training. Off-boarding is the reverse.
+Knowledge base | A searchable library of known problems and their fixes.
+Change request | The form that starts a change. It says what you want to change and why.
+Scope | What a change includes, and what it doesn’t.
+Rollback | Going back to the old version when a change fails.
+Standard change | A routine, low-risk change that’s approved in advance.
+Emergency change | A change that can’t wait. It gets a quick yes, and the forms are finished after.
+Maintenance window | Planned hours for work on a system, when few people need it.
+Change freeze | A period with no changes, except emergencies. Shops use it in the holiday season.
+Change board | The group that reviews a change and says yes, no, or not yet. Also called the CAB.
+Full backup | Copies everything, every time. Slow to make, but you need only one piece to restore.
+Differential | Copies everything since the last full backup. Restore with the full and the newest one.
+Incremental | Copies only what changed since the last backup of any kind. Quick to make, slower to restore.
+Synthetic full | A new full backup, built on the backup server from the last full and the newer incrementals.
+Offsite | Kept somewhere else, like the cloud or another office, so a fire can’t take it.
+GFS | Grandfather-father-son. Keep daily, weekly and monthly backups, the monthly ones the longest.
+3-2-1 rule | Three copies of your data, on two kinds of storage, with one copy offsite.

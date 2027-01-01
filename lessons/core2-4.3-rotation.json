@@ -1,0 +1,537 @@
+{
+ "id": "core2-4.3-rotation",
+ "exam": 2,
+ "s": "4.3",
+ "title": "Backups you can trust",
+ "long": true,
+ "ticker": "Green light says it did nothing wrong   •   It really did nothing   •   Bike shop owner hugs a USB drive   •   Grandpa remembers March",
+ "scenes": {
+  "hook": {
+   "type": "news"
+  },
+  "a": {
+   "type": "news"
+  },
+  "where": {
+   "type": "swipe",
+   "h": "Near or far?",
+   "items": [
+    {
+     "t": "Onsite",
+     "icon": "@racklock",
+     "d": "In the same building",
+     "tag": "Nearby",
+     "stamp": "FAST"
+    },
+    {
+     "t": "Offsite",
+     "icon": "@z-offsite",
+     "d": "In the cloud or another office",
+     "tag": "Far away",
+     "stamp": "SAFE"
+    }
+   ]
+  },
+  "fam": {
+   "type": "case",
+   "h": "The backup family",
+   "items": [
+    {
+     "t": "The son",
+     "icon": "@z-incr",
+     "d": "Every day"
+    },
+    {
+     "t": "The father",
+     "icon": "@z-full",
+     "d": "Every week"
+    },
+    {
+     "t": "The grandfather",
+     "icon": "@k-grandpa",
+     "d": "Every month"
+    }
+   ]
+  },
+  "rule": {
+   "type": "count",
+   "items": [
+    {
+     "n": "3",
+     "t": "copies of your data",
+     "icon": "@cloudfiles",
+     "d": "The original counts"
+    },
+    {
+     "n": "2",
+     "t": "kinds of storage",
+     "icon": "@hdd35",
+     "d": "Like a disk and the cloud"
+    },
+    {
+     "n": "1",
+     "t": "copy offsite",
+     "icon": "@z-offsite",
+     "d": "Far from the fire"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Two copies, one desk",
+   "a": 0,
+   "items": [
+    {
+     "t": "A copy offsite",
+     "icon": "@z-offsite"
+    },
+    {
+     "t": "A bigger USB drive",
+     "icon": "@er-usb"
+    },
+    {
+     "t": "A brighter green light",
+     "icon": "@siren"
+    }
+   ]
+  },
+  "end": {
+   "type": "news",
+   "tag": "GOOD NIGHT"
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Breaking news! A bike shop lost all its files today. And yes, it had a backup.",
+   "head": "Bike shop loses every file",
+   "icon": "@drivegone",
+   "v": "bm_george"
+  },
+  {
+   "s": "a",
+   "x": "For two years, the backup light was green. Nobody ever tried to restore a file.",
+   "head": "Green light for two years",
+   "icon": "@hdd35",
+   "v": "bm_george"
+  },
+  {
+   "s": "a",
+   "x": "Today the drive died. They opened the backup, and found nothing. Not one bike.",
+   "head": "The backup was empty",
+   "icon": "@er-stuck",
+   "v": "bm_george"
+  },
+  {
+   "s": "a",
+   "x": "We asked an expert. Pip, what went wrong?",
+   "head": "Now live: Pip",
+   "icon": "@pip-headset",
+   "v": "bm_george"
+  },
+  {
+   "s": "a",
+   "x": "Nobody tested it. A backup you’ve never restored is only a wish.",
+   "head": "Untested? Only a wish",
+   "icon": "@z-restore",
+   "p": "pip-stand"
+  },
+  {
+   "s": "a",
+   "x": "So restore some files, open them, and check. Do it on a schedule, like every month.",
+   "head": "Restore, open, check",
+   "icon": "@calendar",
+   "p": "pip-stand"
+  },
+  {
+   "s": "a",
+   "x": "And test again after a big change, like new backup software.",
+   "head": "New software? Test again",
+   "icon": "@r-update",
+   "p": "pip-stand"
+  },
+  {
+   "s": "a",
+   "x": "How often should you back up? Ask how much work you can stand to lose.",
+   "head": "How much can you lose?",
+   "icon": "@max-worry",
+   "p": "pip-stand"
+  },
+  {
+   "s": "a",
+   "x": "Only one day? Then back up every day. A busy shop may want every hour.",
+   "head": "One day? Back up daily",
+   "icon": "@c-calendar",
+   "p": "pip-stand"
+  },
+  {
+   "s": "where",
+   "x": "Where do you keep it? Onsite is in your building. Quick to get, but a fire takes both."
+  },
+  {
+   "s": "where",
+   "x": "Offsite is somewhere else, like the cloud. It can be slower, but it survives the fire."
+  },
+  {
+   "s": "fam",
+   "x": "Which backups do you keep? Meet the family. The son is the daily backup.",
+   "show": 1
+  },
+  {
+   "s": "fam",
+   "x": "The father is the weekly one. He stays longer than the son.",
+   "show": 2
+  },
+  {
+   "s": "fam",
+   "x": "The grandfather is the monthly one, and stays the longest. Need March? Ask Grandpa.",
+   "show": 3
+  },
+  {
+   "s": "rule",
+   "x": "Now the famous countdown. Three copies of your data. The original counts as one."
+  },
+  {
+   "s": "rule",
+   "x": "Two kinds of storage, like a disk and the cloud. Then one weakness can’t kill both."
+  },
+  {
+   "s": "rule",
+   "x": "And one copy offsite, relaxing far away. That’s the 3-2-1 rule."
+  },
+  {
+   "s": "trap",
+   "x": "Your files are on your PC, with a copy on a USB drive beside it. What’s missing?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "A copy offsite. That makes three copies, and one is safe from the fire. Then test it!"
+  },
+  {
+   "s": "end",
+   "x": "Three copies, two kinds, one offsite, and all of them tested. Good night, green light.",
+   "head": "Test your backup tonight",
+   "icon": "@pip-relax",
+   "v": "bm_george"
+  }
+ ],
+ "notes": {
+  "c": [
+   "Idea",
+   "What to do"
+  ],
+  "r": [
+   [
+    "Backup testing",
+    "Restore some files, open them, and check. On a schedule, and after big changes"
+   ],
+   [
+    "Backup frequency",
+    "Decide how much work you can lose. One day at most? Back up daily"
+   ],
+   [
+    "Onsite",
+    "In your building. Quick to restore, but a fire takes both"
+   ],
+   [
+    "Offsite",
+    "Somewhere else, like the cloud. Can be slower, but it survives"
+   ],
+   [
+    "GFS",
+    "Son: daily. Father: weekly. Grandfather: monthly, kept the longest"
+   ],
+   [
+    "3-2-1 rule",
+    "3 copies, 2 kinds of storage, 1 offsite. The original counts as a copy"
+   ]
+  ],
+  "t": [
+   "GFS stands for grandfather-father-son.",
+   "A green light only says that the job ran. A restore shows that the backup works."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "The backup light is green. How do you know that the backup really works?",
+   "o": [
+    "The light is enough",
+    "Restore some files and open them",
+    "Buy a second light",
+    "Wait until the drive dies"
+   ],
+   "a": 1,
+   "w": "The bike shop had a green light for two years, and an empty backup."
+  },
+  {
+   "q": "You need a file from many months ago. Which member of the backup family do you ask?",
+   "o": [
+    "The son",
+    "The father",
+    "The grandfather",
+    "The bike"
+   ],
+   "a": 2,
+   "w": "The monthly backup stays the longest."
+  },
+  {
+   "q": "A busy web shop can’t stand to lose more than an hour of orders. How often should it back up?",
+   "o": [
+    "Every hour",
+    "Every day",
+    "Every week",
+    "Every month"
+   ],
+   "a": 0,
+   "w": "How much you can stand to lose tells you how often to back up."
+  }
+ ],
+ "play": [
+  {
+   "k": "fill",
+   "q": "The rule: [three] copies, [two] kinds of storage, and [one] copy offsite.",
+   "d": [
+    "zero",
+    "green"
+   ],
+   "w": "3-2-1. The original counts as a copy."
+  },
+  {
+   "k": "match",
+   "q": "Match the backup to its schedule or its place.",
+   "p": [
+    [
+     "Son",
+     "Every day"
+    ],
+    [
+     "Father",
+     "Every week"
+    ],
+    [
+     "Grandfather",
+     "Every month"
+    ],
+    [
+     "Onsite",
+     "In your building"
+    ],
+    [
+     "Offsite",
+     "Far from the fire"
+    ]
+   ],
+   "w": "The whole family, and where they live."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "3, 2, 1… your files are safe",
+   "use": [
+    "rule",
+    "trap"
+   ],
+   "hook": {
+    "x": "Three numbers decide if your photos survive. Count down with me.",
+    "scene": {
+     "type": "hook",
+     "h": "Count down!",
+     "items": [
+      {
+       "t": "Three",
+       "icon": "@cloudfiles"
+      },
+      {
+       "t": "Two",
+       "icon": "@hdd35"
+      },
+      {
+       "t": "One",
+       "icon": "@z-offsite"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Three copies, two kinds, one offsite. Count yours tonight.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "3 copies"
+      },
+      {
+       "t": "2 kinds of storage"
+      },
+      {
+       "t": "1 offsite"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "[Three] copies, [two] kinds of storage, [one] copy offsite.",
+     "d": [
+      "Nine",
+      "zero"
+     ],
+     "w": "That’s the 3-2-1 rule."
+    },
+    {
+     "k": "swipe",
+     "q": "Your original files count as one of the three copies.",
+     "a": true,
+     "w": "So you need two more, and one of them lives offsite."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "The backup that went on vacation",
+   "use": [
+    "where"
+   ],
+   "hook": {
+    "x": "One backup lives in the office. One lives at the beach. You need both.",
+    "scene": {
+     "type": "hook",
+     "h": "Home or away?",
+     "items": [
+      {
+       "t": "Onsite",
+       "icon": "@racklock"
+      },
+      {
+       "t": "Offsite",
+       "icon": "@z-offsite"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Keep one close for speed, and one far away for bad days.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": "Onsite: quick",
+       "icon": "@racklock"
+      },
+      {
+       "t": "Offsite: survives",
+       "icon": "@z-offsite"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the place to its strong side.",
+     "p": [
+      [
+       "Onsite",
+       "Quick to get"
+      ],
+      [
+       "Offsite",
+       "Survives a fire"
+      ],
+      [
+       "No backup",
+       "Nothing at all"
+      ]
+     ],
+     "w": "Close for speed, far for safety."
+    },
+    {
+     "k": "swipe",
+     "q": "A backup on the shelf beside your PC survives a fire in the office.",
+     "a": false,
+     "w": "A fire takes both. Keep one offsite."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Why Grandpa remembers March",
+   "use": [
+    "fam"
+   ],
+   "hook": {
+    "x": "These backups are a family. Grandpa remembers the most.",
+    "scene": {
+     "type": "story"
+    },
+    "shots": [
+     {
+      "bg": "bgfiles",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "tag": "Family photo",
+      "who": [
+       {
+        "p": "z-incr",
+        "x": 290,
+        "y": 1330,
+        "h": 360,
+        "in": "l"
+       },
+       {
+        "p": "k-grandpa",
+        "x": 740,
+        "y": 1330,
+        "h": 520,
+        "in": "r"
+       }
+      ]
+     }
+    ]
+   },
+   "end": {
+    "x": "Son, father, grandfather. Daily, weekly, monthly.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Son: daily"
+      },
+      {
+       "t": "Father: weekly"
+      },
+      {
+       "t": "Grandfather: monthly"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "order",
+     "q": "Who stays the longest? Longest on top.",
+     "i": [
+      "Grandfather",
+      "Father",
+      "Son"
+     ],
+     "w": "Monthly, weekly, daily."
+    },
+    {
+     "k": "fill",
+     "q": "The son is the [daily] backup, and the grandfather is the [monthly] one.",
+     "d": [
+      "hourly",
+      "yearly"
+     ],
+     "w": "The father is the weekly one, in between."
+    }
+   ]
+  }
+ ]
+}
