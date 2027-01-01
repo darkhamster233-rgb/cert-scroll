@@ -35,18 +35,22 @@ core1-2.6-ipv6: IPv6, Link-local, APIPA, DHCP
 core1-3.1-words: Pixel, Resolution, Refresh rate, Backlight, Contrast
 core1-3.1-panels: IPS, TN, VA, OLED, Digitizer
 core1-3.1-specs: Resolution, Pixel density, Refresh rate, Color gamut
+core1-3.2-words: Copper cable, Shielding, Adapter, Bit
 core1-3.2-copper: Cat 6a, Plenum, STP, RJ45, T568B
 core1-3.2-fiber: Single-mode, Multimode, ST, SC, LC
 core1-3.2-video: DisplayPort, HDMI, DVI, VGA, USB-C
 core1-3.2-peripheral: USB 3.0, SATA, Molex, DB9, Thunderbolt
 core1-3.3-ram: DIMM, SODIMM, DDR5, ECC, Dual channel
+core1-3.4-words: Byte, Gigabyte, Interface, Form factor, Backup
 core1-3.4-hdd: RPM, 2.5-inch, 3.5-inch, Optical drive
 core1-3.4-ssd: NVMe, M.2, mSATA, SAS, PCIe
 core1-3.4-raid: RAID, Striping, Mirroring, Parity, Backup
+core1-3.5-words: Motherboard, Socket, Slot, Graphics card, Heat sink
 core1-3.5-boards: ATX, Mini-ITX, PCIe, Header
 core1-3.5-cpu: Socket, x64, ARM, Core, Virtualization
 core1-3.5-bios: UEFI, Secure Boot, TPM, HSM, Boot order
 core1-3.5-cards: Capture card, NIC, Heat sink, Thermal paste
+core1-3.6-words: Voltage, Current, Watt, AC and DC
 core1-3.6-psu: PSU, Wattage, 80 Plus, Modular, Redundant PSU
 core1-3.7-setup: PCL, PostScript, Firmware, Duplex, Orientation
 core1-3.7-sharing: Print server, Badging, Audit log, ADF, SMB
@@ -715,3 +719,18 @@ Line of sight | A clear view between two antennas, with nothing in between.
 Pixel | One tiny dot of the picture on a screen.
 Backlight | The light behind a panel that doesn’t make its own.
 Contrast | The difference between the darkest and brightest part of a picture.
+Copper cable | A cable with metal wires. It sends data as electricity.
+Shielding | A metal layer in a cable that keeps electrical noise out.
+Adapter | A small piece between two plugs that don’t match.
+Bit | A 1 or a 0. The smallest piece of data.
+Byte | 8 bits. About one letter of text.
+Gigabyte | About a thousand megabytes. A film is a few of them.
+Interface | How a part, like a drive, connects and talks to the computer.
+Form factor | The size and shape of a part, so you know it fits.
+Motherboard | The big board inside a computer. Every part plugs into it.
+Slot | A long, thin opening on a motherboard, for cards or memory.
+Graphics card | An expansion card that draws the picture for your screen.
+Voltage | The pressure of electricity, counted in volts.
+Current | How much electricity flows, counted in amps.
+Watt | How we count power. Volts times amps.
+AC and DC | AC comes from the wall. DC is what computer parts need.

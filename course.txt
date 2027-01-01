@@ -38,18 +38,22 @@
 3.1-words | Screen words, dot by dot | panel; backlight; pixel; resolution; Full HD and 4K; refresh rate and hertz; brightness; contrast; touch screen
 3.1-panels | Which screen is it? | LCD: IPS, TN and VA; OLED; Mini-LED; touch screen and digitizer; inverter
 3.1-specs | Reading a monitor’s specs | pixel density; refresh rate; resolution; color gamut
+3.2-words | Cable words for day one | copper; fiber; shielding; noise; category; jacket; adapter; bit and serial
 3.2-copper | Copper network cables | cable categories; T568A and T568B; coaxial; shielded and unshielded; direct burial; plenum; RJ11, RJ45, F-type and punchdown block
 3.2-fiber | Fiber cables | single-mode; multimode; ST, SC and LC connectors
 3.2-video | Video cables | HDMI; DisplayPort; DVI; VGA; USB-C; adapters
 3.2-peripheral | USB, serial and drive cables | USB 2.0 and 3.0; Thunderbolt; Lightning; serial and DB9; SATA; eSATA; Molex; microUSB and miniUSB
 3.3-ram | Picking the right RAM | SODIMM; DIMM; DDR generations; ECC; single, dual and quad channel
+3.4-words | Storage words: how much, how fast? | byte, megabyte, gigabyte, terabyte; internal and external; interface; form factor; backup; redundant; RAID
 3.4-hdd | Hard drives and removable storage | spindle speed; 2.5 and 3.5 inch; flash drives; memory cards; optical drives
 3.4-ssd | SSDs without the confusion | NVMe; SATA; PCIe; SAS; M.2; mSATA
 3.4-raid | RAID in a minute | RAID 0, 1, 5, 6 and 10
+3.5-words | Open the PC: the words inside | case; motherboard; socket; slot; header; expansion card; graphics card; core; heat sink; firmware
 3.5-boards | Motherboard sizes and slots | ATX; microATX; ITX; PCI; PCIe; power connectors; SATA; eSATA; headers; M.2
 3.5-cpu | CPUs that fit | AMD and Intel sockets; multisocket; x86, x64 and ARM; cores; virtualization support
 3.5-bios | Inside BIOS and UEFI | boot options; USB permissions; TPM; fan settings; Secure Boot; boot and BIOS passwords; temperature; HSM
 3.5-cards | Expansion cards and cooling | sound, video, capture and network cards; fans; heat sink; thermal paste and pads; liquid cooling
+3.6-words | Electricity words, with water | voltage; current; power and watts; AC and DC; PSU; efficiency
 3.6-psu | Choosing a power supply | 110 to 120 and 220 to 240 volts; 3.3, 5 and 12 volts; 20+4 pin; redundant; modular; wattage; efficiency
 3.7-setup | Setting up a printer | unboxing and placement; PCL and PostScript drivers; firmware; USB, Ethernet and wireless; duplex, orientation, trays and quality
 3.7-sharing | Shared printers and scanning | printer share; print server; sign-in, badges, audit logs and secured prints; scan to email, SMB and cloud; ADF and flatbed
