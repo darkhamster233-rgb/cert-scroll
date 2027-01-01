@@ -57,6 +57,9 @@ core1-5.5-slow: Latency, Jitter, VoIP, QoS, Port flapping
 core1-5.6-quality: Drum, Printer driver, Toner, Fuser, Orientation
 core1-5.6-paper: Paper jam, Pickup roller, Print spooler, Print queue
 core2-1.1-os: Linux, Chrome OS, Android, End of life, Compatibility
+core2-1.1-filesystems: NTFS, FAT32, exFAT, ext4, APFS
+core2-1.2-boot: PXE, Multiboot, Boot order, Partition
+core2-1.2-installs: Clean install, Image deployment, Zero-touch, Recovery partition
 core2-1.5-commands: ipconfig, ping, sfc, chkdsk, gpupdate
 core2-2.4-malware: Trojan, Ransomware, Rootkit, Keylogger, Fileless malware
 core2-2.4-villains: Ransomware, Cryptominer, Rootkit, Boot sector virus, PUP
@@ -405,3 +408,14 @@ Linux | An open source system. It comes in versions called distros, like Ubuntu,
 Chrome OS | The system on Chromebooks. It’s built around the web browser.
 Android | A system for phones and tablets from many different makers.
 Compatibility | Whether a program works with your system, its version and your hardware.
+FAT32 | An older file system that works almost everywhere. It can’t hold a file of 4 GB or more.
+exFAT | A file system for USB sticks and cards. It takes huge files, and works on Windows and Mac.
+ext4 | The everyday file system on many Linux computers.
+APFS | Apple’s file system for modern Macs, iPhones and iPads.
+PXE | Starting a computer from a server on the network. Say it like “pixie”.
+Multiboot | Two or more systems on one computer. You pick one when it starts.
+Partition | A section of a drive that works like a drive of its own.
+Clean install | An install that wipes the drive and starts over.
+Image deployment | Copying one finished setup to many computers.
+Zero-touch | A new computer sets itself up after the person signs in.
+Recovery partition | A hidden part of the drive that can put the computer back to how it came.

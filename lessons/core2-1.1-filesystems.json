@@ -1,0 +1,457 @@
+{
+ "id": "core2-1.1-filesystems",
+ "exam": 2,
+ "s": "1.1",
+ "title": "File systems",
+ "scenes": {
+  "hook": {
+   "type": "case",
+   "h": "Why won’t it copy?",
+   "items": [
+    {
+     "t": "Wedding video",
+     "icon": "@flash",
+     "d": "5 GB, and the copy fails"
+    }
+   ]
+  },
+  "a": {
+   "type": "guess",
+   "h": "60 GB free. It still fails!",
+   "a": 1,
+   "w": "The stick uses FAT32",
+   "items": [
+    {
+     "t": "Broken stick",
+     "icon": "@flash"
+    },
+    {
+     "t": "Wrong file system",
+     "icon": "@corrupt"
+    }
+   ]
+  },
+  "b": {
+   "type": "swipe",
+   "h": "For a USB stick",
+   "items": [
+    {
+     "t": "FAT32",
+     "icon": "@flash",
+     "d": "No file of 4 GB or more",
+     "tag": "Gets along with everyone",
+     "stamp": "TOO SMALL"
+    },
+    {
+     "t": "exFAT",
+     "icon": "@sdcard",
+     "d": "Huge files, Windows and Mac",
+     "tag": "Easygoing",
+     "stamp": "PICK ME"
+    }
+   ]
+  },
+  "c": {
+   "type": "swipe",
+   "h": "For Windows",
+   "items": [
+    {
+     "t": "NTFS",
+     "icon": "@hdd35",
+     "d": "Permissions and encryption",
+     "tag": "Runs the house",
+     "stamp": "WINDOWS"
+    },
+    {
+     "t": "ReFS",
+     "icon": "@raidbay",
+     "d": "Stands up to damaged data",
+     "tag": "Tough",
+     "stamp": "SERVERS"
+    }
+   ]
+  },
+  "d": {
+   "type": "swipe",
+   "h": "For Linux and Apple",
+   "items": [
+    {
+     "t": "ext4",
+     "icon": "@ssd25",
+     "d": "Everyday Linux",
+     "tag": "Reliable",
+     "stamp": "LINUX"
+    },
+    {
+     "t": "XFS",
+     "icon": "@srvdata",
+     "d": "Linux, very large files",
+     "tag": "Thinks big",
+     "stamp": "LINUX"
+    },
+    {
+     "t": "APFS",
+     "icon": "@laptop",
+     "d": "Macs, iPhones and iPads",
+     "tag": "Apple only",
+     "stamp": "APPLE"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Switching the stick to exFAT",
+   "a": 1,
+   "items": [
+    {
+     "t": "Format it right now",
+     "icon": "@flash"
+    },
+    {
+     "t": "Copy the files off first",
+     "icon": "@cloudfiles"
+    },
+    {
+     "t": "Rename the video",
+     "icon": "folder"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "FAT32: under 4 GB per file"
+    },
+    {
+     "t": "exFAT: big files, Windows and Mac"
+    },
+    {
+     "t": "NTFS: the Windows drive"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "The wedding video is 5 gigabytes. The stick has plenty of room, but it won’t copy."
+  },
+  {
+   "s": "a",
+   "x": "Is the stick broken, or is it the wrong file system?",
+   "wait": 2
+  },
+  {
+   "s": "a",
+   "x": "The file system! That’s how a drive keeps track of its files."
+  },
+  {
+   "s": "a",
+   "x": "This stick uses FAT32, and FAT32 can’t hold one file of 4 gigabytes or more.",
+   "say": "This stick uses fat thirty two, and fat thirty two can’t hold one file of 4 gigabytes or more."
+  },
+  {
+   "s": "b",
+   "x": "Meet FAT32. It works almost everywhere, but big files are out.",
+   "show": 1,
+   "say": "Meet fat thirty two. It works almost everywhere, but big files are out."
+  },
+  {
+   "s": "b",
+   "x": "And exFAT. It takes huge files, and Windows and Macs can both use it. Perfect.",
+   "show": 2,
+   "say": "And ex fat. It takes huge files, and Windows and Macs can both use it. Perfect."
+  },
+  {
+   "s": "c",
+   "x": "NTFS is the usual choice for a Windows drive. It has permissions and encryption.",
+   "show": 1
+  },
+  {
+   "s": "c",
+   "x": "A Mac can open files on NTFS, but on its own, it can’t save to it.",
+   "show": 1
+  },
+  {
+   "s": "c",
+   "x": "ReFS is built to stand up to damaged data. You’ll mostly meet it on servers.",
+   "show": 2,
+   "say": "R E F S is built to stand up to damaged data. You’ll mostly meet it on servers."
+  },
+  {
+   "s": "d",
+   "x": "On Linux, ext4 is the everyday choice.",
+   "show": 1,
+   "say": "On Linux, E X T four is the everyday choice."
+  },
+  {
+   "s": "d",
+   "x": "XFS is for Linux too. It’s good with very large files.",
+   "show": 2
+  },
+  {
+   "s": "d",
+   "x": "And APFS is Apple’s own, on modern Macs, iPhones and iPads.",
+   "show": 3
+  },
+  {
+   "s": "trap",
+   "x": "Time to switch the stick to exFAT. What do you do first?",
+   "wait": 2,
+   "say": "Time to switch the stick to ex fat. What do you do first?"
+  },
+  {
+   "s": "trap",
+   "x": "B. Formatting erases the stick. So copy its files somewhere safe first."
+  },
+  {
+   "s": "end",
+   "x": "The video copies, and the wedding is saved. Big file? Think exFAT.",
+   "say": "The video copies, and the wedding is saved. Big file? Think ex fat."
+  }
+ ],
+ "notes": {
+  "c": [
+   "File system",
+   "Where it fits"
+  ],
+  "r": [
+   [
+    "NTFS",
+    "Windows drives. Permissions and encryption"
+   ],
+   [
+    "ReFS",
+    "Mostly Windows servers. Stands up to damaged data"
+   ],
+   [
+    "FAT32",
+    "Works almost everywhere. No file of 4 GB or more"
+   ],
+   [
+    "exFAT",
+    "USB sticks and cards. Huge files, Windows and Mac"
+   ],
+   [
+    "ext4",
+    "The everyday choice on Linux"
+   ],
+   [
+    "XFS",
+    "Linux, with very large files"
+   ],
+   [
+    "APFS",
+    "Modern Macs, iPhones and iPads"
+   ]
+  ],
+  "t": [
+   "Formatting erases the drive, so copy the files off first.",
+   "A Mac can read NTFS, but it can’t write to it without extra software."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You need one USB stick that carries a 10 GB video between a Windows PC and a Mac. Which file system do you pick?",
+   "o": [
+    "FAT32",
+    "ext4",
+    "exFAT",
+    "ReFS"
+   ],
+   "a": 2,
+   "w": "exFAT takes huge files, and Windows and Macs can both use it."
+  },
+  {
+   "q": "You want a Windows drive with permissions and encryption. Which file system is the usual choice?",
+   "o": [
+    "NTFS",
+    "XFS",
+    "APFS",
+    "FAT32"
+   ],
+   "a": 0,
+   "w": "NTFS is the usual choice for a Windows drive, and it has both."
+  },
+  {
+   "q": "A 6 GB file won’t copy to a stick with 60 GB free. What’s the likely reason?",
+   "o": [
+    "The stick is full",
+    "The stick needs a password",
+    "The file name is too long",
+    "The stick uses FAT32"
+   ],
+   "a": 3,
+   "w": "FAT32 can’t hold one file of 4 GB or more, however much room is left."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the file system to its home.",
+   "p": [
+    [
+     "NTFS",
+     "Windows drives"
+    ],
+    [
+     "ext4",
+     "Everyday Linux"
+    ],
+    [
+     "APFS",
+     "Macs and iPhones"
+    ],
+    [
+     "ReFS",
+     "Mostly Windows servers"
+    ],
+    [
+     "exFAT",
+     "Sticks with huge files"
+    ]
+   ],
+   "w": "Each system has its favorite."
+  },
+  {
+   "k": "swipe",
+   "q": "You can format a USB stick to exFAT without losing the files on it.",
+   "a": false,
+   "w": "Formatting erases the stick. Copy the files off first."
+  }
+ ],
+ "long": true,
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "60 GB free, and it won’t copy",
+   "use": [
+    "a",
+    "b"
+   ],
+   "hook": {
+    "x": "The video is 5 gigabytes. The stick has 60 free. The copy still fails. Why?",
+    "scene": {
+     "type": "case",
+     "h": "Why won’t it copy?",
+     "items": [
+      {
+       "t": "Wedding video",
+       "icon": "@flash",
+       "d": "5 GB, and it fails"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "FAT32 stops just short of 4 gigabytes a file. exFAT doesn’t.",
+    "say": "Fat thirty two stops just short of 4 gigabytes a file. Ex fat doesn’t.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "FAT32: under 4 GB per file"
+      },
+      {
+       "t": "exFAT: huge files"
+      },
+      {
+       "t": "Both: Windows and Mac"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "FAT32 can hold a single 5 GB file if the stick has enough room.",
+     "a": false,
+     "w": "FAT32 can’t hold one file of 4 GB or more."
+    },
+    {
+     "k": "fill",
+     "q": "For huge files on a stick, use [exFAT]. [FAT32] can’t take a file of 4 GB or more.",
+     "d": [
+      "Bluetooth",
+      "a password"
+     ],
+     "w": "Both work on Windows and Mac, but only one takes big files."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "NTFS, ReFS, ext4, XFS or APFS?",
+   "use": [
+    "c",
+    "d"
+   ],
+   "hook": {
+    "x": "Five file systems, and each one has a home. Can you place them all?",
+    "scene": {
+     "type": "hook",
+     "h": "Who lives where?",
+     "items": [
+      {
+       "t": "Windows",
+       "icon": "screen"
+      },
+      {
+       "t": "Linux",
+       "icon": "@srvdata"
+      },
+      {
+       "t": "Apple",
+       "icon": "@laptop"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Windows, Linux, Apple. Now you know who lives where.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Windows: NTFS, ReFS"
+      },
+      {
+       "t": "Linux: ext4, XFS"
+      },
+      {
+       "t": "Apple: APFS"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Who uses what?",
+     "p": [
+      [
+       "NTFS",
+       "Windows drives"
+      ],
+      [
+       "ext4",
+       "Everyday Linux"
+      ],
+      [
+       "APFS",
+       "Apple devices"
+      ]
+     ],
+     "w": "Windows, Linux and Apple each have their own."
+    },
+    {
+     "k": "swipe",
+     "q": "A Mac can open files on an NTFS drive.",
+     "a": true,
+     "w": "It can open them, but on its own it can’t save to the drive."
+    }
+   ]
+  }
+ ]
+}

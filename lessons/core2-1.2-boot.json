@@ -1,0 +1,507 @@
+{
+ "id": "core2-1.2-boot",
+ "exam": 2,
+ "s": "1.2",
+ "title": "Ways to boot an installer",
+ "scenes": {
+  "hook": {
+   "type": "ticket",
+   "h": "New laptops",
+   "waiting": 30,
+   "items": [
+    {
+     "t": "30 laptops, no disc drive",
+     "icon": "@laptop"
+    }
+   ]
+  },
+  "a": {
+   "type": "guess",
+   "h": "Just one laptop",
+   "a": 0,
+   "w": "Boot from USB",
+   "items": [
+    {
+     "t": "USB stick",
+     "icon": "@flash"
+    },
+    {
+     "t": "A disc",
+     "icon": "@optical"
+    }
+   ]
+  },
+  "b": {
+   "type": "guess",
+   "h": "You install every day",
+   "a": 1,
+   "w": "External drives boot too",
+   "items": [
+    {
+     "t": "Slow old stick",
+     "icon": "@flash"
+    },
+    {
+     "t": "External SSD",
+     "icon": "@ssd25"
+    }
+   ]
+  },
+  "c": {
+   "type": "guess",
+   "h": "All thirty at once",
+   "a": 1,
+   "w": "PXE: boot from the network",
+   "items": [
+    {
+     "t": "Thirty sticks",
+     "icon": "@flash"
+    },
+    {
+     "t": "The network",
+     "icon": "@nic"
+    }
+   ]
+  },
+  "d": {
+   "type": "guess",
+   "h": "No stick, no server",
+   "a": 0,
+   "w": "Boot over the internet",
+   "items": [
+    {
+     "t": "The internet",
+     "icon": "globe"
+    },
+    {
+     "t": "The printer",
+     "icon": "print"
+    }
+   ]
+  },
+  "e": {
+   "type": "guess",
+   "h": "No stick, no internet",
+   "a": 1,
+   "w": "A partition on its own drive",
+   "items": [
+    {
+     "t": "Give up",
+     "icon": "@max-cry"
+    },
+    {
+     "t": "Its own drive",
+     "icon": "@hdd35"
+    }
+   ]
+  },
+  "f": {
+   "type": "guess",
+   "h": "Windows and Linux, one PC",
+   "a": 1,
+   "w": "Multiboot",
+   "items": [
+    {
+     "t": "Buy two PCs",
+     "icon": "@unbox"
+    },
+    {
+     "t": "Put both on it",
+     "icon": "@crossplat"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Stick is in. Old Windows starts.",
+   "a": 1,
+   "items": [
+    {
+     "t": "Buy another stick",
+     "icon": "@flash"
+    },
+    {
+     "t": "Change the boot order",
+     "icon": "@bios"
+    },
+    {
+     "t": "Turn off the Wi-Fi",
+     "icon": "wifi"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "One PC? USB stick",
+     "icon": "@flash"
+    },
+    {
+     "t": "Many PCs? Network",
+     "icon": "@nic"
+    },
+    {
+     "t": "Won’t boot? Boot order",
+     "icon": "@bios"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Thirty new laptops need Windows by Friday, and not one has a disc drive."
+  },
+  {
+   "s": "a",
+   "x": "Start with one laptop. Do you use a USB stick, or a disc?",
+   "wait": 2
+  },
+  {
+   "s": "a",
+   "x": "The stick. Put the installer on it, plug it in, and start the laptop from it."
+  },
+  {
+   "s": "b",
+   "x": "You do this every day, and your old stick is slow. What’s better?",
+   "wait": 2
+  },
+  {
+   "s": "b",
+   "x": "An external SSD. It boots like a stick, and it’s usually much faster."
+  },
+  {
+   "s": "b",
+   "x": "A plain external hard drive can do it too."
+  },
+  {
+   "s": "c",
+   "x": "Now, all thirty at once. Thirty sticks, or the network?",
+   "wait": 2
+  },
+  {
+   "s": "c",
+   "x": "The network! Each laptop starts from a server. That’s called PXE.",
+   "say": "The network! Each laptop starts from a server. That’s called pixie."
+  },
+  {
+   "s": "c",
+   "x": "Nothing to plug in but the cable. The server has to be set up first."
+  },
+  {
+   "s": "d",
+   "x": "At home, there’s no stick and no server. What’s left?",
+   "wait": 2
+  },
+  {
+   "s": "d",
+   "x": "The internet. Some computers, like Macs, can download an installer as they start."
+  },
+  {
+   "s": "e",
+   "x": "No stick, and no internet either. Is that the end?",
+   "wait": 2
+  },
+  {
+   "s": "e",
+   "x": "No! An installer can wait in its own partition, a section of the internal drive."
+  },
+  {
+   "s": "f",
+   "x": "A developer needs both Windows and Linux. Two PCs, or one?",
+   "wait": 2
+  },
+  {
+   "s": "f",
+   "x": "One. Multiboot means you pick a system each time the PC starts."
+  },
+  {
+   "s": "f",
+   "x": "Give each system its own partition, so they don’t overwrite each other."
+  },
+  {
+   "s": "trap",
+   "x": "Your stick is in, but the old Windows starts anyway. What do you do?",
+   "wait": 2
+  },
+  {
+   "s": "trap",
+   "x": "B. Put USB first in the BIOS or UEFI settings, or pick it in the boot menu."
+  },
+  {
+   "s": "end",
+   "x": "One PC, use a stick. Thirty PCs, use the network. Done by Friday!"
+  }
+ ],
+ "notes": {
+  "c": [
+   "Boot from",
+   "When to use it"
+  ],
+  "r": [
+   [
+    "USB stick",
+    "One or a few computers"
+   ],
+   [
+    "External SSD or hard drive",
+    "You install often. An SSD is usually faster than a stick"
+   ],
+   [
+    "Network (PXE)",
+    "Many computers at once, from a server"
+   ],
+   [
+    "Internet",
+    "No stick and no server. Some computers, like Macs, can do it"
+   ],
+   [
+    "Internal partition",
+    "The installer waits in a section of the built-in drive"
+   ],
+   [
+    "Multiboot",
+    "Two or more systems on one PC. Pick one as it starts"
+   ]
+  ],
+  "t": [
+   "The old system starts instead? Change the boot order in the BIOS or UEFI settings, or use the boot menu.",
+   "With multiboot, give each system its own partition."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You have 40 office PCs to install this week, and a server that’s ready for it. What’s the quickest way to start them all?",
+   "o": [
+    "A disc for each PC",
+    "Boot from the network",
+    "One slow USB stick",
+    "A new monitor"
+   ],
+   "a": 1,
+   "w": "With PXE, each PC starts from the server over the network."
+  },
+  {
+   "q": "Your installer stick is plugged in, but the PC keeps starting its old system. What do you change?",
+   "o": [
+    "The wallpaper",
+    "The network cable",
+    "The file names",
+    "The boot order"
+   ],
+   "a": 3,
+   "w": "Put USB first, or pick the stick in the boot menu."
+  },
+  {
+   "q": "A student needs Windows and Linux on the same laptop. What’s that setup called?",
+   "o": [
+    "Multiboot",
+    "PXE",
+    "Internet boot",
+    "External boot"
+   ],
+   "a": 0,
+   "w": "Multiboot lets you pick a system each time the computer starts."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the situation to the way you’d boot.",
+   "p": [
+    [
+     "One laptop on your desk",
+     "USB stick"
+    ],
+    [
+     "Thirty laptops and a server",
+     "Network"
+    ],
+    [
+     "No stick, no server, so download it",
+     "Internet"
+    ],
+    [
+     "No stick and no internet",
+     "Internal partition"
+    ]
+   ],
+   "w": "Look at how many computers there are, and what you have with you."
+  },
+  {
+   "k": "fill",
+   "q": "Starting a computer from a server is called [PXE]. Picking between two systems at startup is called [multiboot].",
+   "d": [
+    "exFAT",
+    "disc drive"
+   ],
+   "w": "PXE uses the network. Multiboot uses a partition for each system."
+  }
+ ],
+ "long": true,
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Thirty laptops, no USB sticks",
+   "use": [
+    "c"
+   ],
+   "hook": {
+    "x": "Thirty laptops need Windows by Friday. Please don’t carry a stick to each one.",
+    "scene": {
+     "type": "ticket",
+     "h": "New laptops",
+     "waiting": 30,
+     "items": [
+      {
+       "t": "We all need Windows!",
+       "icon": "@laptop"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "One server, thirty laptops, and no sticks.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "PXE: boot from the network"
+      },
+      {
+       "t": "Set up the server first"
+      },
+      {
+       "t": "Then plug in the cables"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "PXE means a computer starts from a server on the network.",
+     "a": true,
+     "w": "That’s how you install many computers without any sticks."
+    },
+    {
+     "k": "fill",
+     "q": "With PXE, each laptop starts from a [server], over the [network].",
+     "d": [
+      "disc",
+      "printer"
+     ],
+     "w": "Nothing to plug in but the cable."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Two systems on one PC",
+   "use": [
+    "f"
+   ],
+   "hook": {
+    "x": "Windows for work, Linux for code. Do you really need two computers?",
+    "scene": {
+     "type": "hook",
+     "h": "Two in one?",
+     "items": [
+      {
+       "t": "Windows",
+       "icon": "screen"
+      },
+      {
+       "t": "Linux",
+       "icon": "@srvweb"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "One PC, two systems, and you choose at the start.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Multiboot: pick at startup"
+      },
+      {
+       "t": "A partition for each system"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "With multiboot, you pick which system to use each time the PC starts.",
+     "a": true,
+     "w": "One PC, and you choose at the start."
+    },
+    {
+     "k": "fill",
+     "q": "In a multiboot PC, each system gets its own [partition].",
+     "d": [
+      "keyboard",
+      "monitor"
+     ],
+     "w": "That way, they don’t overwrite each other."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "The USB stick won’t boot",
+   "use": [
+    "trap"
+   ],
+   "hook": {
+    "x": "You plug in the installer, press power, and the old Windows starts. Again.",
+    "scene": {
+     "type": "case",
+     "h": "Who ignored the stick?",
+     "items": [
+      {
+       "t": "Installer stick",
+       "icon": "@flash",
+       "d": "Plugged in, and ignored"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "The stick was fine. The PC was just looking somewhere else first.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Check the boot order"
+      },
+      {
+       "t": "Or use the boot menu"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "If the PC ignores your installer stick, the stick must be broken.",
+     "a": false,
+     "w": "Check the boot order first. The PC may be looking somewhere else."
+    },
+    {
+     "k": "fill",
+     "q": "Put [USB] first in the [BIOS or UEFI] settings.",
+     "d": [
+      "Wi-Fi",
+      "printer"
+     ],
+     "w": "Or pick the stick in the boot menu."
+    }
+   ]
+  }
+ ]
+}

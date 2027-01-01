@@ -1,0 +1,597 @@
+{
+ "id": "core2-1.2-installs",
+ "exam": 2,
+ "s": "1.2",
+ "title": "Types of install",
+ "scenes": {
+  "hook": {
+   "type": "ticket",
+   "h": "Install day",
+   "waiting": 7,
+   "items": [
+    {
+     "t": "Please install Windows!",
+     "icon": "@max-worry"
+    }
+   ]
+  },
+  "a": {
+   "type": "choose",
+   "h": "A fresh start",
+   "a": 0,
+   "items": [
+    {
+     "t": "Clean install",
+     "icon": "@unbox"
+    },
+    {
+     "t": "Upgrade",
+     "icon": "up"
+    },
+    {
+     "t": "Repair install",
+     "icon": "@testlab"
+    }
+   ]
+  },
+  "b": {
+   "type": "choose",
+   "h": "New Windows, keep my files",
+   "a": 1,
+   "items": [
+    {
+     "t": "Clean install",
+     "icon": "@unbox"
+    },
+    {
+     "t": "Upgrade",
+     "icon": "up"
+    },
+    {
+     "t": "Recovery partition",
+     "icon": "@hdd35"
+    }
+   ]
+  },
+  "c": {
+   "type": "choose",
+   "h": "Fifty identical lab PCs",
+   "a": 2,
+   "items": [
+    {
+     "t": "Repair install",
+     "icon": "@testlab"
+    },
+    {
+     "t": "Upgrade",
+     "icon": "up"
+    },
+    {
+     "t": "Image deployment",
+     "icon": "@layers"
+    }
+   ]
+  },
+  "d": {
+   "type": "choose",
+   "h": "Ten PCs across town",
+   "a": 0,
+   "items": [
+    {
+     "t": "Remote network install",
+     "icon": "@nic"
+    },
+    {
+     "t": "Recovery partition",
+     "icon": "@hdd35"
+    },
+    {
+     "t": "Repair install",
+     "icon": "@testlab"
+    }
+   ]
+  },
+  "e": {
+   "type": "choose",
+   "h": "Mailed to people’s homes",
+   "a": 1,
+   "items": [
+    {
+     "t": "Clean install",
+     "icon": "@unbox"
+    },
+    {
+     "t": "Zero-touch",
+     "icon": "@er-box"
+    },
+    {
+     "t": "Repair install",
+     "icon": "@testlab"
+    }
+   ]
+  },
+  "f": {
+   "type": "choose",
+   "h": "Windows crashes, files are fine",
+   "a": 2,
+   "items": [
+    {
+     "t": "Clean install",
+     "icon": "@unbox"
+    },
+    {
+     "t": "Image deployment",
+     "icon": "@layers"
+    },
+    {
+     "t": "Repair install",
+     "icon": "@testlab"
+    }
+   ]
+  },
+  "g": {
+   "type": "choose",
+   "h": "Back to factory fresh, no stick",
+   "a": 1,
+   "items": [
+    {
+     "t": "Zero-touch",
+     "icon": "@er-box"
+    },
+    {
+     "t": "Recovery partition",
+     "icon": "@hdd35"
+    },
+    {
+     "t": "Remote network install",
+     "icon": "@nic"
+    }
+   ]
+  },
+  "h": {
+   "type": "case",
+   "h": "Before you click Install",
+   "items": [
+    {
+     "t": "Hardware",
+     "icon": "@dimm",
+     "d": "CPU, RAM and storage"
+    },
+    {
+     "t": "Third-party drivers",
+     "icon": "@gpu",
+     "d": "From the device’s maker"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "The installer sees no drive",
+   "a": 0,
+   "items": [
+    {
+     "t": "Load the storage driver",
+     "icon": "@ssd"
+    },
+    {
+     "t": "Buy a new PC",
+     "icon": "@unbox"
+    },
+    {
+     "t": "Keep clicking Next",
+     "icon": "tap"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Clean: wipes it all"
+    },
+    {
+     "t": "Upgrade: keeps files"
+    },
+    {
+     "t": "Image: many PCs"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Seven install jobs today. Pick the wrong type, and somebody loses their files."
+  },
+  {
+   "s": "a",
+   "x": "Job one. This PC is a mess, and its owner wants a fresh start. Which install?",
+   "wait": 2
+  },
+  {
+   "s": "a",
+   "x": "A. A clean install wipes the drive and starts over. Back up first!"
+  },
+  {
+   "s": "b",
+   "x": "Job two. She wants the new Windows, with her files and apps still there.",
+   "wait": 2
+  },
+  {
+   "s": "b",
+   "x": "B. An upgrade goes over the old version and keeps them. Back up anyway."
+  },
+  {
+   "s": "c",
+   "x": "Job three. Fifty lab PCs, all with exactly the same setup.",
+   "wait": 2
+  },
+  {
+   "s": "c",
+   "x": "C. Set up one PC, make an image of it, and copy that to the rest."
+  },
+  {
+   "s": "d",
+   "x": "Job four. Ten PCs in another office, and nobody wants to drive there.",
+   "wait": 2
+  },
+  {
+   "s": "d",
+   "x": "A. A remote network install runs from a server, over the company network."
+  },
+  {
+   "s": "e",
+   "x": "Job five. New laptops go straight from the seller to people’s homes.",
+   "wait": 2
+  },
+  {
+   "s": "e",
+   "x": "B. Zero-touch. IT registers it first. Then they sign in, and it sets itself up."
+  },
+  {
+   "s": "f",
+   "x": "Job six. Windows keeps crashing, but the files are fine.",
+   "wait": 2
+  },
+  {
+   "s": "f",
+   "x": "C. A repair install puts Windows back on top of itself, and keeps the files."
+  },
+  {
+   "s": "g",
+   "x": "Job seven. Make it like new, with no stick and no internet.",
+   "wait": 2
+  },
+  {
+   "s": "g",
+   "x": "B. A recovery partition is a hidden part of the drive. It resets the PC and wipes it."
+  },
+  {
+   "s": "h",
+   "x": "Before any install, check the hardware. Are the processor, RAM and storage enough?",
+   "show": 1
+  },
+  {
+   "s": "h",
+   "x": "And get third-party drivers, the ones Windows doesn’t have, from the device’s maker.",
+   "show": 2
+  },
+  {
+   "s": "trap",
+   "x": "Last problem. The installer can’t find any drive. What do you try?",
+   "wait": 2
+  },
+  {
+   "s": "trap",
+   "x": "A. Load the storage driver from the PC’s maker. Then the drive can show up."
+  },
+  {
+   "s": "end",
+   "x": "Clean wipes, upgrade keeps, image copies. Seven jobs, and every one backed up."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Type",
+   "When to use it"
+  ],
+  "r": [
+   [
+    "Clean install",
+    "Start over. Wipes the drive"
+   ],
+   [
+    "Upgrade",
+    "A newer version that keeps files and apps"
+   ],
+   [
+    "Image deployment",
+    "Many PCs with the same setup"
+   ],
+   [
+    "Remote network install",
+    "PCs somewhere else, from a server"
+   ],
+   [
+    "Zero-touch deployment",
+    "IT registers new PCs first. After sign-in, they get their setup over the internet"
+   ],
+   [
+    "Repair install",
+    "Windows has problems but still starts. Keeps files and apps"
+   ],
+   [
+    "Recovery partition",
+    "Back to factory, with no stick. Your files go, so back up first"
+   ]
+  ],
+  "t": [
+   "Back up before every install, even an upgrade.",
+   "Check that the hardware is good enough: processor, RAM and storage.",
+   "No drive in the installer? Load the storage driver from the PC’s maker."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A company ships new laptops straight to people working at home, and IT never opens a box. Which type of install is that?",
+   "o": [
+    "Clean install",
+    "Zero-touch deployment",
+    "Repair install",
+    "Recovery partition"
+   ],
+   "a": 1,
+   "w": "IT registers the laptops first. Then people sign in, and each one sets itself up."
+  },
+  {
+   "q": "A PC is full of junk, and its owner wants to wipe the drive and start over. Which install do you choose?",
+   "o": [
+    "Repair install",
+    "Upgrade",
+    "Clean install",
+    "Zero-touch"
+   ],
+   "a": 2,
+   "w": "A clean install wipes the drive and starts over."
+  },
+  {
+   "q": "The Windows installer doesn’t show any drive. What do you try first?",
+   "o": [
+    "Load the storage driver",
+    "Buy a new PC",
+    "Upgrade the monitor",
+    "Turn off the Wi-Fi"
+   ],
+   "a": 0,
+   "w": "Windows may not have the driver. Get it from the PC’s maker."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the job to the install.",
+   "p": [
+    [
+     "Fifty identical lab PCs",
+     "Image deployment"
+    ],
+    [
+     "New Windows, same files and apps",
+     "Upgrade"
+    ],
+    [
+     "Windows crashes, files are fine",
+     "Repair install"
+    ],
+    [
+     "Factory fresh, no stick",
+     "Recovery partition"
+    ],
+    [
+     "Ten PCs in another office",
+     "Remote network install"
+    ]
+   ],
+   "w": "Ask two things: do the files stay, and how many PCs are there?"
+  },
+  {
+   "k": "swipe",
+   "q": "With an upgrade, you don’t need a backup.",
+   "a": false,
+   "w": "An upgrade keeps your files, but things can go wrong. Back up anyway."
+  }
+ ],
+ "long": true,
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Clean, upgrade or repair?",
+   "use": [
+    "a",
+    "b",
+    "f"
+   ],
+   "hook": {
+    "x": "Three PCs need Windows. One wrong pick, and the files are gone.",
+    "scene": {
+     "type": "ticket",
+     "h": "Install day",
+     "waiting": 3,
+     "items": [
+      {
+       "t": "Please keep my files!",
+       "icon": "@max-worry"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Clean wipes. Upgrade and repair keep the files. Back up every time.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Clean: wipes the drive"
+      },
+      {
+       "t": "Upgrade: newer, keeps files"
+      },
+      {
+       "t": "Repair: same, keeps files"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "What does each one do?",
+     "p": [
+      [
+       "Clean install",
+       "Wipes the drive"
+      ],
+      [
+       "Upgrade",
+       "Newer version, files stay"
+      ],
+      [
+       "Repair install",
+       "Same Windows, put back on top"
+      ]
+     ],
+     "w": "Only one of them wipes the drive."
+    },
+    {
+     "k": "swipe",
+     "q": "A repair install keeps your files.",
+     "a": true,
+     "w": "It puts Windows back on top of itself."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Installing PCs you never touch",
+   "use": [
+    "c",
+    "d",
+    "e"
+   ],
+   "hook": {
+    "x": "Sixty PCs to install, and you never leave your chair. How?",
+    "scene": {
+     "type": "ticket",
+     "h": "Lots of PCs",
+     "waiting": 60,
+     "items": [
+      {
+       "t": "Do we do these by hand?",
+       "icon": "@max-panic"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Image, network, or zero-touch. Let the setup come to the PC.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Image: copy one setup"
+      },
+      {
+       "t": "Network: from a server"
+      },
+      {
+       "t": "Zero-touch: just sign in"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Pick the right way for each job.",
+     "p": [
+      [
+       "Identical lab PCs",
+       "Image deployment"
+      ],
+      [
+       "An office across town",
+       "Remote network install"
+      ],
+      [
+       "Laptops mailed to homes",
+       "Zero-touch"
+      ]
+     ],
+     "w": "Where the PCs are tells you how to install them."
+    },
+    {
+     "k": "swipe",
+     "q": "With zero-touch, IT has to open every box first.",
+     "a": false,
+     "w": "People just sign in, and the laptop gets its setup."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "The installer can’t see the drive",
+   "use": [
+    "h",
+    "trap"
+   ],
+   "hook": {
+    "x": "The installer says there’s no drive. But it’s right there inside the PC!",
+    "scene": {
+     "type": "case",
+     "h": "The missing drive",
+     "items": [
+      {
+       "t": "No drives found",
+       "icon": "@ssd",
+       "d": "But it’s in there"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "The drive was there all along. Windows just didn’t have the driver.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Check the hardware"
+      },
+      {
+       "t": "Get the maker’s driver"
+      },
+      {
+       "t": "Load it in the installer"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "If the installer shows no drive, a missing storage driver could be why.",
+     "a": true,
+     "w": "Load it from the PC’s maker, and the drive can show up."
+    },
+    {
+     "k": "fill",
+     "q": "Third-party drivers come from the device’s [maker].",
+     "d": [
+      "owner",
+      "neighbor"
+     ],
+     "w": "Windows doesn’t have a driver for everything."
+    }
+   ]
+  }
+ ]
+}
