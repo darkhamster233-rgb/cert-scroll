@@ -83,6 +83,10 @@ core2-2.10-router: UPnP, Screened subnet, Firmware, IP filtering, Content filter
 core2-2.10-wireless: SSID, Guest network, Port forwarding, WPA3
 core2-2.11-browser: Hash, Extension, Valid certificate, Password manager
 core2-2.11-settings: Cache, Private browsing, Secure DNS, Proxy, Pop-up blocker
+core2-4.4-esd: ESD, ESD strap, ESD mat, Antistatic bag, Grounding
+core2-4.4-safety: Cable management, Class C extinguisher, Air filter mask, OSHA
+core2-4.5-disposal: SDS, Toner, Swollen battery, Humidity
+core2-4.5-power: Power surge, Brownout, Blackout, UPS, Surge suppressor
 
 SODIMM | The short kind of memory stick, made for laptops and other small computers.
 SSD | Solid-state drive. Storage with no moving parts, so it is much faster than a hard drive.
@@ -432,3 +436,18 @@ Pop-up blocker | Stops websites from opening new windows by themselves.
 Migration | Moving everything to a new drive or a new device.
 Clone | An exact copy of a drive on another drive, ready to start from.
 Drive image | A whole drive saved as one file. You can put it back on a drive later.
+ESD strap | A wrist strap that clips to a PC’s bare metal case, so you and the PC carry the same charge and no spark jumps.
+ESD mat | A mat for your desk that parts can rest on. Its wire goes to ground, so static drains away.
+Antistatic bag | The shiny bag that parts come in. It protects what’s inside from static, not what lies on top of it.
+Grounding | Giving stray electricity a safe path into the earth. It’s the job of the third prong on a plug.
+Cable management | Tying, routing and covering cables, so nobody trips and air can move.
+Class C extinguisher | The US fire extinguisher class for electrical fires. Never use water on those.
+Air filter mask | A mask that keeps dust and toner out of your lungs while you clean.
+OSHA | Occupational Safety and Health Administration. The US agency that makes and checks workplace safety rules.
+SDS | Safety data sheet, once called MSDS. Says how to store, clean up and get rid of a product, and what first aid to give.
+Humidity | How much water is in the air. Too dry makes static, too damp makes rust. Aim for around 50 percent.
+Power surge | Far too much power for a split second, often from lightning. It can destroy a PC.
+Brownout | Power that stays too low for a while. Lights dim, and PCs may restart.
+Blackout | No power at all. A UPS gives you a few minutes to save and shut down.
+UPS | Uninterruptible power supply. A battery that takes over at once when the power fails.
+Surge suppressor | Soaks up extra power before it reaches your gear. Rated in joules. A plain power strip isn’t one.
