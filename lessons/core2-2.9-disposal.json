@@ -1,0 +1,631 @@
+{
+ "id": "core2-2.9-disposal",
+ "exam": 2,
+ "s": "2.9",
+ "title": "Can anyone still read this drive?",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "You sold your old PC",
+   "items": [
+    {
+     "t": "Your PC",
+     "icon": "@er-box"
+    },
+    {
+     "t": "Your photos?",
+     "icon": "@max-shock"
+    }
+   ]
+  },
+  "fmt": {
+   "type": "guess",
+   "h": "You formatted it",
+   "a": 1,
+   "w": "The pages are still there",
+   "items": [
+    {
+     "t": "Gone",
+     "icon": "@drivegone"
+    },
+    {
+     "t": "Still there",
+     "icon": "@hdd35"
+    }
+   ]
+  },
+  "crush": {
+   "type": "tier",
+   "h": "Never using it again?",
+   "items": [
+    {
+     "t": "Shredding",
+     "icon": "@h-shred",
+     "tier": "S"
+    },
+    {
+     "t": "Burning",
+     "icon": "@h-burn",
+     "tier": "S"
+    },
+    {
+     "t": "Degaussing",
+     "icon": "@h-degauss",
+     "tier": "A",
+     "d": "Magnetic drives only"
+    },
+    {
+     "t": "Drilling",
+     "icon": "@h-drill",
+     "tier": "B",
+     "d": "Pieces may survive"
+    }
+   ]
+  },
+  "ssd": {
+   "type": "guess",
+   "h": "Giant magnet, meet SSD",
+   "a": 1,
+   "w": "Chips don’t mind magnets",
+   "items": [
+    {
+     "t": "Data gone",
+     "icon": "@h-degauss"
+    },
+    {
+     "t": "Data stays",
+     "icon": "@ssd"
+    }
+   ]
+  },
+  "keep": {
+   "type": "tier",
+   "h": "Passing it on?",
+   "items": [
+    {
+     "t": "Wiping",
+     "icon": "@h-erase",
+     "tier": "A"
+    },
+    {
+     "t": "Low-level",
+     "icon": "@drivegauge",
+     "tier": "A"
+    },
+    {
+     "t": "Standard format",
+     "icon": "@hdd35",
+     "tier": "D",
+     "d": "Files come back"
+    }
+   ]
+  },
+  "away": {
+   "type": "swipe",
+   "h": "Fifty drives to go",
+   "items": [
+    {
+     "t": "Outside vendor",
+     "icon": "@er-team",
+     "d": "Picks the drives up and destroys them",
+     "tag": "Hired",
+     "stamp": "CALL"
+    },
+    {
+     "t": "Certificate",
+     "icon": "@h-cert",
+     "d": "Your proof that it really happened",
+     "tag": "Official",
+     "stamp": "KEEP"
+    },
+    {
+     "t": "Rules",
+     "icon": "@txtnote",
+     "d": "Privacy laws can say how it’s done",
+     "tag": "The law",
+     "stamp": "CHECK"
+    },
+    {
+     "t": "E-waste",
+     "icon": "@er-box",
+     "d": "Old electronics go to a recycler",
+     "tag": "Greener",
+     "stamp": "RECYCLE"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Laptops for a school",
+   "a": 2,
+   "items": [
+    {
+     "t": "Shred the drives",
+     "icon": "@h-shred"
+    },
+    {
+     "t": "Standard format",
+     "icon": "@hdd35"
+    },
+    {
+     "t": "Wipe the drives",
+     "icon": "@h-erase"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Done with it? Destroy it"
+    },
+    {
+     "t": "Passing it on? Wipe it"
+    },
+    {
+     "t": "Get a certificate"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "You sold your old PC. Now the buyer sends you your own beach photos. How?"
+  },
+  {
+   "s": "fmt",
+   "x": "But you did format the drive first. Are the files gone, or still there?",
+   "wait": 2
+  },
+  {
+   "s": "fmt",
+   "x": "Still there! A standard format mostly clears the table of contents. The pages stay."
+  },
+  {
+   "s": "crush",
+   "x": "Never using the drive again? Shredding chews it into tiny bits. Top tier."
+  },
+  {
+   "s": "crush",
+   "x": "Incineration means burning it, in a special furnace. Top tier, too. Not in your oven!"
+  },
+  {
+   "s": "crush",
+   "x": "Degaussing uses a huge magnet to scramble a hard drive. It won’t work again after that."
+  },
+  {
+   "s": "crush",
+   "x": "Drilling is cheap and quick. But between the holes, pieces of data may survive."
+  },
+  {
+   "s": "ssd",
+   "x": "A giant magnet erases a hard drive. Now try it on an SSD. Data gone, or data stays?",
+   "wait": 2.5
+  },
+  {
+   "s": "ssd",
+   "x": "It stays! An SSD keeps data in chips, and magnets don’t erase those. Shred it instead."
+  },
+  {
+   "s": "keep",
+   "x": "Want to sell or reuse a drive? Wipe it. Wiping writes over all the old data."
+  },
+  {
+   "s": "keep",
+   "x": "Low-level format tools do much the same. They fill the whole drive with zeros."
+  },
+  {
+   "s": "keep",
+   "x": "A standard format comes last. It’s quick, but recovery software can find the files."
+  },
+  {
+   "s": "away",
+   "x": "Fifty drives to destroy? A third-party vendor can pick them up and do it for you."
+  },
+  {
+   "s": "away",
+   "x": "Ask for a certificate of destruction. It’s your proof, with dates and serial numbers."
+  },
+  {
+   "s": "away",
+   "x": "Check the rules, too. Privacy laws can say how you must destroy the data."
+  },
+  {
+   "s": "away",
+   "x": "And electronics don’t belong in the trash. Take them to an e-waste recycler."
+  },
+  {
+   "s": "trap",
+   "x": "A school gets your old laptops. They have to work, without your files. What do you do?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Wipe the drives. Shredding kills them, and a standard format leaves files behind."
+  },
+  {
+   "s": "end",
+   "x": "Done with a drive? Destroy it. Passing it on? Wipe it. And keep your beach photos."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Method",
+   "What to know"
+  ],
+  "r": [
+   [
+    "Shredding",
+    "Cuts the drive into tiny bits. Works for hard drives and SSDs"
+   ],
+   [
+    "Incineration",
+    "Burns the drive in a special furnace"
+   ],
+   [
+    "Degaussing",
+    "A strong magnet ruins hard drives and tapes. Doesn’t work on SSDs"
+   ],
+   [
+    "Drilling",
+    "Cheap, but data can survive between the holes"
+   ],
+   [
+    "Erasing, wiping",
+    "Writes over all the old data. The drive can be used again"
+   ],
+   [
+    "Low-level format",
+    "True ones happen at the factory. Today’s tools fill the drive with zeros"
+   ],
+   [
+    "Standard format",
+    "Quick and ready to reuse, but files can be recovered"
+   ],
+   [
+    "Third-party vendor",
+    "An outside company that destroys or recycles drives for you"
+   ],
+   [
+    "Certificate",
+    "Proof of destruction or recycling, with dates and serial numbers"
+   ],
+   [
+    "Rules",
+    "Privacy and environmental laws can say how to do it"
+   ]
+  ],
+  "t": [
+   "For an SSD that will be reused, use the maker’s secure erase tool. Plain overwriting can miss spare areas.",
+   "In Windows, a quick format leaves the old data in place. A full format also writes zeros."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A clinic has broken hard drives full of patient records. Nobody will use them again. Which choice is safest?",
+   "o": [
+    "A standard format",
+    "One drilled hole",
+    "Shredding",
+    "Putting them in the trash"
+   ],
+   "a": 2,
+   "w": "Tiny bits can’t be read, and nobody needs the drives anymore."
+  },
+  {
+   "q": "A bank pays a vendor to destroy its old drives. A year later, someone asks for proof. What should the bank show?",
+   "o": [
+    "The certificate of destruction",
+    "The vendor’s website",
+    "An empty shelf",
+    "The drive’s old password"
+   ],
+   "a": 0,
+   "w": "It lists what was destroyed, and when."
+  },
+  {
+   "q": "A shop owns a big degausser and a box of old SSDs. What’s the problem?",
+   "o": [
+    "The SSDs have to be formatted first",
+    "Degaussing takes weeks",
+    "Only a vendor may touch an SSD",
+    "The magnet won’t erase the SSDs"
+   ],
+   "a": 3,
+   "w": "SSDs keep data in chips, not with magnets. Shred them."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the method to what happens.",
+   "p": [
+    [
+     "Wiping",
+     "New data is written over the old"
+    ],
+    [
+     "Degaussing",
+     "A magnet scrambles a hard drive"
+    ],
+    [
+     "Incineration",
+     "The drive goes into a furnace"
+    ],
+    [
+     "Standard format",
+     "The files can often be found again"
+    ]
+   ],
+   "w": "Only one of these leaves your files behind."
+  },
+  {
+   "k": "fill",
+   "q": "You’ll never use the drive again: [destroy] it. Someone else will use it: [wipe] it.",
+   "d": [
+    "hide",
+    "rename"
+   ],
+   "w": "A wiped drive still works. A shredded one doesn’t."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Drive destruction, ranked",
+   "use": [
+    "crush"
+   ],
+   "hook": {
+    "x": "Four ways to destroy a drive. Which one can you really trust?",
+    "scene": {
+     "type": "hook",
+     "h": "Goodbye, drive",
+     "items": [
+      {
+       "t": "Shred",
+       "icon": "@h-shred"
+      },
+      {
+       "t": "Burn",
+       "icon": "@h-burn"
+      },
+      {
+       "t": "Drill",
+       "icon": "@h-drill"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Shred it or burn it. Magnets are for hard drives, and drills leave gaps.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Shred or burn"
+      },
+      {
+       "t": "Magnet: hard drives"
+      },
+      {
+       "t": "Drill: leaves gaps"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the method to how it works.",
+     "p": [
+      [
+       "Shredding",
+       "Chews the drive into tiny bits"
+      ],
+      [
+       "Incineration",
+       "Burns it in a furnace"
+      ],
+      [
+       "Degaussing",
+       "Scrambles it with a huge magnet"
+      ],
+      [
+       "Drilling",
+       "Makes holes, but data can survive between them"
+      ]
+     ],
+     "w": "Four ways to say goodbye."
+    },
+    {
+     "k": "swipe",
+     "q": "You drill one hole in a hard drive. Now it’s certain that nobody can read anything.",
+     "a": false,
+     "w": "Pieces of data may survive between the holes."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Giant magnet vs. SSD",
+   "use": [
+    "ssd"
+   ],
+   "hook": {
+    "x": "This magnet can ruin a hard drive in seconds. It’s about to meet an SSD.",
+    "scene": {
+     "type": "hook",
+     "h": "Who wins?",
+     "items": [
+      {
+       "t": "Magnet",
+       "icon": "@h-degauss"
+      },
+      {
+       "t": "SSD",
+       "icon": "@ssd"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Magnets for hard drives. A shredder for SSDs.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Hard drive: magnet"
+      },
+      {
+       "t": "SSD: shredder"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "You hold a giant magnet over an SSD. Its files are erased.",
+     "a": false,
+     "w": "An SSD keeps data in chips, and magnets don’t erase those."
+    },
+    {
+     "k": "fill",
+     "q": "An SSD keeps its data in [chips]. To destroy it, [shred] it.",
+     "d": [
+      "magnets",
+      "rename"
+     ],
+     "w": "The magnet is for hard drives."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "You sold your PC. And your photos.",
+   "use": [
+    "fmt",
+    "keep"
+   ],
+   "hook": {
+    "x": "You sold your old PC. Now the buyer sends you your own beach photos.",
+    "scene": {
+     "type": "hook",
+     "h": "Wait, what?",
+     "items": [
+      {
+       "t": "Your PC",
+       "icon": "@er-box"
+      },
+      {
+       "t": "You",
+       "icon": "@max-shock"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Before you sell it, wipe it. A standard format isn’t enough.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Format: files stay"
+      },
+      {
+       "t": "Wipe: files gone"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "After a standard format, a stranger might still find your files.",
+     "a": true,
+     "w": "It’s quick, but recovery software can bring files back."
+    },
+    {
+     "k": "fill",
+     "q": "Before you sell a drive, [wipe] it. That writes over all the old [data].",
+     "d": [
+      "dust",
+      "screws"
+     ],
+     "w": "The drive still works, and your files are gone."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Fifty old drives. Who destroys them?",
+   "use": [
+    "away"
+   ],
+   "hook": {
+    "x": "Fifty old drives, one tired technician, and a very small hammer.",
+    "scene": {
+     "type": "hook",
+     "h": "Too many drives",
+     "items": [
+      {
+       "t": "Who helps?",
+       "icon": "@er-team"
+      },
+      {
+       "t": "Proof?",
+       "icon": "@h-cert"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Hire a vendor, keep the certificate, and follow the rules.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Vendor"
+      },
+      {
+       "t": "Certificate"
+      },
+      {
+       "t": "Recycle"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the word to the idea.",
+     "p": [
+      [
+       "Third-party vendor",
+       "An outside company that does the work"
+      ],
+      [
+       "Certificate of destruction",
+       "Proof that it was done"
+      ],
+      [
+       "E-waste recycler",
+       "Where old electronics go"
+      ]
+     ],
+     "w": "Hired, proven, recycled."
+    },
+    {
+     "k": "swipe",
+     "q": "Once the data is destroyed, old electronics can go in the normal trash.",
+     "a": false,
+     "w": "Take them to an e-waste recycler."
+    }
+   ]
+  }
+ ]
+}

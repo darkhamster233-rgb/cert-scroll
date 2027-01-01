@@ -1,0 +1,381 @@
+{
+ "id": "core1-2.7-internet-long",
+ "of": "core1-2.7-internet",
+ "exam": 1,
+ "s": "2.7",
+ "title": "Six ways to get online",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "ticket",
+   "h": "Get me online!",
+   "waiting": 6,
+   "items": [
+    {
+     "t": "Six homes, six problems",
+     "icon": "@dot-confused"
+    }
+   ]
+  },
+  "a": {
+   "type": "ticket",
+   "h": "Get me online!",
+   "waiting": 6,
+   "items": [
+    {
+     "t": "Gamer in the city",
+     "icon": "@fibercut",
+     "d": "Fiber: light in glass"
+    },
+    {
+     "t": "House with cable TV",
+     "icon": "@coax",
+     "d": "Cable: shared with neighbors"
+    },
+    {
+     "t": "Only a phone line",
+     "icon": "@phoneline",
+     "d": "DSL: slower with distance"
+    },
+    {
+     "t": "Food truck",
+     "icon": "@celltower",
+     "d": "Cellular: 4G or 5G"
+    },
+    {
+     "t": "Farm near a tower",
+     "icon": "@farmwisp",
+     "d": "WISP: radio to the roof"
+    },
+    {
+     "t": "Cabin in the wild",
+     "icon": "@satdish",
+     "d": "Satellite: needs open sky"
+    }
+   ]
+  },
+  "rain": {
+   "type": "choose",
+   "h": "Heavy rain tonight",
+   "a": 2,
+   "items": [
+    {
+     "t": "The gamer with fiber",
+     "icon": "@fibercut"
+    },
+    {
+     "t": "The house with DSL",
+     "icon": "@phoneline"
+    },
+    {
+     "t": "The cabin with satellite",
+     "icon": "@satdish"
+    }
+   ]
+  },
+  "g": {
+   "type": "guess",
+   "h": "Every answer comes late",
+   "a": 1,
+   "w": "Also called latency",
+   "items": [
+    {
+     "t": "Low speed",
+     "icon": "@driveslow"
+    },
+    {
+     "t": "Long delay",
+     "icon": "@srvtime"
+    }
+   ]
+  },
+  "z": {
+   "type": "zoom",
+   "h": "From big to small",
+   "items": [
+    {
+     "t": "WAN",
+     "icon": "@pubcloud",
+     "d": "Links places far apart"
+    },
+    {
+     "t": "MAN",
+     "icon": "@community",
+     "d": "One city"
+    },
+    {
+     "t": "LAN",
+     "icon": "@switchbox",
+     "d": "One home or building"
+    },
+    {
+     "t": "WLAN",
+     "icon": "@wifinew",
+     "d": "A LAN over Wi-Fi"
+    },
+    {
+     "t": "PAN",
+     "icon": "@headset",
+     "d": "Just around you"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "A network for storage",
+   "a": 1,
+   "items": [
+    {
+     "t": "PAN",
+     "icon": "@headset"
+    },
+    {
+     "t": "SAN",
+     "icon": "@srvdata"
+    },
+    {
+     "t": "MAN",
+     "icon": "@community"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Fiber: the fastest",
+     "icon": "@fibercut"
+    },
+    {
+     "t": "Only sky? Satellite",
+     "icon": "@satdish"
+    },
+    {
+     "t": "SAN: storage for servers",
+     "icon": "@srvdata"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Six people want internet today. One has glass in the street. One has only sky."
+  },
+  {
+   "s": "a",
+   "x": "The gamer is lucky. There’s fiber in the street. It sends light, and it’s the fastest.",
+   "show": 1
+  },
+  {
+   "s": "a",
+   "x": "This house has cable TV. Cable internet comes in over the same line.",
+   "show": 2
+  },
+  {
+   "s": "a",
+   "x": "Neighbors share it, so it can slow down when everyone’s online in the evening.",
+   "show": 2
+  },
+  {
+   "s": "a",
+   "x": "Here, there’s only a phone line. That’s DSL. The longer the line, the slower it gets.",
+   "show": 3
+  },
+  {
+   "s": "a",
+   "x": "A food truck never stays in one place. Cellular works, just like on your phone.",
+   "show": 4
+  },
+  {
+   "s": "a",
+   "x": "This farm can see a radio tower. A WISP sends internet to an antenna on the roof.",
+   "show": 5
+  },
+  {
+   "s": "a",
+   "x": "And the cabin? No lines, no phone signal, only open sky. It gets a satellite dish.",
+   "show": 6
+  },
+  {
+   "s": "rain",
+   "x": "Heavy rain tonight! Who’s most likely to lose the connection?",
+   "wait": 2.5
+  },
+  {
+   "s": "rain",
+   "x": "The cabin. Heavy rain can weaken a satellite signal. Snow on the dish can, too."
+  },
+  {
+   "s": "g",
+   "x": "On the cabin’s calls, every answer comes late. Is it the speed, or the delay?",
+   "wait": 2.5
+  },
+  {
+   "s": "g",
+   "x": "Delay, or latency. The signal goes to space and back. More speed won’t fix that."
+  },
+  {
+   "s": "z",
+   "x": "Now the networks, from big to small. A WAN links places far apart, like the internet."
+  },
+  {
+   "s": "z",
+   "x": "Zoom in. A MAN covers one city, like city offices in different parts of town."
+  },
+  {
+   "s": "z",
+   "x": "A LAN is one home, or one building."
+  },
+  {
+   "s": "z",
+   "x": "A WLAN is a LAN over Wi-Fi."
+  },
+  {
+   "s": "z",
+   "x": "And a PAN is just around you, like your phone and its Bluetooth headset.",
+   "say": "And a pan is just around you, like your phone and its Bluetooth headset."
+  },
+  {
+   "s": "trap",
+   "x": "One is missing. Which network links servers to their shared storage?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "The SAN. S is for storage. The others tell you how far they reach. This one doesn’t.",
+   "say": "The san. S is for storage. The others tell you how far they reach. This one doesn't."
+  },
+  {
+   "s": "end",
+   "x": "Six homes online! And the cabin sends its thanks. It arrives a little late."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Name",
+   "What it is",
+   "Watch for"
+  ],
+  "r": [
+   [
+    "Fiber",
+    "Light through glass",
+    "Not available everywhere"
+   ],
+   [
+    "Cable",
+    "The cable TV line",
+    "Can slow down when neighbors are busy"
+   ],
+   [
+    "DSL",
+    "The phone line",
+    "Slower the farther you are from the provider"
+   ],
+   [
+    "Satellite",
+    "A dish and a clear sky",
+    "Delay, and bad weather"
+   ],
+   [
+    "Cellular",
+    "4G or 5G mobile network",
+    "Signal and data limits"
+   ],
+   [
+    "WISP",
+    "Radio from a local provider",
+    "Usually needs a clear line to the tower"
+   ],
+   [
+    "PAN",
+    "Personal network, like Bluetooth",
+    "A few meters"
+   ],
+   [
+    "LAN",
+    "Local network",
+    "One home or building"
+   ],
+   [
+    "WLAN",
+    "A LAN over Wi-Fi",
+    "Same area, no wires"
+   ],
+   [
+    "MAN",
+    "City-wide network",
+    "Several sites in one city"
+   ],
+   [
+    "WAN",
+    "Wide network",
+    "The internet is the biggest one"
+   ],
+   [
+    "SAN",
+    "Storage network",
+    "Links servers to shared storage"
+   ]
+  ],
+  "t": [
+   "Speed is how much arrives per second. Delay (latency) is how long the trip takes.",
+   "High-orbit satellites have the most delay. Newer low-orbit ones have much less.",
+   "Cellular moves with you, so it suits vehicles, pop-up shops and backup lines.",
+   "SAN is about the job, not the size. It links servers to shared storage."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A family’s internet is quick at noon, but crawls every evening when the whole street is home. It uses the TV line. What is it?",
+   "o": [
+    "Satellite",
+    "Cable",
+    "Fiber",
+    "Cellular"
+   ],
+   "a": 1,
+   "w": "Neighbors share the cable line, so busy evenings slow it down."
+  },
+  {
+   "q": "A street market sets up in a different town every week, and needs internet for its card reader. What fits best?",
+   "o": [
+    "DSL",
+    "Fiber",
+    "Cable",
+    "Cellular"
+   ],
+   "a": 3,
+   "w": "Cellular needs no line in the ground, so it works in every town with a signal."
+  },
+  {
+   "q": "A university has nine buildings across one city, all joined into one network. What kind of network is that?",
+   "o": [
+    "A MAN",
+    "A PAN",
+    "A SAN",
+    "A WLAN"
+   ],
+   "a": 0,
+   "w": "A MAN covers a city. A PAN only reaches the things around you."
+  }
+ ],
+ "play": [
+  {
+   "k": "fill",
+   "q": "A [SAN] links servers to shared storage. A [PAN] links the things right around you.",
+   "d": [
+    "MAN",
+    "WAN"
+   ],
+   "w": "S for storage, P for personal."
+  },
+  {
+   "k": "swipe",
+   "q": "Your satellite calls lag. Buying more download speed will fix the delay.",
+   "a": false,
+   "w": "The trip to space and back stays just as long."
+  }
+ ]
+}

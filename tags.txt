@@ -77,6 +77,12 @@ core2-2.2-permissions: NTFS, Share permission, Inheritance, Attributes
 core2-2.2-encryption: BitLocker, BitLocker To Go, EFS, TPM, Recovery key
 core2-2.2-directory: Active Directory, Domain, OU, Group Policy, Security group
 core2-2.3-wifi: WPA3, TKIP, RADIUS, TACACS+, Kerberos
+core2-2.8-phones: Remote wipe, Locator app, Configuration profile, MDM, BYOD
+core2-2.9-disposal: Shredding, Degaussing, Wiping, Standard format, Certificate of destruction
+core2-2.10-router: UPnP, Screened subnet, Firmware, IP filtering, Content filtering
+core2-2.10-wireless: SSID, Guest network, Port forwarding, WPA3
+core2-2.11-browser: Hash, Extension, Valid certificate, Password manager
+core2-2.11-settings: Cache, Private browsing, Secure DNS, Proxy, Pop-up blocker
 
 SODIMM | The short kind of memory stick, made for laptops and other small computers.
 SSD | Solid-state drive. Storage with no moving parts, so it is much faster than a hard drive.
@@ -404,3 +410,25 @@ AutoRun | An old Windows feature that could start programs from a disc or USB st
 Migration | Moving everything to a new drive or a new device.
 Clone | An exact copy of a drive on another drive, ready to start from.
 Drive image | A whole drive saved as one file. You can put it back on a drive later.
+Remote wipe | Erasing a lost phone or laptop from afar. It works once the device is online.
+Locator app | Shows a lost phone on a map, and can often make it ring.
+Configuration profile | A bundle of settings, like Wi-Fi, email and rules, sent to a device all at once.
+Shredding | Cutting a drive into tiny bits, so nobody can read it. Works for hard drives and SSDs.
+Degaussing | Ruining a hard drive or tape with a strong magnet. It doesn’t work on SSDs.
+Wiping | Writing over all the old data on a drive, so the drive can be used again.
+Standard format | Gets a drive ready for new files. A quick one leaves the old data recoverable.
+Certificate of destruction | Proof from a vendor that your drives were destroyed, with dates and serial numbers.
+UPnP | Universal Plug and Play. Lets devices open ports in the router without asking you. Turn it off.
+Screened subnet | A separate zone for servers that the internet can reach. Also called a DMZ.
+IP filtering | Allows or blocks network traffic by its address.
+Content filtering | Blocks dangerous or unwanted websites.
+SSID | The name of a Wi-Fi network. Hiding it isn’t real protection.
+Guest network | Separate Wi-Fi for visitors. They get the internet, but can’t reach your own devices.
+Port forwarding | Sends one port from the internet to one device inside your network. Also called port mapping.
+Hash | A fingerprint of a file. If yours doesn’t match the maker’s, delete the file.
+Extension | A small add-on that gives a browser new features. Get it from the browser’s own store.
+Valid certificate | Shows that you reached the right address over a private line. It doesn’t prove the owner is honest.
+Cache | Saved pieces of websites that make pages load faster. Clear it when one site looks broken.
+Private browsing | A window the PC doesn’t remember. Your employer and provider can still see your traffic.
+Secure DNS | Encrypts your lookups of website names, so others can’t read them on the way.
+Pop-up blocker | Stops websites from opening new windows by themselves.
