@@ -18,8 +18,11 @@ core1-2.3-words: Service, Log, Authentication, Authorization, Legacy system
 core1-2.3-services: AAA, Syslog, Proxy, Load balancer, SCADA
 core1-2.4-words: Domain name, DNS, Spam, Lease, Tunnel
 core1-2.4-dhcp: DHCP, Lease, IP address, Reservation
+core1-2.5-words: Ethernet, NIC, Router, Modem, ISP
 core1-2.5-devices: Switch, Router, Access point, PoE, ONT
+core1-2.6-words: Private IP, Public IP, Static IP, Dynamic IP, Default gateway
 core1-2.6-addresses: Private IP, Public IP, APIPA, Loopback, Subnet mask
+core1-2.7-words: Bandwidth, Latency, Download, Upload, Line of sight
 core1-2.7-internet: Fiber, DSL, WISP, LAN, WAN
 core1-2.8-tools: Crimper, Punchdown tool, Toner probe, Loopback plug, Network tap
 core1-2.1-tcpudp: TCP, UDP, FTP, NetBIOS, SMB
@@ -29,6 +32,7 @@ core1-2.4-dns: DNS, A record, CNAME, MX record, TXT record
 core1-2.4-spam: SPF, DKIM, DMARC, Spoofing
 core1-2.4-vlan: VLAN, VPN, Switch, Router
 core1-2.6-ipv6: IPv6, Link-local, APIPA, DHCP
+core1-3.1-words: Pixel, Resolution, Refresh rate, Backlight, Contrast
 core1-3.1-panels: IPS, TN, VA, OLED, Digitizer
 core1-3.1-specs: Resolution, Pixel density, Refresh rate, Color gamut
 core1-3.2-copper: Cat 6a, Plenum, STP, RJ45, T568B
@@ -699,3 +703,15 @@ Legacy system | An old system that’s still in use, because people need it.
 Domain name | A website’s name for people, like example.com.
 Spam | Email you never asked for.
 Tunnel | A private, encrypted path through another network, like the internet.
+Ethernet | The standard for networks with cables.
+Modem | Turns the signal from the street line into one your router can use.
+ISP | Internet service provider. The company that sells you the internet.
+Dynamic IP | An IP address that’s handed out, and can change.
+Default gateway | The way out of your network, usually your router.
+Bandwidth | How much data fits through a connection at once, like a wide road.
+Download | Data that comes to you, like a film you watch.
+Upload | Data that goes away from you, like a photo you post.
+Line of sight | A clear view between two antennas, with nothing in between.
+Pixel | One tiny dot of the picture on a screen.
+Backlight | The light behind a panel that doesn’t make its own.
+Contrast | The difference between the darkest and brightest part of a picture.

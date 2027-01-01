@@ -26,12 +26,16 @@
 2.4-spam | Stopping fake email | SPF; DKIM; DMARC
 2.4-dhcp | How a device gets its address | DORA; leases; reservations; scope; exclusions
 2.4-vlan | VLANs and VPNs | VLAN; VPN
+2.5-words | Boxes with blinking lights: the words | Ethernet; NIC; MAC address; switch; router; modem; ISP; managed and unmanaged; PoE
 2.5-devices | Which box does what | router; managed and unmanaged switch; access point; patch panel; firewall; PoE switch, injectors and standards; cable modem; DSL; ONT; NIC and MAC address
+2.6-words | What do those numbers mean? | IP address; private and public; dynamic and static; subnet mask; default gateway; IPv4 and IPv6; bit
 2.6-addresses | Reading an IP address | IPv4 private and public; static and dynamic; subnet mask; gateway
 2.6-ipv6 | IPv6 and self-made addresses | IPv6; link-local; APIPA
+2.7-words | Internet words: fast or slow? | download and upload; bandwidth and broadband; latency; LAN and WAN; line of sight; ISP
 2.7-internet | Six ways to get online | satellite; fiber; cable; DSL; cellular; WISP; LAN, WAN, PAN, MAN, SAN and WLAN
 2.8-tools | The network tool bag | crimper; stripper; Wi-Fi analyzer; toner probe; punchdown tool; cable tester; loopback plug; network tap
 == 1.3 | Hardware | 25
+3.1-words | Screen words, dot by dot | panel; backlight; pixel; resolution; Full HD and 4K; refresh rate and hertz; brightness; contrast; touch screen
 3.1-panels | Which screen is it? | LCD: IPS, TN and VA; OLED; Mini-LED; touch screen and digitizer; inverter
 3.1-specs | Reading a monitor’s specs | pixel density; refresh rate; resolution; color gamut
 3.2-copper | Copper network cables | cable categories; T568A and T568B; coaxial; shielded and unshielded; direct burial; plenum; RJ11, RJ45, F-type and punchdown block

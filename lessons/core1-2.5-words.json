@@ -1,0 +1,428 @@
+{
+ "id": "core1-2.5-words",
+ "exam": 1,
+ "s": "2.5",
+ "title": "Boxes with blinking lights: the words",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "case",
+   "h": "The case of the blinking boxes",
+   "items": [
+    {
+     "t": "A network closet",
+     "icon": "@tidyrack",
+     "d": "What does it all do?"
+    }
+   ]
+  },
+  "a": {
+   "type": "case",
+   "h": "How does a PC join?",
+   "items": [
+    {
+     "t": "Ethernet",
+     "icon": "@rj45",
+     "d": "Networks with cables"
+    },
+    {
+     "t": "NIC",
+     "icon": "@nic",
+     "d": "The PC’s network part"
+    },
+    {
+     "t": "MAC address",
+     "icon": "@d-tag",
+     "d": "A number like a name tag"
+    }
+   ]
+  },
+  "b": {
+   "type": "case",
+   "h": "Who moves the data?",
+   "items": [
+    {
+     "t": "Switch",
+     "icon": "@switchbox",
+     "d": "Connects devices inside"
+    },
+    {
+     "t": "Router",
+     "icon": "@routerbox",
+     "d": "Connects networks"
+    },
+    {
+     "t": "Modem",
+     "icon": "@modembox",
+     "d": "Translates the street line"
+    },
+    {
+     "t": "ISP",
+     "icon": "@phoneline",
+     "d": "Sells you the internet"
+    }
+   ]
+  },
+  "c": {
+   "type": "case",
+   "h": "Words on the box",
+   "items": [
+    {
+     "t": "Unmanaged",
+     "icon": "@pip-relax",
+     "d": "Plug in, done"
+    },
+    {
+     "t": "Managed",
+     "icon": "gear",
+     "d": "Has settings to change"
+    },
+    {
+     "t": "PoE",
+     "icon": "@poecam",
+     "d": "Power through the cable"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "One wall socket, five PCs",
+   "a": 2,
+   "items": [
+    {
+     "t": "A modem",
+     "icon": "@modembox"
+    },
+    {
+     "t": "An ISP",
+     "icon": "@phoneline"
+    },
+    {
+     "t": "A switch",
+     "icon": "@switchbox"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Switch: inside"
+    },
+    {
+     "t": "Router: to other networks"
+    },
+    {
+     "t": "Modem: to the street line"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Every office has a closet full of blinking boxes. Let’s find out who’s who."
+  },
+  {
+   "s": "a",
+   "x": "Ethernet is the standard for networks with cables. Its plug looks like a wide phone plug."
+  },
+  {
+   "s": "a",
+   "x": "A NIC is the part that connects a PC to a network. It’s short for network interface card.",
+   "say": "A nick is the part that connects a P C to a network. It’s short for network interface card."
+  },
+  {
+   "s": "a",
+   "x": "Every NIC has a MAC address: a number from the factory. Think of a name tag.",
+   "say": "Every nick has a mack address: a number from the factory. Think of a name tag."
+  },
+  {
+   "s": "b",
+   "x": "A switch connects the devices inside one place, like all the PCs in an office."
+  },
+  {
+   "s": "b",
+   "x": "A router connects networks to each other. At home, it joins yours to the internet."
+  },
+  {
+   "s": "b",
+   "x": "A modem translates. It turns the signal from the street into one your router can use."
+  },
+  {
+   "s": "b",
+   "x": "And the ISP is the company that sells you the internet: an internet service provider.",
+   "say": "And the I S P is the company that sells you the internet: an internet service provider."
+  },
+  {
+   "s": "c",
+   "x": "Now the words on the box. Unmanaged means no settings. You plug it in, and it works."
+  },
+  {
+   "s": "c",
+   "x": "Managed means you can change how it works. Companies like that."
+  },
+  {
+   "s": "c",
+   "x": "PoE is power over Ethernet. One cable brings data and power, so no power plug is needed.",
+   "say": "P O E is power over Ethernet. One cable brings data and power, so no power plug is needed."
+  },
+  {
+   "s": "trap",
+   "x": "A room has one network socket in the wall, and five PCs with cables. What do you add?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "A switch. One cable goes to the wall, and the five PCs plug into the switch."
+  },
+  {
+   "s": "end",
+   "x": "Switch inside, router between networks, modem to the street. Case closed."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Ethernet",
+    "The standard for networks with cables"
+   ],
+   [
+    "NIC",
+    "Network interface card. Connects a device to a network"
+   ],
+   [
+    "MAC address",
+    "A number for each network card. MAC is short for media access control"
+   ],
+   [
+    "Switch",
+    "Connects devices inside one network"
+   ],
+   [
+    "Router",
+    "Connects networks to each other"
+   ],
+   [
+    "Modem",
+    "Turns the line from the street into something your router can use"
+   ],
+   [
+    "ISP",
+    "Internet service provider"
+   ],
+   [
+    "Unmanaged",
+    "No settings"
+   ],
+   [
+    "Managed",
+    "Settings you can change"
+   ],
+   [
+    "PoE",
+    "Power over Ethernet"
+   ]
+  ],
+  "t": [
+   "Both ends must support PoE: the switch and the camera.",
+   "At home, one box is often router, switch, access point and modem together.",
+   "A MAC address has nothing to do with a Mac computer.",
+   "Phones often use a made-up MAC address for privacy.",
+   "Wi-Fi also needs a NIC. In a laptop, it’s the wireless card."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Which box connects the PCs inside one office?",
+   "o": [
+    "A modem",
+    "An ISP",
+    "A switch",
+    "A webcam"
+   ],
+   "a": 2,
+   "w": "A router connects networks. A switch connects devices inside one."
+  },
+  {
+   "q": "What does PoE do?",
+   "o": [
+    "Sends power and data through one cable",
+    "Makes Wi-Fi faster",
+    "Prints on both sides",
+    "Hides your address"
+   ],
+   "a": 0,
+   "w": "It’s short for power over Ethernet."
+  },
+  {
+   "q": "What is a MAC address?",
+   "o": [
+    "The address of an Apple shop",
+    "A website name",
+    "Your home address",
+    "A number for a network card"
+   ],
+   "a": 3,
+   "w": "It comes from the factory, like a name tag."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the box to its job.",
+   "p": [
+    [
+     "Switch",
+     "Connects devices inside"
+    ],
+    [
+     "Router",
+     "Connects networks"
+    ],
+    [
+     "Modem",
+     "Translates the street line"
+    ],
+    [
+     "ISP",
+     "Sells the internet"
+    ]
+   ],
+   "w": "Four words, one closet."
+  },
+  {
+   "k": "swipe",
+   "q": "You can change the settings of an unmanaged switch.",
+   "a": false,
+   "w": "Unmanaged means no settings. Plug it in, and it works."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Switch, router, modem: who’s who?",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "Three boxes with blinking lights. What does each one do?",
+    "scene": {
+     "type": "case",
+     "h": "Who’s who?",
+     "items": [
+      {
+       "t": "Three boxes",
+       "icon": "@tidyrack",
+       "d": "All of them blink"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Inside, between, and out to the street.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Switch: inside"
+      },
+      {
+       "t": "Router: between networks"
+      },
+      {
+       "t": "Modem: street line"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the box to its job.",
+     "p": [
+      [
+       "Switch",
+       "Connects devices inside"
+      ],
+      [
+       "Router",
+       "Connects networks"
+      ],
+      [
+       "Modem",
+       "Translates the street line"
+      ]
+     ],
+     "w": "Inside, between, and out."
+    },
+    {
+     "k": "swipe",
+     "q": "The ISP is a box in your closet.",
+     "a": false,
+     "w": "It’s the company that sells you the internet."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "A MAC address on a Windows PC?",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "Your Windows PC has a MAC address. And it has nothing to do with Apple.",
+    "say": "Your Windows P C has a mack address. And it has nothing to do with Apple.",
+    "scene": {
+     "type": "case",
+     "h": "No Apple here",
+     "items": [
+      {
+       "t": "A Windows PC",
+       "icon": "@oldpc",
+       "d": "It has a MAC address"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Cable, card, name tag. That’s how a PC joins a network.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Ethernet: cables"
+      },
+      {
+       "t": "NIC: the network part"
+      },
+      {
+       "t": "MAC address: the name tag"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "The [NIC] connects a PC to a network, and its [MAC address] is like a name tag.",
+     "d": [
+      "battery",
+      "wallpaper"
+     ],
+     "w": "The number comes from the factory."
+    },
+    {
+     "k": "swipe",
+     "q": "Only Apple computers have a MAC address.",
+     "a": false,
+     "w": "Every network card has one."
+    }
+   ]
+  }
+ ]
+}

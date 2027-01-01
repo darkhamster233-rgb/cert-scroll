@@ -1,0 +1,445 @@
+{
+ "id": "core1-3.1-words",
+ "exam": 1,
+ "s": "3.1",
+ "title": "Screen words, dot by dot",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "How close can you look?",
+   "items": [
+    {
+     "t": "The screen",
+     "icon": "@lcd"
+    },
+    {
+     "t": "The dots",
+     "icon": "@pixels"
+    }
+   ]
+  },
+  "a": {
+   "type": "zoom",
+   "h": "Inside a screen",
+   "items": [
+    {
+     "t": "Panel",
+     "icon": "@lcd",
+     "d": "Makes the picture"
+    },
+    {
+     "t": "Backlight",
+     "icon": "@floodlight",
+     "d": "The lamp behind it"
+    },
+    {
+     "t": "Pixel",
+     "icon": "@pixels",
+     "d": "One tiny dot"
+    }
+   ]
+  },
+  "b": {
+   "type": "race",
+   "h": "How many dots?",
+   "items": [
+    {
+     "t": "Full HD",
+     "icon": "@pixels",
+     "d": "2 million",
+     "w": 0.3
+    },
+    {
+     "t": "4K",
+     "icon": "@pixels",
+     "d": "8 million",
+     "w": 1
+    }
+   ]
+  },
+  "c": {
+   "type": "race",
+   "h": "New pictures per second",
+   "items": [
+    {
+     "t": "60 Hz",
+     "icon": "clock",
+     "d": "60",
+     "w": 0.4
+    },
+    {
+     "t": "144 Hz",
+     "icon": "@fast",
+     "d": "144",
+     "w": 1
+    }
+   ]
+  },
+  "d": {
+   "type": "swipe",
+   "h": "Words on the box",
+   "items": [
+    {
+     "t": "Brightness",
+     "icon": "@floodlight",
+     "d": "How much light it gives",
+     "tag": "Near windows",
+     "stamp": "LIGHT"
+    },
+    {
+     "t": "Contrast",
+     "icon": "eye",
+     "d": "Dark next to bright",
+     "tag": "Movies",
+     "stamp": "DEEP"
+    },
+    {
+     "t": "Touch screen",
+     "icon": "@touchlayer",
+     "d": "Feels your finger",
+     "tag": "Phones",
+     "stamp": "TAP"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Fast games look choppy",
+   "a": 1,
+   "items": [
+    {
+     "t": "Resolution",
+     "icon": "@pixels"
+    },
+    {
+     "t": "Refresh rate",
+     "icon": "@refresh"
+    },
+    {
+     "t": "Brightness",
+     "icon": "@floodlight"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Resolution: how many dots"
+    },
+    {
+     "t": "Refresh rate: how often"
+    },
+    {
+     "t": "Panel: makes the picture"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Look very, very closely at a screen. The picture is made of millions of dots."
+  },
+  {
+   "s": "a",
+   "x": "The panel is the part of a screen that makes the picture."
+  },
+  {
+   "s": "a",
+   "x": "Many panels don’t make their own light. They need a lamp behind them: the backlight."
+  },
+  {
+   "s": "a",
+   "x": "And each tiny dot is a pixel. It mixes red, green and blue into almost any color."
+  },
+  {
+   "s": "b",
+   "x": "Resolution is how many pixels there are. Full HD has about two million."
+  },
+  {
+   "s": "b",
+   "x": "4K has about eight million. That’s four times as many, so it can look sharper."
+  },
+  {
+   "s": "c",
+   "x": "The refresh rate is how often the picture is drawn again. 60 hertz is 60 times a second."
+  },
+  {
+   "s": "c",
+   "x": "Gamers like 144 hertz, or more. Fast things look smoother."
+  },
+  {
+   "s": "d",
+   "x": "Brightness is how much light the screen gives. Next to a window, you need a lot."
+  },
+  {
+   "s": "d",
+   "x": "Contrast is the difference between the darkest and the brightest part."
+  },
+  {
+   "s": "d",
+   "x": "And a touch screen has an extra layer on top that feels your finger."
+  },
+  {
+   "s": "trap",
+   "x": "Movies look great, but fast games look choppy. Which number on the box do you check?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "The refresh rate. More pictures per second make fast things look smooth."
+  },
+  {
+   "s": "end",
+   "x": "Dots, light, speed. Now you can read the box of any screen."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Panel",
+    "The part that makes the picture"
+   ],
+   [
+    "Backlight",
+    "The light behind some panels"
+   ],
+   [
+    "Pixel",
+    "One dot. Short for picture element"
+   ],
+   [
+    "Resolution",
+    "How many pixels: across, and down"
+   ],
+   [
+    "Full HD",
+    "1,920 by 1,080 pixels"
+   ],
+   [
+    "4K",
+    "3,840 by 2,160 pixels"
+   ],
+   [
+    "Refresh rate",
+    "How often the picture is drawn again, in hertz (Hz)"
+   ],
+   [
+    "Brightness",
+    "How much light it gives"
+   ],
+   [
+    "Contrast",
+    "The difference between dark and bright"
+   ],
+   [
+    "Touch screen",
+    "Has a layer that feels your finger"
+   ]
+  ],
+  "t": [
+   "Hertz (Hz) means times per second.",
+   "The PC has to keep up, too. A fast screen can’t fix a slow graphics card, the part that draws the picture.",
+   "Some panels, like OLED, make their own light. They don’t need a backlight."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What is a pixel?",
+   "o": [
+    "A kind of cable",
+    "One tiny dot of the picture",
+    "The stand of a screen",
+    "A game"
+   ],
+   "a": 1,
+   "w": "Millions of them make the picture."
+  },
+  {
+   "q": "What does a refresh rate of 60 Hz mean?",
+   "o": [
+    "60 colors",
+    "60 inches wide",
+    "The picture is drawn 60 times a second",
+    "60 pixels"
+   ],
+   "a": 2,
+   "w": "More makes fast things look smoother."
+  },
+  {
+   "q": "What does resolution tell you?",
+   "o": [
+    "How many pixels there are",
+    "How heavy the screen is",
+    "How loud it is",
+    "How old it is"
+   ],
+   "a": 0,
+   "w": "4K has about four times as many as Full HD."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the word to its meaning.",
+   "p": [
+    [
+     "Resolution",
+     "How many dots"
+    ],
+    [
+     "Refresh rate",
+     "How often it’s redrawn"
+    ],
+    [
+     "Backlight",
+     "The lamp behind"
+    ],
+    [
+     "Contrast",
+     "Dark next to bright"
+    ]
+   ],
+   "w": "Four words from the box."
+  },
+  {
+   "k": "swipe",
+   "q": "4K has fewer pixels than Full HD.",
+   "a": false,
+   "w": "It has about four times as many."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "60 or 144 hertz?",
+   "use": [
+    "c",
+    "trap"
+   ],
+   "hook": {
+    "x": "Two screens, same size, same picture. But one feels much faster. Why?",
+    "scene": {
+     "type": "hook",
+     "h": "Which feels faster?",
+     "items": [
+      {
+       "t": "60 Hz",
+       "icon": "clock"
+      },
+      {
+       "t": "144 Hz",
+       "icon": "@fast"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "More pictures per second. That’s the refresh rate.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Hertz: times per second"
+      },
+      {
+       "t": "More is smoother"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "60 hertz means the picture is drawn 60 times a second.",
+     "a": true,
+     "w": "Hertz means times per second."
+    },
+    {
+     "k": "fill",
+     "q": "The [refresh rate] is how often the picture is drawn. It’s counted in [hertz].",
+     "d": [
+      "stand",
+      "price tag"
+     ],
+     "w": "Hertz means times per second."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "What’s behind your screen?",
+   "use": [
+    "a",
+    "b"
+   ],
+   "hook": {
+    "x": "There’s a lamp in many screens, and millions of dots. Let’s go inside.",
+    "scene": {
+     "type": "hook",
+     "h": "What’s inside?",
+     "items": [
+      {
+       "t": "A lamp?",
+       "icon": "@floodlight"
+      },
+      {
+       "t": "Dots?",
+       "icon": "@pixels"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "A panel, a light, and millions of pixels.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Panel: the picture"
+      },
+      {
+       "t": "Backlight: the lamp"
+      },
+      {
+       "t": "Pixel: one dot"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the part to its job.",
+     "p": [
+      [
+       "Panel",
+       "Makes the picture"
+      ],
+      [
+       "Backlight",
+       "Gives the light"
+      ],
+      [
+       "Pixel",
+       "One tiny dot"
+      ]
+     ],
+     "w": "Three things inside many screens."
+    },
+    {
+     "k": "swipe",
+     "q": "4K has about four times as many pixels as Full HD.",
+     "a": true,
+     "w": "About eight million, against two."
+    }
+   ]
+  }
+ ]
+}

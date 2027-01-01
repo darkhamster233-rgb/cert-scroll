@@ -1,0 +1,452 @@
+{
+ "id": "core1-2.7-words",
+ "exam": 1,
+ "s": "2.7",
+ "title": "Internet words: fast or slow?",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Good internet?",
+   "items": [
+    {
+     "t": "Fast?",
+     "icon": "@fast"
+    },
+    {
+     "t": "Slow?",
+     "icon": "@driveslow"
+    }
+   ]
+  },
+  "a": {
+   "type": "guess",
+   "h": "Watching a film",
+   "a": 0,
+   "w": "Data comes to you",
+   "items": [
+    {
+     "t": "Download",
+     "icon": "@cloudfiles"
+    },
+    {
+     "t": "Upload",
+     "icon": "@pip-phone"
+    }
+   ]
+  },
+  "b": {
+   "type": "guess",
+   "h": "More at once?",
+   "a": 1,
+   "w": "Bandwidth: how much fits",
+   "items": [
+    {
+     "t": "Narrow road",
+     "icon": "@narrow"
+    },
+    {
+     "t": "Wide road",
+     "icon": "@wide"
+    }
+   ]
+  },
+  "c": {
+   "type": "guess",
+   "h": "A long delay on a call",
+   "a": 1,
+   "w": "Latency: the waiting time",
+   "items": [
+    {
+     "t": "Low bandwidth",
+     "icon": "@narrow"
+    },
+    {
+     "t": "High latency",
+     "icon": "clock"
+    }
+   ]
+  },
+  "d": {
+   "type": "guess",
+   "h": "Paris and Rome, one network",
+   "a": 1,
+   "w": "WAN: wide area network",
+   "items": [
+    {
+     "t": "LAN",
+     "icon": "@switchbox"
+    },
+    {
+     "t": "WAN",
+     "icon": "globe"
+    }
+   ]
+  },
+  "e": {
+   "type": "guess",
+   "h": "A tree by the dish",
+   "a": 0,
+   "w": "It needs a clear view",
+   "items": [
+    {
+     "t": "It can block it",
+     "icon": "@satdish"
+    },
+    {
+     "t": "No problem",
+     "icon": "@pip-relax"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Calls are fine, big files are slow",
+   "a": 0,
+   "items": [
+    {
+     "t": "More bandwidth",
+     "icon": "@wide"
+    },
+    {
+     "t": "Less latency",
+     "icon": "clock"
+    },
+    {
+     "t": "A new screen",
+     "icon": "@lcd"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Bandwidth: how much",
+     "icon": "@wide"
+    },
+    {
+     "t": "Latency: how long it waits",
+     "icon": "clock"
+    },
+    {
+     "t": "Upload: away from you",
+     "icon": "@pip-phone"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "“My internet is bad.” What does that mean? Five quick questions help you find out."
+  },
+  {
+   "s": "a",
+   "x": "You’re watching a film online. Is that a download, or an upload?",
+   "wait": 2
+  },
+  {
+   "s": "a",
+   "x": "A download. Data comes to you. Uploading sends it away, like posting a photo."
+  },
+  {
+   "s": "b",
+   "x": "Which road lets more cars through at once?",
+   "wait": 2
+  },
+  {
+   "s": "b",
+   "x": "The wide one. That’s bandwidth: how much data fits through at the same time."
+  },
+  {
+   "s": "b",
+   "x": "Wide connections are also called broadband."
+  },
+  {
+   "s": "c",
+   "x": "On a call, your friend answers two seconds late. What’s that?",
+   "wait": 2
+  },
+  {
+   "s": "c",
+   "x": "High latency. It’s the time data needs to get there. Low latency is good."
+  },
+  {
+   "s": "d",
+   "x": "Two offices, two cities, one company network. Is it a LAN, or a WAN?",
+   "wait": 2,
+   "say": "Two offices, two cities, one company network. Is it a lan, or a wan?"
+  },
+  {
+   "s": "d",
+   "x": "A WAN, a wide area network. A LAN stays in one place.",
+   "say": "A wan, a wide area network. A lan stays in one place."
+  },
+  {
+   "s": "e",
+   "x": "A dish on the roof gets its internet from the sky. A tree grows in front. Now what?",
+   "wait": 2
+  },
+  {
+   "s": "e",
+   "x": "It can block the signal. The dish needs line of sight: a clear view, nothing in between."
+  },
+  {
+   "s": "trap",
+   "x": "Your calls are perfect, but big files take hours. What do you need?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "More bandwidth. Calls need little data, but big files need a wide road."
+  },
+  {
+   "s": "end",
+   "x": "How much, how long, which way. Now “bad internet” has a name."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Download",
+    "Data comes to you"
+   ],
+   [
+    "Upload",
+    "Data goes away from you"
+   ],
+   [
+    "Bandwidth",
+    "How much data fits through at once"
+   ],
+   [
+    "Broadband",
+    "A fast, wide connection that’s always on"
+   ],
+   [
+    "Latency",
+    "The time data needs to get there. A ping test measures the trip there and back"
+   ],
+   [
+    "LAN",
+    "Local area network. One place"
+   ],
+   [
+    "WAN",
+    "Wide area network. Many places"
+   ],
+   [
+    "Line of sight",
+    "A clear view between two antennas"
+   ],
+   [
+    "ISP",
+    "Internet service provider. Sells you the line"
+   ]
+  ],
+  "t": [
+   "Latency is counted in milliseconds (ms). There are 1,000 in a second.",
+   "Home connections often download much faster than they upload.",
+   "Satellites far away from Earth have high latency, because the signal has a long way to go."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You post a photo online. What is that?",
+   "o": [
+    "A download",
+    "Latency",
+    "An upload",
+    "A LAN"
+   ],
+   "a": 2,
+   "w": "The data goes away from you."
+  },
+  {
+   "q": "What is bandwidth?",
+   "o": [
+    "How much data fits through at once",
+    "How long data takes",
+    "The name of the Wi-Fi",
+    "The price"
+   ],
+   "a": 0,
+   "w": "Think of a wide road."
+  },
+  {
+   "q": "What does low latency mean?",
+   "o": [
+    "A slow film",
+    "Short waiting time",
+    "A weak signal",
+    "A cheap line"
+   ],
+   "a": 1,
+   "w": "It’s good for calls and games."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the word to the road.",
+   "p": [
+    [
+     "Bandwidth",
+     "How wide the road is"
+    ],
+    [
+     "Latency",
+     "How long the trip takes"
+    ],
+    [
+     "Download",
+     "Cars coming to you"
+    ],
+    [
+     "Upload",
+     "Cars leaving you"
+    ]
+   ],
+   "w": "Roads explain it best."
+  },
+  {
+   "k": "swipe",
+   "q": "A LAN connects offices in different cities.",
+   "a": false,
+   "w": "That’s a WAN. A LAN stays in one place."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Bandwidth or latency?",
+   "use": [
+    "b",
+    "c"
+   ],
+   "hook": {
+    "x": "Your internet is fast, but your calls are late. How can that be?",
+    "scene": {
+     "type": "hook",
+     "h": "Fast, but late?",
+     "items": [
+      {
+       "t": "Fast",
+       "icon": "@fast"
+      },
+      {
+       "t": "Late",
+       "icon": "clock"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Bandwidth is how much. Latency is how long it waits.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Bandwidth: how much"
+      },
+      {
+       "t": "Latency: the wait"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the word to the road.",
+     "p": [
+      [
+       "Bandwidth",
+       "How wide it is"
+      ],
+      [
+       "Latency",
+       "How long the trip takes"
+      ],
+      [
+       "Broadband",
+       "A wide connection"
+      ]
+     ],
+     "w": "Two different things."
+    },
+    {
+     "k": "swipe",
+     "q": "High latency is good for video calls.",
+     "a": false,
+     "w": "It means a long delay."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "LAN, WAN and a tree",
+   "use": [
+    "d",
+    "e"
+   ],
+   "hook": {
+    "x": "One word is about cities. The other one is about a tree.",
+    "scene": {
+     "type": "hook",
+     "h": "What’s in the way?",
+     "items": [
+      {
+       "t": "A city",
+       "icon": "globe"
+      },
+      {
+       "t": "A tree",
+       "icon": "@satdish"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "A WAN goes far. A dish needs a clear view.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "LAN: one place"
+      },
+      {
+       "t": "WAN: many places"
+      },
+      {
+       "t": "Line of sight: clear view"
+      }
+     ]
+    },
+    "say": "A wan goes far. A dish needs a clear view."
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "A [LAN] stays in one place. A [WAN] connects places far apart.",
+     "d": [
+      "mouse",
+      "tree"
+     ],
+     "w": "Local, and wide."
+    },
+    {
+     "k": "swipe",
+     "q": "A tree can block a dish from getting its signal.",
+     "a": true,
+     "w": "The dish needs line of sight."
+    }
+   ]
+  }
+ ]
+}
