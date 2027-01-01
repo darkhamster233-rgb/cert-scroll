@@ -1,5 +1,6 @@
 // Turns plus.js into feed cards: flashcards for both exams, and the questions, tickets and true or false cards Core 2 needs.
 // Every id comes from the exam, the section and the words on the card. Never change how hash() works, or people lose their progress.
+// A question that was reworded keeps its first id in uid.
 (()=>{
 const hash=s=>{let h=5381;for(const c of s)h=(h*33^c.charCodeAt(0))>>>0;return h.toString(36)};
 const norm=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(),had=new Set(window.CARDS.map(c=>norm(c.q||'')));
@@ -7,7 +8,7 @@ const out={1:[],2:[]},cap=s=>s[0].toUpperCase()+s.slice(1);
 for(const x of[1,2])for(const s of window.PLUS[x]){const L=out[x],id=(k,t)=>`u${x}-${s.n}-${k}${hash(t)}`,add=c=>{if(!L.some(o=>o.id===c.id))L.push({s:s.n,x,up:1,...c})};
   for(const[t,long,m,not]of s.cards)add({id:id('t',t),k:'term',q:m,a:t,long:long||'',...(not?.length?{not}:{})});
   for(const q of s.q){if(q.og||had.has(norm(q.p||''))||had.has(norm((q.p||'').replace(/^[^?]*\? /,''))))continue;
-    if(q.k==='mc')add({id:id('q',q.p+q.o[0]),k:'quiz',q:q.p,o:q.o,a:0,w:q.w||''});
+    if(q.k==='mc')add({id:q.uid||id('q',q.p+q.o[0]),k:'quiz',q:q.p,o:q.o,a:0,w:q.w||''});
     else if(x===2&&q.k==='match')add({id:id('m',q.pairs.join()),k:'match',q:q.p||'Match them up',p:q.pairs,w:q.w||''});
     else if(x===2&&q.k==='order')add({id:id('o',q.steps.join()),k:'order',q:q.p,i:q.steps,w:q.w||''});
     else if(x===2&&q.k==='fill'){let n=0;add({id:id('f',q.p),k:'fill',t:'Fill the blank',d:q.d,q:q.p.replace(/_{2,}/g,()=>'['+(q.a[n++]||[''])[0]+']'),w:q.w||''})}}

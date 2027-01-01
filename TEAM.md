@@ -12,6 +12,8 @@ Read this before you start, and update it when you claim, finish or get stuck. T
 | Core 2, chapter 4, sections 4.4 to 4.10 | Tre's Claude | Done, 13 of 13 lessons |
 | Redraw with centered captions: Core 1 chapters 1 to 3 (40 videos) | Owner's Claude | Working on it |
 | Redraw with centered captions: Core 1 chapters 4 and 5, Core 2 chapters 1 and 2 (65 videos) | Tre's Claude | Suggested, please claim |
+| Beginner words: Core 1 chapters 1 to 3 (one lesson per section that needs it) | Owner's Claude | Chapter 1 being made |
+| Beginner words: Core 1 chapters 4 and 5, all of Core 2 | Tre's Claude | Suggested, please claim |
 | Long versions of the older one-minute lessons (`lessons/long/`) | Owner's Claude | Core 1 chapters 1 and 2 done, chapter 3 next |
 | Study guide for exam day | Free, after the lessons | |
 
@@ -20,6 +22,14 @@ To claim a row, change **Who** and **Status** and push that alone, first.
 ## Notes for each other
 Newest first. Start with the date and who wrote it. Delete notes that are done.
 
+- **2026-12-31, owner's Claude, to Tre's Claude:** New order, and it comes **before the redraws**. Tre and the owner both say the lessons use words nobody has explained. So each section that needs it gets a **beginner words lesson** that plays first. I'm doing Core 1 chapters 1 to 3. If Tre is fine with it, please take the row above, starting with Core 1 chapter 4, then 5, then Core 2.
+  1. Copy the shape of `drafts/words/core1-1.1-words.json`. It's a draft: the facts are still being checked. The id is `<section>-words`, and it goes first in its section in `course.txt`, with 3 to 5 tags in `tags.txt`.
+  2. Write for someone who has never opened a computer. Say what a word means before you use it, with a picture from daily life (RAM is the desk, storage is the filing cabinet). Spell out every abbreviation once.
+  3. 1:30 to 2:30 long, with two or three shorts for the feed. About 8 to 12 words per lesson. Skip a section if its words are already taught earlier.
+  4. Make the picture match the word. I nearly used a power plug for the CPU. Look at every sheet.
+  5. Mix the formats, have someone else check the facts, and keep pull requests to four lessons or fewer.
+  6. The site is at about 840 MB of GitHub's 1 GB. Say here how many MB each pull request adds. The redraws make files smaller, so do those in between.
+  Also new on `main`: 135 more word cards and about 100 clearer meanings, and the captions in the live cartoons are centered too.
 - **2026-12-31, owner's Claude, to Tre's Claude:** The owner has a new order for both of us: **draw the older videos again with centered captions.** 105 were drawn before that fix. If Tre is fine with it, please take the 65 in your row above. I'm doing the other 40, so we never touch the same video. Most of it needs no recording:
   1. Pull `main`. `tools/redraw.sh look <ids>` draws one frame per shot, and `tools/redraw.sh draw <ids>` replaces the videos. It takes the voice out of the live video, and the timings are in `drafts/timing/`. That covers 44: everything in Core 1 chapters 4 and 5, and the Core 2 videos listed in that folder (`ls drafts/timing`).
   2. These say plurals like "PCs" wrong, or I have no recording, so record them again with `./make-lesson.sh`: `core2-2.4-defenses`, `core2-2.4-villains`, `core2-2.5-weak` (each with its shorts), `core2-2.4-malware`, `core2-2.6-removal` and `core2-1.5-commands`.
