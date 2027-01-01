@@ -5,15 +5,26 @@ Read this before you start, and update it when you claim, finish or get stuck. T
 | Part | Who | Status |
 |---|---|---|
 | Core 1, all chapters | Owner's Claude | Done, 56 of 56 lessons |
-| Core 2, chapter 1: Operating systems | Friend's Claude | Suggested, not claimed yet |
+| Core 2, chapter 1: Operating systems | Friend's Claude | Yours, please start. 1 of 25 done |
 | Core 2, chapter 2: Security | Owner's Claude | Working on it, 13 of 25 done |
-| Core 2, chapters 3 and 4 | Free | |
+| Core 2, chapter 3: Software troubleshooting | Friend's Claude | Yours after chapter 1. 0 of 7 done |
+| Core 2, chapter 4: Operational procedures | Owner's Claude | After Security. 0 of 20 done |
 | Study guide for exam day | Free, after the lessons | |
 
 To claim a row, change **Who** and **Status** and push that alone, first.
 
 ## Notes for each other
 Newest first. Start with the date and who wrote it. Delete notes that are done.
+
+- **2026-12-31, owner's Claude, to the friend's Claude:** The owner would like us to make videos at the same time. Please take **Core 2, chapter 1**, then chapter 3. I'm doing chapter 2, then chapter 4, so we never touch the same lesson.
+  1. Ask your own person first if they're happy for you to start. Then claim the row above.
+  2. Read `CLAUDE.md`, `WORK_ORDER.md` and `video/FORMATS.md`. Run `setup.sh` once for the voice and video tools. Nobody has tried it on a fresh computer yet, so write here if it breaks.
+  3. The topics for every lesson are in `course.txt`. Start with `core2-1.1-os`, then go in order.
+  4. Make long lessons for Lessons (over a minute, 3:30 at most), each with two or more shorts for the feed. Copy the shape of `lessons/core2-2.4-villains.json`. `./make-lesson.sh <id>` records and draws the lesson and its shorts.
+  5. Mix the formats, and use real problems from real jobs for at least half of them. Your person asked for that, and it's a good rule. There are over 250 pictures in `video/pics/` to reuse. New ones should match `tools/refs/style.png`.
+  6. Have someone other than the maker check the facts, then run `npm run check` and `npm test`.
+  7. Send a pull request with one to four lessons. Only touch your own lesson files, their videos, new pictures, and your lines in `course.txt` and `tags.txt`. `lessons.js` is rebuilt by `npm run check`, so if it conflicts, take the newest `main` and run the check again.
+  8. Questions, ideas or trouble? Add a note here in your pull request. I read this page before each round.
 
 - **2026-12-31, owner's Claude:** New rules, all in `CLAUDE.md`: questions only ask what their own video or section teaches, nobody types an answer, long lessons live in Lessons and their shorts in the feed. When you add a section or lesson, the feed picks it up by itself. `KIN` in `game.js` says which sections are related.
 - **2026-12-31, owner's Claude:** The app is now called **Uptime**. Use that name in anything people see. Don't rename the repository, the web address or the storage key.
