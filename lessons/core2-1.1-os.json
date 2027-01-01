@@ -1,0 +1,542 @@
+{
+ "id": "core2-1.1-os",
+ "exam": 2,
+ "s": "1.1",
+ "title": "Which operating system?",
+ "scenes": {
+  "hook": {
+   "type": "ticket",
+   "h": "Shopping day",
+   "waiting": 7,
+   "items": [
+    {
+     "t": "Which one do I buy?",
+     "icon": "@max-worry"
+    }
+   ]
+  },
+  "a": {
+   "type": "ticket",
+   "h": "New computers",
+   "waiting": 7,
+   "items": [
+    {
+     "t": "My program needs Windows",
+     "icon": "screen",
+     "d": "Windows PC"
+    },
+    {
+     "t": "My video app is Mac only",
+     "icon": "@laptop",
+     "d": "macOS, on a Mac"
+    },
+    {
+     "t": "I want to change the system",
+     "icon": "@srvweb",
+     "d": "Linux"
+    },
+    {
+     "t": "I only use web pages",
+     "icon": "@thinclient",
+     "d": "Chrome OS"
+    }
+   ]
+  },
+  "b": {
+   "type": "ticket",
+   "h": "New phones and tablets",
+   "waiting": 3,
+   "items": [
+    {
+     "t": "I want an iPhone",
+     "icon": "phone",
+     "d": "iOS"
+    },
+    {
+     "t": "I want an iPad",
+     "icon": "@digitizer",
+     "d": "iPadOS"
+    },
+    {
+     "t": "I want more brands",
+     "icon": "@tappay",
+     "d": "Android"
+    }
+   ]
+  },
+  "c": {
+   "type": "case",
+   "h": "Still works. So what’s wrong?",
+   "items": [
+    {
+     "t": "Storeroom PC",
+     "icon": "@oldpc",
+     "d": "Runs Windows 10"
+    },
+    {
+     "t": "End of life",
+     "icon": "@calendar",
+     "d": "Regular fixes stopped"
+    },
+    {
+     "t": "The old phone",
+     "icon": "@ph-crack",
+     "d": "Can’t get the new version"
+    },
+    {
+     "t": "The wrong app",
+     "icon": "@crossplat",
+     "d": "Made for another system"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "No more security fixes. Now what?",
+   "a": 1,
+   "hp": [
+    35,
+    90
+   ],
+   "items": [
+    {
+     "t": "Keep using it online",
+     "icon": "@oldpc"
+    },
+    {
+     "t": "Upgrade or replace it",
+     "icon": "@unbox"
+    },
+    {
+     "t": "Turn off the firewall",
+     "icon": "@firewall"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "What does the app need?",
+     "icon": "@crossplat"
+    },
+    {
+     "t": "Does it still get updates?",
+     "icon": "@calendar"
+    },
+    {
+     "t": "Will the hardware run it?",
+     "icon": "@dimm"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Seven people need a new device today. Which system does each one get?"
+  },
+  {
+   "s": "a",
+   "x": "Accounting’s program only runs on Windows. So that’s a Windows PC.",
+   "show": 1
+  },
+  {
+   "s": "a",
+   "x": "Windows runs on computers from many makers, and it’s common in offices.",
+   "show": 1
+  },
+  {
+   "s": "a",
+   "x": "The video editor’s app is only for macOS. That means buying a Mac.",
+   "show": 2,
+   "say": "The video editor’s app is only for mac O S. That means buying a Mac."
+  },
+  {
+   "s": "a",
+   "x": "The web developer wants a system she can change. Linux is open source.",
+   "show": 3
+  },
+  {
+   "s": "a",
+   "x": "Linux comes in versions called distros, like Ubuntu. Many servers run it too.",
+   "show": 3
+  },
+  {
+   "s": "a",
+   "x": "The front desk only uses web pages. Chrome OS is built around the browser.",
+   "show": 4,
+   "say": "The front desk only uses web pages. Chrome O S is built around the browser."
+  },
+  {
+   "s": "a",
+   "x": "It comes on laptops called Chromebooks. They’re simple to look after.",
+   "show": 4
+  },
+  {
+   "s": "b",
+   "x": "Now, the phones and tablets. An iPhone runs iOS, made by Apple.",
+   "show": 1,
+   "say": "Now, the phones and tablets. An iPhone runs eye O S, made by Apple."
+  },
+  {
+   "s": "b",
+   "x": "An iPad runs iPadOS. It’s a lot like iOS, with more for a big screen.",
+   "show": 2,
+   "say": "An iPad runs iPad O S. It’s a lot like eye O S, with more for a big screen."
+  },
+  {
+   "s": "b",
+   "x": "Android runs on phones and tablets from many different makers.",
+   "show": 3
+  },
+  {
+   "s": "c",
+   "x": "Wait, there’s an old PC in the storeroom. It turns on, and it runs Windows 10.",
+   "show": 1
+  },
+  {
+   "s": "c",
+   "x": "But Windows 10 reached end of life in October 2025. Regular security fixes stopped.",
+   "show": 2,
+   "say": "But Windows 10 reached end of life in October twenty twenty five. Regular security fixes stopped."
+  },
+  {
+   "s": "c",
+   "x": "End of life means the maker stops supporting it. New security holes stay open.",
+   "show": 2
+  },
+  {
+   "s": "c",
+   "x": "This old phone has an update limit. Its maker won’t give it the newest version.",
+   "show": 3
+  },
+  {
+   "s": "c",
+   "x": "Last one: compatibility. A Windows program won’t simply run on a Mac.",
+   "show": 4
+  },
+  {
+   "s": "c",
+   "x": "So check what the app needs: which system, which version, and what hardware.",
+   "show": 4
+  },
+  {
+   "s": "trap",
+   "x": "Your turn. That PC gets no more security fixes. What do you do?",
+   "wait": 2
+  },
+  {
+   "s": "trap",
+   "x": "B. Move it to a system that still gets fixes. If it can’t run one, replace it."
+  },
+  {
+   "s": "end",
+   "x": "App first, then updates, then hardware. Seven people, seven good picks."
+  }
+ ],
+ "notes": {
+  "c": [
+   "System",
+   "Where you find it"
+  ],
+  "r": [
+   [
+    "Windows",
+    "PCs from many makers. Common in offices"
+   ],
+   [
+    "macOS",
+    "Apple’s Mac computers"
+   ],
+   [
+    "Linux",
+    "Open source. Comes in distros like Ubuntu. Many servers"
+   ],
+   [
+    "Chrome OS",
+    "Chromebooks. Built around the browser"
+   ],
+   [
+    "iOS",
+    "iPhone"
+   ],
+   [
+    "iPadOS",
+    "iPad"
+   ],
+   [
+    "Android",
+    "Phones and tablets from many makers"
+   ]
+  ],
+  "t": [
+   "End of life: the maker stops supporting a system, so security holes stay open.",
+   "Update limit: an older device can’t get the newest version.",
+   "Compatibility: check which system, which version and what hardware the app needs.",
+   "Windows 10 reached end of support on October 14, 2025. Microsoft offers extra security updates for a limited time to PCs that enroll."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "The front desk does everything on web pages, and nobody there wants to look after a complicated computer. Which system fits best?",
+   "o": [
+    "Linux on a server",
+    "iOS",
+    "Chrome OS",
+    "macOS"
+   ],
+   "a": 2,
+   "w": "Chrome OS is built around the browser, and Chromebooks are simple to look after."
+  },
+  {
+   "q": "A PC turns on and works, but its system has reached end of life. What’s the real problem?",
+   "o": [
+    "New security holes stay open",
+    "It can’t open files",
+    "The screen will fail",
+    "It can only run Mac apps"
+   ],
+   "a": 0,
+   "w": "The maker has stopped supporting it, so new holes don’t get fixed."
+  },
+  {
+   "q": "A developer wants an open source system that she can change. What do you suggest?",
+   "o": [
+    "iPadOS",
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "a": 3,
+   "w": "Linux is open source, and it comes in versions called distros."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Who gets which system?",
+   "p": [
+    [
+     "Accounting’s Windows-only program",
+     "Windows"
+    ],
+    [
+     "An app that’s only for the Mac",
+     "macOS"
+    ],
+    [
+     "An iPhone",
+     "iOS"
+    ],
+    [
+     "An iPad",
+     "iPadOS"
+    ],
+    [
+     "Phones from many makers",
+     "Android"
+    ]
+   ],
+   "w": "Start with what the person needs to run, or the device they want."
+  },
+  {
+   "k": "swipe",
+   "q": "A program made for Windows will simply run on a Mac.",
+   "a": false,
+   "w": "That’s compatibility. Check which system, version and hardware the app needs."
+  }
+ ],
+ "long": true,
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Four people, four computers",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "Four people need a computer. Would you pick the right system for each?",
+    "scene": {
+     "type": "ticket",
+     "h": "Shopping day",
+     "waiting": 4,
+     "items": [
+      {
+       "t": "Which one do I buy?",
+       "icon": "@max-worry"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Look at what they need to run. Then the choice is easy.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Mac-only app: macOS"
+      },
+      {
+       "t": "Open source: Linux"
+      },
+      {
+       "t": "Web pages: Chrome OS"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the person to the system.",
+     "p": [
+      [
+       "Only uses web pages",
+       "Chrome OS"
+      ],
+      [
+       "Wants open source",
+       "Linux"
+      ],
+      [
+       "Has a Mac-only app",
+       "macOS"
+      ]
+     ],
+     "w": "What they need to run decides it."
+    },
+    {
+     "k": "swipe",
+     "q": "Ubuntu is a version of Linux.",
+     "a": true,
+     "w": "Versions of Linux are called distros, and Ubuntu is one of them."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "iOS, iPadOS or Android?",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "Three new gadgets, three systems. Do you know which is which?",
+    "scene": {
+     "type": "ticket",
+     "h": "New gadgets",
+     "waiting": 3,
+     "items": [
+      {
+       "t": "What does mine run?",
+       "icon": "@max-present"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Apple makes two of them. Android goes on almost everyone else’s.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "iPhone: iOS"
+      },
+      {
+       "t": "iPad: iPadOS"
+      },
+      {
+       "t": "Many makers: Android"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "What does it run?",
+     "p": [
+      [
+       "iPhone",
+       "iOS"
+      ],
+      [
+       "iPad",
+       "iPadOS"
+      ],
+      [
+       "Phones from many makers",
+       "Android"
+      ]
+     ],
+     "w": "Two are Apple’s. Android is on devices from many makers."
+    },
+    {
+     "k": "fill",
+     "q": "An iPad runs [iPadOS]. It’s a lot like [iOS].",
+     "d": [
+      "Android",
+      "Windows"
+     ],
+     "w": "iPadOS is close to iOS, with more for a big screen."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "It still works. So why replace it?",
+   "use": [
+    "c",
+    "trap"
+   ],
+   "hook": {
+    "x": "This old PC works fine. It’s also a real risk. Why?",
+    "scene": {
+     "type": "case",
+     "h": "What’s the risk?",
+     "items": [
+      {
+       "t": "It works fine!",
+       "icon": "@oldpc",
+       "d": "Or does it?"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Working isn’t the same as safe. Check if it still gets updates.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "End of life: no more support"
+      },
+      {
+       "t": "Update limit: too old for it"
+      },
+      {
+       "t": "Check what the app needs"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "If an old PC still turns on, it’s safe to keep using online.",
+     "a": false,
+     "w": "After end of life, new security holes stay open."
+    },
+    {
+     "k": "fill",
+     "q": "At [end of life], the maker stops supporting a system. New security [holes] stay open.",
+     "d": [
+      "full charge",
+      "windows"
+     ],
+     "w": "Move to a system that still gets fixes, or replace the PC."
+    }
+   ]
+  }
+ ]
+}
