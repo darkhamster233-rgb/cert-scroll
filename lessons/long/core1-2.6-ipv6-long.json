@@ -1,0 +1,383 @@
+{
+ "id": "core1-2.6-ipv6-long",
+ "of": "core1-2.6-ipv6",
+ "exam": 1,
+ "s": "2.6",
+ "title": "IPv6 and self-made addresses",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "chalk",
+   "h": "Too long to say",
+   "pic": "@max-cry",
+   "items": [
+    {
+     "t": "2001:0db8:0000:0000:\n0000:0000:0000:0010",
+     "size": 90,
+     "color": "#ffe08a"
+    }
+   ]
+  },
+  "a": {
+   "type": "chalk",
+   "h": "Why so long?",
+   "pic": "@dnsstreet",
+   "items": [
+    {
+     "t": "IPv4: 32 bits",
+     "size": 120,
+     "d": "About 4 billion addresses"
+    },
+    {
+     "t": "IPv6: 128 bits",
+     "size": 120,
+     "color": "#ffe08a",
+     "d": "8 groups of 4 hex digits"
+    }
+   ]
+  },
+  "b": {
+   "type": "chalk",
+   "h": "Make it shorter",
+   "items": [
+    {
+     "t": "2001:0db8:0000:0000:\n0000:0000:0000:0010",
+     "size": 90,
+     "d": "The full address"
+    },
+    {
+     "t": "2001:db8:0:0:0:0:0:10",
+     "size": 96,
+     "d": "Drop the zeros in front"
+    },
+    {
+     "t": "2001:db8::10",
+     "size": 140,
+     "color": "#ffe08a",
+     "d": "One double colon",
+     "under": [
+      0.7,
+      0.82
+     ]
+    }
+   ]
+  },
+  "g": {
+   "type": "guess",
+   "h": "How many colon pairs?",
+   "a": 0,
+   "w": "Only once per address",
+   "items": [
+    {
+     "t": "Just one",
+     "icon": "@txtnote"
+    },
+    {
+     "t": "As many as I like",
+     "icon": "@cablemess"
+    }
+   ]
+  },
+  "c": {
+   "type": "chalk",
+   "h": "Two to know by heart",
+   "pic": "@selfname",
+   "py": 1180,
+   "ps": 320,
+   "items": [
+    {
+     "t": "fe80::",
+     "size": 150,
+     "color": "#9fd8ff",
+     "d": "Link-local: made by the device"
+    },
+    {
+     "t": "::1",
+     "size": 150,
+     "color": "#ffe08a",
+     "d": "Loopback: the PC itself"
+    }
+   ]
+  },
+  "d": {
+   "type": "case",
+   "h": "The 169.254 mystery",
+   "items": [
+    {
+     "t": "169.254.7.7",
+     "icon": "@selfname",
+     "d": "Self-made: APIPA"
+    },
+    {
+     "t": "Cable or Wi-Fi",
+     "icon": "@utp",
+     "d": "Is it connected?"
+    },
+    {
+     "t": "DHCP server",
+     "icon": "@routerbox",
+     "d": "Is it running?"
+    },
+    {
+     "t": "ipconfig /renew",
+     "icon": "@laptop",
+     "d": "Ask again"
+    }
+   ]
+  },
+  "ok": {
+   "type": "choose",
+   "h": "What can it still reach?",
+   "a": 1,
+   "items": [
+    {
+     "t": "Websites",
+     "icon": "@srvweb"
+    },
+    {
+     "t": "Other 169.254 PCs nearby",
+     "icon": "@smbshare"
+    },
+    {
+     "t": "Email",
+     "icon": "@mail"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "fe80 and 192.168.1.20",
+   "a": 2,
+   "items": [
+    {
+     "t": "Delete the fe80 one",
+     "icon": "@offlinepc"
+    },
+    {
+     "t": "Call the provider",
+     "icon": "@pip-phone"
+    },
+    {
+     "t": "Nothing is wrong",
+     "icon": "@pip-relax"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "IPv6: 128 bits"
+    },
+    {
+     "t": "fe80: normal"
+    },
+    {
+     "t": "169.254: no DHCP"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "This is one single address. By the end, you’ll write it with nine digits."
+  },
+  {
+   "s": "a",
+   "x": "The old kind, IPv4, has 32 bits. About four billion addresses. We ran out."
+  },
+  {
+   "s": "a",
+   "x": "IPv6 has 128 bits. Eight groups, with the numbers 0 to 9 and the letters A to F.",
+   "say": "I P version 6 has 128 bits. Eight groups, with the numbers 0 to 9 and the letters eigh to F."
+  },
+  {
+   "s": "b",
+   "x": "Back to our monster. Look closely, and most of it is just zeros."
+  },
+  {
+   "s": "b",
+   "x": "Rule one. Drop the zeros at the front of each group."
+  },
+  {
+   "s": "b",
+   "x": "Rule two. A double colon replaces a whole row of zero groups. Nine digits left!"
+  },
+  {
+   "s": "g",
+   "x": "Two rows of zeros in one address? How many double colons may you use?",
+   "wait": 2
+  },
+  {
+   "s": "g",
+   "x": "Just one. With two, nobody could tell how many zeros each one hides."
+  },
+  {
+   "s": "c",
+   "x": "This one starts with fe80. It’s link-local, and every IPv6 device makes its own.",
+   "show": 1,
+   "say": "This one starts with F E eighty. It's link-local, and every I P version 6 device makes its own."
+  },
+  {
+   "s": "c",
+   "x": "It only works on the local network. And it’s normal, next to your other addresses.",
+   "show": 1
+  },
+  {
+   "s": "c",
+   "x": "And this tiny one is loopback. It’s the PC itself, like 127.0.0.1 in IPv4.",
+   "show": 2,
+   "say": "And this tiny one is loopback. It's the PC itself, like one twenty-seven dot zero dot zero dot one in I P version 4."
+  },
+  {
+   "s": "d",
+   "x": "Now a real case. Dot’s PC is offline, and its address starts with 169.254.",
+   "show": 1
+  },
+  {
+   "s": "d",
+   "x": "That’s APIPA. No DHCP server answered, so Windows picked an address by itself.",
+   "show": 1,
+   "say": "That's eh pippa. No D H C P server answered, so Windows picked an address by itself."
+  },
+  {
+   "s": "d",
+   "x": "So first, check the cable, or the Wi-Fi.",
+   "show": 2
+  },
+  {
+   "s": "d",
+   "x": "Then the DHCP server. At home, that’s usually the router.",
+   "show": 3
+  },
+  {
+   "s": "d",
+   "x": "Fixed it? Type ipconfig /renew, and the PC asks for a real address again.",
+   "show": 4,
+   "say": "Fixed it? Type I P config slash renew, and the PC asks for a real address again."
+  },
+  {
+   "s": "ok",
+   "x": "Dot’s PC still has that 169.254 address. What can it reach?",
+   "wait": 2.5
+  },
+  {
+   "s": "ok",
+   "x": "Only other self-made addresses on the same network. No websites, and no email."
+  },
+  {
+   "s": "trap",
+   "x": "Another PC shows two addresses: fe80, and 192.168.1.20. What do you fix?",
+   "wait": 2.5,
+   "say": "Another PC shows two addresses: F E eighty, and one ninety-two dot one sixty-eight dot one dot twenty. What do you fix?"
+  },
+  {
+   "s": "trap",
+   "x": "Nothing! Every IPv6 device has an fe80 address. Only 169.254 is the warning sign.",
+   "say": "Nothing! Every I P version 6 device has an F E eighty address. Only one sixty-nine dot two fifty-four is the warning sign."
+  },
+  {
+   "s": "end",
+   "x": "Long address, short rules. fe80 is normal, and 169.254 means no DHCP.",
+   "say": "Long address, short rules. F E eighty is normal, and one sixty-nine dot two fifty-four means no D H C P."
+  }
+ ],
+ "notes": {
+  "c": [
+   "",
+   "IPv4",
+   "IPv6"
+  ],
+  "r": [
+   [
+    "Length",
+    "32 bits",
+    "128 bits"
+   ],
+   [
+    "Looks like",
+    "192.0.2.10",
+    "2001:db8::10"
+   ],
+   [
+    "Written as",
+    "Four numbers, 0 to 255",
+    "Eight groups of hexadecimal"
+   ],
+   [
+    "Self-made address",
+    "APIPA: 169.254.x.x",
+    "Link-local: starts with fe80"
+   ],
+   [
+    "Loopback",
+    "127.0.0.1",
+    "::1"
+   ]
+  ],
+  "t": [
+   "APIPA stands for Automatic Private IP Addressing. Its devices can only talk on the same local network.",
+   "Every working IPv6 device has a link-local address, next to its other addresses.",
+   "Seeing 169.254? Check the cable or Wi-Fi, then the DHCP server, then run ipconfig /renew.",
+   "You may use :: only once, or nobody can tell how many zeros each one hides.",
+   "IPv6 digits are hexadecimal: 0 to 9 and A to F."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How can you write 2001:0db8:0000:0000:0000:0000:00a0:0001 in a shorter, correct way?",
+   "o": [
+    "2001:db8::a:1",
+    "2001::db8::a0:1",
+    "2001:db8:a0:1",
+    "2001:db8::a0:1"
+   ],
+   "a": 3,
+   "w": "Drop only the zeros in front, so 00a0 becomes a0. Then use one double colon."
+  },
+  {
+   "q": "A whole classroom is offline. Every PC shows a 169.254 address, and the cables are fine. What do you check next?",
+   "o": [
+    "The DHCP server",
+    "Each PC’s screen",
+    "The website",
+    "The fe80 addresses"
+   ],
+   "a": 0,
+   "w": "Self-made addresses appear when no DHCP server answers."
+  },
+  {
+   "q": "Which IPv6 address always means “this PC itself”?",
+   "o": [
+    "fe80::",
+    "::1",
+    "2001:db8::10",
+    "169.254.1.1"
+   ],
+   "a": 1,
+   "w": "::1 is loopback, just like 127.0.0.1 in IPv4."
+  }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "A PC shows 169.254 and has no internet. What do you do, step by step?",
+   "i": [
+    "Check the cable or Wi-Fi",
+    "Check the DHCP server",
+    "Run ipconfig /renew"
+   ],
+   "w": "Fix the path first, then ask for a new address."
+  },
+  {
+   "k": "fill",
+   "q": "An IPv4 address has [32] bits, and an IPv6 address has [128].",
+   "d": [
+    "64",
+    "256"
+   ],
+   "w": "Four times as many bits, and far more addresses."
+  }
+ ]
+}

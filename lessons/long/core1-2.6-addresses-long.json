@@ -1,0 +1,401 @@
+{
+ "id": "core1-2.6-addresses-long",
+ "of": "core1-2.6-addresses",
+ "exam": 1,
+ "s": "2.6",
+ "title": "Reading an IP address",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "One address, many PCs",
+   "items": [
+    {
+     "t": "Your home",
+     "icon": "@dnshouse"
+    },
+    {
+     "t": "Next door",
+     "icon": "@dnshouse"
+    },
+    {
+     "t": "Down the road",
+     "icon": "@dnshouse"
+    }
+   ]
+  },
+  "a": {
+   "type": "swipe",
+   "h": "Who’s who?",
+   "items": [
+    {
+     "t": "10.0.0.5",
+     "icon": "@privcloud",
+     "d": "Anything that starts with 10",
+     "tag": "Homebody",
+     "stamp": "PRIVATE"
+    },
+    {
+     "t": "172.16.4.9",
+     "icon": "@privcloud",
+     "d": "From 172.16 to 172.31",
+     "tag": "Picky",
+     "stamp": "PRIVATE"
+    },
+    {
+     "t": "192.168.1.20",
+     "icon": "@routerbox",
+     "d": "Most homes use these",
+     "tag": "Popular",
+     "stamp": "PRIVATE"
+    },
+    {
+     "t": "8.8.8.8",
+     "icon": "@pubcloud",
+     "d": "The whole internet can reach it",
+     "tag": "Famous",
+     "stamp": "PUBLIC"
+    },
+    {
+     "t": "127.0.0.1",
+     "icon": "@selfname",
+     "d": "Loopback: the PC itself",
+     "tag": "Shy",
+     "stamp": "ITSELF"
+    }
+   ]
+  },
+  "g": {
+   "type": "guess",
+   "h": "172.40.1.1",
+   "a": 1,
+   "w": "The private part ends at 31",
+   "items": [
+    {
+     "t": "Private",
+     "icon": "@privcloud"
+    },
+    {
+     "t": "Public",
+     "icon": "@pubcloud"
+    }
+   ]
+  },
+  "mask": {
+   "type": "chalk",
+   "h": "Who’s on my street?",
+   "items": [
+    {
+     "t": "192.168.1.20",
+     "size": 110,
+     "d": "Your PC"
+    },
+    {
+     "t": "255.255.255.0",
+     "size": 110,
+     "color": "#9fd8ff",
+     "d": "Subnet mask, also written /24"
+    },
+    {
+     "t": "192.168.1.1",
+     "size": 110,
+     "color": "#ffe08a",
+     "d": "Gateway: the way out"
+    }
+   ]
+  },
+  "b": {
+   "type": "swipe",
+   "h": "Who set it?",
+   "items": [
+    {
+     "t": "Dynamic",
+     "icon": "@calendar",
+     "d": "From DHCP, and it can change",
+     "tag": "Flexible",
+     "stamp": "EASY"
+    },
+    {
+     "t": "Static",
+     "icon": "@k-chain",
+     "d": "Set by hand, and it stays",
+     "tag": "Loyal",
+     "stamp": "STAYS"
+    }
+   ]
+  },
+  "clash": {
+   "type": "choose",
+   "h": "Two PCs, one address",
+   "a": 2,
+   "items": [
+    {
+     "t": "They share it nicely",
+     "icon": "@smbshare"
+    },
+    {
+     "t": "The router picks a new one",
+     "icon": "@routerbox"
+    },
+    {
+     "t": "They clash",
+     "icon": "@offlinepc"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "It prints. No internet.",
+   "a": 1,
+   "items": [
+    {
+     "t": "The printer",
+     "icon": "@trays"
+    },
+    {
+     "t": "The gateway",
+     "icon": "@routerbox"
+    },
+    {
+     "t": "The screen",
+     "icon": "@webcam"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "10 172.16–31 192.168"
+    },
+    {
+     "t": "Mask: who is local"
+    },
+    {
+     "t": "Gateway: the way out"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Your PC and a stranger’s PC can have the same address. And nothing breaks. Why?"
+  },
+  {
+   "s": "a",
+   "x": "Because some addresses are private. Anything that starts with 10 stays at home.",
+   "show": 1
+  },
+  {
+   "s": "a",
+   "x": "So does this one. But only from 172.16 up to 172.31.",
+   "show": 2,
+   "say": "So does this one. But only from one seventy-two dot sixteen up to one seventy-two dot thirty-one."
+  },
+  {
+   "s": "a",
+   "x": "And 192.168 is the one you’ll meet in most homes.",
+   "show": 3,
+   "say": "And one ninety-two dot one sixty-eight is the one you'll meet in most homes."
+  },
+  {
+   "s": "a",
+   "x": "This one is public. The whole internet can reach it, so nobody else may use it.",
+   "show": 4
+  },
+  {
+   "s": "a",
+   "x": "When you go online, the router swaps your private address for a public one. That’s NAT.",
+   "show": 4,
+   "say": "When you go online, the router swaps your private address for a public one. That's nat."
+  },
+  {
+   "s": "a",
+   "x": "And 127.0.0.1 only talks to itself. It’s called loopback, and it’s good for tests.",
+   "show": 5,
+   "say": "And one twenty-seven dot zero dot zero dot one only talks to itself. It's called loopback, and it's good for tests."
+  },
+  {
+   "s": "g",
+   "x": "Quick check! 172.40.1.1. Private, or public?",
+   "wait": 2.5,
+   "say": "Quick check! One seventy-two dot forty dot one dot one. Private, or public?"
+  },
+  {
+   "s": "g",
+   "x": "Public! The private part stops at 31. The exam loves that one."
+  },
+  {
+   "s": "mask",
+   "x": "Every IPv4 address is four numbers, 32 bits in all. This one is your PC."
+  },
+  {
+   "s": "mask",
+   "x": "The subnet mask shows which part is the street. Here, it’s the first three numbers."
+  },
+  {
+   "s": "mask",
+   "x": "Same street? Talk directly. Everything else goes to the gateway, your router."
+  },
+  {
+   "s": "b",
+   "x": "How do you get an address? A dynamic one comes from DHCP, and it can change."
+  },
+  {
+   "s": "b",
+   "x": "A static one is set by hand, and it stays. That suits servers and printers."
+  },
+  {
+   "s": "clash",
+   "x": "Max types in a static address. But another PC already has it. What happens?",
+   "wait": 2.5
+  },
+  {
+   "s": "clash",
+   "x": "They clash, and one or both can drop offline. Every device needs its own address."
+  },
+  {
+   "s": "clash",
+   "x": "So pick a free one that DHCP won’t hand out."
+  },
+  {
+   "s": "trap",
+   "x": "Max tries again. Now the printer works, but no website does. What’s wrong?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "The gateway. You don’t need it for the printer next door, but you do for the internet."
+  },
+  {
+   "s": "trap",
+   "x": "Check DNS, too. Without it, websites won’t open by name."
+  },
+  {
+   "s": "end",
+   "x": "Three private ranges, a mask for the street, and a gateway for the way out."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Address",
+   "What it is"
+  ],
+  "r": [
+   [
+    "10.0.0.0 to 10.255.255.255",
+    "Private"
+   ],
+   [
+    "172.16.0.0 to 172.31.255.255",
+    "Private"
+   ],
+   [
+    "192.168.0.0 to 192.168.255.255",
+    "Private"
+   ],
+   [
+    "Most others, like 8.8.8.8",
+    "Public. Reachable across the internet"
+   ],
+   [
+    "169.254.x.x",
+    "APIPA. Self-assigned, because DHCP didn’t answer"
+   ],
+   [
+    "127.0.0.1",
+    "Loopback. The computer itself"
+   ],
+   [
+    "fe80::",
+    "IPv6 link-local. Works only on the local network"
+   ],
+   [
+    "255.255.255.0",
+    "A common home subnet mask, also written /24"
+   ],
+   [
+    "Static",
+    "Set by hand, doesn’t change. Servers and printers"
+   ],
+   [
+    "Dynamic",
+    "Comes from DHCP, can change. Laptops and phones"
+   ]
+  ],
+  "t": [
+   "Private addresses don’t travel across the internet. Your router swaps in its public address, which is called NAT.",
+   "A device needs an address, a mask and a gateway to get online, plus DNS to use names.",
+   "IPv4 is 32 bits, written as four numbers. IPv6 is 128 bits, written in hex with colons.",
+   "Wrong gateway: local devices still work, but the internet doesn’t.",
+   "Two devices with the same address clash. Keep static addresses out of the range DHCP hands out."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A PC has the address 192.168.1.20 and the mask 255.255.255.0. Which device can it reach without the gateway?",
+   "o": [
+    "192.168.2.77",
+    "10.0.0.77",
+    "192.168.1.77",
+    "8.8.8.8"
+   ],
+   "a": 2,
+   "w": "The first three numbers match, so it’s on the same street."
+  },
+  {
+   "q": "Your PC says 192.168.1.20, but a website sees a completely different address. Who changed it?",
+   "o": [
+    "Your router, with NAT",
+    "The subnet mask",
+    "The printer",
+    "Loopback"
+   ],
+   "a": 0,
+   "w": "The router swaps your private address for its public one."
+  },
+  {
+   "q": "You give a new scanner an address by hand. A minute later, a laptop with that same address drops off the network. What’s the fix?",
+   "o": [
+    "Give both the same gateway",
+    "Change the laptop’s screen",
+    "Use 127.0.0.1 for the scanner",
+    "Give the scanner a free address that DHCP won’t hand out"
+   ],
+   "a": 3,
+   "w": "Two devices can’t use one address. Pick a free one outside the DHCP range."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Who’s who? Match the number to its job.",
+   "p": [
+    [
+     "10.20.30.40",
+     "Private address"
+    ],
+    [
+     "8.8.8.8",
+     "Public address"
+    ],
+    [
+     "127.0.0.1",
+     "The PC itself"
+    ],
+    [
+     "255.255.255.0",
+     "Subnet mask"
+    ]
+   ],
+   "w": "One look at the first number tells you a lot."
+  },
+  {
+   "k": "swipe",
+   "q": "172.31.9.9 is a private address.",
+   "a": true,
+   "w": "That private range runs from 172.16 to 172.31, so it just fits."
+  }
+ ]
+}

@@ -1,0 +1,498 @@
+{
+ "id": "core1-2.8-tools-long",
+ "of": "core1-2.8-tools",
+ "exam": 1,
+ "s": "2.8",
+ "title": "The network tool bag",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "pov"
+  },
+  "a": {
+   "type": "pov"
+  },
+  "g": {
+   "type": "guess",
+   "h": "Is this cable broken?",
+   "a": 0,
+   "w": "It checks every wire",
+   "items": [
+    {
+     "t": "Cable tester",
+     "icon": "@cabletest"
+    },
+    {
+     "t": "Wi-Fi analyzer",
+     "icon": "@wifiscan"
+    }
+   ]
+  },
+  "b": {
+   "type": "pov"
+  },
+  "panel": {
+   "type": "choose",
+   "h": "Now the patch panel end",
+   "a": 1,
+   "items": [
+    {
+     "t": "Crimper",
+     "icon": "@crimper"
+    },
+    {
+     "t": "Punchdown tool",
+     "icon": "@punchtool"
+    },
+    {
+     "t": "Loopback plug",
+     "icon": "@loopback"
+    }
+   ]
+  },
+  "c": {
+   "type": "swipe",
+   "h": "Also useful",
+   "items": [
+    {
+     "t": "Wi-Fi analyzer",
+     "icon": "@wifiscan",
+     "d": "Shows signals and busy channels",
+     "tag": "Good ears",
+     "stamp": "USEFUL"
+    },
+    {
+     "t": "Network tap",
+     "icon": "@nettap",
+     "d": "Copies the traffic to study it",
+     "tag": "Nosy",
+     "stamp": "USEFUL"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Nothing comes back",
+   "a": 2,
+   "items": [
+    {
+     "t": "The cable in the wall",
+     "icon": "@utp"
+    },
+    {
+     "t": "The patch panel",
+     "icon": "@tidyrack"
+    },
+    {
+     "t": "The PC’s own port",
+     "icon": "@nic"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Crimp plugs, punch jacks",
+     "icon": "@punchtool"
+    },
+    {
+     "t": "Lost cable? Toner probe",
+     "icon": "@tonerprobe"
+    },
+    {
+     "t": "Loopback tests the port",
+     "icon": "@loopback"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "It’s eleven at night. One desk in this clinic is offline, and it opens at seven.",
+   "shots": [
+    {
+     "bg": "bglobby",
+     "z": [
+      1.05,
+      1.25
+     ]
+    },
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "offlinepc",
+       "x": 540,
+       "y": 1330,
+       "h": 580,
+       "in": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "I start at the PC. This loopback plug sends the port’s signal straight back.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "loopback",
+       "x": 540,
+       "y": 1330,
+       "h": 540,
+       "in": "up"
+      }
+     ],
+     "tag": "Loopback plug"
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "It came back, so the port is fine. The next suspect is the cable.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "walljack",
+       "x": 540,
+       "y": 1330,
+       "h": 520,
+       "in": "r"
+      }
+     ],
+     "tag": "Port: okay"
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "But which cable? There are two hundred in here, and not one label.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.3
+     ],
+     "who": [
+      {
+       "p": "cablemess",
+       "x": 540,
+       "y": 1330,
+       "h": 580,
+       "in": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "I unplug the cable, and put a tone on it at the desk. Never do that on live gear.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "pip-tech",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "l"
+      }
+     ],
+     "tag": "Unplug it first"
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "Now the probe. It beeps when it’s close to the right cable. Beep! Got you.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.25,
+      1.4
+     ],
+     "who": [
+      {
+       "p": "tonerprobe",
+       "x": 540,
+       "y": 1330,
+       "h": 580,
+       "in": "up"
+      }
+     ],
+     "tag": "Toner probe"
+    }
+   ]
+  },
+  {
+   "s": "g",
+   "x": "Is this cable broken inside? Cable tester, or Wi-Fi analyzer?",
+   "wait": 2
+  },
+  {
+   "s": "g",
+   "x": "The cable tester. It checks all eight wires, one by one. Here, one is dead."
+  },
+  {
+   "s": "g",
+   "x": "It also catches wires that are in the wrong order."
+  },
+  {
+   "s": "b",
+   "x": "So, a new cable. The stripper takes off the jacket, but not the colors inside.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "stripper",
+       "x": 540,
+       "y": 1330,
+       "h": 580,
+       "in": "up"
+      }
+     ],
+     "tag": "Cable stripper"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "Eight colored wires. I put them in the same order at both ends.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "utp",
+       "x": 540,
+       "y": 1330,
+       "h": 540,
+       "in": "r"
+      }
+     ],
+     "tag": "Same order"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "For a cable with a plug, I use the crimper. It presses the plug onto the wires.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "crimper",
+       "x": 540,
+       "y": 1330,
+       "h": 580,
+       "in": "up"
+      }
+     ],
+     "tag": "Crimper"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "The wall jack gets no plug. The punchdown tool pushes each wire into its slot.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.3,
+      1.15
+     ],
+     "who": [
+      {
+       "p": "punchtool",
+       "x": 540,
+       "y": 1330,
+       "h": 580,
+       "in": "l"
+      }
+     ],
+     "tag": "Punchdown tool"
+    }
+   ]
+  },
+  {
+   "s": "panel",
+   "x": "The other end goes into the patch panel. Which tool do I grab?",
+   "wait": 2.5
+  },
+  {
+   "s": "panel",
+   "x": "The punchdown tool again. Jacks and patch panels get punched, and plugs get crimped."
+  },
+  {
+   "s": "c",
+   "x": "The doctors say the Wi-Fi is slow. An analyzer shows signals and busy channels.",
+   "show": 1
+  },
+  {
+   "s": "c",
+   "x": "So I move our access point to a quieter channel. Easy.",
+   "show": 1
+  },
+  {
+   "s": "c",
+   "x": "And this is a network tap. It copies the traffic, so we can study it later.",
+   "show": 2
+  },
+  {
+   "s": "trap",
+   "x": "One more desk. I plug in the loopback plug, and nothing comes back. What’s broken?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "The PC’s own port. The plug sits right in the PC, so the wall cable isn’t even used."
+  },
+  {
+   "s": "end",
+   "x": "Strip it, crimp it, punch it, test it. It’s seven o’clock, and everyone’s online."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Tool",
+   "Use it to"
+  ],
+  "r": [
+   [
+    "Cable stripper",
+    "Take the outer jacket off a cable"
+   ],
+   [
+    "Crimper",
+    "Press an RJ45 plug onto the wires"
+   ],
+   [
+    "Punchdown tool",
+    "Push wires into a wall jack or patch panel"
+   ],
+   [
+    "Cable tester",
+    "Check that every wire connects, in the right order"
+   ],
+   [
+    "Toner probe",
+    "Trace one cable through a wall or bundle"
+   ],
+   [
+    "Wi-Fi analyzer",
+    "See signal strength, channels and nearby networks"
+   ],
+   [
+    "Loopback plug",
+    "Test a port by sending its own signal back"
+   ],
+   [
+    "Network tap",
+    "Copy traffic for monitoring"
+   ]
+  ],
+  "t": [
+   "A toner probe has two parts: one puts a tone on the cable, the other beeps when it’s near.",
+   "Both ends of a normal cable use the same wiring order, T568A or T568B.",
+   "Unplug a cable from live equipment before you put a tone on it.",
+   "A loopback plug tests the port alone. If it fails, don’t blame the cable in the wall.",
+   "Test every new cable before you call the job done."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A home-made cable has two wires swapped by mistake. Which tool shows you that?",
+   "o": [
+    "A network tap",
+    "A toner probe",
+    "A cable tester",
+    "A Wi-Fi analyzer"
+   ],
+   "a": 2,
+   "w": "A cable tester checks every wire, and whether it’s in the right order."
+  },
+  {
+   "q": "Something odd is going on between two offices. The security team wants a copy of the traffic to study. What do you install?",
+   "o": [
+    "A network tap",
+    "A loopback plug",
+    "A crimper",
+    "A punchdown tool"
+   ],
+   "a": 0,
+   "w": "A network tap copies the traffic, so you can look at it later."
+  },
+  {
+   "q": "A café’s Wi-Fi crawls. You want to see which channels the neighbors are using. What do you take out of the bag?",
+   "o": [
+    "A cable stripper",
+    "A cable tester",
+    "A toner probe",
+    "A Wi-Fi analyzer"
+   ],
+   "a": 3,
+   "w": "A Wi-Fi analyzer shows nearby signals and how busy each channel is."
+  }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "Make a new cable with a plug. Put the steps in order.",
+   "i": [
+    "Strip the jacket",
+    "Line up the eight wires",
+    "Crimp the plug",
+    "Test the cable"
+   ],
+   "w": "You can’t crimp a wire that’s still in its jacket, and you always test at the end."
+  },
+  {
+   "k": "swipe",
+   "q": "A new wall jack needs a crimper.",
+   "a": false,
+   "w": "A wall jack gets punched down. The crimper is for plugs."
+  }
+ ]
+}

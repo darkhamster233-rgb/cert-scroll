@@ -1,0 +1,468 @@
+{
+ "id": "core1-2.5-devices-long",
+ "of": "core1-2.5-devices",
+ "exam": 1,
+ "s": "2.5",
+ "title": "Which box does what",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "story"
+  },
+  "a": {
+   "type": "receipt",
+   "h": "How does it get in?",
+   "top": "SHOPPING LIST",
+   "items": [
+    {
+     "t": "Cable modem",
+     "icon": "@modembox",
+     "d": "For the TV line"
+    },
+    {
+     "t": "DSL modem",
+     "icon": "@phoneline",
+     "d": "For the phone line"
+    },
+    {
+     "t": "ONT",
+     "icon": "@ontbox",
+     "d": "For fiber"
+    }
+   ]
+  },
+  "g": {
+   "type": "guess",
+   "h": "A line made of glass",
+   "a": 1,
+   "w": "Glass means fiber",
+   "items": [
+    {
+     "t": "Cable modem",
+     "icon": "@modembox"
+    },
+    {
+     "t": "ONT",
+     "icon": "@ontbox"
+    }
+   ]
+  },
+  "b": {
+   "type": "receipt",
+   "h": "The main boxes",
+   "top": "SHOPPING LIST",
+   "items": [
+    {
+     "t": "Router",
+     "icon": "@routerbox",
+     "d": "Joins two networks"
+    },
+    {
+     "t": "Firewall",
+     "icon": "@firewall",
+     "d": "Allows or blocks"
+    },
+    {
+     "t": "Patch panel",
+     "icon": "@tidyrack",
+     "d": "Where wall cables end"
+    },
+    {
+     "t": "Switch",
+     "icon": "@switchbox",
+     "d": "Connects the wired devices"
+    }
+   ]
+  },
+  "c": {
+   "type": "receipt",
+   "h": "Which switch? And Wi-Fi",
+   "top": "SHOPPING LIST",
+   "items": [
+    {
+     "t": "Unmanaged switch",
+     "icon": "@switchbox",
+     "d": "Plug in, no settings"
+    },
+    {
+     "t": "Managed switch",
+     "icon": "@vlanports",
+     "d": "VLANs and control"
+    },
+    {
+     "t": "PoE switch",
+     "icon": "@poecam",
+     "d": "Data and power"
+    },
+    {
+     "t": "Access point",
+     "icon": "@apbox",
+     "d": "Wi-Fi for everyone"
+    }
+   ]
+  },
+  "poe": {
+   "type": "choose",
+   "h": "No outlet, no PoE switch",
+   "a": 1,
+   "items": [
+    {
+     "t": "Skip the Wi-Fi",
+     "icon": "@apbox"
+    },
+    {
+     "t": "Add a PoE injector",
+     "icon": "@injector"
+    },
+    {
+     "t": "Use a coax cable",
+     "icon": "@coax"
+    }
+   ]
+  },
+  "race": {
+   "type": "race",
+   "h": "How much power?",
+   "items": [
+    {
+     "t": "802.3af",
+     "d": "15.4 watts",
+     "w": 0.17
+    },
+    {
+     "t": "802.3at",
+     "d": "30 watts",
+     "w": 0.34
+    },
+    {
+     "t": "802.3bt",
+     "d": "90 watts",
+     "w": 1
+    }
+   ]
+  },
+  "nic": {
+   "type": "chalk",
+   "h": "Every card has an ID",
+   "pic": "@nic",
+   "items": [
+    {
+     "t": "NIC: the network card",
+     "size": 84
+    },
+    {
+     "t": "00:1A:2B:3C:4D:5E",
+     "size": 100,
+     "color": "#ffe08a",
+     "d": "MAC address: 12 hex digits",
+     "under": [
+      0,
+      0.46
+     ]
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Who delivers the file?",
+   "a": 0,
+   "items": [
+    {
+     "t": "The switch",
+     "icon": "@switchbox"
+    },
+    {
+     "t": "The modem",
+     "icon": "@modembox"
+    },
+    {
+     "t": "The patch panel",
+     "icon": "@tidyrack"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Switch: inside"
+    },
+    {
+     "t": "Router: to the internet"
+    },
+    {
+     "t": "PoE: power by cable"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "A bookshop opens tomorrow. It has forty cables in the wall, and no internet.",
+   "shots": [
+    {
+     "bg": "bgstreet",
+     "z": [
+      1.05,
+      1.2
+     ]
+    },
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "cablemess",
+       "x": 540,
+       "y": 1330,
+       "h": 580,
+       "in": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "hook",
+   "x": "Pip has one evening and one shopping list. Let’s fill it.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "pip-sign",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "First, how does the internet get in? Over the TV line, you need a cable modem."
+  },
+  {
+   "s": "a",
+   "x": "Over the old phone line, you need a DSL modem."
+  },
+  {
+   "s": "a",
+   "x": "And for fiber, you need an ONT. It turns light into signals for your network cable."
+  },
+  {
+   "s": "g",
+   "x": "The line into this shop is made of glass. Cable modem, or ONT?",
+   "wait": 2
+  },
+  {
+   "s": "g",
+   "x": "The ONT. Glass carries light, and that means fiber."
+  },
+  {
+   "s": "b",
+   "x": "Next, a router. It joins the shop’s network to the internet."
+  },
+  {
+   "s": "b",
+   "x": "A firewall checks the traffic against rules. Allowed, or blocked."
+  },
+  {
+   "s": "b",
+   "x": "Those forty cables? They all end in a patch panel, neat and labeled."
+  },
+  {
+   "s": "b",
+   "x": "Short cables go from there to the switch. It connects all the wired devices."
+  },
+  {
+   "s": "c",
+   "x": "But which switch? An unmanaged one has no settings. Plug it in, and it works."
+  },
+  {
+   "s": "c",
+   "x": "A managed one lets you set up VLANs, control each port, and watch the traffic."
+  },
+  {
+   "s": "c",
+   "x": "A PoE switch also sends power through the network cable."
+  },
+  {
+   "s": "c",
+   "x": "And an access point joins the Wi-Fi devices to the wired network."
+  },
+  {
+   "s": "poe",
+   "x": "The access point hangs on the ceiling. No outlet there, and no PoE switch.",
+   "wait": 2.5
+  },
+  {
+   "s": "poe",
+   "x": "A PoE injector. It adds power to the cable, and you keep the switch you have."
+  },
+  {
+   "s": "race",
+   "x": "How much power? The first standard, 802.3af, gives up to 15.4 watts.",
+   "say": "How much power? The first standard, eight oh two dot three eigh F, gives up to 15 point 4 watts."
+  },
+  {
+   "s": "race",
+   "x": "802.3at, also called PoE plus, gives up to 30.",
+   "say": "eight oh two dot three eigh T, also called P O E plus, gives up to 30."
+  },
+  {
+   "s": "race",
+   "x": "And 802.3bt goes up to 90 watts. Check what your device needs.",
+   "say": "And eight oh two dot three B T goes up to 90 watts. Check what your device needs."
+  },
+  {
+   "s": "nic",
+   "x": "Every device needs a network card, a NIC. It can be built in, or a card like this."
+  },
+  {
+   "s": "nic",
+   "x": "Each one has a MAC address: 12 hex digits. The first half names the maker.",
+   "say": "Each one has a mack address: 12 hex digits. The first half names the maker."
+  },
+  {
+   "s": "trap",
+   "x": "Two PCs, both plugged in here, share a file. Which box sends it to the right one?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "The switch. It learns which MAC address is on which port. No internet needed.",
+   "say": "The switch. It learns which mack address is on which port. No internet needed."
+  },
+  {
+   "s": "end",
+   "x": "Switch inside, router to the internet, and PoE for the ceiling. The shop is open!"
+  }
+ ],
+ "notes": {
+  "c": [
+   "Device",
+   "Job"
+  ],
+  "r": [
+   [
+    "Unmanaged switch",
+    "Plug in and go. No settings"
+   ],
+   [
+    "Managed switch",
+    "VLANs, port settings and monitoring"
+   ],
+   [
+    "Router",
+    "Sends traffic between networks"
+   ],
+   [
+    "Access point",
+    "Connects Wi-Fi devices to the wired network"
+   ],
+   [
+    "Firewall",
+    "Allows or blocks traffic by rules"
+   ],
+   [
+    "Patch panel",
+    "Where the building’s cables end, ready to patch to a switch"
+   ],
+   [
+    "Cable modem",
+    "Internet over the cable TV line"
+   ],
+   [
+    "DSL modem",
+    "Internet over the phone line"
+   ],
+   [
+    "ONT",
+    "Turns the light in a fiber line into Ethernet"
+   ],
+   [
+    "PoE switch",
+    "Powers phones, cameras and access points through the network cable"
+   ],
+   [
+    "PoE injector",
+    "Adds that power when the switch can’t"
+   ],
+   [
+    "Network card (NIC)",
+    "Connects a device to the network. Holds its MAC address"
+   ]
+  ],
+  "t": [
+   "PoE standards, power at the switch: 802.3af up to 15.4 watts, 802.3at (PoE+) up to 30, 802.3bt up to 90.",
+   "A home “router” is usually a router, switch, access point and firewall in one box.",
+   "A MAC address is 48 bits, written as 12 hex digits. The first half names the maker.",
+   "A switch finds devices by MAC address. A router finds networks by IP address."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A ceiling camera needs 25 watts through its network cable. Which is the smallest PoE standard that can do it?",
+   "o": [
+    "802.3af",
+    "802.3at",
+    "802.3bt",
+    "None of them"
+   ],
+   "a": 1,
+   "w": "802.3af stops at 15.4 watts. 802.3at goes up to 30."
+  },
+  {
+   "q": "Sixty wall cables come out in a closet and hang there in a knot. Where should they end, before short cables go to the switch?",
+   "o": [
+    "In the firewall",
+    "In the ONT",
+    "In an access point",
+    "In a patch panel"
+   ],
+   "a": 3,
+   "w": "The patch panel is the neat, labeled end of the cables in the wall."
+  },
+  {
+   "q": "A switch gets data for one PC out of twenty. How does it pick the right port?",
+   "o": [
+    "By the PC’s MAC address",
+    "By the color of the cable",
+    "By asking the modem",
+    "By the PoE standard"
+   ],
+   "a": 0,
+   "w": "The switch learns which MAC address is on which port."
+  }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "Fiber comes in from the street. Put the boxes in order, from the street to a wired PC.",
+   "i": [
+    "ONT",
+    "Router",
+    "Switch",
+    "PC"
+   ],
+   "w": "The ONT brings it in, the router joins the networks, and the switch connects the PC."
+  },
+  {
+   "k": "swipe",
+   "q": "You can set up VLANs on any switch, even one that just plugs in and works.",
+   "a": false,
+   "w": "That’s an unmanaged switch. It has no settings, so no VLANs."
+  }
+ ]
+}

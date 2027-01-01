@@ -1,0 +1,514 @@
+{
+ "id": "core2-2.11-settings",
+ "exam": 2,
+ "s": "2.11",
+ "title": "The browser help desk",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "ticket",
+   "h": "Browser help desk",
+   "waiting": 8,
+   "items": [
+    {
+     "t": "My browser won’t stop!",
+     "icon": "@max-panic"
+    }
+   ]
+  },
+  "a": {
+   "type": "ticket",
+   "h": "Browser help desk",
+   "waiting": 8,
+   "items": [
+    {
+     "t": "Pop-ups everywhere",
+     "icon": "@mal-adware",
+     "d": "Turn on the pop-up blocker"
+    },
+    {
+     "t": "Ads on every page",
+     "icon": "@siren",
+     "d": "Use an ad blocker"
+    },
+    {
+     "t": "One website looks broken",
+     "icon": "@appcrack",
+     "d": "Clear the cache"
+    },
+    {
+     "t": "Shared PC knows Max",
+     "icon": "@b-clean",
+     "d": "Clear the browsing data"
+    }
+   ]
+  },
+  "priv": {
+   "type": "guess",
+   "h": "Private window at work",
+   "a": 1,
+   "w": "Private only on this PC",
+   "items": [
+    {
+     "t": "It’s invisible",
+     "icon": "@b-private"
+    },
+    {
+     "t": "They can see it",
+     "icon": "@nettap"
+    }
+   ]
+  },
+  "b": {
+   "type": "ticket",
+   "h": "Browser help desk",
+   "waiting": 4,
+   "items": [
+    {
+     "t": "Bookmarks missing",
+     "icon": "@cloudfiles",
+     "d": "Sign in and turn on sync"
+    },
+    {
+     "t": "No page opens on this PC",
+     "icon": "@srvweb",
+     "d": "Check the proxy setting"
+    },
+    {
+     "t": "Who sees my lookups?",
+     "icon": "@dnsstreet",
+     "d": "Turn on secure DNS"
+    },
+    {
+     "t": "A game wants the webcam",
+     "icon": "@webcam",
+     "d": "Turn that feature off"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Email on a library PC",
+   "a": 2,
+   "items": [
+    {
+     "t": "Turn on sync",
+     "icon": "@cloudfiles"
+    },
+    {
+     "t": "Save the password",
+     "icon": "@txtnote"
+    },
+    {
+     "t": "Use a private window",
+     "icon": "@b-private"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Broken page? Clear cache"
+    },
+    {
+     "t": "Shared PC? Go private"
+    },
+    {
+     "t": "Private isn’t invisible"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Max clicked one little ad. Now his browser opens a new window every second."
+  },
+  {
+   "s": "a",
+   "x": "Ticket one: windows pop up everywhere. Turn on the pop-up blocker.",
+   "show": 1
+  },
+  {
+   "s": "a",
+   "x": "Ticket two: blinking ads on every page. An ad blocker hides most of them.",
+   "show": 2
+  },
+  {
+   "s": "a",
+   "x": "Ticket three: one website looks broken, but only on this PC. Clear the cache.",
+   "show": 3
+  },
+  {
+   "s": "a",
+   "x": "The cache keeps old pieces of websites. Clear it, and the browser gets fresh ones.",
+   "show": 3
+  },
+  {
+   "s": "a",
+   "x": "Ticket four: a shared PC still knows Max. Clear the history, cookies and passwords.",
+   "show": 4
+  },
+  {
+   "s": "priv",
+   "x": "Max opens a private window at work. Can his boss still see which sites he visits?",
+   "wait": 2.5
+  },
+  {
+   "s": "priv",
+   "x": "Yes, and so can the internet provider. Private mode only keeps this PC from remembering."
+  },
+  {
+   "s": "b",
+   "x": "Ticket five: the new laptop has no bookmarks. Sign in to the browser, and turn on sync.",
+   "show": 1
+  },
+  {
+   "s": "b",
+   "x": "But never sync on a shared PC. Your passwords could move in there, too.",
+   "show": 1
+  },
+  {
+   "s": "b",
+   "x": "Ticket six: no page opens here, but other PCs are fine. Check the proxy setting.",
+   "show": 2
+  },
+  {
+   "s": "b",
+   "x": "A proxy passes your web traffic along. Malware likes to sneak in its own.",
+   "show": 2
+  },
+  {
+   "s": "b",
+   "x": "Ticket seven: who can see the names of sites you look up? Secure DNS encrypts that.",
+   "show": 3
+  },
+  {
+   "s": "b",
+   "x": "Ticket eight: a silly game wants the webcam. Turn off features you don’t need.",
+   "show": 4
+  },
+  {
+   "s": "trap",
+   "x": "Max wants to read his email on a library PC. What’s the best idea?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "A private window. He signs out and closes it, and the PC forgets he was there."
+  },
+  {
+   "s": "end",
+   "x": "All tickets closed. And private mode? It hides you from the PC, not from your boss."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Setting",
+   "What it does"
+  ],
+  "r": [
+   [
+    "Pop-up blocker",
+    "Stops new windows from opening by themselves"
+   ],
+   [
+    "Ad blocker",
+    "Hides most ads on web pages"
+   ],
+   [
+    "Clear cache",
+    "Removes saved pieces of websites. Try it when one site looks broken"
+   ],
+   [
+    "Clear browsing data",
+    "Removes history, cookies and saved passwords"
+   ],
+   [
+    "Private browsing",
+    "This PC won’t remember. Employers and providers can still see traffic"
+   ],
+   [
+    "Sync",
+    "Same bookmarks and passwords on all your devices. Not on shared PCs"
+   ],
+   [
+    "Proxy",
+    "Passes your web traffic along. A wrong one stops every page"
+   ],
+   [
+    "Secure DNS",
+    "Encrypts your lookups of website names"
+   ],
+   [
+    "Features",
+    "Turn off extensions, plug-ins, webcam or location if you don’t need them"
+   ]
+  ],
+  "t": [
+   "Clearing cookies signs you out of websites.",
+   "Some websites use pop-ups for good reasons, like printing a ticket. Allow those sites one by one.",
+   "Secure DNS hides the lookup, but a provider can often still tell which site you connect to."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Lee booked a flight on a hotel’s shared PC, in a normal window. What should he do before he walks away?",
+   "o": [
+    "Sign out and clear the browsing data",
+    "Turn on sync",
+    "Check the proxy setting",
+    "Turn on secure DNS"
+   ],
+   "a": 0,
+   "w": "The next guest shouldn’t find his history, cookies or passwords."
+  },
+  {
+   "q": "After a malware cleanup, one PC can’t open any website. The PC beside it is fine. Which browser setting do you check first?",
+   "o": [
+    "The ad blocker",
+    "The bookmarks",
+    "The proxy",
+    "The pop-up blocker"
+   ],
+   "a": 2,
+   "w": "Malware likes to sneak in its own proxy. When it’s gone, nothing loads."
+  },
+  {
+   "q": "A student uses a private window on a school laptop, on the school’s network. Who may still see the sites?",
+   "o": [
+    "Nobody at all",
+    "Only the next student on that laptop",
+    "Only the student’s friends",
+    "The school"
+   ],
+   "a": 3,
+   "w": "Private mode keeps the PC from remembering. The network can still see."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Solve the tickets! Match the problem to the setting.",
+   "p": [
+    [
+     "One website looks broken",
+     "Clear the cache"
+    ],
+    [
+     "New windows open by themselves",
+     "Pop-up blocker"
+    ],
+    [
+     "Bookmarks are missing on the new laptop",
+     "Sync"
+    ],
+    [
+     "Others can see which names you look up",
+     "Secure DNS"
+    ]
+   ],
+   "w": "Four tickets, four settings."
+  },
+  {
+   "k": "swipe",
+   "q": "Sync is a great idea on a library PC.",
+   "a": false,
+   "w": "Your bookmarks and passwords could end up on a PC that everyone uses."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Four quick browser fixes",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "One click on an ad, and now this browser opens a new window every second.",
+    "scene": {
+     "type": "ticket",
+     "h": "Browser help desk",
+     "waiting": 8,
+     "items": [
+      {
+       "t": "My browser won’t stop!",
+       "icon": "@max-panic"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Block the pop-ups, block the ads, and clear out the old stuff.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Pop-up blocker"
+      },
+      {
+       "t": "Broken page? Cache"
+      },
+      {
+       "t": "Shared PC? Clear it"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the problem to the fix.",
+     "p": [
+      [
+       "New windows everywhere",
+       "Pop-up blocker"
+      ],
+      [
+       "One website looks broken",
+       "Clear the cache"
+      ],
+      [
+       "A shared PC remembers you",
+       "Clear the browsing data"
+      ]
+     ],
+     "w": "Three tickets closed."
+    },
+    {
+     "k": "fill",
+     "q": "Old pieces of websites are kept in the [cache]. Blinking ads are a job for an [ad blocker].",
+     "d": [
+      "webcam",
+      "keyboard"
+     ],
+     "w": "Clear the first, and turn on the second."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Private mode isn’t invisible",
+   "use": [
+    "priv",
+    "trap"
+   ],
+   "hook": {
+    "x": "You open a private window, and feel like a spy. But who can still see you?",
+    "scene": {
+     "type": "hook",
+     "h": "Totally secret?",
+     "items": [
+      {
+       "t": "Private mode",
+       "icon": "@b-private"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Private mode hides you from the PC, not from the network.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "The PC forgets"
+      },
+      {
+       "t": "The network sees"
+      },
+      {
+       "t": "Shared PC? Use it"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "In a private window, your internet provider can’t see which sites you visit.",
+     "a": false,
+     "w": "It still can. Only the PC forgets."
+    },
+    {
+     "k": "fill",
+     "q": "After a private window closes, the [PC] forgets you. Your [boss] may still know where you went.",
+     "d": [
+      "password",
+      "printer"
+     ],
+     "w": "It hides you from the PC, not from the network."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "No page opens. Check this setting",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "Every other PC is online, but this browser won’t open a single page.",
+    "scene": {
+     "type": "hook",
+     "h": "Just this one",
+     "items": [
+      {
+       "t": "No pages",
+       "icon": "@srvweb"
+      },
+      {
+       "t": "Why?",
+       "icon": "@dot-confused"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Sync, proxy, secure DNS, features. Four settings worth knowing.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Sync: own devices"
+      },
+      {
+       "t": "Proxy: check it"
+      },
+      {
+       "t": "Secure DNS: on"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the setting to the job.",
+     "p": [
+      [
+       "Sync",
+       "Brings your bookmarks to a new laptop"
+      ],
+      [
+       "Proxy",
+       "Passes your web traffic along"
+      ],
+      [
+       "Secure DNS",
+       "Encrypts the names you look up"
+      ]
+     ],
+     "w": "Three settings, three jobs."
+    },
+    {
+     "k": "swipe",
+     "q": "A website asks for your webcam, and you don’t need that. You can turn the feature off.",
+     "a": true,
+     "w": "Turn off what you don’t use."
+    }
+   ]
+  }
+ ]
+}
