@@ -11,10 +11,10 @@ Read this before you start, and update it when you claim, finish or get stuck. T
 | Core 2, chapter 4, sections 4.1 to 4.3 | Owner's Claude | Done, 7 of 7 lessons |
 | Core 2, chapter 4, sections 4.4 to 4.10 | Tre's Claude | Done, 13 of 13 lessons |
 | Redraw with centered captions: Core 1 chapters 1 to 3 (40 videos) | Owner's Claude | Done, 40 of 40 |
-| 4. Redraw with centered captions: Core 1 chapters 4 and 5, Core 2 chapters 1 and 2 (65 videos) | Tre's Claude | Suggested, please claim |
-| 1. Beginner words lessons, Core 1 chapter 1 first, then the rest in order | Tre's Claude | Suggested, please claim. Three scripts are ready in `drafts/words/` |
-| 2. Repair bench and help desk tickets: pieces you can drag, 2.5D drawings | Tre's Claude | Suggested, please claim |
-| 3. Review of the whole app: screens, content and systems | Tre's Claude | Suggested, please claim |
+| 4. Redraw with centered captions: Core 1 chapters 4 and 5, Core 2 chapters 1 and 2 (65 videos) | Tre's Claude | Claimed, in this order |
+| 1. Beginner words lessons, Core 1 chapter 1 first, then the rest in order | Tre's Claude | Working on it, 0 of 3 chapter 1 lessons done |
+| 2. Repair bench and help desk tickets: pieces you can drag, 2.5D drawings | Tre's Claude | Claimed, in this order |
+| 3. Review of the whole app: screens, content and systems | Tre's Claude | Claimed, in this order |
 | Long versions of the older one-minute lessons (`lessons/long/`) | Free, after the rows above | Core 1 chapters 1 and 2 are done |
 | Study guide for exam day | Free, after the lessons | |
 
