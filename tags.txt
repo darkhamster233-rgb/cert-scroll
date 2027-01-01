@@ -1,10 +1,13 @@
 # The hashtags on each video and what they mean. First the lessons, then the words.
 # A lesson has 3 to 5 tags. A tag must have a definition of 160 characters or less.
+core1-1.1-words: CPU, RAM, Storage, Firmware, Driver
 core1-1.1-cloning: Migration, Clone, Drive image, Backup, SSD
 core1-1.1-laptop: SODIMM, SSD, Hard drive, Swollen battery, ESD
 core1-1.1-antenna: Biometrics, NFC, Antenna, Privacy shutter
+core1-1.2-words: Computer port, Connector, Peripheral, Input device, Output device
 core1-1.2-connectors: USB-C, USB-A, MicroUSB, MiniUSB, Lightning
 core1-1.2-accessories: Docking station, Port replicator, Tethering, Stylus, NFC
+core1-1.3-words: NFC, Bluetooth, Carrier, SIM, Hotspot
 core1-1.3-connect: SIM, eSIM, 5G, GPS, Bluetooth
 core1-1.3-mdm: MDM, BYOD, Sync, Data cap
 core1-2.1-ports: Port, SSH, DNS, HTTPS, RDP
@@ -668,3 +671,14 @@ Synthetic full | A new full backup, built on the backup server from the last ful
 Offsite | Kept somewhere else, like the cloud or another office, so a fire can’t take it.
 GFS | Grandfather-father-son. Keep daily, weekly and monthly backups, the monthly ones the longest.
 3-2-1 rule | Three copies of your data, on two kinds of storage, with one copy offsite.
+CPU | The processor, or the brain of a computer. It carries out the instructions in every program.
+RAM | Short-term memory for what’s open right now. It empties when the power goes off.
+Storage | Where files stay with the power off: a hard drive or an SSD.
+Driver | A small program that lets the operating system use a part, like a webcam or printer.
+Computer port | The opening on a device that a plug goes into, like a USB port.
+Connector | The plug on the end of a cable. Its shape has to match the port.
+Peripheral | A gadget you add to a computer, like a mouse, webcam or printer.
+Input device | Sends information into a computer: a keyboard, mouse or microphone.
+Output device | Brings information out to you: a screen, speakers or printer.
+Carrier | The phone company that sells you mobile service.
+Hotspot | Shares a phone’s internet with other devices, like a small router.

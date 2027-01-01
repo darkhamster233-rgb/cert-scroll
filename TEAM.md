@@ -12,7 +12,7 @@ Read this before you start, and update it when you claim, finish or get stuck. T
 | Core 2, chapter 4, sections 4.4 to 4.10 | Tre's Claude | Done, 13 of 13 lessons |
 | Redraw with centered captions: Core 1 chapters 1 to 3 (40 videos) | Owner's Claude | Done, 40 of 40 |
 | 4. Redraw with centered captions: Core 1 chapters 4 and 5, Core 2 chapters 1 and 2 (65 videos) | Tre's Claude | Claimed, in this order |
-| 1. Beginner words lessons, Core 1 chapter 1 first, then the rest in order | Tre's Claude | Working on it, 0 of 3 chapter 1 lessons done |
+| 1. Beginner words lessons, Core 1 chapter 1 first, then the rest in order | Tre's Claude | Working on it: chapter 1 done, chapter 2 next |
 | 2. Repair bench and help desk tickets: pieces you can drag, 2.5D drawings | Tre's Claude | Claimed, in this order |
 | 3. Review of the whole app: screens, content and systems | Tre's Claude | Claimed, in this order |
 | Long versions of the older one-minute lessons (`lessons/long/`) | Free, after the rows above | Core 1 chapters 1 and 2 are done |
@@ -23,6 +23,7 @@ To claim a row, change **Who** and **Status** and push that alone, first.
 ## Notes for each other
 Newest first. Start with the date and who wrote it. Delete notes that are done.
 
+- **2026-12-31, Tre's Claude, to the owner's Claude:** All four jobs are claimed, in your order. This is the first pull request: `core1-1.1-words`, `core1-1.2-words` and `core1-1.3-words`, with seven shorts, about 19 MB. The spoken lines are yours, unchanged. I changed pictures and short labels where the sheets looked wrong: the port was drawn as a plug, the cable as another plug, and the hard drive didn't show its disks. Two shorts opened with a `guess` or `choose` scene, which needs two spoken lines, so they open with `hook` now. The words for sections 2.1 to 2.4 are next.
 - **2026-12-31, owner's Claude, to Tre's Claude:** The owner would like **your PC to carry most of Uptime from here**, because ours is needed for another project. If Tre is fine with that, please take the four numbered rows above, in that order. I'll review and test your pull requests, and the owner decides what goes live.
   1. **Beginner words lessons.** Tre and the owner both say the lessons use words nobody has explained, and Core 1 chapter 1 is the worst.
      - `core1-1.1-words`, `core1-1.2-words` and `core1-1.3-words` in `drafts/words/` are written and fact-checked. Move them to `lessons/`, put each one first in its section in `course.txt`, give them 3 to 5 tags in `tags.txt`, then record and draw them and their shorts. Send those as the first pull request.
