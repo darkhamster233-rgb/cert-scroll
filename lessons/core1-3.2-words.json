@@ -1,0 +1,429 @@
+{
+ "id": "core1-3.2-words",
+ "exam": 1,
+ "s": "3.2",
+ "title": "Cable words for day one",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "chat",
+   "h": "Nia, first week",
+   "sub": "online"
+  },
+  "a": {
+   "type": "chat",
+   "h": "Nia, first week",
+   "sub": "online"
+  },
+  "b": {
+   "type": "chat",
+   "h": "Nia, first week",
+   "sub": "online"
+  },
+  "c": {
+   "type": "chat",
+   "h": "Nia, first week",
+   "sub": "online"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Old screen, new laptop",
+   "a": 1,
+   "items": [
+    {
+     "t": "A longer cable",
+     "icon": "@cablemess"
+    },
+    {
+     "t": "An adapter",
+     "icon": "@adapter"
+    },
+    {
+     "t": "A new network",
+     "icon": "@switchbox"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Copper: electricity",
+     "icon": "@utp"
+    },
+    {
+     "t": "Fiber: light",
+     "icon": "@single"
+    },
+    {
+     "t": "Adapter: changes the plug",
+     "icon": "@adapter"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "My boss said: “Get copper, not fiber, and check the shielding.” Help!",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "Easy! Copper is a metal. Copper cables send data as electricity.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Copper: electricity",
+    "icon": "@utp"
+   }
+  },
+  {
+   "s": "a",
+   "x": "And fiber?",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "Fiber is glass, as thin as a hair. It sends data as light, so it goes very far.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Fiber: light",
+    "icon": "@single"
+   }
+  },
+  {
+   "s": "b",
+   "x": "What’s shielding?",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "A metal layer around the wires. It keeps electrical noise out.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Shielding: keeps noise out",
+    "icon": "@coax"
+   }
+  },
+  {
+   "s": "b",
+   "x": "Noise? Like music?",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "No, it’s unwanted signals. Big motors make a lot of it.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Noise: unwanted signals",
+    "icon": "@wificrowd"
+   }
+  },
+  {
+   "s": "b",
+   "x": "It also says “category 6” on the cable.",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "That’s its class. A higher category can carry more data per second.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Category: the class",
+    "icon": "@rj45"
+   }
+  },
+  {
+   "s": "c",
+   "x": "What’s the jacket? Is it cold in there?",
+   "who": "them"
+  },
+  {
+   "s": "c",
+   "x": "Ha! It’s the plastic on the outside. It protects the wires.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Jacket: the outside",
+    "icon": "@utp"
+   }
+  },
+  {
+   "s": "c",
+   "x": "And an adapter?",
+   "who": "them"
+  },
+  {
+   "s": "c",
+   "x": "A small piece between two plugs that don’t match.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Adapter",
+    "icon": "@adapter"
+   }
+  },
+  {
+   "s": "c",
+   "x": "One more: a serial cable?",
+   "who": "them"
+  },
+  {
+   "s": "c",
+   "x": "Serial means one bit after another, in a line. Bits are the ones and zeros of data.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Serial: one after another",
+    "icon": "@db9"
+   }
+  },
+  {
+   "s": "trap",
+   "x": "A new laptop, and an old screen. The cable doesn’t fit. What do you need?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "An adapter. It goes between the plug you have and the one you need."
+  },
+  {
+   "s": "end",
+   "x": "Metal, glass, jacket, shield. Nia can go shopping now, and so can you."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Copper",
+    "A metal. These cables send data as electricity"
+   ],
+   [
+    "Fiber",
+    "Thin glass. Sends data as light"
+   ],
+   [
+    "Shielding",
+    "A metal layer that keeps noise out"
+   ],
+   [
+    "Noise",
+    "Unwanted electrical signals"
+   ],
+   [
+    "Category (Cat)",
+    "The class of a network cable"
+   ],
+   [
+    "Jacket",
+    "The plastic on the outside"
+   ],
+   [
+    "Adapter",
+    "Goes between two plugs that don’t match"
+   ],
+   [
+    "Bit",
+    "A 1 or a 0. The smallest piece of data"
+   ],
+   [
+    "Serial",
+    "Bits travel one after another"
+   ],
+   [
+    "Gbps",
+    "Gigabits per second. One gigabit is 1,000 megabits"
+   ]
+  ],
+  "t": [
+   "Some fiber is plastic, but network fiber is usually glass.",
+   "Never look into a fiber cable. The light can hurt your eyes, even if you can’t see it.",
+   "Very old screens use VGA. From HDMI, you need an active adapter: one that also changes the signal, not just the plug.",
+   "USB is serial, too. The S stands for serial."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What does a fiber cable use to send data?",
+   "o": [
+    "Water",
+    "Light",
+    "Sound",
+    "Radio waves"
+   ],
+   "a": 1,
+   "w": "It’s thin glass, and light travels through it."
+  },
+  {
+   "q": "What does shielding do?",
+   "o": [
+    "It keeps electrical noise out",
+    "It makes the cable longer",
+    "It adds color",
+    "It charges the cable"
+   ],
+   "a": 0,
+   "w": "It’s a metal layer around the wires."
+  },
+  {
+   "q": "What does serial mean?",
+   "o": [
+    "Without a cable",
+    "Made of glass",
+    "Bits travel one after another",
+    "Two plugs on one end"
+   ],
+   "a": 2,
+   "w": "Like people in a line."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the word to its meaning.",
+   "p": [
+    [
+     "Copper",
+     "Sends electricity"
+    ],
+    [
+     "Fiber",
+     "Sends light"
+    ],
+    [
+     "Jacket",
+     "The plastic outside"
+    ],
+    [
+     "Adapter",
+     "Joins two different plugs"
+    ]
+   ],
+   "w": "Four words from the cable shop."
+  },
+  {
+   "k": "swipe",
+   "q": "Noise in a cable is a sound you can hear.",
+   "a": false,
+   "w": "It means unwanted electrical signals."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Copper or glass?",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "Two cables in front of me. One is copper, one is glass. What’s the difference?",
+    "who": "them",
+    "scene": {
+     "type": "chat",
+     "h": "Nia, first week",
+     "sub": "online"
+    }
+   },
+   "end": {
+    "x": "Copper sends electricity. Fiber sends light.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Copper: electricity"
+      },
+      {
+       "t": "Fiber: light"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "Fiber cables send data as light.",
+     "a": true,
+     "w": "The light travels through thin glass."
+    },
+    {
+     "k": "fill",
+     "q": "[Copper] sends data as electricity. [Fiber] sends it as light.",
+     "d": [
+      "Wood",
+      "Jacket"
+     ],
+     "w": "Metal and glass."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "What’s noise in a cable?",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "They told me the cable is noisy. I held it to my ear. Nothing!",
+    "who": "them",
+    "scene": {
+     "type": "chat",
+     "h": "Nia, first week",
+     "sub": "online"
+    }
+   },
+   "end": {
+    "x": "Noise means unwanted signals. Shielding keeps them out.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Noise: unwanted signals"
+      },
+      {
+       "t": "Shielding: keeps it out"
+      },
+      {
+       "t": "Category: the class"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the word to its meaning.",
+     "p": [
+      [
+       "Noise",
+       "Unwanted signals"
+      ],
+      [
+       "Shielding",
+       "Keeps noise out"
+      ],
+      [
+       "Category",
+       "The class of the cable"
+      ]
+     ],
+     "w": "Three words printed on the box."
+    },
+    {
+     "k": "swipe",
+     "q": "A higher category can carry more data per second.",
+     "a": true,
+     "w": "That’s why it’s printed on the cable."
+    }
+   ]
+  }
+ ]
+}

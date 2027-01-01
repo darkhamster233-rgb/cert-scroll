@@ -1,0 +1,462 @@
+{
+ "id": "core1-2.4-words",
+ "exam": 1,
+ "s": "2.4",
+ "title": "Names, mail and tunnels: the words",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Ready for DNS?",
+   "items": [
+    {
+     "t": "Names",
+     "icon": "globe"
+    },
+    {
+     "t": "Numbers",
+     "icon": "@dnshouse"
+    }
+   ]
+  },
+  "a": {
+   "type": "swipe",
+   "h": "Who lives where?",
+   "items": [
+    {
+     "t": "Domain name",
+     "icon": "globe",
+     "d": "A name for people",
+     "tag": "Easy",
+     "stamp": "NAME"
+    },
+    {
+     "t": "DNS",
+     "icon": "@dnsstreet",
+     "d": "Turns names into numbers",
+     "tag": "Helpful",
+     "stamp": "LOOK UP"
+    },
+    {
+     "t": "Record",
+     "icon": "@d-inventory",
+     "d": "One line in the DNS list",
+     "tag": "Tidy",
+     "stamp": "ONE FACT"
+    }
+   ]
+  },
+  "b": {
+   "type": "swipe",
+   "h": "Who sent this?",
+   "items": [
+    {
+     "t": "Spam",
+     "icon": "@spamgate",
+     "d": "Email you never asked for",
+     "tag": "Pushy",
+     "stamp": "JUNK"
+    },
+    {
+     "t": "Spoofing",
+     "icon": "@crook-disguise",
+     "d": "Pretends to be someone",
+     "tag": "Liar",
+     "stamp": "FAKE"
+    },
+    {
+     "t": "Signature",
+     "icon": "@badge",
+     "d": "Shows where it came from",
+     "tag": "Honest",
+     "stamp": "PROOF"
+    }
+   ]
+  },
+  "c": {
+   "type": "swipe",
+   "h": "More words",
+   "items": [
+    {
+     "t": "DHCP",
+     "icon": "@d-welcome",
+     "d": "Hands out addresses",
+     "tag": "Generous",
+     "stamp": "HERE"
+    },
+    {
+     "t": "Lease",
+     "icon": "clock",
+     "d": "Yours, for a while",
+     "tag": "On loan",
+     "stamp": "TIME"
+    },
+    {
+     "t": "Virtual",
+     "icon": "@vminside",
+     "d": "Made with software",
+     "tag": "Flexible",
+     "stamp": "NOT A BOX"
+    },
+    {
+     "t": "Tunnel",
+     "icon": "@vpntunnel",
+     "d": "A private path",
+     "tag": "Secret",
+     "stamp": "VPN"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "It says it’s from your bank",
+   "a": 1,
+   "items": [
+    {
+     "t": "Nothing, it’s safe",
+     "icon": "mail"
+    },
+    {
+     "t": "Maybe spoofed",
+     "icon": "@crook-disguise"
+    },
+    {
+     "t": "A lease",
+     "icon": "clock"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "DNS: names to numbers"
+    },
+    {
+     "t": "Lease: an address on loan"
+    },
+    {
+     "t": "Spoofing: pretending"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "The next lessons are about names, mail and addresses. Meet the words first."
+  },
+  {
+   "s": "a",
+   "x": "A domain name is a website’s name for people, like example.com.",
+   "say": "A domain name is a website’s name for people, like example dot com."
+  },
+  {
+   "s": "a",
+   "x": "Computers want numbers. DNS, the Domain Name System, looks the number up.",
+   "say": "Computers want numbers. D N S, the Domain Name System, looks the number up."
+  },
+  {
+   "s": "a",
+   "x": "A record is one line in the DNS list. One name, one fact about it.",
+   "say": "A record is one line in the D N S list. One name, one fact about it."
+  },
+  {
+   "s": "b",
+   "x": "Spam is email you never asked for. Most of it wants your money."
+  },
+  {
+   "s": "b",
+   "x": "Spoofing means pretending to be someone else. The sender’s name can be faked."
+  },
+  {
+   "s": "b",
+   "x": "A digital signature proves where an email came from, and that nobody changed it."
+  },
+  {
+   "s": "c",
+   "x": "Every device needs an address. DHCP hands them out, like a hotel gives you a room.",
+   "say": "Every device needs an address. D H C P hands them out, like a hotel gives you a room."
+  },
+  {
+   "s": "c",
+   "x": "You don’t own it. You get a lease: it’s yours for a while, and it can be renewed."
+  },
+  {
+   "s": "c",
+   "x": "Virtual means made with software. One real box can act like several."
+  },
+  {
+   "s": "c",
+   "x": "A tunnel is a private path through the internet. It’s scrambled, so others can’t read it."
+  },
+  {
+   "s": "trap",
+   "x": "An email says it’s from your bank. You see the right name. What could still be wrong?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "It may be spoofed. Anyone can write any name there. That’s why mail gets checked."
+  },
+  {
+   "s": "end",
+   "x": "Names, mail, addresses, tunnels. You know the words, so the rest is easy."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Domain name",
+    "A name for people, like example.com"
+   ],
+   [
+    "DNS",
+    "Domain Name System. Turns names into IP addresses"
+   ],
+   [
+    "Record",
+    "One line in the DNS list"
+   ],
+   [
+    "Spam",
+    "Email you never asked for"
+   ],
+   [
+    "Spoofing",
+    "Pretending to be someone else"
+   ],
+   [
+    "Digital signature",
+    "Proves where it came from, and that nobody changed it"
+   ],
+   [
+    "DHCP",
+    "Dynamic Host Configuration Protocol. Hands out addresses"
+   ],
+   [
+    "Lease",
+    "An address on loan, for a set time"
+   ],
+   [
+    "Virtual",
+    "Made with software, not a separate box"
+   ],
+   [
+    "Tunnel",
+    "A private, encrypted path through another network"
+   ],
+   [
+    "VPN",
+    "Virtual private network. It uses a tunnel"
+   ]
+  ],
+  "t": [
+   "A scammer can sign an email, too. So also check the address it came from.",
+   "People on the way can still see that there is a tunnel. And the VPN company opens it at the other end.",
+   "Dynamic means it can change. Static means it stays the same.",
+   "A device normally renews its lease by itself, long before it ends.",
+   "The V in VPN means virtual. You’ll meet VLAN later, and its V means the same."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What does DNS do?",
+   "o": [
+    "Blocks spam",
+    "Turns names into numbers",
+    "Charges your phone",
+    "Makes Wi-Fi faster"
+   ],
+   "a": 1,
+   "w": "People use names, and computers use addresses."
+  },
+  {
+   "q": "What’s a lease in networking?",
+   "o": [
+    "A cable you rent",
+    "A kind of spam",
+    "An address you have for a while",
+    "A password"
+   ],
+   "a": 2,
+   "w": "DHCP hands it out, and it can be renewed."
+  },
+  {
+   "q": "What’s spoofing?",
+   "o": [
+    "Pretending to be someone else",
+    "Sending large files",
+    "Looking up a name",
+    "Renewing an address"
+   ],
+   "a": 0,
+   "w": "The name on an email can be faked."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the word to its meaning.",
+   "p": [
+    [
+     "DNS",
+     "Names to numbers"
+    ],
+    [
+     "DHCP",
+     "Hands out addresses"
+    ],
+    [
+     "Spoofing",
+     "Pretending"
+    ],
+    [
+     "Tunnel",
+     "A private path"
+    ]
+   ],
+   "w": "Four words for the next lessons."
+  },
+  {
+   "k": "swipe",
+   "q": "The sender’s name on an email is always real.",
+   "a": false,
+   "w": "It can be spoofed, so be careful."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Can you trust the sender’s name?",
+   "use": [
+    "b",
+    "trap"
+   ],
+   "hook": {
+    "x": "The email says it’s from your bank. Would you click?",
+    "scene": {
+     "type": "hook",
+     "h": "Your bank?",
+     "items": [
+      {
+       "t": "Real",
+       "icon": "mail"
+      },
+      {
+       "t": "Fake",
+       "icon": "@crook-disguise"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "A name proves nothing. A signature shows where it really came from.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Spam: junk"
+      },
+      {
+       "t": "Spoofing: pretending"
+      },
+      {
+       "t": "Signature: where it’s from"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "Anyone can write a fake sender name on an email.",
+     "a": true,
+     "w": "That’s called spoofing."
+    },
+    {
+     "k": "match",
+     "q": "Match the word to its meaning.",
+     "p": [
+      [
+       "Spam",
+       "You never asked for it"
+      ],
+      [
+       "Spoofing",
+       "Pretends to be someone"
+      ],
+      [
+       "Signature",
+       "Shows where it came from"
+      ]
+     ],
+     "w": "Three words about email."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Your address is only rented",
+   "use": [
+    "c"
+   ],
+   "hook": {
+    "x": "Your laptop has an address right now. But it’s only on loan.",
+    "scene": {
+     "type": "hook",
+     "h": "Whose is it?",
+     "items": [
+      {
+       "t": "Yours?",
+       "icon": "@laptop"
+      },
+      {
+       "t": "On loan?",
+       "icon": "clock"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "DHCP hands it out, the lease says how long.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "DHCP: hands it out"
+      },
+      {
+       "t": "Lease: how long"
+      },
+      {
+       "t": "Tunnel: private path"
+      }
+     ]
+    },
+    "say": "D H C P hands it out, the lease says how long."
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "[DHCP] hands out addresses, and the [lease] says how long you keep one.",
+     "d": [
+      "Spam",
+      "a mouse"
+     ],
+     "w": "Like a room in a hotel."
+    },
+    {
+     "k": "swipe",
+     "q": "Virtual means made with software.",
+     "a": true,
+     "w": "One real box can act like several."
+    }
+   ]
+  }
+ ]
+}

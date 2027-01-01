@@ -1,0 +1,473 @@
+{
+ "id": "core1-3.4-words",
+ "exam": 1,
+ "s": "3.4",
+ "title": "Storage words: how much, how fast?",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "1 TB?",
+   "items": [
+    {
+     "t": "Big?",
+     "icon": "@hdd35"
+    },
+    {
+     "t": "Fast?",
+     "icon": "@ssd"
+    }
+   ]
+  },
+  "a": {
+   "type": "swipe",
+   "h": "How much fits?",
+   "items": [
+    {
+     "t": "Byte",
+     "icon": "@txtnote",
+     "d": "About one letter",
+     "tag": "Tiny",
+     "stamp": "1"
+    },
+    {
+     "t": "Megabyte",
+     "icon": "@pip-phone",
+     "d": "A photo is a few",
+     "tag": "MB",
+     "stamp": "MILLION"
+    },
+    {
+     "t": "Gigabyte",
+     "icon": "@capture",
+     "d": "A film is a few",
+     "tag": "GB",
+     "stamp": "BILLION"
+    },
+    {
+     "t": "Terabyte",
+     "icon": "@raidbay",
+     "d": "A thousand gigabytes",
+     "tag": "TB",
+     "stamp": "HUGE"
+    }
+   ]
+  },
+  "b": {
+   "type": "swipe",
+   "h": "Meet the drives",
+   "items": [
+    {
+     "t": "Internal",
+     "icon": "@oldpc",
+     "d": "Inside the computer",
+     "tag": "Stays",
+     "stamp": "IN"
+    },
+    {
+     "t": "External",
+     "icon": "@flash",
+     "d": "Plugs in from outside",
+     "tag": "Travels",
+     "stamp": "OUT"
+    },
+    {
+     "t": "Interface",
+     "icon": "@sata",
+     "d": "How a drive connects",
+     "tag": "The link",
+     "stamp": "PLUG"
+    },
+    {
+     "t": "Form factor",
+     "icon": "@hdd25",
+     "d": "Its size and shape",
+     "tag": "Must fit",
+     "stamp": "SIZE"
+    }
+   ]
+  },
+  "c": {
+   "type": "swipe",
+   "h": "When a drive breaks",
+   "items": [
+    {
+     "t": "Backup",
+     "icon": "@d-library",
+     "d": "A second copy, kept apart",
+     "tag": "Safe",
+     "stamp": "COPY"
+    },
+    {
+     "t": "Redundant",
+     "icon": "@redundant",
+     "d": "One more than you need",
+     "tag": "Spare",
+     "stamp": "EXTRA"
+    },
+    {
+     "t": "RAID",
+     "icon": "@raidbay",
+     "d": "Drives work as a team",
+     "tag": "Team",
+     "stamp": "TEAM"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "You deleted a file by mistake",
+   "a": 2,
+   "items": [
+    {
+     "t": "RAID brings it back",
+     "icon": "@raidbay"
+    },
+    {
+     "t": "A faster drive",
+     "icon": "@ssd"
+    },
+    {
+     "t": "The backup has it",
+     "icon": "@d-library"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Mega, giga, tera"
+    },
+    {
+     "t": "Interface: how it connects"
+    },
+    {
+     "t": "RAID isn’t a backup"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "The box says one terabyte. Is that big? Is that fast? Let’s read it together."
+  },
+  {
+   "s": "a",
+   "x": "A byte is about one letter of text. Everything on a drive is counted in bytes."
+  },
+  {
+   "s": "a",
+   "x": "A megabyte is about a million bytes. A photo from your phone is a few of those."
+  },
+  {
+   "s": "a",
+   "x": "A gigabyte is about a thousand megabytes. A film is a few gigabytes."
+  },
+  {
+   "s": "a",
+   "x": "A terabyte is about a thousand gigabytes. So yes, one terabyte is a lot."
+  },
+  {
+   "s": "b",
+   "x": "An internal drive lives inside the computer."
+  },
+  {
+   "s": "b",
+   "x": "An external drive plugs in from the outside, so you can take it with you."
+  },
+  {
+   "s": "b",
+   "x": "The interface is how a drive connects to the computer. It also limits the top speed."
+  },
+  {
+   "s": "b",
+   "x": "Form factor means size and shape. A drive has to fit into its place."
+  },
+  {
+   "s": "c",
+   "x": "A backup is a second copy of your files, kept somewhere else."
+  },
+  {
+   "s": "c",
+   "x": "Redundant means you have one more than you need. If one fails, the spare keeps going."
+  },
+  {
+   "s": "c",
+   "x": "RAID means several drives work as a team. Many teams survive one broken drive.",
+   "say": "Raid means several drives work as a team. Many teams survive one broken drive."
+  },
+  {
+   "s": "trap",
+   "x": "You delete a file by mistake. Your PC has RAID, and you have a backup. What saves you?",
+   "wait": 2.5,
+   "say": "You delete a file by mistake. Your P C has raid, and you have a backup. What saves you?"
+  },
+  {
+   "s": "trap",
+   "x": "The backup! RAID deletes it on every drive in the team. A backup still has the old copy.",
+   "say": "The backup! Raid deletes it on every drive in the team. A backup still has the old copy."
+  },
+  {
+   "s": "end",
+   "x": "How much, how it connects, and what saves you. That’s the whole box."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Byte",
+    "8 bits. About one letter of text"
+   ],
+   [
+    "Megabyte (MB)",
+    "About a million bytes"
+   ],
+   [
+    "Gigabyte (GB)",
+    "About a thousand megabytes"
+   ],
+   [
+    "Terabyte (TB)",
+    "About a thousand gigabytes"
+   ],
+   [
+    "Internal",
+    "Inside the computer"
+   ],
+   [
+    "External",
+    "Plugs in from outside"
+   ],
+   [
+    "Interface",
+    "How a drive connects and talks"
+   ],
+   [
+    "Form factor",
+    "Size and shape"
+   ],
+   [
+    "Backup",
+    "A second copy, kept somewhere else"
+   ],
+   [
+    "Redundant",
+    "One more than you need"
+   ],
+   [
+    "RAID",
+    "Redundant array of independent disks: drives in a team. One kind, RAID 0, can’t lose even one drive"
+   ]
+  ],
+  "t": [
+   "Big B means bytes, small b means bits. 1 byte is 8 bits.",
+   "Deleted a file by mistake? Look in the Recycle Bin first. If it’s not there, use the backup.",
+   "Windows counts a little differently, so a 1 TB drive shows up as about 931 GB. Nothing is missing.",
+   "RAID keeps a PC running. A backup brings files back. You want both."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Which one is the biggest?",
+   "o": [
+    "A megabyte",
+    "A byte",
+    "A gigabyte",
+    "A terabyte"
+   ],
+   "a": 3,
+   "w": "It’s about a thousand gigabytes."
+  },
+  {
+   "q": "What is a form factor?",
+   "o": [
+    "The price",
+    "The size and shape",
+    "The speed",
+    "The brand"
+   ],
+   "a": 1,
+   "w": "A drive has to fit into its place."
+  },
+  {
+   "q": "You deleted a file by mistake. What can bring it back?",
+   "o": [
+    "A backup",
+    "RAID",
+    "A faster drive",
+    "A longer cable"
+   ],
+   "a": 0,
+   "w": "RAID deletes it on every drive."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the word to its meaning.",
+   "p": [
+    [
+     "Interface",
+     "How it connects"
+    ],
+    [
+     "Form factor",
+     "Size and shape"
+    ],
+    [
+     "Backup",
+     "A second copy"
+    ],
+    [
+     "Redundant",
+     "One more than you need"
+    ]
+   ],
+   "w": "Four words from the drive box."
+  },
+  {
+   "k": "swipe",
+   "q": "A gigabyte is bigger than a terabyte.",
+   "a": false,
+   "w": "A terabyte is about a thousand gigabytes."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Mega, giga, tera",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "Megabyte, gigabyte, terabyte. Which one is the big one?",
+    "scene": {
+     "type": "hook",
+     "h": "Which is biggest?",
+     "items": [
+      {
+       "t": "Giga",
+       "icon": "@capture"
+      },
+      {
+       "t": "Tera",
+       "icon": "@raidbay"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Each step is about a thousand times bigger.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Mega: photos"
+      },
+      {
+       "t": "Giga: films"
+      },
+      {
+       "t": "Tera: huge"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the size to the example.",
+     "p": [
+      [
+       "Byte",
+       "One letter"
+      ],
+      [
+       "Megabytes",
+       "A photo"
+      ],
+      [
+       "Gigabytes",
+       "A film"
+      ],
+      [
+       "Terabyte",
+       "A thousand gigabytes"
+      ]
+     ],
+     "w": "From tiny to huge."
+    },
+    {
+     "k": "swipe",
+     "q": "A terabyte is about a thousand gigabytes.",
+     "a": true,
+     "w": "Each step is about a thousand times bigger."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "RAID is not a backup",
+   "use": [
+    "c",
+    "trap"
+   ],
+   "hook": {
+    "x": "“I have RAID, so my files are safe.” Are they?",
+    "say": "I have raid, so my files are safe. Are they?",
+    "scene": {
+     "type": "hook",
+     "h": "Safe?",
+     "items": [
+      {
+       "t": "RAID",
+       "icon": "@raidbay"
+      },
+      {
+       "t": "Backup",
+       "icon": "@d-library"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "RAID keeps going. A backup brings files back.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "RAID: a team of drives"
+      },
+      {
+       "t": "Backup: a second copy"
+      }
+     ]
+    },
+    "say": "Raid keeps going. A backup brings files back."
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "RAID can bring back a file you deleted by mistake.",
+     "a": false,
+     "w": "It’s deleted on every drive in the team. A backup still has it."
+    },
+    {
+     "k": "fill",
+     "q": "A [backup] is a second copy. [RAID] is a team of drives.",
+     "d": [
+      "film",
+      "letter"
+     ],
+     "w": "You want both."
+    }
+   ]
+  }
+ ]
+}

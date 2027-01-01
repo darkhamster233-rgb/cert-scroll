@@ -1,0 +1,588 @@
+{
+ "id": "core1-3.7-words",
+ "exam": 1,
+ "s": "3.7",
+ "title": "Printer words before the paper jam",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "story"
+  },
+  "a": {
+   "type": "story"
+  },
+  "b": {
+   "type": "story"
+  },
+  "c": {
+   "type": "story"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "200 pages of text a day",
+   "a": 0,
+   "items": [
+    {
+     "t": "A laser printer",
+     "icon": "@toner"
+    },
+    {
+     "t": "An inkjet printer",
+     "icon": "@cartridges"
+    },
+    {
+     "t": "A receipt printer",
+     "icon": "@receipt"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Ink: wet",
+     "icon": "@cartridges"
+    },
+    {
+     "t": "Toner: dry powder",
+     "icon": "@toner"
+    },
+    {
+     "t": "Queue: who’s next",
+     "icon": "@pr-queue"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Everybody hates the printer. It’s much easier once you speak its language.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "pip-shrug",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Printer words"
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "An inkjet sprays tiny drops of wet ink onto the paper.",
+   "shots": [
+    {
+     "bg": "bgden",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "inkhead",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Inkjet: wet ink"
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "A laser printer uses toner, a fine dry powder. Heat melts it onto the page.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "toner",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Laser: dry powder"
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "Shops use thermal printers. They need no ink. Heat turns special paper dark.",
+   "shots": [
+    {
+     "bg": "bgcafe",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "receipt",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Thermal: only heat"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "A tray holds the paper. Rollers pull in one sheet at a time.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "trays",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Tray: holds paper"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "Duplex means printing on both sides.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "duplex",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Duplex: both sides"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "A cartridge holds the ink or the toner. When it’s empty, you swap it.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "cartridges",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Cartridge: the refill"
+    }
+   ]
+  },
+  {
+   "s": "c",
+   "x": "The driver is the software that lets your computer talk to the printer.",
+   "shots": [
+    {
+     "bg": "bgmeeting",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "d-handshake",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Driver: the translator"
+    }
+   ]
+  },
+  {
+   "s": "c",
+   "x": "Every print waits in the queue, like people at a checkout. First in, first out.",
+   "shots": [
+    {
+     "bg": "bgmailroom",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "pr-queue",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Queue: the line"
+    }
+   ]
+  },
+  {
+   "s": "c",
+   "x": "A scanner goes the other way. It turns paper into a file.",
+   "shots": [
+    {
+     "bg": "bgfiles",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "flatbed",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Scanner: paper to file"
+    }
+   ]
+  },
+  {
+   "s": "c",
+   "x": "One box can do it all: print, scan and copy. That’s a multifunction printer.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "trays",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "All in one box"
+    }
+   ]
+  },
+  {
+   "s": "trap",
+   "x": "An office prints 200 pages of plain text a day. Which printer fits best?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "A laser printer. It’s fast, and a toner cartridge lasts for many pages."
+  },
+  {
+   "s": "end",
+   "x": "Ink is wet, toner is dry, and the queue decides who’s next. You speak printer!"
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Inkjet",
+    "Sprays wet ink"
+   ],
+   [
+    "Laser",
+    "Melts toner powder onto paper"
+   ],
+   [
+    "Toner",
+    "Fine dry powder"
+   ],
+   [
+    "Thermal",
+    "Heat on special paper. Receipts"
+   ],
+   [
+    "Impact",
+    "Pins hit an ink ribbon. For forms with copies"
+   ],
+   [
+    "Tray",
+    "Holds the paper"
+   ],
+   [
+    "Duplex",
+    "Both sides"
+   ],
+   [
+    "Cartridge",
+    "Holds ink or toner"
+   ],
+   [
+    "Driver",
+    "Lets the computer talk to the printer"
+   ],
+   [
+    "Print queue",
+    "The line of waiting prints"
+   ],
+   [
+    "Scanner",
+    "Turns paper into a file"
+   ]
+  ],
+  "t": [
+   "Toner is very fine. Don’t breathe it in. Never use a normal vacuum: you need one made for toner.",
+   "The part that melts the toner is the fuser. It gets hot enough to burn you, so let it cool first.",
+   "A box that prints, scans and copies is called a multifunction printer."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What’s toner?",
+   "o": [
+    "A fine dry powder",
+    "A wet ink",
+    "A kind of paper",
+    "A password"
+   ],
+   "a": 0,
+   "w": "Laser printers melt it onto the page."
+  },
+  {
+   "q": "What does duplex mean?",
+   "o": [
+    "Two printers",
+    "Printing on both sides",
+    "Printing in color",
+    "Very slow"
+   ],
+   "a": 1,
+   "w": "It saves paper."
+  },
+  {
+   "q": "Where do your prints wait for their turn?",
+   "o": [
+    "In the tray",
+    "In the cartridge",
+    "In the queue",
+    "In the scanner"
+   ],
+   "a": 2,
+   "w": "Like people at a checkout."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the printer to what it uses.",
+   "p": [
+    [
+     "Inkjet",
+     "Wet ink"
+    ],
+    [
+     "Laser",
+     "Dry powder"
+    ],
+    [
+     "Thermal",
+     "Only heat"
+    ]
+   ],
+   "w": "Three kinds, three ways to print."
+  },
+  {
+   "k": "swipe",
+   "q": "A scanner turns paper into a file.",
+   "a": true,
+   "w": "It goes the other way around from a printer."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Why don’t receipts need ink?",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "A shop prints receipts all day, and never buys any ink. How?",
+    "shots": [
+     {
+      "bg": "bgcafe",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "who": [
+       {
+        "p": "receipt",
+        "x": 540,
+        "y": 1330,
+        "h": 620,
+        "in": "pop"
+       }
+      ],
+      "tag": "No ink?"
+     }
+    ],
+    "scene": {
+     "type": "story"
+    }
+   },
+   "end": {
+    "x": "Wet ink, dry powder, or only heat. Three ways to print.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Inkjet: wet ink"
+      },
+      {
+       "t": "Laser: dry powder"
+      },
+      {
+       "t": "Thermal: only heat"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the printer to what it uses.",
+     "p": [
+      [
+       "Inkjet",
+       "Wet ink"
+      ],
+      [
+       "Laser",
+       "Dry powder"
+      ],
+      [
+       "Thermal",
+       "Only heat"
+      ]
+     ],
+     "w": "Three ways to print."
+    },
+    {
+     "k": "swipe",
+     "q": "A receipt printer needs a new ink cartridge every week.",
+     "a": false,
+     "w": "It uses heat on special paper."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Where did my print go?",
+   "use": [
+    "c"
+   ],
+   "hook": {
+    "x": "You pressed print. Nothing came out. So where is your page now?",
+    "shots": [
+     {
+      "bg": "bgoffice",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "who": [
+       {
+        "p": "pip-shrug",
+        "x": 540,
+        "y": 1330,
+        "h": 620,
+        "in": "pop"
+       }
+      ],
+      "tag": "Where is it?"
+     }
+    ],
+    "scene": {
+     "type": "story"
+    }
+   },
+   "end": {
+    "x": "Look in the queue. Your page is probably waiting there.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Driver: the translator"
+      },
+      {
+       "t": "Queue: the line"
+      },
+      {
+       "t": "Scanner: paper to file"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "The [driver] lets the computer talk to the printer. Prints wait in the [queue].",
+     "d": [
+      "toner",
+      "receipt"
+     ],
+     "w": "Like people at a checkout."
+    },
+    {
+     "k": "swipe",
+     "q": "In a print queue, the first print in is normally the first one out.",
+     "a": true,
+     "w": "Like a checkout line."
+    }
+   ]
+  }
+ ]
+}

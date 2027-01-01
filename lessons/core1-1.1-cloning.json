@@ -68,6 +68,22 @@
     }
    ]
   },
+  "kind": {
+   "type": "duo",
+   "h": "Two kinds of M.2 drives",
+   "items": [
+    {
+     "t": "SATA",
+     "icon": "@driveslow",
+     "d": "Slower"
+    },
+    {
+     "t": "NVMe",
+     "icon": "@m2",
+     "d": "Much faster"
+    }
+   ]
+  },
   "c": {
    "type": "case",
    "h": "Moving day",
@@ -86,11 +102,24 @@
      "t": "Swap",
      "icon": "@screws",
      "d": "Power off first"
+    }
+   ]
+  },
+  "swap": {
+   "type": "steps",
+   "h": "Swap the drives",
+   "items": [
+    {
+     "t": "2.5-inch drive",
+     "d": "Slides out of its connector"
     },
     {
-     "t": "Test",
-     "icon": "@er-healthy",
-     "d": "Does it all work?"
+     "t": "M.2 stick",
+     "d": "At an angle, then one screw"
+    },
+    {
+     "t": "Start and test",
+     "d": "Programs, files, BitLocker"
     }
    ]
   },
@@ -201,8 +230,20 @@
   },
   {
    "s": "b",
-   "x": "Is BitLocker on? Save the recovery key, then turn it off. Turn it on again after.",
+   "x": "Is BitLocker on? It scrambles the drive. Save the recovery key, then turn it off.",
    "show": 4
+  },
+  {
+   "s": "kind",
+   "x": "M.2 drives come in two kinds. SATA is the slower one.",
+   "show": 1,
+   "say": "M dot 2 drives come in two kinds. SATA is the slower one."
+  },
+  {
+   "s": "kind",
+   "x": "NVMe is much faster. They look alike, so check the guide: a slot may take only one.",
+   "show": 2,
+   "say": "N V M E is much faster. They look alike, so check the guide: a slot may take only one."
   },
   {
    "s": "c",
@@ -225,9 +266,21 @@
    "show": 3
   },
   {
-   "s": "c",
-   "x": "Start it up, and check the programs and the files.",
-   "show": 4
+   "s": "swap",
+   "x": "A 2.5-inch drive slides out of its connector. It often sits in a small metal frame.",
+   "show": 1,
+   "say": "A two and a half inch drive slides out of its connector. It often sits in a small metal frame."
+  },
+  {
+   "s": "swap",
+   "x": "An M.2 stick goes in at an angle. Press it down, and one small screw holds it.",
+   "show": 2,
+   "say": "An M dot 2 stick goes in at an angle. Press it down, and one small screw holds it."
+  },
+  {
+   "s": "swap",
+   "x": "If it starts, check the programs and the files. Then turn BitLocker on again.",
+   "show": 3
   },
   {
    "s": "d",
@@ -236,7 +289,7 @@
   },
   {
    "s": "d",
-   "x": "Check the boot order first, in the UEFI settings. It may still want the old drive."
+   "x": "Check the boot order first. That’s the list of drives it tries, in the UEFI settings."
   },
   {
    "s": "trap",
@@ -246,6 +299,10 @@
   {
    "s": "trap",
    "x": "B. Keep it until you’re sure nothing is missing. Then erase it securely."
+  },
+  {
+   "s": "trap",
+   "x": "Just deleting the files isn’t enough. Use an erase tool, so nobody can bring them back."
   },
   {
    "s": "end",
@@ -278,8 +335,8 @@
    "BitLocker on? Save the recovery key and turn it off before cloning. It can take hours. Turn it on again on the new SSD.",
    "M.2 comes in SATA and NVMe types. Check which one the laptop takes.",
    "Cloning erases whatever was on the new drive. Check which one is which.",
-   "Won’t start? Check the boot order.",
-   "Keep the old drive until everything works. Then erase it securely."
+   "Won’t start? Check the boot order: the list of drives the laptop tries, in the UEFI settings.",
+   "Keep the old drive until everything works. Then use an erase tool. Just deleting files isn’t enough."
   ]
  },
  "quiz": [

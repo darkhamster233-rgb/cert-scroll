@@ -65,6 +65,45 @@
     }
    ]
   },
+  "plug": {
+   "type": "steps",
+   "h": "Set up the dock",
+   "items": [
+    {
+     "t": "Power",
+     "d": "Many docks have their own"
+    },
+    {
+     "t": "One cable",
+     "d": "Usually USB-C"
+    },
+    {
+     "t": "Black screens?",
+     "d": "Can the port send video?"
+    }
+   ]
+  },
+  "sound": {
+   "type": "case",
+   "h": "I hear nothing!",
+   "items": [
+    {
+     "t": "Wrong device?",
+     "icon": "@speaker",
+     "d": "Pick it in the sound settings"
+    },
+    {
+     "t": "No power?",
+     "icon": "@battery",
+     "d": "Wireless ones need charging"
+    },
+    {
+     "t": "Wrong jack?",
+     "icon": "@mic",
+     "d": "Sound out isn’t microphone in"
+    }
+   ]
+  },
   "draw": {
    "type": "ticket",
    "h": "Point and draw",
@@ -133,6 +172,44 @@
     }
    ]
   },
+  "share": {
+   "type": "steps",
+   "h": "Share the phone’s internet",
+   "items": [
+    {
+     "t": "On the phone",
+     "d": "Hotspot on, strong password"
+    },
+    {
+     "t": "On the laptop",
+     "d": "Pick the phone in the Wi-Fi list"
+    },
+    {
+     "t": "Or use a cable",
+     "d": "Turn on USB tethering"
+    },
+    {
+     "t": "Or Bluetooth",
+     "d": "Slower, but saves battery"
+    }
+   ]
+  },
+  "versus": {
+   "type": "duo",
+   "h": "Bluetooth or NFC?",
+   "items": [
+    {
+     "t": "Bluetooth",
+     "icon": "@headset",
+     "d": "Pair once, then it remembers"
+    },
+    {
+     "t": "NFC",
+     "icon": "@tappay",
+     "d": "Just tap"
+    }
+   ]
+  },
   "trap": {
    "type": "choose",
    "h": "The hotspot runs all day. Who pays?",
@@ -178,7 +255,7 @@
   },
   {
    "s": "desk",
-   "x": "Just a few more ports? A port replicator. It’s simpler, and does less."
+   "x": "Only more ports? A port replicator. One plug adds USB and network, but often no charging."
   },
   {
    "s": "desk",
@@ -202,8 +279,38 @@
    "x": "The docking station. A replicator mainly copies common ports."
   },
   {
+   "s": "plug",
+   "x": "Setting one up? First, power. Many docks come with their own power supply.",
+   "show": 1
+  },
+  {
+   "s": "plug",
+   "x": "Next, one cable goes from the dock to the laptop. Usually, that’s USB-C.",
+   "show": 2
+  },
+  {
+   "s": "plug",
+   "x": "The screens stay black? Check that the laptop’s USB-C port can send video.",
+   "show": 3
+  },
+  {
+   "s": "sound",
+   "x": "The headset is silent? Windows may be sending the sound to another device. Pick yours.",
+   "show": 1
+  },
+  {
+   "s": "sound",
+   "x": "A wireless headset has a battery. A wired one usually needs no charging.",
+   "show": 2
+  },
+  {
+   "s": "sound",
+   "x": "With round plugs, check the hole. Sound and microphone can each have their own.",
+   "show": 3
+  },
+  {
    "s": "draw",
-   "x": "No room for a mouse on the plane? Slide a finger on the trackpad."
+   "x": "No room for a mouse on the plane? Use the trackpad. Two fingers scroll the page."
   },
   {
    "s": "draw",
@@ -249,6 +356,36 @@
    "s": "air",
    "x": "It works by USB or Bluetooth. Over Wi-Fi, it’s called a hotspot.",
    "show": 3
+  },
+  {
+   "s": "share",
+   "x": "Here’s how. Turn on the phone’s hotspot, and give it a strong password.",
+   "show": 1
+  },
+  {
+   "s": "share",
+   "x": "On the laptop, open the Wi-Fi list, pick the phone’s name, and type that password.",
+   "show": 2
+  },
+  {
+   "s": "share",
+   "x": "Or use a USB cable, and turn on USB tethering. That needs no Wi-Fi at all.",
+   "show": 3
+  },
+  {
+   "s": "share",
+   "x": "Or share it by Bluetooth. It’s slower, but uses less battery.",
+   "show": 4
+  },
+  {
+   "s": "versus",
+   "x": "Bluetooth headsets must be paired first. After that, they remember each other.",
+   "show": 1
+  },
+  {
+   "s": "versus",
+   "x": "With NFC, you usually just tap. That’s why it’s used for payments and door badges.",
+   "show": 2
   },
   {
    "s": "trap",
@@ -324,7 +461,8 @@
    "Hotspots use the phone’s data plan, so watch the limit.",
    "Stylus not working? Check its battery, its pairing and that it’s made for that screen.",
    "Makers use the words dock and replicator loosely, so check what the product really does.",
-   "A hotspot drains the phone’s battery faster, so plug the phone in."
+   "A hotspot drains the phone’s battery faster, so plug the phone in.",
+   "Trackpad stopped? A key or a setting may have turned it off."
   ]
  },
  "quiz": [

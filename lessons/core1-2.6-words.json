@@ -1,0 +1,438 @@
+{
+ "id": "core1-2.6-words",
+ "exam": 1,
+ "s": "2.6",
+ "title": "What do those numbers mean?",
+ "long": true,
+ "call": [
+  {
+   "n": "Max, at the office",
+   "p": "max-me"
+  },
+  {
+   "n": "Pip, help desk",
+   "p": "pip-headset"
+  }
+ ],
+ "callname": "Help desk",
+ "scenes": {
+  "hook": {
+   "type": "call"
+  },
+  "a": {
+   "type": "call"
+  },
+  "b": {
+   "type": "call"
+  },
+  "c": {
+   "type": "call"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Same address, two companies",
+   "a": 0,
+   "items": [
+    {
+     "t": "That’s fine",
+     "icon": "@pip-relax"
+    },
+    {
+     "t": "One must change",
+     "icon": "@max-panic"
+    },
+    {
+     "t": "The internet breaks",
+     "icon": "@bluescreen"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Private: inside"
+    },
+    {
+     "t": "Public: outside"
+    },
+    {
+     "t": "Gateway: the way out"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Pip, my PC says 192.168.1.20. Is that a phone number?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-me",
+   "say": "Pip, my P C says one ninety-two, dot one sixty-eight, dot one, dot twenty. Is that a phone number?"
+  },
+  {
+   "s": "hook",
+   "x": "Almost! It’s your IP address: four numbers, with dots in between.",
+   "who": "me",
+   "say": "Almost! It’s your I P address: four numbers, with dots in between.",
+   "note": {
+    "t": "IP address: 4 numbers",
+    "icon": "@dnshouse"
+   }
+  },
+  {
+   "s": "a",
+   "x": "Is that my address for the whole world?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-proud"
+  },
+  {
+   "s": "a",
+   "x": "No, it’s private. It only works inside your office, like a room number.",
+   "who": "me",
+   "note": {
+    "t": "Private: a room number",
+    "icon": "@doorkey"
+   }
+  },
+  {
+   "s": "a",
+   "x": "Then how does the internet find us?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-worry"
+  },
+  {
+   "s": "a",
+   "x": "By your public address. The whole office shares it, like a street address.",
+   "who": "me",
+   "note": {
+    "t": "Public: a street address",
+    "icon": "@dnsstreet"
+   }
+  },
+  {
+   "s": "b",
+   "x": "Yesterday my number was different!",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-shock"
+  },
+  {
+   "s": "b",
+   "x": "Then it’s dynamic. That means it can change. Often, your router hands it out.",
+   "who": "me",
+   "note": {
+    "t": "Dynamic: can change",
+    "icon": "@routerbox"
+   }
+  },
+  {
+   "s": "b",
+   "x": "The printer’s number never changes.",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-me"
+  },
+  {
+   "s": "b",
+   "x": "That one’s static. Somebody set it by hand, and it stays.",
+   "who": "me",
+   "note": {
+    "t": "Static: stays the same",
+    "icon": "lock"
+   }
+  },
+  {
+   "s": "c",
+   "x": "What’s a subnet mask? Do I need a costume?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-worry"
+  },
+  {
+   "s": "c",
+   "x": "Ha! It shows which part of the address is the network, and which part is you.",
+   "who": "me",
+   "note": {
+    "t": "Subnet mask: network or you",
+    "icon": "@tenants"
+   }
+  },
+  {
+   "s": "c",
+   "x": "And the default gateway?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-me"
+  },
+  {
+   "s": "c",
+   "x": "The way out. Anything that isn’t in your office goes there. It’s your router.",
+   "who": "me",
+   "note": {
+    "t": "Gateway: the way out",
+    "icon": "@metalgate"
+   }
+  },
+  {
+   "s": "c",
+   "x": "Somebody told me about IPv6. Did I miss five?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-shock",
+   "say": "Somebody told me about I P version six. Did I miss five?"
+  },
+  {
+   "s": "c",
+   "x": "IPv4 is the short kind, and almost all are taken. IPv6 addresses are much longer.",
+   "who": "me",
+   "say": "I P version four is the short kind, and almost all are taken. Version six addresses are much longer.",
+   "note": {
+    "t": "IPv6: longer, newer",
+    "icon": "@d-tag"
+   }
+  },
+  {
+   "s": "trap",
+   "x": "Another company has a PC with the very same private address. Is that a problem?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "No. Private addresses only count inside. Many buildings have a room 20."
+  },
+  {
+   "s": "end",
+   "x": "Room number inside, street address outside. Max finally gets it."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "IP address",
+    "Where a device is on a network"
+   ],
+   [
+    "Private address",
+    "Only works inside your own network"
+   ],
+   [
+    "Public address",
+    "Used on the internet"
+   ],
+   [
+    "Dynamic",
+    "Can change. The router or a server hands it out"
+   ],
+   [
+    "Static",
+    "Set by hand, and it stays"
+   ],
+   [
+    "Subnet",
+    "A part of a network"
+   ],
+   [
+    "Subnet mask",
+    "Shows which part is the network, and which is the device"
+   ],
+   [
+    "Default gateway",
+    "The way out to other networks, often your router"
+   ],
+   [
+    "IPv4",
+    "Four numbers from 0 to 255"
+   ],
+   [
+    "IPv6",
+    "Newer and much longer"
+   ],
+   [
+    "Bit",
+    "A 1 or a 0. An IPv4 address has 32 of them"
+   ]
+  ],
+  "t": [
+   "Each of the four numbers is made of 8 bits. That’s why it never goes above 255.",
+   "192.168 at the start means the address is private. There are two more private groups, in the next lesson.",
+   "Two devices in the same network can’t have the same address. That’s a conflict."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Which address only works inside your own network?",
+   "o": [
+    "A public one",
+    "A web address",
+    "A private one",
+    "An email address"
+   ],
+   "a": 2,
+   "w": "It’s like a room number inside a building."
+  },
+  {
+   "q": "A printer’s address was set by hand and never changes. What kind is it?",
+   "o": [
+    "Static",
+    "Dynamic",
+    "Public",
+    "Broken"
+   ],
+   "a": 0,
+   "w": "Dynamic ones can change."
+  },
+  {
+   "q": "What’s the default gateway?",
+   "o": [
+    "The Wi-Fi password",
+    "The way out of your network",
+    "A kind of cable",
+    "The printer’s number"
+   ],
+   "a": 1,
+   "w": "It’s usually your router."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the word to the building.",
+   "p": [
+    [
+     "Private address",
+     "A room number"
+    ],
+    [
+     "Public address",
+     "The street address"
+    ],
+    [
+     "Default gateway",
+     "The way out"
+    ]
+   ],
+   "w": "An office network works like a building."
+  },
+  {
+   "k": "swipe",
+   "q": "A dynamic address always stays the same.",
+   "a": false,
+   "w": "Dynamic means it can change. Static stays the same."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Is that address public or private?",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "My PC has an address. Can the whole world see it?",
+    "who": "them",
+    "v": "am_michael",
+    "p": "max-me",
+    "say": "My P C has an address. Can the whole world see it?",
+    "scene": {
+     "type": "call"
+    }
+   },
+   "end": {
+    "x": "Private inside, public outside.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Private: a room number"
+      },
+      {
+       "t": "Public: a street address"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the address to the picture.",
+     "p": [
+      [
+       "Private",
+       "A room number"
+      ],
+      [
+       "Public",
+       "The street address"
+      ],
+      [
+       "The internet",
+       "Sees the public one"
+      ]
+     ],
+     "w": "Think of an office building."
+    },
+    {
+     "k": "swipe",
+     "q": "Everyone in an office can share one public address.",
+     "a": true,
+     "w": "Like people who share a street address."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Why did my address change?",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "Somebody changed my number overnight! Was it a hacker?",
+    "who": "them",
+    "v": "am_michael",
+    "p": "max-panic",
+    "scene": {
+     "type": "call"
+    }
+   },
+   "end": {
+    "x": "Dynamic can change. Static stays.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Dynamic: can change"
+      },
+      {
+       "t": "Static: stays"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "A [dynamic] address can change. A [static] one stays the same.",
+     "d": [
+      "paper",
+      "sleepy"
+     ],
+     "w": "Printers often get a static one."
+    },
+    {
+     "k": "swipe",
+     "q": "A changed address means you were hacked.",
+     "a": false,
+     "w": "Dynamic addresses change. That’s normal."
+    }
+   ]
+  }
+ ]
+}

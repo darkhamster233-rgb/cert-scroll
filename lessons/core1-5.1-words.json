@@ -1,0 +1,432 @@
+{
+ "id": "core1-5.1-words",
+ "exam": 1,
+ "s": "5.1",
+ "title": "Repair words: say what’s wrong",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "case",
+   "h": "The case of “it’s broken”",
+   "items": [
+    {
+     "t": "“It’s broken”",
+     "icon": "@d-vague",
+     "d": "That tells us nothing"
+    }
+   ]
+  },
+  "a": {
+   "type": "case",
+   "h": "What do you see?",
+   "items": [
+    {
+     "t": "Symptom",
+     "icon": "@er-sick",
+     "d": "What you can see or hear"
+    },
+    {
+     "t": "Error message",
+     "icon": "@bluescreen",
+     "d": "Words on the screen"
+    },
+    {
+     "t": "Cause",
+     "icon": "@ph-bug",
+     "d": "Why it happens"
+    }
+   ]
+  },
+  "b": {
+   "type": "case",
+   "h": "When does it happen?",
+   "items": [
+    {
+     "t": "Boot",
+     "icon": "@bootkey",
+     "d": "Starting up"
+    },
+    {
+     "t": "POST",
+     "icon": "@pcbeep",
+     "d": "The first self-test"
+    },
+    {
+     "t": "Crash",
+     "icon": "@appcrack",
+     "d": "It stops by itself"
+    },
+    {
+     "t": "Intermittent",
+     "icon": "@wifiscan",
+     "d": "It comes and goes"
+    }
+   ]
+  },
+  "c": {
+   "type": "case",
+   "h": "What do you do?",
+   "items": [
+    {
+     "t": "Troubleshoot",
+     "icon": "@pip-detect",
+     "d": "Find the cause, step by step"
+    },
+    {
+     "t": "Reboot",
+     "icon": "@powerhold",
+     "d": "Start it again"
+    },
+    {
+     "t": "Known-good part",
+     "icon": "@dimm",
+     "d": "Try a part that works"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "The PC is hot, and turns off",
+   "a": 1,
+   "items": [
+    {
+     "t": "The heat",
+     "icon": "@pchot"
+    },
+    {
+     "t": "The fan is full of dust",
+     "icon": "@dustsink"
+    },
+    {
+     "t": "Turning off",
+     "icon": "@blankmon"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Symptom: what you see",
+     "icon": "@er-sick"
+    },
+    {
+     "t": "Cause: why",
+     "icon": "@ph-bug"
+    },
+    {
+     "t": "Intermittent: now and then",
+     "icon": "@wifiscan"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "“My computer is broken.” A detective can’t work with that. We need better words."
+  },
+  {
+   "s": "a",
+   "x": "A symptom is what you can see or hear. Like a cough at the doctor’s."
+  },
+  {
+   "s": "a",
+   "x": "An error message is a symptom, too. Write it down, word for word."
+  },
+  {
+   "s": "a",
+   "x": "The cause is why it happens. That’s what we’re looking for."
+  },
+  {
+   "s": "b",
+   "x": "Boot means starting up, from the power button until you can sign in."
+  },
+  {
+   "s": "b",
+   "x": "The first step is POST, the power-on self-test. The PC checks its own parts.",
+   "say": "The first step is post, the power-on self-test. The P C checks its own parts."
+  },
+  {
+   "s": "b",
+   "x": "A crash is when a program or the whole PC stops by itself.",
+   "say": "A crash is when a program or the whole P C stops by itself."
+  },
+  {
+   "s": "b",
+   "x": "Intermittent means it comes and goes. Those are the hardest cases."
+  },
+  {
+   "s": "c",
+   "x": "To troubleshoot is to find the cause, step by step, and fix it."
+  },
+  {
+   "s": "c",
+   "x": "To reboot is to start it again. It sounds silly, but it solves a lot."
+  },
+  {
+   "s": "c",
+   "x": "Or you try a known-good part, one you’re sure is working, and see what changes."
+  },
+  {
+   "s": "trap",
+   "x": "A PC gets hot and turns off. You unplug it and look inside. What started it all?",
+   "wait": 2.5,
+   "say": "A P C gets hot and turns off. You unplug it and look inside. What started it all?"
+  },
+  {
+   "s": "trap",
+   "x": "A fan full of dust. The heat and turning off are symptoms. The dust started it all."
+  },
+  {
+   "s": "end",
+   "x": "What do you see, when does it happen, and why? That’s how every repair starts."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Symptom",
+    "What you can see, hear or smell"
+   ],
+   [
+    "Error message",
+    "What the screen tells you"
+   ],
+   [
+    "Cause",
+    "Why it happens"
+   ],
+   [
+    "Boot",
+    "Starting up"
+   ],
+   [
+    "POST",
+    "Power-on self-test. The first check of the parts"
+   ],
+   [
+    "Crash",
+    "Stops by itself"
+   ],
+   [
+    "Freeze",
+    "Still on, but nothing moves"
+   ],
+   [
+    "Intermittent",
+    "It comes and goes"
+   ],
+   [
+    "Troubleshoot",
+    "Find the cause, step by step"
+   ],
+   [
+    "Reboot",
+    "Turn it off and on again"
+   ],
+   [
+    "Known-good part",
+    "A part you’re sure is working"
+   ]
+  ],
+  "t": [
+   "Save your work before you reboot, if you can.",
+   "Good questions: When did it start? What changed? Does it happen every time?",
+   "Change one thing at a time. If you change three, you won’t know what helped."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What is a symptom?",
+   "o": [
+    "The reason for a problem",
+    "A spare part",
+    "What you can see or hear",
+    "A password"
+   ],
+   "a": 2,
+   "w": "The reason is the cause."
+  },
+  {
+   "q": "What does intermittent mean?",
+   "o": [
+    "It happens all the time",
+    "It comes and goes",
+    "It’s very loud",
+    "It’s fixed"
+   ],
+   "a": 1,
+   "w": "Those are the hardest problems to find."
+  },
+  {
+   "q": "What does POST do?",
+   "o": [
+    "Checks the PC’s parts at the start",
+    "Sends a letter",
+    "Saves your files",
+    "Cleans the fan"
+   ],
+   "a": 0,
+   "w": "It’s short for power-on self-test."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the word to its meaning.",
+   "p": [
+    [
+     "Symptom",
+     "What you see"
+    ],
+    [
+     "Cause",
+     "Why it happens"
+    ],
+    [
+     "Boot",
+     "Starting up"
+    ],
+    [
+     "Crash",
+     "It stops by itself"
+    ]
+   ],
+   "w": "Four words for every repair."
+  },
+  {
+   "k": "swipe",
+   "q": "“The screen is black” is a cause.",
+   "a": false,
+   "w": "It’s a symptom. The cause is why the screen is black."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "“It’s broken” doesn’t help",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "“My computer is broken.” Imagine you say that to a doctor: “I’m broken.”",
+    "scene": {
+     "type": "case",
+     "h": "What’s wrong?",
+     "items": [
+      {
+       "t": "“I’m broken”",
+       "icon": "@er-sick",
+       "d": "Tell me more!"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Say what you see, and we’ll find out why.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Symptom: what you see"
+      },
+      {
+       "t": "Cause: why"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "A [symptom] is what you see. The [cause] is why it happens.",
+     "d": [
+      "password",
+      "cable"
+     ],
+     "w": "Like at the doctor’s."
+    },
+    {
+     "k": "swipe",
+     "q": "An error message is a symptom.",
+     "a": true,
+     "w": "Write it down, word for word."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Four words for a PC that won’t behave",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "Does it crash? Does it boot? Is it intermittent? Learn four words in half a minute.",
+    "scene": {
+     "type": "case",
+     "h": "When does it happen?",
+     "items": [
+      {
+       "t": "A strange PC",
+       "icon": "@pcbeep",
+       "d": "Something’s wrong"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Now you can say when it happens.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Boot: starting up"
+      },
+      {
+       "t": "POST: self-test"
+      },
+      {
+       "t": "Crash: it stops"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the word to its meaning.",
+     "p": [
+      [
+       "Boot",
+       "Starting up"
+      ],
+      [
+       "POST",
+       "The first self-test"
+      ],
+      [
+       "Crash",
+       "Stops by itself"
+      ],
+      [
+       "Intermittent",
+       "Comes and goes"
+      ]
+     ],
+     "w": "Four words about when."
+    },
+    {
+     "k": "swipe",
+     "q": "An intermittent problem happens all the time.",
+     "a": false,
+     "w": "It comes and goes."
+    }
+   ]
+  }
+ ]
+}

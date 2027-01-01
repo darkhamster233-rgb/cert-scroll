@@ -10,12 +10,19 @@ core1-1.2-accessories: Docking station, Port replicator, Tethering, Stylus, NFC
 core1-1.3-words: NFC, Bluetooth, Carrier, SIM, Hotspot
 core1-1.3-connect: SIM, eSIM, 5G, GPS, Bluetooth
 core1-1.3-mdm: MDM, BYOD, Sync, Data cap
+core1-2.1-words: Client, Server, Packet, IP address, Protocol
 core1-2.1-ports: Port, SSH, DNS, HTTPS, RDP
+core1-2.2-words: Wi-Fi band, Channel, Interference, SSID, Mbps
 core1-2.2-wireless: 2.4 GHz, 5 GHz, 6 GHz, NFC, RFID
+core1-2.3-words: Service, Log, Authentication, Authorization, Legacy system
 core1-2.3-services: AAA, Syslog, Proxy, Load balancer, SCADA
+core1-2.4-words: Domain name, DNS, Spam, Lease, Tunnel
 core1-2.4-dhcp: DHCP, Lease, IP address, Reservation
+core1-2.5-words: Ethernet, NIC, Router, Modem, ISP
 core1-2.5-devices: Switch, Router, Access point, PoE, ONT
+core1-2.6-words: Private IP, Public IP, Static IP, Dynamic IP, Default gateway
 core1-2.6-addresses: Private IP, Public IP, APIPA, Loopback, Subnet mask
+core1-2.7-words: Bandwidth, Latency, Download, Upload, Line of sight
 core1-2.7-internet: Fiber, DSL, WISP, LAN, WAN
 core1-2.8-tools: Crimper, Punchdown tool, Toner probe, Loopback plug, Network tap
 core1-2.1-tcpudp: TCP, UDP, FTP, NetBIOS, SMB
@@ -25,29 +32,37 @@ core1-2.4-dns: DNS, A record, CNAME, MX record, TXT record
 core1-2.4-spam: SPF, DKIM, DMARC, Spoofing
 core1-2.4-vlan: VLAN, VPN, Switch, Router
 core1-2.6-ipv6: IPv6, Link-local, APIPA, DHCP
+core1-3.1-words: Pixel, Resolution, Refresh rate, Backlight, Contrast
 core1-3.1-panels: IPS, TN, VA, OLED, Digitizer
 core1-3.1-specs: Resolution, Pixel density, Refresh rate, Color gamut
+core1-3.2-words: Copper cable, Shielding, Adapter, Bit
 core1-3.2-copper: Cat 6a, Plenum, STP, RJ45, T568B
 core1-3.2-fiber: Single-mode, Multimode, ST, SC, LC
 core1-3.2-video: DisplayPort, HDMI, DVI, VGA, USB-C
 core1-3.2-peripheral: USB 3.0, SATA, Molex, DB9, Thunderbolt
 core1-3.3-ram: DIMM, SODIMM, DDR5, ECC, Dual channel
+core1-3.4-words: Byte, Gigabyte, Interface, Form factor, Backup
 core1-3.4-hdd: RPM, 2.5-inch, 3.5-inch, Optical drive
 core1-3.4-ssd: NVMe, M.2, mSATA, SAS, PCIe
 core1-3.4-raid: RAID, Striping, Mirroring, Parity, Backup
+core1-3.5-words: Motherboard, Socket, Slot, Graphics card, Heat sink
 core1-3.5-boards: ATX, Mini-ITX, PCIe, Header
 core1-3.5-cpu: Socket, x64, ARM, Core, Virtualization
 core1-3.5-bios: UEFI, Secure Boot, TPM, HSM, Boot order
 core1-3.5-cards: Capture card, NIC, Heat sink, Thermal paste
+core1-3.6-words: Voltage, Current, Watt, AC and DC
 core1-3.6-psu: PSU, Wattage, 80 Plus, Modular, Redundant PSU
+core1-3.7-words: Inkjet, Toner, Duplex, Print queue, Driver
 core1-3.7-setup: PCL, PostScript, Firmware, Duplex, Orientation
 core1-3.7-sharing: Print server, Badging, Audit log, ADF, SMB
 core1-3.8-laser: Toner, Fuser, Maintenance kit, Calibration
 core1-3.8-printers: Inkjet, Printhead, Thermal printer, Impact printer, Multipart paper
+core1-4.1-words: Virtual machine, Guest, Hypervisor, Cloud, Data center
 core1-4.1-vms: Virtual machine, Sandbox, Cross-platform, Legacy software, Snapshot
 core1-4.1-hypervisors: Hypervisor, Type 1, Type 2, Container, VDI
 core1-4.2-models: Private cloud, Hybrid cloud, IaaS, PaaS, SaaS
 core1-4.2-traits: Elasticity, Egress, Metered use, Multitenancy, Availability
+core1-5.1-words: Symptom, Boot, Crash, Intermittent, Troubleshoot
 core1-5.1-boot: POST, Stop code, Reseat, CMOS battery
 core1-5.1-running: Task Manager, Capacitor, Overheating, PSU
 core1-5.2-drives: S.M.A.R.T., IOPS, Bad sector, Boot order, Backup
@@ -60,6 +75,7 @@ core1-5.5-wireless: Interference, Limited connectivity, 2.4 GHz, 5 GHz, APIPA
 core1-5.5-slow: Latency, Jitter, VoIP, QoS, Port flapping
 core1-5.6-quality: Drum, Printer driver, Toner, Fuser, Orientation
 core1-5.6-paper: Paper jam, Pickup roller, Print spooler, Print queue
+core2-1.1-words: Operating system, File, Path, File extension, Compatibility
 core2-1.1-os: Linux, Chrome OS, Android, End of life, Compatibility
 core2-1.1-filesystems: NTFS, FAT32, exFAT, ext4, APFS
 core2-1.2-boot: PXE, Multiboot, Boot order, Partition
@@ -70,6 +86,7 @@ core2-1.3-win11: TPM, UEFI, Secure Boot, In-place upgrade, Clean install
 core2-1.4-taskmgr: Task Manager, Process, Service, Startup apps
 core2-1.4-consoles: MMC, Event Viewer, Device Manager, Disk Management, Task Scheduler
 core2-1.4-tools: msinfo32, resmon, msconfig, Registry, Defragment
+core2-1.5-words: Command line, Command, Prompt, Output, Administrator
 core2-1.5-commands: ipconfig, ping, sfc, chkdsk, gpupdate
 core2-1.5-files: robocopy, net use, netstat, whoami
 core2-1.6-panel: Control Panel, File extension, Hidden file, Internet Options
@@ -94,6 +111,7 @@ core2-2.5-weak: Unpatched, End of life, BYOD, MDM
 core2-2.6-removal: Quarantine, System Restore, Safe mode, Reimage
 core2-2.7-passwords: Password manager, Encryption at rest, PII, BIOS password
 core2-2.7-accounts: Least privilege, Lockout, Timeout, AutoRun
+core2-2.1-words: Vulnerability, Threat, Risk, Patch, Permission
 core2-2.1-building: Bollard, Vestibule, Magnetometer, Tailgating, Motion sensor
 core2-2.1-badges: Biometrics, Smart card, Key fob, Retina scan
 core2-2.1-logical: Least privilege, Zero Trust, ACL, SSO, DLP
@@ -119,6 +137,7 @@ core2-4.6-licenses: EULA, DRM, Open source, NDA, AUP
 core2-4.6-data: PII, PCI DSS, HIPAA, Data retention, Compliance
 core2-4.7-professional: Business casual, Jargon, Active listening, Discretion
 core2-4.7-difficult: De-escalation, Open-ended question, Discretion, Follow-up
+core2-4.8-words: Script, Variable, Loop, Condition, Comment
 core2-4.8-types: Script, Batch file, PowerShell, Shell script, Python
 core2-4.8-uses: Script, Automation, Mapped drive, Loop, Malware
 core2-4.9-remote: VPN, SSH, RDP, VNC, RMM
@@ -334,7 +353,7 @@ UDP | User Datagram Protocol. Sends without checking. Fast, so it’s good for c
 FTP | File Transfer Protocol. Moves files on TCP ports 20 and 21. It isn’t encrypted.
 NetBIOS | An old Windows way to find names and share files on a local network. Ports 137 to 139.
 802.11ax | Wi-Fi 6. Works well in crowded places, with a top speed of 9.6 Gbps on paper.
-Channel | A slice of a Wi-Fi band. Networks nearby should use channels that don’t overlap.
+Channel | A lane inside a Wi-Fi band. Networks nearby should use lanes that don’t overlap.
 Channel width | How much of the band one channel uses. Wider is faster, but clashes more.
 Wi-Fi 6E | Wi-Fi 6 with the extra 6 GHz band, which has more room and fewer old devices.
 NTP | Network Time Protocol. Keeps the clocks on a network in step. UDP port 123.
@@ -682,3 +701,66 @@ Input device | Sends information into a computer: a keyboard, mouse or microphon
 Output device | Brings information out to you: a screen, speakers or printer.
 Carrier | The phone company that sells you mobile service.
 Hotspot | Shares a phone’s internet with other devices, like a small router.
+Client | The device or program that asks for something, like your laptop asking for a web page.
+Server | A computer or program that answers other computers, like the one a website lives on.
+Packet | A small piece of data with an address on it. Files and pages travel as many packets.
+Protocol | A set of rules both sides follow, so they understand each other.
+Wi-Fi band | The group of radio waves Wi-Fi uses: 2.4, 5 or 6 GHz. Low reaches far, high is fast.
+Mbps | Megabits per second: how much data gets through each second.
+Log | A diary a computer keeps: what happened, and when.
+Authentication | Proving who you are, with a password, a code or your face.
+Authorization | What you’re allowed to do, once the system knows who you are.
+Legacy system | An old system that’s still in use, because people need it.
+Domain name | A website’s name for people, like example.com.
+Spam | Email you never asked for.
+Tunnel | A private, encrypted path through another network, like the internet.
+Ethernet | The standard for networks with cables.
+Modem | Turns the signal from the street line into one your router can use.
+ISP | Internet service provider. The company that sells you the internet.
+Dynamic IP | An IP address that’s handed out, and can change.
+Default gateway | The way out of your network, usually your router.
+Bandwidth | How much data fits through a connection at once, like a wide road.
+Download | Data that comes to you, like a film you watch.
+Upload | Data that goes away from you, like a photo you post.
+Line of sight | A clear view between two antennas, with nothing in between.
+Pixel | One tiny dot of the picture on a screen.
+Backlight | The light behind a panel that doesn’t make its own.
+Contrast | The difference between the darkest and brightest part of a picture.
+Copper cable | A cable with metal wires. It sends data as electricity.
+Shielding | A metal layer in a cable that keeps electrical noise out.
+Adapter | A small piece between two plugs that don’t match.
+Bit | A 1 or a 0. The smallest piece of data.
+Byte | 8 bits. About one letter of text.
+Gigabyte | About a thousand megabytes. A film is a few of them.
+Interface | How a part, like a drive, connects and talks to the computer.
+Form factor | The size and shape of a part, so you know it fits.
+Motherboard | The big board inside a computer. Every part plugs into it.
+Slot | A long, thin opening on a motherboard, for cards or memory.
+Graphics card | An expansion card that draws the picture for your screen.
+Voltage | The pressure of electricity, counted in volts.
+Current | How much electricity flows, counted in amps.
+Watt | How we count power. Volts times amps.
+AC and DC | AC comes from the wall. DC is what computer parts need.
+Guest | A virtual machine and its system. It uses the host’s CPU and memory.
+Cloud | Computers in a data center that you use over the internet.
+Data center | A building full of servers.
+Symptom | What you can see, hear or smell when something is wrong.
+Boot | Starting up, from the power button until you can sign in.
+Crash | When a program or a whole computer stops by itself.
+Intermittent | It comes and goes, so it’s hard to find.
+Troubleshoot | Find the cause of a problem step by step, and fix it.
+Operating system | The main software on a device. It runs everything else, like Windows or macOS.
+File | One thing you saved, like a photo or a letter.
+Path | The way to a file: the drive, the folders, and its name.
+Command line | A window where you type commands, and the computer answers with text.
+Command | A word the computer knows. You type it and press Enter.
+Prompt | The sign that the command line is ready for you, like C:\>
+Output | What a command writes back.
+Vulnerability | A weak spot that somebody could use, like an open window.
+Threat | Somebody or something that could do harm.
+Risk | How likely something bad is, and how bad it would be.
+Patch | An update that closes a weak spot.
+Permission | What you may open or change.
+Variable | A named box in a script that keeps a value, like a name or a number.
+Condition | A part of a script that checks if something is true, and then decides.
+Comment | A note for people inside a script. The computer skips it.

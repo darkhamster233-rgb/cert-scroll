@@ -80,6 +80,27 @@
     }
    ]
   },
+  "two": {
+   "type": "case",
+   "h": "Before you close the lid",
+   "items": [
+    {
+     "t": "Two wires",
+     "icon": "@wificard",
+     "d": "Each has its own spot"
+    },
+    {
+     "t": "Bluetooth, too",
+     "icon": "@headset",
+     "d": "It often shares the antennas"
+    },
+    {
+     "t": "Same path as before",
+     "icon": "@laptop",
+     "d": "Not pinched, not across metal"
+    }
+   ]
+  },
   "cam": {
    "type": "choose",
    "h": "The camera shows only black",
@@ -96,6 +117,28 @@
     {
      "t": "Erase the whole laptop",
      "icon": "@corrupt"
+    }
+   ]
+  },
+  "lens": {
+   "type": "steps",
+   "h": "Still no picture?",
+   "items": [
+    {
+     "t": "Device Manager",
+     "d": "Is the camera listed?"
+    },
+    {
+     "t": "UEFI settings",
+     "d": "Some laptops can turn it off"
+    },
+    {
+     "t": "The cable",
+     "d": "It runs through the hinge"
+    },
+    {
+     "t": "A new camera",
+     "d": "Small part, thin cable"
     }
    ]
   },
@@ -144,6 +187,32 @@
      "d": "Reads a badge, often in the palm rest",
      "tag": "Close talker",
      "stamp": "TAP"
+    }
+   ]
+  },
+  "how": {
+   "type": "case",
+   "h": "How do they know you?",
+   "items": [
+    {
+     "t": "A saved pattern",
+     "icon": "@finger",
+     "d": "Dry finger, clean reader"
+    },
+    {
+     "t": "Infrared light",
+     "icon": "@facescan",
+     "d": "Works in the dark"
+    },
+    {
+     "t": "Near-field",
+     "icon": "@nfcbadge",
+     "d": "A few centimeters"
+    },
+    {
+     "t": "A PIN",
+     "icon": "lock",
+     "d": "Your way in if it breaks"
     }
    ]
   },
@@ -224,6 +293,21 @@
    "x": "They clip onto the wireless card. One popped off here, so press it back on gently."
   },
   {
+   "s": "two",
+   "x": "Most cards have two antenna wires, main and auxiliary. Each clips onto its own spot.",
+   "show": 1
+  },
+  {
+   "s": "two",
+   "x": "Bluetooth often shares those antennas. So a loose wire can hurt your headset, too.",
+   "show": 2
+  },
+  {
+   "s": "two",
+   "x": "Put the wires back in the same path. Near metal, or pinched, the signal gets weaker.",
+   "show": 3
+  },
+  {
    "s": "cam",
    "x": "Wi-Fi solved. Now the black picture. What’s the first thing to try?",
    "wait": 2.5
@@ -234,7 +318,27 @@
   },
   {
    "s": "cam",
-   "x": "Still black? Check if the app may use the camera. Then check the cable."
+   "x": "Still black? Check if the app may use the camera."
+  },
+  {
+   "s": "lens",
+   "x": "Still nothing? Open Device Manager. It lists the parts that Windows can see.",
+   "show": 1
+  },
+  {
+   "s": "lens",
+   "x": "No camera in the list? On some laptops, it can be turned off in the UEFI settings.",
+   "show": 2
+  },
+  {
+   "s": "lens",
+   "x": "Or its cable came loose. It usually runs from the lid, through the hinge.",
+   "show": 3
+  },
+  {
+   "s": "lens",
+   "x": "Broken? The camera is a small part in the lid. Unplug it, and fit a matching camera.",
+   "show": 4
   },
   {
    "s": "mic",
@@ -259,6 +363,26 @@
   {
    "s": "bio",
    "x": "An NFC scanner is different. It reads a work badge, held very close."
+  },
+  {
+   "s": "how",
+   "x": "The fingerprint reader saves a pattern of your finger. Wet or dirty? It may say no.",
+   "show": 1
+  },
+  {
+   "s": "how",
+   "x": "Many face cameras use infrared light. You can’t see it, but it works in the dark.",
+   "show": 2
+  },
+  {
+   "s": "how",
+   "x": "NFC means near-field communication. Near is the point: a few centimeters.",
+   "show": 3
+  },
+  {
+   "s": "how",
+   "x": "And always set up a PIN. When a sensor breaks, that’s still your way in.",
+   "show": 4
   },
   {
    "s": "trap",
@@ -294,7 +418,7 @@
    [
     "Webcam",
     "Top edge of the screen",
-    "Check the privacy shutter, then app permissions, then the cable"
+    "Check the privacy shutter, app permissions, Device Manager, then the cable"
    ],
    [
     "Microphone",
