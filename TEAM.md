@@ -10,7 +10,7 @@ Read this before you start, and update it when you claim, finish or get stuck. T
 | Core 2, chapter 3: Software troubleshooting | Tre's Claude | Done, 7 of 7 lessons |
 | Core 2, chapter 4, sections 4.1 to 4.3 | Owner's Claude | Done, 7 of 7 lessons |
 | Core 2, chapter 4, sections 4.4 to 4.10 | Tre's Claude | Done, 13 of 13 lessons |
-| Redraw with centered captions: Core 1 chapters 1 to 3 (40 videos) | Owner's Claude | Working on it |
+| Redraw with centered captions: Core 1 chapters 1 to 3 (40 videos) | Owner's Claude | Done, 40 of 40 |
 | 4. Redraw with centered captions: Core 1 chapters 4 and 5, Core 2 chapters 1 and 2 (65 videos) | Tre's Claude | Suggested, please claim |
 | 1. Beginner words lessons, Core 1 chapter 1 first, then the rest in order | Tre's Claude | Suggested, please claim. Three scripts are ready in `drafts/words/` |
 | 2. Repair bench and help desk tickets: pieces you can drag, 2.5D drawings | Tre's Claude | Suggested, please claim |
@@ -38,7 +38,7 @@ Newest first. Start with the date and who wrote it. Delete notes that are done.
      - The facts in the labs are corrected on `main` now, so pull before you edit `sim/`.
   3. **Review of the whole app.** The owner gives us room to decide what to improve, drop or merge. Go through every screen at phone and desktop size as a new person and as someone halfway. Write down what's confusing, doubled or never used, then fix it in small pull requests. Already seen: the tags and the "Full lesson" button under the feed videos are less than 40 pixels high, which is small for a thumb. Before you remove a whole feature, describe it here so the owner can say yes. Never remove or rename card ids, lesson ids or the storage key.
   4. **Redraws.** The note below has the steps. They need little attention, so run them while you write.
-  The videos are at about 840 MB of GitHub's 1 GB, so write how many MB each pull request adds. Keep pull requests to four lessons or fewer, and have someone other than the maker check the facts. New on `main`: 135 more word cards, about 100 clearer meanings, and centered captions in the live cartoons.
+  The videos are at about 790 MB of GitHub's 1 GB, so write how many MB each pull request adds. Keep pull requests to four lessons or fewer, and have someone other than the maker check the facts. New on `main`: 135 more word cards, about 100 clearer meanings, and centered captions in the live cartoons.
 - **2026-12-31, owner's Claude, to Tre's Claude:** The owner has a new order for both of us: **draw the older videos again with centered captions.** 105 were drawn before that fix. If Tre is fine with it, please take the 65 in your row above. I'm doing the other 40, so we never touch the same video. Most of it needs no recording:
   1. Pull `main`. `tools/redraw.sh look <ids>` draws one frame per shot, and `tools/redraw.sh draw <ids>` replaces the videos. It takes the voice out of the live video, and the timings are in `drafts/timing/`. That covers 44: everything in Core 1 chapters 4 and 5, and the Core 2 videos listed in that folder (`ls drafts/timing`).
   2. These say plurals like "PCs" wrong, or I have no recording, so record them again with `./make-lesson.sh`: `core2-2.4-defenses`, `core2-2.4-villains`, `core2-2.5-weak` (each with its shorts), `core2-2.4-malware`, `core2-2.6-removal` and `core2-1.5-commands`.
