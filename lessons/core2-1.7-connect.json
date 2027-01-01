@@ -1,0 +1,656 @@
+{
+ "id": "core2-1.7-connect",
+ "exam": 2,
+ "s": "1.7",
+ "title": "Connecting a Windows PC",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "pov"
+  },
+  "a": {
+   "type": "pov"
+  },
+  "b": {
+   "type": "pov"
+  },
+  "c": {
+   "type": "pov"
+  },
+  "d": {
+   "type": "pov"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Café Wi-Fi: which one?",
+   "a": 1,
+   "items": [
+    {
+     "t": "Private",
+     "icon": "@community"
+    },
+    {
+     "t": "Public",
+     "icon": "@k-chain"
+    },
+    {
+     "t": "It doesn’t matter",
+     "icon": "@pip-shrug"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Most PCs: automatic"
+    },
+    {
+     "t": "Café: public"
+    },
+    {
+     "t": "App blocked: exception"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Max opens a second shop today. Four ways to connect, and one hour. Let’s go.",
+   "shots": [
+    {
+     "bg": "bgstreet",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "max-run",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "One hour left"
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "The front desk gets a cable. Wired is steady, and it usually just works.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "rj45",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Wired"
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "The tablet by the window gets Wi-Fi. Pick the name, type the password.",
+   "shots": [
+    {
+     "bg": "bgcafe",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "wificard",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Wireless"
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "Max’s laptop has WWAN. That’s mobile data, like a phone, for the road.",
+   "shots": [
+    {
+     "bg": "bgstreet",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "celltower",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "WWAN: mobile data"
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "And a VPN, so he can reach the first shop’s files through a safe tunnel.",
+   "shots": [
+    {
+     "bg": "bgstreet",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "vpntunnel",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "VPN"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "Most PCs get their address by themselves. That’s called dynamic.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "nic",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Dynamic: automatic"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "The office server needs one that never changes. So I type it in. That’s static.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "srvdata",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Static: typed in"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "Four boxes: IP address, subnet mask, gateway and DNS. One typo can cut it off.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "pip-tech",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "IP, mask, gateway, DNS"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "The gateway is the way out to the internet. DNS turns names into addresses.",
+   "shots": [
+    {
+     "bg": "bgstreet",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "routerbox",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Gateway and DNS"
+    }
+   ]
+  },
+  {
+   "s": "c",
+   "x": "Is this network public or private? The shop is ours, so I set it to private.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "pip-shrug",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Private: PCs you trust"
+    }
+   ]
+  },
+  {
+   "s": "c",
+   "x": "Other PCs can’t reach the stock app. The firewall blocks them, and that’s its job.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "firewall",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Blocked"
+    }
+   ]
+  },
+  {
+   "s": "c",
+   "x": "I don’t turn the firewall off! I add an exception, just for that app.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "guardman",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "One exception"
+    }
+   ]
+  },
+  {
+   "s": "d",
+   "x": "His head office uses a proxy, a go-between for web pages. I type in its address.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "srvweb",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Proxy"
+    }
+   ]
+  },
+  {
+   "s": "d",
+   "x": "Mobile data is metered, so Windows uses less. I can set a phone hotspot to that, too.",
+   "shots": [
+    {
+     "bg": "bgstreet",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "hotspot",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Metered: saves data"
+    }
+   ]
+  },
+  {
+   "s": "trap",
+   "x": "Max works in a café. Should that network be private or public?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Public. That hides his PC from the strangers at the next table."
+  },
+  {
+   "s": "end",
+   "x": "59 minutes. The shop is online. And Max has locked himself out of it."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Setting",
+   "When"
+  ],
+  "r": [
+   [
+    "Wired",
+    "Desks. Steady, usually works by itself"
+   ],
+   [
+    "Wireless",
+    "Laptops and tablets"
+   ],
+   [
+    "WWAN",
+    "Mobile data on the road"
+   ],
+   [
+    "VPN",
+    "A safe tunnel to the office"
+   ],
+   [
+    "Dynamic",
+    "The address comes by itself, from DHCP"
+   ],
+   [
+    "Static",
+    "You type it in. For servers and printers"
+   ],
+   [
+    "IP, mask, gateway, DNS",
+    "The four things to type for a static address"
+   ],
+   [
+    "Private",
+    "Networks you trust"
+   ],
+   [
+    "Public",
+    "Cafés, hotels. Hides your PC"
+   ],
+   [
+    "Firewall exception",
+    "Lets one app through"
+   ],
+   [
+    "Proxy",
+    "A go-between for web traffic"
+   ],
+   [
+    "Metered",
+    "Uses less data in the background. Mobile data is metered already"
+   ]
+  ],
+  "t": [
+   "Windows 11 treats a new Wi-Fi network as public. You can change it in Settings.",
+   "A wrong gateway: the local network works, but the internet doesn’t.",
+   "A wrong DNS server: addresses work, but names don’t.",
+   "Be careful with static addresses. Two devices with the same one cause trouble."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "One trusted app is blocked by the Windows firewall. What’s the best fix?",
+   "o": [
+    "Turn the firewall off",
+    "Add an exception for the app",
+    "Set the network to metered",
+    "Use a static address"
+   ],
+   "a": 1,
+   "w": "The app works, and the PC stays protected."
+  },
+  {
+   "q": "A laptop is on a phone’s hotspot with a small data limit. Which setting helps?",
+   "o": [
+    "Metered connection",
+    "Private network",
+    "Static address",
+    "Proxy"
+   ],
+   "a": 0,
+   "w": "Windows then uses less data in the background."
+  },
+  {
+   "q": "You’re typing in a static address. Which setting is the way out to the internet?",
+   "o": [
+    "Subnet mask",
+    "DNS",
+    "Gateway",
+    "VPN"
+   ],
+   "a": 2,
+   "w": "DNS turns names into addresses. The gateway is the way out."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the place to the connection.",
+   "p": [
+    [
+     "A front desk",
+     "Wired"
+    ],
+    [
+     "A laptop on the road",
+     "WWAN"
+    ],
+    [
+     "Files at another shop",
+     "VPN"
+    ],
+    [
+     "A tablet by the window",
+     "Wi-Fi"
+    ]
+   ],
+   "w": "Every place has its best way online."
+  },
+  {
+   "k": "swipe",
+   "q": "In a café, choose the private network setting.",
+   "a": false,
+   "w": "Choose public. It hides your PC from strangers."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "One typo, no internet",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "Most PCs get an address by themselves. This one needs you to type it.",
+    "shots": [
+     {
+      "bg": "bgcloset",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "who": [
+       {
+        "p": "srvdata",
+        "x": 540,
+        "y": 1330,
+        "h": 620,
+        "in": "pop"
+       }
+      ],
+      "tag": "No internet"
+     }
+    ],
+    "scene": {
+     "type": "pov"
+    }
+   },
+   "end": {
+    "x": "Automatic for most. Typed in for servers, and typed in carefully.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Dynamic: by itself"
+      },
+      {
+       "t": "Static: typed in"
+      },
+      {
+       "t": "Four boxes, no typos"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "A static address is typed in, and stays the same.",
+     "a": true,
+     "w": "That’s why servers have one."
+    },
+    {
+     "k": "fill",
+     "q": "The [gateway] is the way out to the internet. [DNS] turns names into addresses.",
+     "d": [
+      "firewall",
+      "battery"
+     ],
+     "w": "Both have to be right."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Don’t turn off the firewall",
+   "use": [
+    "c"
+   ],
+   "hook": {
+    "x": "An app won’t connect, and someone says: just turn the firewall off.",
+    "shots": [
+     {
+      "bg": "bgoffice",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "who": [
+       {
+        "p": "firewall",
+        "x": 540,
+        "y": 1330,
+        "h": 620,
+        "in": "pop"
+       }
+      ],
+      "tag": "Blocked"
+     }
+    ],
+    "scene": {
+     "type": "pov"
+    }
+   },
+   "end": {
+    "x": "One app gets through. Everything else stays out.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Private: PCs you trust"
+      },
+      {
+       "t": "Blocked app? Exception"
+      },
+      {
+       "t": "Firewall stays on"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "The best way to help one blocked app is to turn off the firewall.",
+     "a": false,
+     "w": "Add an exception for just that app."
+    },
+    {
+     "k": "fill",
+     "q": "For a trusted app, add an [exception] to the [firewall].",
+     "d": [
+      "printer",
+      "new screen"
+     ],
+     "w": "The rest stays protected."
+    }
+   ]
+  }
+ ]
+}

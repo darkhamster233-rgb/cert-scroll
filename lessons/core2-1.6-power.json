@@ -1,0 +1,388 @@
+{
+ "id": "core2-1.6-power",
+ "exam": 2,
+ "s": "1.6",
+ "title": "Power options",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "er"
+  },
+  "a": {
+   "type": "er"
+  },
+  "b": {
+   "type": "er"
+  },
+  "c": {
+   "type": "er"
+  },
+  "d": {
+   "type": "er"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "In a bag until Monday",
+   "a": 1,
+   "items": [
+    {
+     "t": "Leave it running",
+     "icon": "@fancable"
+    },
+    {
+     "t": "Hibernate",
+     "icon": "@ssd25"
+    },
+    {
+     "t": "Sleep",
+     "icon": "@battery"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Short break: sleep"
+    },
+    {
+     "t": "Long break: hibernate"
+    },
+    {
+     "t": "Mouse drops? USB setting"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "A laptop rolls in. It went to bed full, and woke up empty. What drained it?",
+   "p": "er-sick",
+   "vit": "bad",
+   "num": "2%",
+   "t": "Empty overnight"
+  },
+  {
+   "s": "a",
+   "x": "It was asleep. Sleep keeps your work in memory, and memory needs a little power.",
+   "p": "dimm",
+   "vit": "bad",
+   "num": "Sleep",
+   "t": "Sleep",
+   "d": "Fast, but uses power"
+  },
+  {
+   "s": "a",
+   "x": "Newer laptops use Modern Standby. They wake like a phone, and can still get email.",
+   "p": "laptop",
+   "vit": "bad",
+   "num": "Standby",
+   "t": "Modern Standby",
+   "d": "Wakes in a moment"
+  },
+  {
+   "s": "a",
+   "x": "The cure is hibernate. It saves your work to the drive, and turns off completely.",
+   "p": "ssd25",
+   "vit": "ok",
+   "num": "Hibernate",
+   "t": "Hibernate",
+   "d": "Slower, but no power"
+  },
+  {
+   "s": "b",
+   "x": "Next patient! It falls asleep every time the lid closes, even on a big screen.",
+   "p": "er-stuck",
+   "vit": "bad",
+   "num": "Lid",
+   "t": "The lid",
+   "d": "Choose what closing does"
+  },
+  {
+   "s": "b",
+   "x": "Choose what closing the lid does: nothing, sleep, hibernate or shut down.",
+   "p": "k-switches",
+   "vit": "ok",
+   "num": "Set",
+   "t": "Your choice",
+   "d": "Battery and plugged in"
+  },
+  {
+   "s": "b",
+   "x": "Too slow, or empty too soon? Pick a power plan, like Balanced or Power saver.",
+   "p": "drivegauge",
+   "vit": "ok",
+   "num": "Plan",
+   "t": "Power plans",
+   "d": "Speed or battery"
+  },
+  {
+   "s": "c",
+   "x": "This one was shut down every night, but a driver problem never goes away.",
+   "p": "er-sick",
+   "vit": "bad",
+   "num": "Again?",
+   "t": "Shut down, still odd"
+  },
+  {
+   "s": "c",
+   "x": "That’s Fast Startup. Shutting down saves part of Windows, so it starts quicker.",
+   "p": "fast",
+   "vit": "bad",
+   "num": "Fast",
+   "t": "Fast Startup",
+   "d": "Not a completely fresh start"
+  },
+  {
+   "s": "c",
+   "x": "Choose Restart instead. That starts Windows completely fresh.",
+   "p": "er-healthy",
+   "vit": "ok",
+   "num": "Fresh",
+   "t": "Restart",
+   "d": "A truly fresh start"
+  },
+  {
+   "s": "d",
+   "x": "Last one. The USB mouse stops after a short break, then comes back.",
+   "p": "er-usb",
+   "vit": "bad",
+   "num": "Mouse",
+   "t": "It comes and goes"
+  },
+  {
+   "s": "d",
+   "x": "USB selective suspend turns off quiet USB devices to save power. Turn it off to test.",
+   "p": "usba",
+   "vit": "ok",
+   "num": "Found!",
+   "t": "USB selective suspend",
+   "d": "Saves power, can cause drops"
+  },
+  {
+   "s": "trap",
+   "x": "Your laptop goes in a bag from Friday to Monday. Sleep, hibernate or keep running?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Hibernate. It uses almost no battery, and your work is right there on Monday."
+  },
+  {
+   "s": "end",
+   "x": "Every patient goes home. And the laptop goes to bed, properly."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Option",
+   "What it does"
+  ],
+  "r": [
+   [
+    "Sleep",
+    "Keeps work in memory. Wakes fast, uses a little power"
+   ],
+   [
+    "Modern Standby",
+    "Newer kind of sleep. Wakes like a phone"
+   ],
+   [
+    "Hibernate",
+    "Saves work to the drive and turns off"
+   ],
+   [
+    "Power plan",
+    "Balanced, Power saver or High performance"
+   ],
+   [
+    "Lid",
+    "Nothing, sleep, hibernate or shut down"
+   ],
+   [
+    "Fast Startup",
+    "Saves part of Windows at shutdown, to start quicker"
+   ],
+   [
+    "USB selective suspend",
+    "Turns off USB devices that aren’t doing anything"
+   ]
+  ],
+  "t": [
+   "Hibernate may be missing from the menu. You can add it in Power Options.",
+   "Restart always starts Windows fresh, even with Fast Startup on.",
+   "You can set the lid separately for battery and plugged in.",
+   "Lid, power plans and USB selective suspend are in Control Panel, Power Options.",
+   "USB selective suspend is under Change plan settings, then Advanced. Some laptops don’t show it.",
+   "Only see Balanced? Many newer laptops use Power mode in Settings instead."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You won’t use your laptop for three days, but want your work still open. What fits best?",
+   "o": [
+    "Sleep",
+    "Hibernate",
+    "A new power plan",
+    "Fast Startup"
+   ],
+   "a": 1,
+   "w": "It saves your work to the drive and uses no battery."
+  },
+  {
+   "q": "A PC is shut down every night, but an odd driver problem stays. What do you try?",
+   "o": [
+    "Close the lid",
+    "Choose Restart",
+    "Pick Power saver",
+    "Use sleep"
+   ],
+   "a": 1,
+   "w": "With Fast Startup on, Restart gives a completely fresh start. Shut down doesn’t."
+  },
+  {
+   "q": "A USB mouse drops out after short breaks. Which setting do you check?",
+   "o": [
+    "The lid setting",
+    "Hibernate",
+    "USB selective suspend",
+    "The screen brightness"
+   ],
+   "a": 2,
+   "w": "It turns off quiet USB devices to save power."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the option to what it does.",
+   "p": [
+    [
+     "Sleep",
+     "Work stays in memory"
+    ],
+    [
+     "Hibernate",
+     "Work goes to the drive"
+    ],
+    [
+     "Fast Startup",
+     "Saves part of Windows at shutdown"
+    ],
+    [
+     "USB selective suspend",
+     "Turns off quiet USB devices"
+    ]
+   ],
+   "w": "Four options, four very different nights."
+  },
+  {
+   "k": "swipe",
+   "q": "A sleeping laptop uses no power at all.",
+   "a": false,
+   "w": "It uses a little, because memory needs power."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Empty overnight",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "Full at bedtime, empty at breakfast. What is your laptop doing all night?",
+    "p": "er-sick",
+    "vit": "bad",
+    "num": "2%",
+    "t": "Empty overnight",
+    "scene": {
+     "type": "er"
+    }
+   },
+   "end": {
+    "x": "Sleep for a coffee, hibernate for a weekend.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Sleep: memory"
+      },
+      {
+       "t": "Hibernate: drive"
+      },
+      {
+       "t": "Short or long break?"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "Hibernate saves your work to the drive.",
+     "a": true,
+     "w": "So the laptop can turn off completely."
+    },
+    {
+     "k": "fill",
+     "q": "[Sleep] keeps your work in memory, and [hibernate] saves it to the drive.",
+     "d": [
+      "the lid",
+      "the mouse"
+     ],
+     "w": "One needs a little power, the other needs none."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Shut down isn’t always fresh",
+   "use": [
+    "c"
+   ],
+   "hook": {
+    "x": "You turned it off and on again. So why is the problem still there?",
+    "p": "er-stuck",
+    "vit": "bad",
+    "num": "Again?",
+    "t": "Still broken",
+    "scene": {
+     "type": "er"
+    }
+   },
+   "end": {
+    "x": "Turn it off and on again? Use Restart.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Shut down: not all fresh"
+      },
+      {
+       "t": "Restart: all fresh"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "With Fast Startup on, Restart still starts Windows completely fresh.",
+     "a": true,
+     "w": "That’s why support asks for a restart."
+    },
+    {
+     "k": "fill",
+     "q": "[Fast Startup] saves part of Windows, so choose [Restart] for a fresh start.",
+     "d": [
+      "the lid",
+      "Sleep"
+     ],
+     "w": "Shutting down isn’t always enough."
+    }
+   ]
+  }
+ ]
+}

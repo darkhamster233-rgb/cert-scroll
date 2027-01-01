@@ -1,0 +1,477 @@
+{
+ "id": "core2-1.6-settings",
+ "exam": 2,
+ "s": "1.6",
+ "title": "The Settings app",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "chat",
+   "h": "Dot",
+   "sub": "online"
+  },
+  "a": {
+   "type": "chat",
+   "h": "Dot",
+   "sub": "online"
+  },
+  "b": {
+   "type": "chat",
+   "h": "Dot",
+   "sub": "online"
+  },
+  "c": {
+   "type": "chat",
+   "h": "Dot",
+   "sub": "online"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "The maps app can’t find you",
+   "a": 2,
+   "items": [
+    {
+     "t": "Gaming",
+     "icon": "@fast"
+    },
+    {
+     "t": "Personalization",
+     "icon": "@gamut"
+    },
+    {
+     "t": "Privacy",
+     "icon": "eye"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "System: screen, sound, storage",
+     "icon": "gear"
+    },
+    {
+     "t": "Privacy: what apps can see",
+     "icon": "eye"
+    },
+    {
+     "t": "Accessibility: easier to use",
+     "icon": "@eyescan"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "My grandson “fixed” my PC. Now everything is wrong! Where do I start?",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "Press Windows and I. That opens Settings. What’s wrong first?",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Windows + I",
+    "icon": "gear"
+   }
+  },
+  {
+   "s": "a",
+   "x": "The clock is an hour off, and it writes the date backwards.",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "Time and language. Set the time zone and the region.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Time and language",
+    "icon": "clock"
+   }
+  },
+  {
+   "s": "a",
+   "x": "My background is a shark. A big one.",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "Personalization: background, colors, lock screen and taskbar.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Personalization",
+    "icon": "@gamut"
+   }
+  },
+  {
+   "s": "a",
+   "x": "And the letters are tiny!",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "System. Under Display, make everything bigger. Sound and storage are there, too.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "System",
+    "icon": "@pixels"
+   }
+  },
+  {
+   "s": "b",
+   "x": "My headphones won’t connect, either.",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "Devices. Add Bluetooth gear, printers and mice there.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Devices",
+    "icon": "@headset"
+   }
+  },
+  {
+   "s": "b",
+   "x": "He added his own account, too.",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "Accounts shows who can sign in. Remove his, but save his files first.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Accounts",
+    "icon": "person"
+   }
+  },
+  {
+   "s": "b",
+   "x": "And 14 games I never asked for!",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "Apps. Uninstall them there, or change which app opens your files.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Apps",
+    "icon": "@unbox"
+   }
+  },
+  {
+   "s": "b",
+   "x": "There’s a page just called Gaming. Is that for me?",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "Game Mode and recording. Only if you’re hiding a secret, Dot.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Gaming",
+    "icon": "@fast"
+   }
+  },
+  {
+   "s": "c",
+   "x": "Oh! And it says updates are paused.",
+   "who": "them"
+  },
+  {
+   "s": "c",
+   "x": "Update and security. In Windows 11, the page is called Windows Update.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Windows Update",
+    "icon": "up"
+   }
+  },
+  {
+   "s": "c",
+   "x": "And the Wi-Fi? He changed something there as well.",
+   "who": "them"
+  },
+  {
+   "s": "c",
+   "x": "Network and internet: Wi-Fi, VPN, and a button to reset it all.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Network and internet",
+    "icon": "wifi"
+   }
+  },
+  {
+   "s": "c",
+   "x": "My eyes get tired. Can it read to me?",
+   "who": "them"
+  },
+  {
+   "s": "c",
+   "x": "Yes! Ease of Access. Windows 11 calls it Accessibility.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Accessibility",
+    "icon": "@eyescan"
+   }
+  },
+  {
+   "s": "trap",
+   "x": "Dot’s maps app doesn’t know where she is. Which page do you open?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Privacy. It controls which apps can use your location, camera and microphone."
+  },
+  {
+   "s": "end",
+   "x": "Everything’s fixed. Except the shark. Dot likes the shark now."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Page",
+   "What’s in there"
+  ],
+  "r": [
+   [
+    "Time and language",
+    "Time zone, region, keyboard language"
+   ],
+   [
+    "Personalization",
+    "Background, colors, lock screen, taskbar"
+   ],
+   [
+    "System",
+    "Display, sound, storage, power"
+   ],
+   [
+    "Devices",
+    "Bluetooth, printers, mouse. Bluetooth and devices in Windows 11"
+   ],
+   [
+    "Accounts",
+    "Who can sign in, and how"
+   ],
+   [
+    "Apps",
+    "Uninstall, default apps"
+   ],
+   [
+    "Gaming",
+    "Game Mode and recording"
+   ],
+   [
+    "Update and security",
+    "Windows Update, Defender, recovery"
+   ],
+   [
+    "Network and internet",
+    "Wi-Fi, Ethernet, VPN, proxy, network reset"
+   ],
+   [
+    "Privacy",
+    "Location, camera and microphone for apps. Privacy and security in Windows 11"
+   ],
+   [
+    "Ease of Access",
+    "Magnifier, Narrator, contrast. Accessibility in Windows 11"
+   ]
+  ],
+  "t": [
+   "Press Windows and I to open Settings.",
+   "To make only the text bigger, use Accessibility.",
+   "Windows 11 splits Update and security: Windows Update has its own page, and the rest moved to other pages."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "The clock is wrong because the PC thinks it’s in another country. Which page?",
+   "o": [
+    "Time and language",
+    "Gaming",
+    "Accounts",
+    "Devices"
+   ],
+   "a": 0,
+   "w": "The time zone and region are there."
+  },
+  {
+   "q": "An app isn’t allowed to use the camera. Where do you check?",
+   "o": [
+    "Personalization",
+    "Privacy",
+    "Time and language",
+    "Gaming"
+   ],
+   "a": 1,
+   "w": "Privacy controls location, camera and microphone."
+  },
+  {
+   "q": "Someone wants Windows to read the screen aloud. Where do you look in Windows 11?",
+   "o": [
+    "System",
+    "Apps",
+    "Windows Update",
+    "Accessibility"
+   ],
+   "a": 3,
+   "w": "Windows 10 calls it Ease of Access."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the problem to the page.",
+   "p": [
+    [
+     "A shark background",
+     "Personalization"
+    ],
+    [
+     "Headphones won’t connect",
+     "Devices"
+    ],
+    [
+     "Games you never wanted",
+     "Apps"
+    ],
+    [
+     "An extra person can sign in",
+     "Accounts"
+    ]
+   ],
+   "w": "Know the page, and you’re halfway there."
+  },
+  {
+   "k": "swipe",
+   "q": "Location for apps is on the Privacy page.",
+   "a": true,
+   "w": "Camera and microphone, too."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "My grandson fixed my PC",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "The clock is wrong, the letters are tiny, and there’s a shark.",
+    "who": "them",
+    "scene": {
+     "type": "chat",
+     "h": "Dot",
+     "sub": "online"
+    }
+   },
+   "end": {
+    "x": "Time, looks, system. Three pages, three fixes.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Clock: Time and language"
+      },
+      {
+       "t": "Looks: Personalization"
+      },
+      {
+       "t": "Screen: System"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the problem to the page.",
+     "p": [
+      [
+       "The clock is an hour off",
+       "Time and language"
+      ],
+      [
+       "A shark background",
+       "Personalization"
+      ],
+      [
+       "Tiny letters",
+       "System"
+      ]
+     ],
+     "w": "Three pages, three fixes."
+    },
+    {
+     "k": "swipe",
+     "q": "You open Settings with Windows and I.",
+     "a": true,
+     "w": "Much faster than clicking around."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Same page, new name",
+   "use": [
+    "c"
+   ],
+   "hook": {
+    "x": "Did Windows 11 lose some of my settings?",
+    "who": "them",
+    "scene": {
+     "type": "chat",
+     "h": "Dot",
+     "sub": "online"
+    }
+   },
+   "end": {
+    "x": "Nothing’s gone. Some pages just have new names.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Updates: Windows Update"
+      },
+      {
+       "t": "Ease of Access: Accessibility"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "In Windows 11, Ease of Access is called [Accessibility], and updates are in [Windows Update].",
+     "d": [
+      "Gaming",
+      "the recycle bin"
+     ],
+     "w": "New names, same jobs."
+    },
+    {
+     "k": "swipe",
+     "q": "Windows can read the screen to you.",
+     "a": true,
+     "w": "You turn that on under Accessibility."
+    }
+   ]
+  }
+ ]
+}

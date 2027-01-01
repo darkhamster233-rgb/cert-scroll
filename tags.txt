@@ -70,6 +70,10 @@ core2-1.4-tools: msinfo32, resmon, msconfig, Registry, Defragment
 core2-1.5-commands: ipconfig, ping, sfc, chkdsk, gpupdate
 core2-1.5-files: robocopy, net use, netstat, whoami
 core2-1.6-panel: Control Panel, File extension, Hidden file, Internet Options
+core2-1.6-power: Hibernate, Sleep, Fast Startup, USB selective suspend
+core2-1.6-settings: Settings app, Personalization, Accessibility
+core2-1.7-sharing: Workgroup, Domain, Mapped drive, File server
+core2-1.7-connect: Static IP, Metered connection, Proxy, WWAN
 core2-2.4-malware: Trojan, Ransomware, Rootkit, Keylogger, Fileless malware
 core2-2.4-villains: Ransomware, Cryptominer, Rootkit, Boot sector virus, PUP
 core2-2.4-defenses: EDR, MDR, XDR, Email gateway, Recovery environment
@@ -485,3 +489,15 @@ Control Panel | The older place for Windows settings. Many are moving to the Set
 File extension | The letters at the end of a file name, like .pdf or .exe. They show the file type.
 Hidden file | A file that File Explorer doesn’t show until you turn that on in the View tab.
 Internet Options | The Control Panel page for the proxy, security zones and browsing history.
+Hibernate | Saves your open work to the drive and turns the PC off. Uses no battery.
+Sleep | Keeps your open work in memory. Wakes fast, but uses a little power.
+Fast Startup | Saves part of Windows at shutdown, so the PC starts quicker. Restart skips it.
+USB selective suspend | Turns off USB devices that aren’t doing anything, to save power.
+Settings app | The newer place for Windows settings. Press Windows and I to open it.
+Personalization | The Settings page for the background, colors, lock screen and taskbar.
+Accessibility | Settings that make Windows easier to see, hear and use. Called Ease of Access in Windows 10.
+Mapped drive | A shared network folder that shows up with a drive letter, like S:.
+File server | A computer that keeps files for everyone on the network.
+Static IP | A network address you type in yourself. It stays the same.
+Metered connection | Tells Windows that data is limited, so it uses less in the background.
+WWAN | Wireless wide area network. Mobile data in a laptop, like on a phone.
