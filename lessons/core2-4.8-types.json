@@ -1,0 +1,609 @@
+{
+ "id": "core2-4.8-types",
+ "exam": 2,
+ "s": "4.8",
+ "title": "Script files",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Six files, no notes",
+   "items": [
+    {
+     "t": "cleanup.bat",
+     "icon": "@txtnote"
+    },
+    {
+     "t": "report.py",
+     "icon": "@crossplat"
+    },
+    {
+     "t": "backup.sh",
+     "icon": "@txtnote"
+    }
+   ]
+  },
+  "what": {
+   "type": "guess",
+   "h": "So what’s a script?",
+   "a": 1,
+   "w": "Plain text, top to bottom",
+   "items": [
+    {
+     "t": "A finished app",
+     "icon": "@unbox"
+    },
+    {
+     "t": "A list of commands",
+     "icon": "@y-script"
+    }
+   ]
+  },
+  "win": {
+   "type": "count",
+   "items": [
+    {
+     "t": ".bat",
+     "icon": "@oldpc",
+     "d": "Windows Command Prompt",
+     "n": "6"
+    },
+    {
+     "t": ".vbs",
+     "icon": "@k-grandpa",
+     "d": "VBScript: on its way out",
+     "n": "5"
+    },
+    {
+     "t": ".ps1",
+     "icon": "@y-script",
+     "d": "PowerShell: modern Windows",
+     "n": "4"
+    }
+   ]
+  },
+  "q": {
+   "type": "guess",
+   "h": "Who runs a .sh file?",
+   "a": 1,
+   "w": ".sh is short for shell",
+   "items": [
+    {
+     "t": "Windows",
+     "icon": "@laptop"
+    },
+    {
+     "t": "Linux and Mac",
+     "icon": "@srvdata"
+    }
+   ]
+  },
+  "rest": {
+   "type": "count",
+   "items": [
+    {
+     "t": ".sh",
+     "icon": "@srvdata",
+     "d": "Shell script: Linux and Mac",
+     "n": "3"
+    },
+    {
+     "t": ".js",
+     "icon": "@srvweb",
+     "d": "JavaScript: web pages",
+     "n": "2"
+    },
+    {
+     "t": ".py",
+     "icon": "@crossplat",
+     "d": "Python: almost everywhere",
+     "n": "1"
+    }
+   ]
+  },
+  "safe": {
+   "type": "story"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Clean up a Linux server",
+   "a": 2,
+   "items": [
+    {
+     "t": "cleanup.bat",
+     "icon": "@oldpc"
+    },
+    {
+     "t": "cleanup.vbs",
+     "icon": "@k-grandpa"
+    },
+    {
+     "t": "cleanup.sh",
+     "icon": "@srvdata"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Windows: .bat .vbs .ps1"
+    },
+    {
+     "t": "Linux, Mac: .sh"
+    },
+    {
+     "t": "Web: .js Most PCs: .py"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "The old admin left six strange files and no notes. What are they? Don’t click yet!"
+  },
+  {
+   "s": "what",
+   "x": "They’re scripts. Is a script a finished app, or a list of commands?",
+   "wait": 2
+  },
+  {
+   "s": "what",
+   "x": "A list of commands, in plain text. The computer works through it, top to bottom."
+  },
+  {
+   "s": "win",
+   "x": "The .bat is a batch file. It runs in the Windows Command Prompt.",
+   "say": "The dot bat is a batch file. It runs in the Windows Command Prompt.",
+   "show": 1
+  },
+  {
+   "s": "win",
+   "x": "Batch is old and simple. It’s good for a few commands you type every day.",
+   "show": 1
+  },
+  {
+   "s": "win",
+   "x": "The .vbs is VBScript. Offices used it for years to do small jobs in Windows.",
+   "say": "The dot V B S is V B Script. Offices used it for years to do small jobs in Windows.",
+   "show": 2
+  },
+  {
+   "s": "win",
+   "x": "Microsoft is phasing it out. You’ll still meet old ones, but don’t write new ones.",
+   "show": 2
+  },
+  {
+   "s": "win",
+   "x": "The .ps1 is PowerShell, the modern way to run Windows, on one PC or hundreds.",
+   "say": "The dot P S one is PowerShell, the modern way to run Windows, on one P C or hundreds.",
+   "show": 3
+  },
+  {
+   "s": "win",
+   "x": "It won’t run? Windows PCs block these scripts by default. That’s a safety setting.",
+   "show": 3
+  },
+  {
+   "s": "q",
+   "x": "Next file: backup.sh. Is it for Windows, or for Linux and Mac?",
+   "say": "Next file. Backup dot S H. Is it for Windows, or for Linux and Mac?",
+   "wait": 2
+  },
+  {
+   "s": "q",
+   "x": "Linux and Mac! The shell is the program there that reads your commands."
+  },
+  {
+   "s": "rest",
+   "x": "So .sh is a shell script. Line one often names the shell, like bash.",
+   "say": "So dot S H is a shell script. Line one often names the shell, like bash.",
+   "show": 1
+  },
+  {
+   "s": "rest",
+   "x": "The .js is JavaScript. You’ll find it in web pages. It makes buttons and menus work.",
+   "say": "The dot J S is JavaScript. You'll find it in web pages. It makes buttons and menus work.",
+   "show": 2
+  },
+  {
+   "s": "rest",
+   "x": "Did one come by email? Don’t open it! Windows can run it with a double-click.",
+   "show": 2
+  },
+  {
+   "s": "rest",
+   "x": "The .py is Python. It’s easy to read, and it runs on Windows, Mac and Linux.",
+   "say": "The dot P Y is Python. It's easy to read, and it runs on Windows, Mac and Linux.",
+   "show": 3
+  },
+  {
+   "s": "rest",
+   "x": "But there’s a catch. Windows doesn’t come with Python, so you install that first.",
+   "show": 3
+  },
+  {
+   "s": "safe",
+   "x": "Now the safe way. A script is only text, so open it in a text editor.",
+   "shots": [
+    {
+     "bg": "bgfiles",
+     "z": [
+      1.05,
+      1.25
+     ],
+     "tag": "Read it first",
+     "who": [
+      {
+       "p": "pip-detect",
+       "x": 540,
+       "y": 1330,
+       "h": 720,
+       "in": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "safe",
+   "x": "No notes, and you don’t get what it does? Then don’t run it. Ask someone who knows.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.25,
+      1.05
+     ],
+     "tag": "Not sure? Don’t run it",
+     "who": [
+      {
+       "p": "pip-shrug",
+       "x": 300,
+       "y": 1330,
+       "h": 640,
+       "in": "l"
+      },
+      {
+       "p": "y-script",
+       "x": 780,
+       "y": 1330,
+       "h": 520,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "trap",
+   "x": "A Linux server needs a cleanup every night. Which file does its shell run?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "The .sh file! Batch files and VBScript belong to Windows.",
+   "say": "The dot S H file! Batch files and V B Script belong to Windows."
+  },
+  {
+   "s": "end",
+   "x": "The last letters tell you who runs it. And the old admin? He owes us some notes."
+  }
+ ],
+ "notes": {
+  "c": [
+   "File",
+   "What it is",
+   "Where it runs"
+  ],
+  "r": [
+   [
+    ".bat",
+    "Batch file",
+    "Windows Command Prompt"
+   ],
+   [
+    ".ps1",
+    "PowerShell script",
+    "Windows, and others with PowerShell installed"
+   ],
+   [
+    ".vbs",
+    "VBScript, being phased out",
+    "Windows"
+   ],
+   [
+    ".sh",
+    "Shell script",
+    "Linux and macOS"
+   ],
+   [
+    ".js",
+    "JavaScript",
+    "Web browsers, mostly"
+   ],
+   [
+    ".py",
+    "Python script",
+    "Anywhere Python is installed"
+   ]
+  ],
+  "t": [
+   "A script is plain text. Open it in a text editor to read it without running it.",
+   "Windows PCs block .ps1 files by default. The setting is called the execution policy."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "An old office PC runs the same four commands in the Command Prompt every morning. Which file fits?",
+   "o": [
+    "start.sh",
+    "start.js",
+    "start.bat",
+    "start.photo"
+   ],
+   "a": 2,
+   "w": "A batch file runs in the Windows Command Prompt."
+  },
+  {
+   "q": "You want one script that runs on Windows, Mac and Linux. Which language is the best pick?",
+   "o": [
+    "Python",
+    "VBScript",
+    "Batch",
+    "A very loud one"
+   ],
+   "a": 0,
+   "w": "Python runs on all three, once it’s installed."
+  },
+  {
+   "q": "A PowerShell script won’t start on a new Windows PC. What’s a likely reason?",
+   "o": [
+    "The PC is too new to read",
+    "Windows blocks these scripts by default",
+    "PowerShell is only for Linux",
+    "It needs a web page"
+   ],
+   "a": 1,
+   "w": "It’s a safety setting, not a broken PC."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Six files, and here are four. Who’s who?",
+   "p": [
+    [
+     ".bat",
+     "Batch file"
+    ],
+    [
+     ".ps1",
+     "PowerShell"
+    ],
+    [
+     ".sh",
+     "Shell script"
+    ],
+    [
+     ".py",
+     "Python"
+    ]
+   ],
+   "w": "The last letters tell you who runs it."
+  },
+  {
+   "k": "swipe",
+   "q": "To see what a script does, you can open it in a text editor.",
+   "a": true,
+   "w": "It’s plain text. Reading it doesn’t run it."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Three scripts for Windows",
+   "use": [
+    "win"
+   ],
+   "hook": {
+    "x": "Three files on a Windows PC. One is old, one is leaving, and one runs the place.",
+    "scene": {
+     "type": "hook",
+     "h": "Bat, VBS or PS1?",
+     "items": [
+      {
+       "t": ".bat",
+       "icon": "@oldpc"
+      },
+      {
+       "t": ".vbs",
+       "icon": "@k-grandpa"
+      },
+      {
+       "t": ".ps1",
+       "icon": "@y-script"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Batch is simple, VBScript is leaving, and PowerShell is the modern one.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": ".bat: batch file"
+      },
+      {
+       "t": ".vbs: on its way out"
+      },
+      {
+       "t": ".ps1: PowerShell"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the file to its story.",
+     "p": [
+      [
+       ".bat",
+       "Old and simple"
+      ],
+      [
+       ".vbs",
+       "Being phased out"
+      ],
+      [
+       ".ps1",
+       "The modern way to run Windows"
+      ]
+     ],
+     "w": "Three scripts, all at home in Windows."
+    },
+    {
+     "k": "swipe",
+     "q": "A .ps1 file that won’t run always means the PC is broken.",
+     "a": false,
+     "w": "Windows PCs block these scripts by default."
+    }
+   ],
+   "recount": true
+  },
+  {
+   "id": "s2",
+   "title": "Who runs backup.sh?",
+   "use": [
+    "q",
+    "rest"
+   ],
+   "hook": {
+    "x": "Here’s a file called backup.sh. Double-click it in Windows, and not much happens. Why?",
+    "scene": {
+     "type": "hook",
+     "h": "Wrong computer?",
+     "items": [
+      {
+       "t": "backup.sh",
+       "icon": "@txtnote"
+      },
+      {
+       "t": "Windows",
+       "icon": "@laptop"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Shell for Linux and Mac, JavaScript for the web, and Python almost anywhere.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": ".sh: Linux and Mac",
+       "icon": "@srvdata"
+      },
+      {
+       "t": ".js: web pages",
+       "icon": "@srvweb"
+      },
+      {
+       "t": ".py: almost anywhere",
+       "icon": "@crossplat"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Where does it feel at home?",
+     "p": [
+      [
+       ".sh",
+       "Linux and Mac"
+      ],
+      [
+       ".js",
+       "Web pages"
+      ],
+      [
+       ".py",
+       "Almost anywhere"
+      ]
+     ],
+     "w": "Shell, JavaScript and Python."
+    },
+    {
+     "k": "swipe",
+     "q": "Every Windows PC comes with Python.",
+     "a": false,
+     "w": "You install Python first."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "A mystery script",
+   "use": [
+    "what",
+    "safe"
+   ],
+   "hook": {
+    "x": "You find a strange script on a server. One double-click could ruin your day.",
+    "scene": {
+     "type": "hook",
+     "h": "Don’t click yet!",
+     "items": [
+      {
+       "t": "Mystery",
+       "icon": "@y-script"
+      },
+      {
+       "t": "You",
+       "icon": "@pip-shrug"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "A script is only text. Read it first, and if you’re not sure, don’t run it.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "It’s plain text"
+      },
+      {
+       "t": "Read it first"
+      },
+      {
+       "t": "Not sure? Ask"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "A script is a list of [commands] in plain text. The computer does them from top to [bottom].",
+     "d": [
+      "pictures",
+      "Tuesday"
+     ],
+     "w": "Plain text, so anyone can read it."
+    },
+    {
+     "k": "swipe",
+     "q": "The best way to find out what a strange script does is to run it.",
+     "a": false,
+     "w": "Open it in a text editor, and read it first."
+    }
+   ]
+  }
+ ]
+}

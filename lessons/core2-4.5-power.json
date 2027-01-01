@@ -1,0 +1,839 @@
+{
+ "id": "core2-4.5-power",
+ "exam": 2,
+ "s": "4.5",
+ "title": "Surges, sags and blackouts",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "story"
+  },
+  "surge": {
+   "type": "story"
+  },
+  "strip": {
+   "type": "guess",
+   "h": "Max’s power strip",
+   "a": 1,
+   "w": "Look for surge protection",
+   "items": [
+    {
+     "t": "Stops a surge",
+     "icon": "@x-surge"
+    },
+    {
+     "t": "Just outlets",
+     "icon": "@stripoff"
+    }
+   ]
+  },
+  "low": {
+   "type": "story"
+  },
+  "dark": {
+   "type": "story"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Ten minutes of battery left",
+   "a": 2,
+   "items": [
+    {
+     "t": "Keep working",
+     "icon": "@dot-call"
+    },
+    {
+     "t": "Print everything",
+     "icon": "@laser"
+    },
+    {
+     "t": "Save and shut down",
+     "icon": "@powerhold"
+    }
+   ]
+  },
+  "report": {
+   "type": "board",
+   "h": "Storm report",
+   "items": [
+    {
+     "t": "SURGE",
+     "d": "Too much power"
+    },
+    {
+     "t": "SAG",
+     "d": "A short dip"
+    },
+    {
+     "t": "BROWNOUT",
+     "d": "Low for longer"
+    },
+    {
+     "t": "BLACKOUT",
+     "d": "No power at all"
+    }
+   ]
+  },
+  "out": {
+   "type": "story"
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Surge: suppressor"
+    },
+    {
+     "t": "Blackout: UPS"
+    },
+    {
+     "t": "Save your work!"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "A storm’s coming, and Max hasn’t saved his report since breakfast. Uh-oh.",
+   "shots": [
+    {
+     "bg": "bglobby",
+     "z": [
+      1,
+      1.15
+     ],
+     "who": [
+      {
+       "p": "phoneline",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "up"
+      }
+     ]
+    },
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "max-me",
+       "x": 540,
+       "y": 1330,
+       "h": 720,
+       "in": "up"
+      }
+     ],
+     "tag": "Not saved!"
+    }
+   ]
+  },
+  {
+   "s": "surge",
+   "x": "Boom! Lightning hits close by. For a split second, far too much power rushes in.",
+   "shots": [
+    {
+     "bg": "bglobby",
+     "z": [
+      1.3,
+      1.1
+     ],
+     "who": [
+      {
+       "p": "phoneline",
+       "x": 540,
+       "y": 1330,
+       "h": 660,
+       "in": "up"
+      }
+     ],
+     "tag": "Boom!",
+     "shake": 30
+    },
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "who": [
+      {
+       "p": "max-shock",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "up"
+      }
+     ],
+     "tag": "Power surge",
+     "shake": 20
+    }
+   ]
+  },
+  {
+   "s": "surge",
+   "x": "That’s a surge. It can kill a PC faster than you can blink.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "pcsmoke",
+       "x": 540,
+       "y": 1330,
+       "h": 600,
+       "in": "up"
+      }
+     ],
+     "tag": "Too much power"
+    }
+   ]
+  },
+  {
+   "s": "surge",
+   "x": "Dot’s PC is fine. Her surge suppressor took the hit.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.15
+     ],
+     "who": [
+      {
+       "p": "dot-call",
+       "x": 300,
+       "y": 1330,
+       "h": 620,
+       "in": "l"
+      },
+      {
+       "p": "x-surge",
+       "x": 770,
+       "y": 1330,
+       "h": 520,
+       "in": "r"
+      }
+     ],
+     "tag": "Surge suppressor"
+    }
+   ]
+  },
+  {
+   "s": "strip",
+   "x": "Max has a power strip that looks the same. Does it stop a surge, or just add outlets?",
+   "wait": 2
+  },
+  {
+   "s": "strip",
+   "x": "Just outlets. If the label doesn’t promise surge protection, you don’t have any."
+  },
+  {
+   "s": "strip",
+   "x": "More joules on the label means it can soak up more. And it wears out, so replace it."
+  },
+  {
+   "s": "low",
+   "x": "Then the lights dip for a second. A short drop in power is called a sag.",
+   "shots": [
+    {
+     "bg": "bghall",
+     "z": [
+      1.1,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "x-brownout",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "up"
+      }
+     ],
+     "tag": "Sag: a short dip"
+    }
+   ]
+  },
+  {
+   "s": "low",
+   "x": "This time they stay dim. That’s a brownout: too little power, for longer.",
+   "shots": [
+    {
+     "bg": "bghall",
+     "z": [
+      1.15,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "x-brownout",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "up"
+      }
+     ],
+     "tag": "Brownout"
+    }
+   ]
+  },
+  {
+   "s": "low",
+   "x": "Screens flicker, and PCs restart on their own. Still not saved, Max?",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "max-worry",
+       "x": 300,
+       "y": 1330,
+       "h": 640,
+       "in": "l"
+      },
+      {
+       "p": "bluescreen",
+       "x": 780,
+       "y": 1330,
+       "h": 460,
+       "in": "r"
+      }
+     ],
+     "tag": "Flicker, restart"
+    }
+   ]
+  },
+  {
+   "s": "dark",
+   "x": "And then, nothing. No power at all. That’s a blackout.",
+   "shots": [
+    {
+     "bg": "bgden",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "max-panic",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "up"
+      }
+     ],
+     "tag": "Blackout",
+     "shake": 16
+    }
+   ]
+  },
+  {
+   "s": "dark",
+   "x": "Max’s report is gone. But across the room, Dot just keeps typing. How?",
+   "shots": [
+    {
+     "bg": "bgden",
+     "z": [
+      1.1,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "max-cry",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "up"
+      }
+     ]
+    },
+    {
+     "bg": "bgden",
+     "z": [
+      1.05,
+      1.15
+     ],
+     "who": [
+      {
+       "p": "dot-call",
+       "x": 300,
+       "y": 1330,
+       "h": 620,
+       "in": "l"
+      },
+      {
+       "p": "laptop",
+       "x": 770,
+       "y": 1330,
+       "h": 440,
+       "in": "r"
+      }
+     ],
+     "tag": "Still working?"
+    }
+   ]
+  },
+  {
+   "s": "dark",
+   "x": "Under her desk sits a UPS, an uninterruptible power supply. Inside is a big battery.",
+   "shots": [
+    {
+     "bg": "bgden",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "x-ups",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "up"
+      }
+     ],
+     "tag": "UPS: a big battery"
+    }
+   ],
+   "say": "Under her desk sits a U P S, an uninterruptible power supply. Inside is a big battery."
+  },
+  {
+   "s": "dark",
+   "x": "It takes over so fast that her PC never notices. It helps in a brownout, too.",
+   "shots": [
+    {
+     "bg": "bgden",
+     "z": [
+      1.25,
+      1.15
+     ],
+     "who": [
+      {
+       "p": "dot-call",
+       "x": 290,
+       "y": 1330,
+       "h": 600,
+       "in": "l"
+      },
+      {
+       "p": "x-ups",
+       "x": 770,
+       "y": 1330,
+       "h": 560,
+       "in": "r"
+      }
+     ],
+     "tag": "Battery takes over"
+    }
+   ]
+  },
+  {
+   "s": "trap",
+   "x": "Dot’s UPS has ten minutes left. Keep working, print it all, or save and shut down?",
+   "wait": 2.5,
+   "say": "Dot's U P S has ten minutes left. Keep working, print it all, or save and shut down?"
+  },
+  {
+   "s": "trap",
+   "x": "Save and shut down. A UPS buys you minutes, not the whole evening.",
+   "say": "Save and shut down. A U P S buys you minutes, not the whole evening."
+  },
+  {
+   "s": "trap",
+   "x": "And keep laser printers off the battery. They pull too much power."
+  },
+  {
+   "s": "report",
+   "x": "Time for the storm report. Surge: too much power. Use a surge suppressor."
+  },
+  {
+   "s": "report",
+   "x": "Sag: a short dip. A UPS carries you over it.",
+   "say": "Sag: a short dip. A U P S carries you over it."
+  },
+  {
+   "s": "report",
+   "x": "Brownout: low power, for longer. That’s a job for the UPS again.",
+   "say": "Brownout: low power, for longer. That's a job for the U P S again."
+  },
+  {
+   "s": "report",
+   "x": "Blackout: no power at all. The UPS gives you time to save.",
+   "say": "Blackout: no power at all. The U P S gives you time to save."
+  },
+  {
+   "s": "out",
+   "x": "Lightning on the way? Unplug early, not mid-storm. No suppressor stops a direct hit.",
+   "shots": [
+    {
+     "bg": "bglobby",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "blankmon",
+       "x": 540,
+       "y": 1330,
+       "h": 560,
+       "in": "up"
+      }
+     ],
+     "tag": "Unplug early"
+    }
+   ]
+  },
+  {
+   "s": "out",
+   "x": "Next morning, Max buys a UPS. And now he saves every five minutes.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.15
+     ],
+     "who": [
+      {
+       "p": "max-proud",
+       "x": 300,
+       "y": 1330,
+       "h": 660,
+       "in": "l"
+      },
+      {
+       "p": "x-ups",
+       "x": 780,
+       "y": 1330,
+       "h": 520,
+       "in": "r"
+      }
+     ],
+     "tag": "Lesson learned"
+    }
+   ],
+   "say": "Next morning, Max buys a U P S. And now he saves every five minutes."
+  },
+  {
+   "s": "end",
+   "x": "Too much power, a suppressor. Too little, a UPS. And save your work!",
+   "say": "Too much power, a suppressor. Too little, a U P S. And save your work!"
+  }
+ ],
+ "notes": {
+  "c": [
+   "Problem",
+   "What it is, and what helps"
+  ],
+  "r": [
+   [
+    "Surge",
+    "Far too much power for a moment. Surge suppressor"
+   ],
+   [
+    "Sag",
+    "A short dip in power. UPS"
+   ],
+   [
+    "Brownout",
+    "Power stays too low for longer. UPS"
+   ],
+   [
+    "Blackout",
+    "No power at all. UPS, so you can save and shut down"
+   ],
+   [
+    "UPS",
+    "Uninterruptible power supply. A battery that takes over at once"
+   ],
+   [
+    "Surge suppressor",
+    "Soaks up extra power. Measured in joules, and it wears out"
+   ]
+  ],
+  "t": [
+   "A plain power strip isn’t a surge suppressor. Read the label.",
+   "Don’t plug a laser printer into the battery side of a UPS."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "The lights in a shop stay dim for an hour, and the PCs keep restarting. What is this?",
+   "o": [
+    "A surge",
+    "A blackout",
+    "A brownout",
+    "A sag"
+   ],
+   "a": 2,
+   "w": "Too little power, for longer, is a brownout."
+  },
+  {
+   "q": "Which box tells you that it protects against surges?",
+   "o": [
+    "The one with the most outlets",
+    "The one with a joules rating and surge protection on the label",
+    "The longest one",
+    "Any power strip"
+   ],
+   "a": 1,
+   "w": "A plain strip only adds outlets."
+  },
+  {
+   "q": "The power is out, and your UPS is running. What’s it giving you?",
+   "o": [
+    "A few minutes to save and shut down",
+    "Power for the whole night",
+    "Faster internet",
+    "Power for the laser printer"
+   ],
+   "a": 0,
+   "w": "A UPS buys you minutes, not the evening."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Read the storm! Match what you see to its name.",
+   "p": [
+    [
+     "Lightning sends far too much power",
+     "Surge"
+    ],
+    [
+     "Lights dip for one second",
+     "Sag"
+    ],
+    [
+     "Lights stay dim",
+     "Brownout"
+    ],
+    [
+     "Everything goes dark",
+     "Blackout"
+    ]
+   ],
+   "w": "Too much, a dip, too little, nothing."
+  },
+  {
+   "k": "fill",
+   "q": "Inside a UPS is a big [battery]. A surge suppressor is rated in [joules].",
+   "d": [
+    "light bulb",
+    "megabytes"
+   ],
+   "w": "One covers missing power, and the other soaks up extra power."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Your power strip may be lying",
+   "use": [
+    "surge",
+    "strip"
+   ],
+   "hook": {
+    "x": "Lightning just hit. One of these two PCs is about to die.",
+    "scene": {
+     "type": "hook",
+     "h": "Who survives?",
+     "items": [
+      {
+       "t": "Max’s strip",
+       "icon": "@stripoff"
+      },
+      {
+       "t": "Dot’s",
+       "icon": "@x-surge"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "No surge protection on the label? Then it’s just more outlets.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Surge: too much power"
+      },
+      {
+       "t": "Check the label"
+      },
+      {
+       "t": "More joules is better"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "Every power strip protects your PC from a surge.",
+     "a": false,
+     "w": "A plain one only adds outlets. Look for surge protection on the label."
+    },
+    {
+     "k": "fill",
+     "q": "A surge means too [much] power. More [joules] means it can soak up more.",
+     "d": [
+      "little",
+      "outlets"
+     ],
+     "w": "And suppressors wear out, so replace old ones."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Lights out. Why is Dot still typing?",
+   "use": [
+    "low",
+    "dark"
+   ],
+   "hook": {
+    "x": "The whole office goes dark. One computer doesn’t.",
+    "scene": {
+     "type": "hook",
+     "h": "How does she do it?",
+     "items": [
+      {
+       "t": "Max",
+       "icon": "@max-panic"
+      },
+      {
+       "t": "Dot",
+       "icon": "@dot-call"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "A dip, a brownout, a blackout. A UPS covers them all.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": "Sag: a short dip",
+       "icon": "@max-panic"
+      },
+      {
+       "t": "Brownout: stays low",
+       "icon": "@dot-call"
+      },
+      {
+       "t": "Blackout: no power",
+       "icon": "@max-panic"
+      }
+     ]
+    },
+    "say": "A dip, a brownout, a blackout. A U P S covers them all."
+   },
+   "play": [
+    {
+     "k": "order",
+     "q": "From a little trouble to total darkness. Put them in order.",
+     "i": [
+      "Sag: lights dip for a second",
+      "Brownout: lights stay dim",
+      "Blackout: no power at all"
+     ],
+     "w": "Each one is worse than the last."
+    },
+    {
+     "k": "swipe",
+     "q": "A UPS has a battery that takes over when the power goes out.",
+     "a": true,
+     "w": "So fast that the PC never notices."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Ten minutes of power left",
+   "use": [
+    "trap",
+    "report"
+   ],
+   "hook": {
+    "x": "The power’s out. A battery box, the UPS, keeps you going. For ten minutes.",
+    "show": 2,
+    "scene": {
+     "type": "case",
+     "h": "Tick, tock",
+     "items": [
+      {
+       "t": "UPS",
+       "icon": "@x-ups"
+      },
+      {
+       "t": "Your PC",
+       "icon": "@laptop"
+      }
+     ]
+    },
+    "say": "The power's out. A battery box, the U P S, keeps you going. For ten minutes."
+   },
+   "end": {
+    "x": "Too much power needs a suppressor. Too little needs a UPS. Save first!",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Save, then shut down"
+      },
+      {
+       "t": "Surge: suppressor"
+      },
+      {
+       "t": "The rest: UPS"
+      }
+     ]
+    },
+    "say": "Too much power needs a suppressor. Too little needs a U P S. Save first!"
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Which trouble is it?",
+     "p": [
+      [
+       "Too much power",
+       "Surge"
+      ],
+      [
+       "Low power for longer",
+       "Brownout"
+      ],
+      [
+       "No power at all",
+       "Blackout"
+      ]
+     ],
+     "w": "The UPS helps with the last two."
+    },
+    {
+     "k": "swipe",
+     "q": "A laser printer belongs on the battery of your UPS.",
+     "a": false,
+     "w": "It pulls too much power."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,591 @@
+{
+ "id": "core2-4.6-data",
+ "exam": 2,
+ "s": "4.6",
+ "title": "Data the law protects",
+ "long": true,
+ "callname": "Clinic help desk",
+ "call": [
+  {
+   "n": "Max, front desk",
+   "p": "max-panic"
+  },
+  {
+   "n": "Pip, help desk",
+   "p": "pip-headset"
+  }
+ ],
+ "scenes": {
+  "hook": {
+   "type": "call"
+  },
+  "a": {
+   "type": "call"
+  },
+  "kinds": {
+   "type": "board",
+   "h": "Inside the file",
+   "items": [
+    {
+     "t": "PII",
+     "d": "Points to one person"
+    },
+    {
+     "t": "CARDS",
+     "d": "PCI DSS rules"
+    },
+    {
+     "t": "ID",
+     "d": "Passport, SSN"
+    },
+    {
+     "t": "HEALTH",
+     "d": "HIPAA in the US"
+    }
+   ]
+  },
+  "pii": {
+   "type": "guess",
+   "h": "Which one is PII?",
+   "a": 1,
+   "w": "It leads to one person",
+   "items": [
+    {
+     "t": "Opening hours",
+     "icon": "@srvtime"
+    },
+    {
+     "t": "Phone number",
+     "icon": "@k-pii"
+    }
+   ]
+  },
+  "b": {
+   "type": "call"
+  },
+  "c": {
+   "type": "call"
+  },
+  "habits": {
+   "type": "case",
+   "h": "Three new habits",
+   "items": [
+    {
+     "t": "Encrypt the file",
+     "icon": "@p-encrypt",
+     "d": "Strangers can’t open it"
+    },
+    {
+     "t": "Send less",
+     "icon": "@scanfly",
+     "d": "Only what’s needed"
+    },
+    {
+     "t": "Check the address",
+     "icon": "@mailsign",
+     "d": "Then check it again"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "“I’m her cousin. Results?”",
+   "a": 2,
+   "items": [
+    {
+     "t": "Read them out",
+     "icon": "@pip-phone"
+    },
+    {
+     "t": "Send an email",
+     "icon": "@mail"
+    },
+    {
+     "t": "Say no, politely",
+     "icon": "@guard"
+    }
+   ]
+  },
+  "who": {
+   "type": "call"
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Leaked? Report it now",
+     "icon": "@d-escalate"
+    },
+    {
+     "t": "Keep it as long as you must",
+     "icon": "@calendar"
+    },
+    {
+     "t": "Then destroy it safely",
+     "icon": "@h-shred"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Pip! I just emailed our whole patient file to a stranger. That’s fine, right?",
+   "who": "them",
+   "v": "am_michael"
+  },
+  {
+   "s": "a",
+   "x": "No, Max. But it’s good that you called right away. What was in it?",
+   "who": "me"
+  },
+  {
+   "s": "a",
+   "x": "Names, birthdays, credit cards, passports, test results…",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-worry"
+  },
+  {
+   "s": "a",
+   "x": "So, every kind of protected data, in one file. Let me write that down.",
+   "who": "me",
+   "note": {
+    "t": "One file, big leak",
+    "icon": "@d-incident"
+   }
+  },
+  {
+   "s": "kinds",
+   "x": "First, PII: personally identifiable information. A name and birthday point to one person.",
+   "say": "First, P I I: personally identifiable information. A name and birthday point to one person."
+  },
+  {
+   "s": "kinds",
+   "x": "Then payment cards. Card rules, called PCI DSS, say never store the code on the back.",
+   "say": "Then payment cards. Card rules, called P C I D S S, say never store the code on the back."
+  },
+  {
+   "s": "kinds",
+   "x": "Government ID, like a passport. With that, a crook can pretend to be you."
+  },
+  {
+   "s": "kinds",
+   "x": "And healthcare data. In the US, a law called HIPAA protects it.",
+   "say": "And healthcare data. In the US, a law called hippa protects it."
+  },
+  {
+   "s": "pii",
+   "x": "Quick test, Max. What’s PII: our opening hours, or a patient’s phone number?",
+   "wait": 2,
+   "say": "Quick test, Max. What's P I I: our opening hours, or a patient's phone number?"
+  },
+  {
+   "s": "pii",
+   "x": "The phone number, because it leads to one person. The opening hours lead to a door."
+  },
+  {
+   "s": "b",
+   "x": "Okay. I’ll just delete it from my sent mail. Then nobody knows!",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-me"
+  },
+  {
+   "s": "b",
+   "x": "No! That’s proof. Tell your manager and the privacy officer, right now.",
+   "who": "me",
+   "note": {
+    "t": "Report it right away",
+    "icon": "@d-escalate"
+   }
+  },
+  {
+   "s": "b",
+   "x": "Do we have to tell the patients?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-worry"
+  },
+  {
+   "s": "b",
+   "x": "Often, yes. And the law can set a deadline, so don’t wait until Friday.",
+   "who": "me",
+   "note": {
+    "t": "The law sets deadlines",
+    "icon": "@calendar"
+   }
+  },
+  {
+   "s": "b",
+   "x": "Following all those rules is called compliance. Breaking them can mean big fines.",
+   "who": "me",
+   "note": {
+    "t": "Compliance: follow the rules",
+    "icon": "@d-library"
+   }
+  },
+  {
+   "s": "c",
+   "x": "Some of those patients left 20 years ago. Why do we still have their data?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-shock"
+  },
+  {
+   "s": "c",
+   "x": "Good question. Data retention rules say how long you have to keep records.",
+   "who": "me",
+   "note": {
+    "t": "Retention: how long to keep",
+    "icon": "@r-cabinet"
+   }
+  },
+  {
+   "s": "c",
+   "x": "And after that?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-worry"
+  },
+  {
+   "s": "c",
+   "x": "Then you destroy them safely. Data you don’t have can’t leak.",
+   "who": "me",
+   "note": {
+    "t": "Then destroy it safely",
+    "icon": "@h-shred"
+   }
+  },
+  {
+   "s": "habits",
+   "x": "Now, three new habits. One: encrypt the file, so a stranger can’t open it."
+  },
+  {
+   "s": "habits",
+   "x": "Two: only send what’s needed. Nobody asked for the passports."
+  },
+  {
+   "s": "habits",
+   "x": "Three: check the address before you press Send. Then check it again."
+  },
+  {
+   "s": "trap",
+   "x": "Next call. A man wants his cousin’s test results. Read them, email them, or say no?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Say no, politely. Health data only goes to people who are allowed to see it."
+  },
+  {
+   "s": "who",
+   "x": "Good news, Max. That stranger’s address? It’s your own old mailbox.",
+   "who": "me",
+   "note": {
+    "t": "We still report it",
+    "icon": "@d-incident"
+   }
+  },
+  {
+   "s": "who",
+   "x": "Phew! I knew I could trust that guy.",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-blush"
+  },
+  {
+   "s": "end",
+   "x": "Know what you hold, guard it, report a leak fast, and destroy it on time."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Kind of data",
+   "What to know"
+  ],
+  "r": [
+   [
+    "PII",
+    "Personally identifiable information. Points to one person, like a name with a birthday"
+   ],
+   [
+    "Payment cards",
+    "PCI DSS rules. Never store the code on the back"
+   ],
+   [
+    "Government ID",
+    "Passport, driver’s license, Social Security number"
+   ],
+   [
+    "Healthcare data",
+    "Protected by HIPAA in the US"
+   ],
+   [
+    "Data retention",
+    "How long you have to keep records. Then destroy them safely"
+   ],
+   [
+    "Compliance",
+    "Following the laws and rules. Breaking them can mean fines"
+   ]
+  ],
+  "t": [
+   "PCI DSS comes from the card companies, not from a law, but businesses that take cards have to follow it.",
+   "In the European Union, a law called GDPR protects personal data."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A shop wants to save the code from the back of every customer’s card. Is that okay?",
+   "o": [
+    "Yes, if it’s written on paper",
+    "Yes, for a year",
+    "No, PCI DSS says never store it",
+    "Only for big orders"
+   ],
+   "a": 2,
+   "w": "The card rules say never store that code."
+  },
+  {
+   "q": "You sent private data to the wrong person. What comes first?",
+   "o": [
+    "Report it right away",
+    "Delete the sent mail",
+    "Wait until Friday",
+    "Ask the stranger to forget it"
+   ],
+   "a": 0,
+   "w": "The sent mail is proof, and the law can set a deadline."
+  },
+  {
+   "q": "A clinic must keep records for a set number of years. What is that rule called?",
+   "o": [
+    "Encryption",
+    "PII",
+    "A splash screen",
+    "Data retention"
+   ],
+   "a": 3,
+   "w": "Once that time is over, destroy the records safely."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "What kind of data is it?",
+   "p": [
+    [
+     "Test results from a doctor",
+     "Healthcare data"
+    ],
+    [
+     "The number on a credit card",
+     "Payment data"
+    ],
+    [
+     "A passport",
+     "Government ID"
+    ]
+   ],
+   "w": "All three need protection, and each has its own rules."
+  },
+  {
+   "k": "swipe",
+   "q": "Old records are harmless, so keep them forever.",
+   "a": false,
+   "w": "Once you’ve kept them long enough, destroy them safely. Data you don’t have can’t leak."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "One email, four kinds of trouble",
+   "use": [
+    "kinds",
+    "pii"
+   ],
+   "hook": {
+    "x": "Max emailed one file to a stranger. It had four kinds of protected data inside.",
+    "scene": {
+     "type": "hook",
+     "h": "Wrong address",
+     "items": [
+      {
+       "t": "Max",
+       "icon": "@max-panic"
+      },
+      {
+       "t": "The file",
+       "icon": "@lockpage"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "People, cards, ID and health. Treat all four like your own secrets.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "PII: one person"
+      },
+      {
+       "t": "Cards: PCI DSS"
+      },
+      {
+       "t": "Health: HIPAA"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the data to the word.",
+     "p": [
+      [
+       "A name with a birthday",
+       "PII"
+      ],
+      [
+       "Credit cards",
+       "PCI DSS"
+      ],
+      [
+       "Health records in the US",
+       "HIPAA"
+      ]
+     ],
+     "w": "Three short names worth knowing."
+    },
+    {
+     "k": "swipe",
+     "q": "A clinic’s opening hours are PII.",
+     "a": false,
+     "w": "They don’t lead to one person. A phone number does."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Before you press Send",
+   "use": [
+    "habits"
+   ],
+   "hook": {
+    "x": "This file is private, and you’re about to email it. Wait!",
+    "scene": {
+     "type": "hook",
+     "h": "Not so fast",
+     "items": [
+      {
+       "t": "The file",
+       "icon": "@lockpage"
+      },
+      {
+       "t": "Send",
+       "icon": "@udp"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Lock it, trim it, check the address. Now press Send.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": "Encrypt it",
+       "icon": "@lockpage"
+      },
+      {
+       "t": "Send less",
+       "icon": "@udp"
+      },
+      {
+       "t": "Check the address",
+       "icon": "@lockpage"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "[Encrypt] the file, so a stranger can’t open it. Only send what’s [needed].",
+     "d": [
+      "Print",
+      "funny"
+     ],
+     "w": "And check the address, twice."
+    },
+    {
+     "k": "swipe",
+     "q": "It’s best to send the whole file, just in case.",
+     "a": false,
+     "w": "Only send what’s needed."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "“I’m her cousin” isn’t a password",
+   "use": [
+    "trap"
+   ],
+   "hook": {
+    "x": "The phone rings at a clinic. The caller sounds really nice. Careful.",
+    "show": 2,
+    "scene": {
+     "type": "case",
+     "h": "Who’s calling?",
+     "items": [
+      {
+       "t": "The caller",
+       "icon": "@crook-boss"
+      },
+      {
+       "t": "You",
+       "icon": "@pip-headset"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Nice voice, wrong person. Protect the patient, not the mood.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Stay polite"
+      },
+      {
+       "t": "Say no"
+      },
+      {
+       "t": "Protect health data"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "Family members can always get someone’s test results by phone.",
+     "a": false,
+     "w": "Health data only goes to people who are allowed to see it."
+    },
+    {
+     "k": "fill",
+     "q": "Health data only goes to people who are [allowed] to see it. So say no, [politely].",
+     "d": [
+      "curious",
+      "loudly"
+     ],
+     "w": "Even when the caller sounds nice."
+    }
+   ]
+  }
+ ]
+}

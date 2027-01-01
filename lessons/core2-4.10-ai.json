@@ -1,0 +1,852 @@
+{
+ "id": "core2-4.10-ai",
+ "exam": 2,
+ "s": "4.10",
+ "title": "AI at work",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "story"
+  },
+  "good": {
+   "type": "story"
+  },
+  "leak": {
+   "type": "story"
+  },
+  "priv": {
+   "type": "guess",
+   "h": "Which AI is safer?",
+   "a": 1,
+   "w": "If your policy allows it",
+   "items": [
+    {
+     "t": "Public chatbot",
+     "icon": "@y-blab"
+    },
+    {
+     "t": "Company’s own AI",
+     "icon": "@y-aibot"
+    }
+   ]
+  },
+  "dream": {
+   "type": "story"
+  },
+  "bias": {
+   "type": "story"
+  },
+  "copy": {
+   "type": "story"
+  },
+  "rules": {
+   "type": "chalk",
+   "h": "Pip’s AI rules",
+   "items": [
+    {
+     "t": "1. Approved tools only"
+    },
+    {
+     "t": "2. No secrets in public AI"
+    },
+    {
+     "t": "3. Check every fact"
+    },
+    {
+     "t": "4. Say when AI helped"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "AI, make this email shorter!",
+   "a": 1,
+   "items": [
+    {
+     "t": "Paste all of it",
+     "icon": "@y-blab"
+    },
+    {
+     "t": "Take private details out",
+     "icon": "@h-erase"
+    },
+    {
+     "t": "Add the card number",
+     "icon": "@k-pii"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "No secrets in public AI"
+    },
+    {
+     "t": "Check every fact"
+    },
+    {
+     "t": "Follow the policy"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Max has a new helper at work. It’s fast, it’s friendly, and it’s about to embarrass him.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "max-proud",
+       "x": 310,
+       "y": 1330,
+       "h": 660,
+       "in": "l"
+      },
+      {
+       "p": "y-aibot",
+       "x": 745,
+       "y": 1330,
+       "h": 430,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "good",
+   "x": "AI is built into his apps now: his email, his search, even the help desk.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.25,
+      1.1
+     ],
+     "tag": "App integration",
+     "who": [
+      {
+       "p": "y-aibot",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "good",
+   "x": "It turns his messy notes into a clear email. Nothing private in there. Good use!",
+   "shots": [
+    {
+     "bg": "bginbox",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Good use",
+     "who": [
+      {
+       "p": "max-toss",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "leak",
+   "x": "Then Max gets lazy. He pastes his whole client list into a free, public chatbot.",
+   "shots": [
+    {
+     "bg": "bgcallroom",
+     "z": [
+      1.05,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "max-game",
+       "x": 310,
+       "y": 1330,
+       "h": 640,
+       "in": "l"
+      },
+      {
+       "p": "y-aibot",
+       "x": 745,
+       "y": 1330,
+       "h": 420,
+       "in": "r"
+      }
+     ]
+    },
+    {
+     "bg": "bgcallroom",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "tag": "Oh no",
+     "who": [
+      {
+       "p": "y-aibot",
+       "x": 540,
+       "y": 1330,
+       "h": 640
+      }
+     ],
+     "shake": 16
+    }
+   ]
+  },
+  {
+   "s": "leak",
+   "x": "Names, addresses, card numbers. Now another company has them, and may keep them.",
+   "shots": [
+    {
+     "bg": "bginbox",
+     "z": [
+      1.2,
+      1.05
+     ],
+     "tag": "Data privacy",
+     "who": [
+      {
+       "p": "y-blab",
+       "x": 540,
+       "y": 1330,
+       "h": 680,
+       "in": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "leak",
+   "x": "Some chatbots even learn from what you type. So it could show up in other answers.",
+   "shots": [
+    {
+     "bg": "bgrush",
+     "z": [
+      1.05,
+      1.1
+     ],
+     "who": [
+      {
+       "p": "y-blab",
+       "x": 340,
+       "y": 1330,
+       "h": 500,
+       "in": "l"
+      },
+      {
+       "p": "crook-grin",
+       "x": 770,
+       "y": 1330,
+       "h": 540,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "leak",
+   "x": "Pip finds out, and reports it right away. The clients have to be warned.",
+   "shots": [
+    {
+     "bg": "bglobby",
+     "z": [
+      1.2,
+      1.05
+     ],
+     "tag": "Report it",
+     "who": [
+      {
+       "p": "pip-phone",
+       "x": 330,
+       "y": 1330,
+       "h": 660,
+       "in": "l"
+      },
+      {
+       "p": "max-cry",
+       "x": 760,
+       "y": 1330,
+       "h": 560,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "priv",
+   "x": "So where may client data go? A public chatbot, or the company’s own, private AI?",
+   "wait": 2.5
+  },
+  {
+   "s": "priv",
+   "x": "The private one, if the policy says so. There, the company controls who sees the data."
+  },
+  {
+   "s": "dream",
+   "x": "Next, Max asks for a refund law. The answer sounds perfect. It’s also made up.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.15
+     ],
+     "who": [
+      {
+       "p": "max-present",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "l"
+      }
+     ]
+    },
+    {
+     "bg": "bggallery",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "tag": "Made up!",
+     "who": [
+      {
+       "p": "y-dream",
+       "x": 540,
+       "y": 1330,
+       "h": 660,
+       "in": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "dream",
+   "x": "He reads it out in a meeting. The lawyer in row two starts to giggle.",
+   "shots": [
+    {
+     "bg": "bgmeeting",
+     "z": [
+      1.05,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "max-blush",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "dream",
+   "x": "That’s a hallucination. AI can be wrong, and still sound very sure of itself.",
+   "shots": [
+    {
+     "bg": "bgmeeting",
+     "z": [
+      1.25,
+      1.1
+     ],
+     "tag": "Hallucination",
+     "who": [
+      {
+       "p": "y-dream",
+       "x": 540,
+       "y": 1330,
+       "h": 660,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "dream",
+   "x": "So check it. Open the real source, and see if it says the same.",
+   "shots": [
+    {
+     "bg": "bgfiles",
+     "z": [
+      1.05,
+      1.25
+     ],
+     "tag": "Check the source",
+     "who": [
+      {
+       "p": "pip-detect",
+       "x": 540,
+       "y": 1330,
+       "h": 720,
+       "in": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "bias",
+   "x": "Then Max lets AI pick people for a job. It keeps picking people like the last ten.",
+   "shots": [
+    {
+     "bg": "bglobby",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "tag": "Bias",
+     "who": [
+      {
+       "p": "bored",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "bias",
+   "x": "It learned from old choices, so it repeats what was unfair. Bad data in, bad answers out.",
+   "shots": [
+    {
+     "bg": "bghall",
+     "z": [
+      1.25,
+      1.05
+     ],
+     "tag": "Check the data source",
+     "who": [
+      {
+       "p": "y-script",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "copy",
+   "x": "Last one. Max copies an AI text into his report, and signs it as his own work.",
+   "shots": [
+    {
+     "bg": "bgcallroom",
+     "z": [
+      1.05,
+      1.15
+     ],
+     "tag": "Plagiarism",
+     "who": [
+      {
+       "p": "max-me",
+       "x": 320,
+       "y": 1330,
+       "h": 620,
+       "in": "l"
+      },
+      {
+       "p": "y-script",
+       "x": 745,
+       "y": 1330,
+       "h": 450,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "copy",
+   "x": "That’s plagiarism. AI text can also copy other people’s work. So say where it’s from.",
+   "shots": [
+    {
+     "bg": "bgfiles",
+     "z": [
+      1.25,
+      1.1
+     ],
+     "tag": "Say where it’s from",
+     "who": [
+      {
+       "p": "y-oops",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "rules",
+   "x": "So Pip writes a policy. Rule one: use only the AI tools the company has approved."
+  },
+  {
+   "s": "rules",
+   "x": "Two: no client data, no passwords and no secrets in a public AI."
+  },
+  {
+   "s": "rules",
+   "x": "Three: check every fact before you use it."
+  },
+  {
+   "s": "rules",
+   "x": "And four: say when AI helped you."
+  },
+  {
+   "s": "trap",
+   "x": "A client’s long email is full of private details. Public AI could shorten it. And now?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Take out names, numbers and anything private. And use only an AI the policy allows."
+  },
+  {
+   "s": "end",
+   "x": "AI is a fast helper, not a boss. Keep secrets out, check the facts, and sign with care."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "App integration",
+    "AI built into apps you already use, like email and search"
+   ],
+   [
+    "Appropriate use",
+    "What your company’s AI policy allows"
+   ],
+   [
+    "Plagiarism",
+    "Passing off AI text or someone else’s work as your own"
+   ],
+   [
+    "Bias",
+    "Unfair results, because the AI learned from unfair data"
+   ],
+   [
+    "Hallucination",
+    "A made-up answer that sounds true"
+   ],
+   [
+    "Accuracy",
+    "AI can be wrong or out of date. Check facts at the source"
+   ],
+   [
+    "Public AI",
+    "Anyone can use it. What you type may be stored or used for training"
+   ],
+   [
+    "Private AI",
+    "Run for one company, which controls the data"
+   ],
+   [
+    "Data source",
+    "Where the AI’s knowledge comes from. Bad data gives bad answers"
+   ]
+  ],
+  "t": [
+   "On the exam: never put customer data, passwords or company secrets in a public AI tool.",
+   "Data security, data source and data privacy are the three things to compare for private and public AI."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "The chatbot names a law, a date and a judge. None of them exist. What’s that called?",
+   "o": [
+    "Plagiarism",
+    "App integration",
+    "A hallucination",
+    "A busy day"
+   ],
+   "a": 2,
+   "w": "AI can make things up, and still sound very sure."
+  },
+  {
+   "q": "An AI trained on old choices keeps picking the same kind of people. What’s the problem?",
+   "o": [
+    "Bias",
+    "Encryption",
+    "It needs a faster PC",
+    "Too many rules"
+   ],
+   "a": 0,
+   "w": "It learned from old, unfair choices, and it repeats them."
+  },
+  {
+   "q": "Which one may go into a public chatbot?",
+   "o": [
+    "A client list",
+    "Your password",
+    "A secret price plan",
+    "“Make my lunch invite sound nicer”"
+   ],
+   "a": 3,
+   "w": "Nothing private in there. The other three stay out."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Max did it again! Name the problem.",
+   "p": [
+    [
+     "He signs an AI text as his own",
+     "Plagiarism"
+    ],
+    [
+     "He trusts a law that doesn’t exist",
+     "Hallucination"
+    ],
+    [
+     "It always picks the same kind of people",
+     "Bias"
+    ],
+    [
+     "He pastes client names into a public chatbot",
+     "Privacy leak"
+    ]
+   ],
+   "w": "Four mistakes, four words to know."
+  },
+  {
+   "k": "swipe",
+   "q": "If an AI answer sounds very sure, you don’t need to check it.",
+   "a": false,
+   "w": "AI can be wrong and still sound sure. Check the source."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Max pasted the client list",
+   "use": [
+    "leak",
+    "priv"
+   ],
+   "hook": {
+    "x": "One copy, one paste, and Max’s whole client list is gone. Where did it go?",
+    "scene": {
+     "type": "hook",
+     "h": "Copy, paste, oops",
+     "items": [
+      {
+       "t": "Client list",
+       "icon": "@k-pii"
+      },
+      {
+       "t": "Chatbot",
+       "icon": "@y-aibot"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Client data stays out of public AI. The policy tells you what’s allowed.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Public AI may keep it"
+      },
+      {
+       "t": "It may learn from it"
+      },
+      {
+       "t": "Follow the policy"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "What you type into a public chatbot may be kept by another company.",
+     "a": true,
+     "w": "And some chatbots learn from it, too."
+    },
+    {
+     "k": "fill",
+     "q": "Client data never goes into a [public] chatbot. In a [private] one, the company controls who sees it.",
+     "d": [
+      "purple",
+      "sleepy"
+     ],
+     "w": "And only if the policy says so."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "The law that didn’t exist",
+   "use": [
+    "dream"
+   ],
+   "hook": {
+    "x": "Max quotes a law in a big meeting. There’s just one problem with it.",
+    "scene": {
+     "type": "hook",
+     "h": "Sounds great, Max!",
+     "items": [
+      {
+       "t": "The law",
+       "icon": "scale"
+      },
+      {
+       "t": "Max",
+       "icon": "@max-present"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "AI can sound sure, and still be wrong. Check the real source first.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": "It sounds sure",
+       "icon": "@y-aibot"
+      },
+      {
+       "t": "It may be made up",
+       "icon": "@y-dream"
+      },
+      {
+       "t": "Check the source",
+       "icon": "@pip-detect"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "An answer that AI makes up is called a [hallucination]. Always check the real [source].",
+     "d": [
+      "vacation",
+      "weather"
+     ],
+     "w": "Sounding sure isn’t the same as being right."
+    },
+    {
+     "k": "swipe",
+     "q": "You can spot a made-up AI answer, because it sounds unsure.",
+     "a": false,
+     "w": "It can sound perfect. That’s the trap."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Four rules for AI at work",
+   "use": [
+    "rules",
+    "trap"
+   ],
+   "hook": {
+    "x": "May you use AI at work? Yes! With four simple rules.",
+    "scene": {
+     "type": "hook",
+     "h": "Yes, but how?",
+     "items": [
+      {
+       "t": "AI",
+       "icon": "@y-aibot"
+      },
+      {
+       "t": "Rules",
+       "icon": "@d-recipe"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Approved tools, no secrets, checked facts, and honest work.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Approved, no secrets"
+      },
+      {
+       "t": "Check every fact"
+      },
+      {
+       "t": "Say AI helped"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Which rule did they forget?",
+     "p": [
+      [
+       "“I found my own AI app!”",
+       "Approved tools only"
+      ],
+      [
+       "“Here’s my password, AI”",
+       "No secrets in public AI"
+      ],
+      [
+       "“It sounds right to me”",
+       "Check every fact"
+      ],
+      [
+       "“I wrote it all myself”",
+       "Say when AI helped"
+      ]
+     ],
+     "w": "Four rules, four easy mistakes."
+    },
+    {
+     "k": "swipe",
+     "q": "Before you paste a client’s email into a public AI, take out everything private.",
+     "a": true,
+     "w": "Names, numbers and anything private stay out."
+    }
+   ]
+  }
+ ]
+}

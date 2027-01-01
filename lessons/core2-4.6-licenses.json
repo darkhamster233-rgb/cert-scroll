@@ -1,0 +1,649 @@
+{
+ "id": "core2-4.6-licenses",
+ "exam": 2,
+ "s": "4.6",
+ "title": "Licenses and agreements",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "story"
+  },
+  "home": {
+   "type": "guess",
+   "h": "Free at home. At work?",
+   "a": 1,
+   "w": "Work needs a corporate license",
+   "items": [
+    {
+     "t": "Sure, it’s free",
+     "icon": "@max-proud"
+    },
+    {
+     "t": "Not allowed",
+     "icon": "@lockpage"
+    }
+   ]
+  },
+  "pay": {
+   "type": "guess",
+   "h": "Pay once, keep it",
+   "a": 0,
+   "w": "One price, no end date",
+   "items": [
+    {
+     "t": "Perpetual",
+     "icon": "@y-license"
+    },
+    {
+     "t": "Subscription",
+     "icon": "@calendar"
+    }
+   ]
+  },
+  "open": {
+   "type": "guess",
+   "h": "Anyone can change it",
+   "a": 1,
+   "w": "But it still has rules",
+   "items": [
+    {
+     "t": "DRM",
+     "icon": "@lockpage"
+    },
+    {
+     "t": "Open source",
+     "icon": "@y-open"
+    }
+   ]
+  },
+  "fix": {
+   "type": "ticket",
+   "h": "License trouble",
+   "items": [
+    {
+     "t": "50 PCs, one home license",
+     "icon": "@laptop",
+     "d": "Buy corporate licenses"
+    },
+    {
+     "t": "License ended in May",
+     "icon": "@calendar",
+     "d": "Renew it, or remove it"
+    },
+    {
+     "t": "Cheap key, odd website",
+     "icon": "@crook-keys",
+     "d": "Not valid. Buy a real one"
+    }
+   ]
+  },
+  "drm": {
+   "type": "guess",
+   "h": "The e-book won’t copy",
+   "a": 0,
+   "w": "Blocks copying",
+   "items": [
+    {
+     "t": "DRM",
+     "icon": "@lockpage"
+    },
+    {
+     "t": "EULA",
+     "icon": "@d-library"
+    }
+   ]
+  },
+  "secret": {
+   "type": "case",
+   "h": "Keep it quiet",
+   "items": [
+    {
+     "t": "NDA",
+     "icon": "@y-nda",
+     "d": "One side keeps the secret"
+    },
+    {
+     "t": "MNDA",
+     "icon": "@d-handshake",
+     "d": "Both sides keep secrets"
+    }
+   ]
+  },
+  "rules": {
+   "type": "guess",
+   "h": "No games at work",
+   "a": 0,
+   "w": "What you may do at work",
+   "items": [
+    {
+     "t": "AUP",
+     "icon": "@d-recipe"
+    },
+    {
+     "t": "NDA",
+     "icon": "@y-nda"
+    }
+   ]
+  },
+  "splash": {
+   "type": "guess",
+   "h": "“Authorized users only”",
+   "a": 1,
+   "w": "The rules, before you sign in",
+   "items": [
+    {
+     "t": "Virus",
+     "icon": "@mal-virus"
+    },
+    {
+     "t": "Splash screen",
+     "icon": "@uac"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Dot wants it at home, too",
+   "a": 1,
+   "items": [
+    {
+     "t": "Share the key",
+     "icon": "@doorkey"
+    },
+    {
+     "t": "Check the license",
+     "icon": "@y-license"
+    },
+    {
+     "t": "Just say yes",
+     "icon": "@pip-cheer"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Home license? Not for work",
+     "icon": "@y-license"
+    },
+    {
+     "t": "EULA: what you agreed to",
+     "icon": "@d-library"
+    },
+    {
+     "t": "AUP: the rules at work",
+     "icon": "@d-recipe"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "One free program, on 50 office PCs. And now a bill for 20,000 dollars. What happened?",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "max-proud",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "up"
+      }
+     ],
+     "tag": "It was free!"
+    },
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "who": [
+      {
+       "p": "max-bill",
+       "x": 540,
+       "y": 1330,
+       "h": 740,
+       "in": "up"
+      }
+     ],
+     "bill": [
+      0,
+      20000
+     ],
+     "bad": true
+    }
+   ]
+  },
+  {
+   "s": "home",
+   "x": "It was free for personal use. So can Max use it at work? Sure, or not allowed?",
+   "wait": 2
+  },
+  {
+   "s": "home",
+   "x": "Not allowed! A personal license is for home. A company needs a corporate license."
+  },
+  {
+   "s": "pay",
+   "x": "Next one. Pay once, and use that version forever. Perpetual, or subscription?",
+   "wait": 2
+  },
+  {
+   "s": "pay",
+   "x": "Perpetual! With a subscription, it stops working when you stop paying."
+  },
+  {
+   "s": "open",
+   "x": "Anyone may read the code, and even change it. DRM, or open source?",
+   "wait": 2,
+   "say": "Anyone may read the code, and even change it. D R M, or open source?"
+  },
+  {
+   "s": "open",
+   "x": "Open source. It’s often free, but it still has a license. So read the rules."
+  },
+  {
+   "s": "fix",
+   "x": "Max cleans up. Fifty PCs need corporate licenses, one for each."
+  },
+  {
+   "s": "fix",
+   "x": "This license ended in May. He renews it, or takes the program off."
+  },
+  {
+   "s": "fix",
+   "x": "And this cheap key came from an odd website. That’s no valid license at all."
+  },
+  {
+   "s": "drm",
+   "x": "Dot can’t copy her e-book to a friend’s tablet. What stops her: DRM, or a EULA?",
+   "wait": 2,
+   "say": "Dot can't copy her ee book to a friend's tablet. What stops her: D R M, or a yoola?"
+  },
+  {
+   "s": "drm",
+   "x": "DRM, digital rights management. It’s a lock inside the file that blocks copying.",
+   "say": "D R M, digital rights management. It's a lock inside the file that blocks copying."
+  },
+  {
+   "s": "drm",
+   "x": "The EULA is the long text you agree to before you install. Yes, you agreed to it.",
+   "say": "The yoola is the long text you agree to before you install. Yes, you agreed to it."
+  },
+  {
+   "s": "secret",
+   "x": "Now, secrets. Sign an NDA, and you promise not to talk about what you see.",
+   "say": "Now, secrets. Sign an N D eigh, and you promise not to talk about what you see."
+  },
+  {
+   "s": "secret",
+   "x": "When both sides share secrets, they both sign a mutual one. That’s an MNDA.",
+   "say": "When both sides share secrets, they both sign a mutual one. That's an M N D eigh."
+  },
+  {
+   "s": "rules",
+   "x": "The office says no games on work PCs. Which paper says so: the AUP, or the NDA?",
+   "wait": 2,
+   "say": "The office says no games on work P C s. Which paper says so: the eigh U P, or the N D eigh?"
+  },
+  {
+   "s": "rules",
+   "x": "The AUP, the acceptable use policy. It says what you may do with work gear.",
+   "say": "The eigh U P, the acceptable use policy. It says what you may do with work gear."
+  },
+  {
+   "s": "splash",
+   "x": "Before you sign in, a message pops up. “Authorized users only.” What is it?",
+   "wait": 2
+  },
+  {
+   "s": "splash",
+   "x": "A splash screen. It shows the rules up front, so nobody can say they didn’t know."
+  },
+  {
+   "s": "trap",
+   "x": "Dot asks for the work program on her home PC. What does Max do this time?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "He checks the license. Some allow a copy at home, and many don’t."
+  },
+  {
+   "s": "end",
+   "x": "Free isn’t always free. Read what you’re allowed to do, before the bill arrives."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Term",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Personal and corporate license",
+    "Personal is for home. A company needs a corporate one"
+   ],
+   [
+    "Perpetual license",
+    "Pay once, and use that version with no end date"
+   ],
+   [
+    "Open source",
+    "Anyone may read and change the code, within its license"
+   ],
+   [
+    "EULA",
+    "End-user license agreement. What you agree to before you install"
+   ],
+   [
+    "DRM",
+    "Digital rights management. Technology that blocks copying"
+   ],
+   [
+    "NDA and MNDA",
+    "A promise to keep secrets, from one side or from both"
+   ],
+   [
+    "AUP",
+    "Acceptable use policy. What you may do with work gear"
+   ],
+   [
+    "Splash screen",
+    "A message with the rules, before you sign in"
+   ]
+  ],
+  "t": [
+   "A valid license comes from a real seller, hasn’t run out, and covers every PC you use it on.",
+   "Found unlicensed software at work? Report it, and don’t copy it."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A program is free for personal use. An office wants it on ten PCs. What does it need?",
+   "o": [
+    "A corporate license",
+    "An NDA",
+    "A splash screen",
+    "Nothing, because it’s free"
+   ],
+   "a": 0,
+   "w": "A personal license is for home only."
+  },
+  {
+   "q": "Two companies plan a product together, and both share secrets. What do they sign?",
+   "o": [
+    "A EULA",
+    "An AUP",
+    "An MNDA",
+    "A perpetual license"
+   ],
+   "a": 2,
+   "w": "Mutual means that both sides keep quiet."
+  },
+  {
+   "q": "Lou stops paying, and his photo program stops working. What kind of license did he have?",
+   "o": [
+    "Perpetual",
+    "A subscription",
+    "Open source",
+    "An NDA"
+   ],
+   "a": 1,
+   "w": "A perpetual license is paid once and keeps working."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Which paper or trick is it?",
+   "p": [
+    [
+     "You click Agree before installing",
+     "EULA"
+    ],
+    [
+     "A lock inside an e-book",
+     "DRM"
+    ],
+    [
+     "No games on work PCs",
+     "AUP"
+    ],
+    [
+     "A promise not to talk",
+     "NDA"
+    ]
+   ],
+   "w": "Four short names, four very different jobs."
+  },
+  {
+   "k": "swipe",
+   "q": "Open source software has no license, so there are no rules.",
+   "a": false,
+   "w": "It’s often free, but it still has a license. Read it."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Free software, 20,000-dollar bill",
+   "use": [
+    "home",
+    "fix"
+   ],
+   "hook": {
+    "x": "The program was free. The bill is 20,000 dollars. How?",
+    "scene": {
+     "type": "hook",
+     "h": "But it was free!",
+     "items": [
+      {
+       "t": "Free app",
+       "icon": "@er-box"
+      },
+      {
+       "t": "The bill",
+       "icon": "@max-bill"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Home licenses stay home. Every work PC needs a valid one.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Personal: home only"
+      },
+      {
+       "t": "Corporate: for work"
+      },
+      {
+       "t": "Odd key? Not valid"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "If it’s free at home, it’s free at work.",
+     "a": false,
+     "w": "A company needs a corporate license."
+    },
+    {
+     "k": "match",
+     "q": "Fix the license trouble.",
+     "p": [
+      [
+       "50 PCs, one home license",
+       "Buy corporate licenses"
+      ],
+      [
+       "License ended in May",
+       "Renew it or remove it"
+      ],
+      [
+       "Key from an odd website",
+       "Buy a real one"
+      ]
+     ],
+     "w": "Now Max can sleep again."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Perpetual? Open source? DRM?",
+   "use": [
+    "pay",
+    "open",
+    "drm"
+   ],
+   "hook": {
+    "x": "You click Agree without reading. Let’s see what you agreed to.",
+    "scene": {
+     "type": "hook",
+     "h": "I agree!",
+     "items": [
+      {
+       "t": "License",
+       "icon": "@y-license"
+      },
+      {
+       "t": "Open source",
+       "icon": "@y-open"
+      },
+      {
+       "t": "Locked",
+       "icon": "@lockpage"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Pay once, change the code, or locked against copying. Now you know.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": "Perpetual: pay once",
+       "icon": "@y-license"
+      },
+      {
+       "t": "Open source: see the code",
+       "icon": "@y-open"
+      },
+      {
+       "t": "DRM: blocks copying",
+       "icon": "@lockpage"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the word to its meaning.",
+     "p": [
+      [
+       "Perpetual",
+       "Pay once, use it forever"
+      ],
+      [
+       "Open source",
+       "Anyone may change the code"
+      ],
+      [
+       "DRM",
+       "Blocks copying"
+      ],
+      [
+       "EULA",
+       "Text you agree to before installing"
+      ]
+     ],
+     "w": "And now you know what you agreed to."
+    },
+    {
+     "k": "swipe",
+     "q": "A subscription keeps working after you stop paying.",
+     "a": false,
+     "w": "That’s a perpetual license. A subscription stops."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Secrets and rules at work",
+   "use": [
+    "secret",
+    "rules",
+    "splash"
+   ],
+   "hook": {
+    "x": "Your first day at work. Sign here, here and here. But what is all this?",
+    "scene": {
+     "type": "hook",
+     "h": "Sign here, please",
+     "items": [
+      {
+       "t": "NDA",
+       "icon": "@y-nda"
+      },
+      {
+       "t": "AUP",
+       "icon": "@d-recipe"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "NDA for secrets, AUP for the rules, and a splash screen to remind you.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "NDA: keep secrets"
+      },
+      {
+       "t": "AUP: rules at work"
+      },
+      {
+       "t": "Splash screen: reminder"
+      }
+     ]
+    },
+    "say": "N D eigh for secrets, eigh U P for the rules, and a splash screen to remind you."
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "An [NDA] is a promise to keep a secret. An [AUP] says what you may do with work gear.",
+     "d": [
+      "e-book",
+      "game"
+     ],
+     "w": "If both sides keep secrets, it’s an MNDA."
+    },
+    {
+     "k": "swipe",
+     "q": "“Authorized users only” before you sign in means you have a virus.",
+     "a": false,
+     "w": "It’s a splash screen that shows the rules."
+    }
+   ]
+  }
+ ]
+}

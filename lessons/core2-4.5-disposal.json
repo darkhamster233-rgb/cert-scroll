@@ -1,0 +1,577 @@
+{
+ "id": "core2-4.5-disposal",
+ "exam": 2,
+ "s": "4.5",
+ "title": "Batteries, toner and dust",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "story"
+  },
+  "sheet": {
+   "type": "case",
+   "h": "The safety data sheet",
+   "items": [
+    {
+     "t": "What’s in it?",
+     "icon": "@x-sheet",
+     "d": "And how to store it"
+    },
+    {
+     "t": "Spills",
+     "icon": "@pip-doctor",
+     "d": "Cleanup and first aid"
+    },
+    {
+     "t": "Getting rid of it",
+     "icon": "@x-recycle",
+     "d": "The right way"
+    }
+   ]
+  },
+  "out": {
+   "type": "swipe",
+   "h": "Not in the trash!",
+   "items": [
+    {
+     "t": "Old battery",
+     "icon": "@battery",
+     "d": "Tape the ends, then recycle",
+     "tag": "Fiery",
+     "stamp": "RECYCLE"
+    },
+    {
+     "t": "Swollen one",
+     "icon": "@ph-swell",
+     "d": "Don’t press, poke or charge",
+     "tag": "Moody",
+     "stamp": "CAREFUL"
+    },
+    {
+     "t": "Toner",
+     "icon": "@toner",
+     "d": "Empty? Back to the maker",
+     "tag": "Messy",
+     "stamp": "SEND BACK"
+    },
+    {
+     "t": "Old PC",
+     "icon": "@oldpc",
+     "d": "Wipe it first, then e-waste",
+     "tag": "Retired",
+     "stamp": "E-WASTE"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Toner all over the carpet!",
+   "a": 2,
+   "items": [
+    {
+     "t": "Normal vacuum",
+     "icon": "@tonervac"
+    },
+    {
+     "t": "Hot water",
+     "icon": "@ph-wet"
+    },
+    {
+     "t": "Toner vacuum",
+     "icon": "@toner"
+    }
+   ]
+  },
+  "dust": {
+   "type": "swipe",
+   "h": "Dust cleanup",
+   "items": [
+    {
+     "t": "Canned air",
+     "icon": "@fan",
+     "d": "Blows dust out. Short bursts, outside",
+     "tag": "Windy",
+     "stamp": "SHORT"
+    },
+    {
+     "t": "Vacuum",
+     "icon": "@tonervac",
+     "d": "Pulls dust in. Use an antistatic one",
+     "tag": "Hungry",
+     "stamp": "ANTISTATIC"
+    }
+   ]
+  },
+  "home": {
+   "type": "swipe",
+   "h": "A server’s dream home",
+   "items": [
+    {
+     "t": "Cool",
+     "icon": "@liquid",
+     "d": "Heat kills parts early",
+     "tag": "Chill",
+     "stamp": "COOL"
+    },
+    {
+     "t": "Humidity",
+     "icon": "@x-humid",
+     "d": "50 percent: no static, no rust",
+     "tag": "Balanced",
+     "stamp": "HALF"
+    },
+    {
+     "t": "Airflow",
+     "icon": "@sink",
+     "d": "Clear vents, a gap to the wall",
+     "tag": "Breezy",
+     "stamp": "SPACE"
+    },
+    {
+     "t": "Good spot",
+     "icon": "@racklock",
+     "d": "Off the dusty floor, out of the sun",
+     "tag": "Cozy",
+     "stamp": "MOVE IN"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Read the data sheet"
+    },
+    {
+     "t": "Recycle, don’t trash"
+    },
+    {
+     "t": "Cool, clean, airy"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "The trash truck outside our office is on fire. Someone threw away a laptop battery.",
+   "shots": [
+    {
+     "bg": "bgstreet",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "siren",
+       "x": 540,
+       "y": 1330,
+       "h": 520,
+       "in": "up"
+      }
+     ],
+     "tag": "Trash fire!"
+    },
+    {
+     "bg": "bgstreet",
+     "z": [
+      1.3,
+      1.45
+     ],
+     "who": [
+      {
+       "p": "swollen",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "up"
+      }
+     ],
+     "tag": "The culprit",
+     "shake": 14
+    }
+   ]
+  },
+  {
+   "s": "sheet",
+   "x": "How do you know what’s dangerous? Read the safety data sheet, once called the MSDS.",
+   "say": "How do you know what's dangerous? Read the safety data sheet, once called the M S D S."
+  },
+  {
+   "s": "sheet",
+   "x": "It tells you how to clean up a spill, and what to do if the stuff gets on you."
+  },
+  {
+   "s": "sheet",
+   "x": "And it tells you how to get rid of it. The maker of the product writes it."
+  },
+  {
+   "s": "out",
+   "x": "So, batteries. Tape over the ends, and take them to battery recycling."
+  },
+  {
+   "s": "out",
+   "x": "A swollen one can burn. Don’t press, poke or charge it. Ask a recycler how to bring it in."
+  },
+  {
+   "s": "out",
+   "x": "An empty toner cartridge goes back to the maker. Many of them recycle it for you."
+  },
+  {
+   "s": "out",
+   "x": "Old PCs, phones and screens are e-waste. Wipe your data, then find a recycler."
+  },
+  {
+   "s": "trap",
+   "x": "Oh no, Max dropped a toner cartridge. Normal vacuum, hot water, or toner vacuum?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "A toner vacuum. Toner’s so fine that it blows right through a normal one."
+  },
+  {
+   "s": "trap",
+   "x": "And hot water melts it into the carpet. Then you’ve got a very modern carpet."
+  },
+  {
+   "s": "dust",
+   "x": "Unplug the PC. Canned air blows the dust out. Short bursts, and go outside."
+  },
+  {
+   "s": "dust",
+   "x": "A vacuum pulls it in. Use an antistatic one, because a normal one can make sparks."
+  },
+  {
+   "s": "home",
+   "x": "Want less trouble? Give your server a good home. Cool, because heat kills parts early."
+  },
+  {
+   "s": "home",
+   "x": "Humidity around 50 percent. Too dry makes static, and too damp makes parts rust."
+  },
+  {
+   "s": "home",
+   "x": "Room to breathe. Keep the vents clear, and leave a gap to the wall."
+  },
+  {
+   "s": "home",
+   "x": "And a good spot. Off the dusty floor, out of the sun, and far from the coffee machine."
+  },
+  {
+   "s": "end",
+   "x": "Read the sheet, recycle the nasty stuff, keep it cool. And the truck? It’s fine. Mostly."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Thing",
+   "What to do"
+  ],
+  "r": [
+   [
+    "Safety data sheet",
+    "SDS, or MSDS on the exam. Storage, spills, first aid and disposal"
+   ],
+   [
+    "Batteries",
+    "Tape the ends and recycle. Never press, poke or charge a swollen one"
+   ],
+   [
+    "Toner",
+    "Return empty cartridges to the maker. Clean spills with a toner vacuum"
+   ],
+   [
+    "Other devices",
+    "Wipe the data, then take them to an e-waste recycler"
+   ],
+   [
+    "Dust",
+    "Canned air in short bursts, or an antistatic vacuum"
+   ],
+   [
+    "Room",
+    "Cool, about 50 percent humidity, clear vents, off the floor"
+   ]
+  ],
+  "t": [
+   "Too dry causes static. Too damp causes rust and short circuits.",
+   "Local rules on disposal differ, so check what your town or city asks for."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A new cleaning liquid arrives at work. Where do you read what to do if it spills?",
+   "o": [
+    "On the invoice",
+    "In the safety data sheet",
+    "In the PC’s manual",
+    "On the trash can"
+   ],
+   "a": 1,
+   "w": "The safety data sheet covers spills, first aid and disposal."
+  },
+  {
+   "q": "Small sparks keep zapping people in the server room. What’s the likely reason?",
+   "o": [
+    "Too much airflow",
+    "Too much sun",
+    "The air is too damp",
+    "The air is too dry"
+   ],
+   "a": 3,
+   "w": "Dry air makes static. Aim for about 50 percent humidity."
+  },
+  {
+   "q": "Why is a normal vacuum wrong for spilled toner?",
+   "o": [
+    "The powder blows right through it",
+    "It’s too loud",
+    "It melts the toner",
+    "It’s too heavy"
+   ],
+   "a": 0,
+   "w": "Toner is very fine, so it takes a toner vacuum."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Clear out the storage room! Where does it go?",
+   "p": [
+    [
+     "Old laptop battery",
+     "Ends taped, battery recycling"
+    ],
+    [
+     "Empty toner cartridge",
+     "Back to the maker"
+    ],
+    [
+     "Old PC",
+     "Wiped, then e-waste"
+    ],
+    [
+     "Dust in a PC",
+     "Canned air, outside"
+    ]
+   ],
+   "w": "Nothing on this list goes in the trash."
+  },
+  {
+   "k": "swipe",
+   "q": "A swollen battery is fine again after a good charge.",
+   "a": false,
+   "w": "It’s a fire waiting to happen. Don’t press it, poke it or charge it."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Four things you can’t throw away",
+   "use": [
+    "out"
+   ],
+   "hook": {
+    "x": "A laptop battery in the trash can set the whole truck on fire.",
+    "scene": {
+     "type": "hook",
+     "h": "Stop! Not in there",
+     "items": [
+      {
+       "t": "Battery",
+       "icon": "@battery"
+      },
+      {
+       "t": "Toner",
+       "icon": "@toner"
+      },
+      {
+       "t": "Old PC",
+       "icon": "@oldpc"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Recycle it, return it, or call it e-waste. Just keep it out of the trash.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Batteries: recycle"
+      },
+      {
+       "t": "Toner: send it back"
+      },
+      {
+       "t": "Old PCs: e-waste"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Where does it go?",
+     "p": [
+      [
+       "Old battery",
+       "Battery recycling"
+      ],
+      [
+       "Empty toner",
+       "Back to the maker"
+      ],
+      [
+       "Old phone",
+       "E-waste recycler"
+      ]
+     ],
+     "w": "None of them belong in the trash."
+    },
+    {
+     "k": "fill",
+     "q": "Before an old PC goes to a recycler, [wipe] your data. Before you recycle a battery, [tape] its ends.",
+     "d": [
+      "print",
+      "charge"
+     ],
+     "w": "Two small steps that save you trouble."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Toner spill! Don’t touch that vacuum",
+   "use": [
+    "trap",
+    "dust"
+   ],
+   "hook": {
+    "x": "Black powder, white carpet. Whatever you do next, don’t panic.",
+    "scene": {
+     "type": "hook",
+     "h": "Clean it up",
+     "items": [
+      {
+       "t": "Toner",
+       "icon": "@toner"
+      },
+      {
+       "t": "Vacuum",
+       "icon": "@tonervac"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Toner vacuum for toner. Antistatic vacuum or canned air for dust.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": "Toner: toner vacuum",
+       "icon": "@toner"
+      },
+      {
+       "t": "Never hot water",
+       "icon": "@tonervac"
+      },
+      {
+       "t": "Dust: canned air",
+       "icon": "@toner"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "Hot water is the best way to get toner out of a carpet.",
+     "a": false,
+     "w": "Hot water melts the toner into it."
+    },
+    {
+     "k": "fill",
+     "q": "Canned air [blows] dust out. A vacuum [pulls] it in.",
+     "d": [
+      "melts",
+      "freezes"
+     ],
+     "w": "Canned air works best in short bursts, outside."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Where should a server live?",
+   "use": [
+    "home"
+   ],
+   "hook": {
+    "x": "Your server is picky about its apartment. Here’s the wish list.",
+    "show": 2,
+    "scene": {
+     "type": "case",
+     "h": "House hunting",
+     "items": [
+      {
+       "t": "The server",
+       "icon": "@racklock"
+      },
+      {
+       "t": "The room",
+       "icon": "@x-humid"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Cool, half humid, with fresh air and a clean spot.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Cool"
+      },
+      {
+       "t": "50 percent humidity"
+      },
+      {
+       "t": "Clear vents"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "What goes wrong?",
+     "p": [
+      [
+       "Too hot",
+       "Parts die early"
+      ],
+      [
+       "Too dry",
+       "Static"
+      ],
+      [
+       "Too damp",
+       "Rust"
+      ]
+     ],
+     "w": "Cool, with humidity around 50 percent, is the sweet spot."
+    },
+    {
+     "k": "swipe",
+     "q": "Push the server right up against the wall to save space.",
+     "a": false,
+     "w": "Leave a gap, so air can move."
+    }
+   ]
+  }
+ ]
+}

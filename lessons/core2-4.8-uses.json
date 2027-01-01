@@ -1,0 +1,588 @@
+{
+ "id": "core2-4.8-uses",
+ "exam": 2,
+ "s": "4.8",
+ "title": "What scripts do, and break",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "er"
+  },
+  "one": {
+   "type": "er"
+  },
+  "good": {
+   "type": "swipe",
+   "h": "Handy jobs",
+   "items": [
+    {
+     "t": "Restart",
+     "icon": "@refresh",
+     "d": "Restarts machines at night",
+     "tag": "Night owl",
+     "stamp": "HANDY"
+    },
+    {
+     "t": "Drives",
+     "icon": "@smbshare",
+     "d": "Connects your network drives",
+     "tag": "Connector",
+     "stamp": "HANDY"
+    },
+    {
+     "t": "Installs",
+     "icon": "@unbox",
+     "d": "One app on fifty PCs",
+     "tag": "Tireless",
+     "stamp": "HANDY"
+    },
+    {
+     "t": "Back up",
+     "icon": "@z-full",
+     "d": "Copies files every evening",
+     "tag": "Careful",
+     "stamp": "HANDY"
+    },
+    {
+     "t": "Facts",
+     "icon": "@d-inventory",
+     "d": "Finds which disks are full",
+     "tag": "Curious",
+     "stamp": "HANDY"
+    },
+    {
+     "t": "Update",
+     "icon": "@p-update",
+     "d": "Starts updates for everyone",
+     "tag": "Fresh",
+     "stamp": "HANDY"
+    }
+   ]
+  },
+  "set": {
+   "type": "er"
+  },
+  "crash": {
+   "type": "er"
+  },
+  "mal": {
+   "type": "er"
+  },
+  "cure": {
+   "type": "er"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "A free script from a forum",
+   "a": 1,
+   "items": [
+    {
+     "t": "Run it on every PC",
+     "icon": "@er-team"
+    },
+    {
+     "t": "Read it, test on one PC",
+     "icon": "@testlab"
+    },
+    {
+     "t": "Run it as admin",
+     "icon": "@admincrown"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Read it first",
+     "icon": "@pip-detect"
+    },
+    {
+     "t": "Test on one PC",
+     "icon": "@testlab"
+    },
+    {
+     "t": "Then a few, then all",
+     "icon": "@d-inventory"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Monday, eight o’clock. Forty PCs roll into the emergency room, all at once.",
+   "p": "er-stuck",
+   "vit": "flat",
+   "num": "40 PCs",
+   "t": "All since last night"
+  },
+  {
+   "s": "one",
+   "x": "What do they have in common? One script ran on all of them overnight.",
+   "p": "y-script",
+   "vit": "bad",
+   "num": "1 script",
+   "t": "The same script"
+  },
+  {
+   "s": "one",
+   "x": "Scripts aren’t bad! They do boring jobs for you, the same way every time.",
+   "p": "er-healthy",
+   "vit": "ok",
+   "num": "Auto",
+   "t": "That’s automation"
+  },
+  {
+   "s": "good",
+   "x": "Scripts can restart machines at night, when nobody’s working."
+  },
+  {
+   "s": "good",
+   "x": "They can map network drives, so your shared folders are there when you sign in."
+  },
+  {
+   "s": "good",
+   "x": "They can install an app on fifty PCs, so you don’t click Next a thousand times."
+  },
+  {
+   "s": "good",
+   "x": "They can back up your files every evening. They never forget. You do."
+  },
+  {
+   "s": "good",
+   "x": "They can gather information, like which PCs are almost out of disk space."
+  },
+  {
+   "s": "good",
+   "x": "And they can start updates, so nobody has to walk from desk to desk."
+  },
+  {
+   "s": "set",
+   "x": "So what went wrong here? Patient one can’t get online. The script changed a setting.",
+   "p": "k-holes",
+   "vit": "bad",
+   "num": "No net",
+   "t": "Can’t get online",
+   "d": "A network setting was changed"
+  },
+  {
+   "s": "set",
+   "x": "Nobody meant to. It was written for one office, and then it ran in all of them.",
+   "p": "k-rebel",
+   "vit": "bad",
+   "num": "Oops",
+   "t": "Changed by accident",
+   "d": "Know what it changes"
+  },
+  {
+   "s": "crash",
+   "x": "Patient two froze. The script opened browser windows until the memory was full.",
+   "p": "bluescreen",
+   "vit": "flat",
+   "num": "100%",
+   "t": "Out of memory"
+  },
+  {
+   "s": "crash",
+   "x": "It had a loop with no end. Use up memory like that, and the browser or PC crashes.",
+   "p": "driveslow",
+   "vit": "flat",
+   "num": "Loop",
+   "t": "The loop never stops",
+   "d": "Give every loop an end"
+  },
+  {
+   "s": "mal",
+   "x": "Patient three has a fever. Part of the script was copied from a random website.",
+   "p": "er-sick",
+   "vit": "flat",
+   "num": "Malware",
+   "t": "It brought malware along"
+  },
+  {
+   "s": "mal",
+   "x": "Nobody had read that part. So the admin ran malware, without knowing it.",
+   "p": "y-oops",
+   "vit": "bad",
+   "num": "Oops",
+   "t": "Nobody read it",
+   "d": "Run only what you understand"
+  },
+  {
+   "s": "cure",
+   "x": "The treatment? Isolate the PCs, remove the malware, and undo the changes.",
+   "p": "er-doctor",
+   "vit": "bad",
+   "num": "Repair",
+   "t": "Clean up first",
+   "d": "Isolate, scan, undo"
+  },
+  {
+   "s": "cure",
+   "x": "First, read every line, and know where the script came from.",
+   "p": "pip-detect",
+   "vit": "ok",
+   "num": "Step 1",
+   "t": "Read it first",
+   "d": "Know where it came from"
+  },
+  {
+   "s": "cure",
+   "x": "Next, test it on one spare PC. Not on forty real ones, on a Sunday night.",
+   "p": "testlab",
+   "vit": "ok",
+   "num": "Step 2",
+   "t": "Test on one PC",
+   "d": "Have a backup, too"
+  },
+  {
+   "s": "cure",
+   "x": "It works? Give it to a few PCs, and then to everyone.",
+   "p": "er-team",
+   "vit": "ok",
+   "num": "Step 3",
+   "t": "A few, then all",
+   "d": "Watch what happens"
+  },
+  {
+   "s": "trap",
+   "x": "You find a free script on a forum. It fixes printers! What do you do first?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Read it, and test it on one spare PC. One sick PC is better than forty."
+  },
+  {
+   "s": "end",
+   "x": "Forty PCs went home healthy. A script does what it says, not what you meant."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Scripts",
+   "Details"
+  ],
+  "r": [
+   [
+    "Good for",
+    "Basic automation: the same job, the same way, every time"
+   ],
+   [
+    "Restarts",
+    "Restart machines at night"
+   ],
+   [
+    "Network drives",
+    "Map or remap drives when people sign in"
+   ],
+   [
+    "Installs and updates",
+    "On many PCs at once"
+   ],
+   [
+    "Backups",
+    "Copy files on a schedule"
+   ],
+   [
+    "Gathering data",
+    "Like which disks are almost full"
+   ],
+   [
+    "Risk: settings",
+    "A script can change system settings by accident"
+   ],
+   [
+    "Risk: crashes",
+    "Using up memory or other resources can crash the browser or the PC"
+   ],
+   [
+    "Risk: malware",
+    "Copied code can bring malware along"
+   ]
+  ],
+  "t": [
+   "Read it, test it on one PC, then try a few, then everyone.",
+   "A script runs with the rights of the person who starts it. An admin’s mistake is a big mistake."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Sixty PCs need the same new app by tomorrow. What’s the smart way?",
+   "o": [
+    "Click Next on all sixty",
+    "Ask people to bring a USB stick",
+    "Install it with a script",
+    "Move the deadline to spring"
+   ],
+   "a": 2,
+   "w": "A script installs an app on many PCs, the same way every time."
+  },
+  {
+   "q": "A script keeps opening windows until the PC freezes. What went wrong?",
+   "o": [
+    "It used up the memory",
+    "The screen is too small",
+    "The drive was mapped",
+    "It was tested too much"
+   ],
+   "a": 0,
+   "w": "A loop with no end eats all the memory, and then things crash."
+  },
+  {
+   "q": "You copied a script from a website without reading it. What’s the big danger?",
+   "o": [
+    "It may be too short",
+    "It may rename your mouse",
+    "It may be in plain text",
+    "It may bring malware along"
+   ],
+   "a": 3,
+   "w": "Run only what you read and understand."
+  }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "A new script! Put the safe steps in order.",
+   "i": [
+    "Read every line",
+    "Test it on one spare PC",
+    "Give it to a few PCs",
+    "Give it to everyone"
+   ],
+   "w": "One sick PC is better than forty."
+  },
+  {
+   "k": "match",
+   "q": "Diagnose the patients!",
+   "p": [
+    [
+     "Can’t get online",
+     "A setting was changed"
+    ],
+    [
+     "Frozen, memory full",
+     "A loop with no end"
+    ],
+    [
+     "Has a fever",
+     "Copied code with malware"
+    ]
+   ],
+   "w": "Three patients, and one careless script."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Six jobs for a script",
+   "use": [
+    "good"
+   ],
+   "hook": {
+    "x": "Six boring jobs, and you’ll never do them by hand again.",
+    "scene": {
+     "type": "hook",
+     "h": "Who does the work?",
+     "items": [
+      {
+       "t": "You",
+       "icon": "@k-walkaway"
+      },
+      {
+       "t": "A script",
+       "icon": "@y-script"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Restarts, drives, installs, backups, facts and updates. Let the script do it.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": "Restarts and updates",
+       "icon": "@refresh"
+      },
+      {
+       "t": "Drives and installs",
+       "icon": "@smbshare"
+      },
+      {
+       "t": "Backups and facts",
+       "icon": "@z-full"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Which job is it?",
+     "p": [
+      [
+       "Shared folders appear at sign-in",
+       "Mapping drives"
+      ],
+      [
+       "A list of PCs with full disks",
+       "Gathering information"
+      ],
+      [
+       "A copy of your files every evening",
+       "Backup"
+      ],
+      [
+       "One app lands on fifty PCs",
+       "Installing"
+      ]
+     ],
+     "w": "Boring jobs, done the same way every time."
+    },
+    {
+     "k": "swipe",
+     "q": "A script can restart PCs at night, when nobody’s working.",
+     "a": true,
+     "w": "And nobody gets interrupted."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "The script that broke forty PCs",
+   "use": [
+    "set",
+    "crash",
+    "mal"
+   ],
+   "hook": {
+    "x": "One script ran last night. This morning, forty PCs are sick.",
+    "scene": {
+     "type": "hook",
+     "h": "What happened here?",
+     "items": [
+      {
+       "t": "40 PCs",
+       "icon": "@er-stuck"
+      },
+      {
+       "t": "1 script",
+       "icon": "@y-script"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "A changed setting, a loop with no end, and hidden malware. Read before you run!",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Changed settings"
+      },
+      {
+       "t": "Crashes"
+      },
+      {
+       "t": "Malware"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "What made this PC sick?",
+     "p": [
+      [
+       "It can’t get online",
+       "A setting was changed"
+      ],
+      [
+       "The memory is full",
+       "A loop with no end"
+      ],
+      [
+       "It has malware",
+       "Code copied from a website"
+      ]
+     ],
+     "w": "Three ways a script can hurt a PC."
+    },
+    {
+     "k": "fill",
+     "q": "A loop needs an [end]. Without one, it can use up all the [memory].",
+     "d": [
+      "office",
+      "paper"
+     ],
+     "w": "And then the browser or the PC crashes."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "How to test a script",
+   "use": [
+    "cure",
+    "trap"
+   ],
+   "hook": {
+    "x": "Your new script works on your PC. Ready for all forty? Not so fast!",
+    "scene": {
+     "type": "hook",
+     "h": "Ready for everyone?",
+     "items": [
+      {
+       "t": "Script",
+       "icon": "@y-script"
+      },
+      {
+       "t": "40 PCs",
+       "icon": "@er-team"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Read it, test it on one, try a few, and then everyone.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "1. Read it"
+      },
+      {
+       "t": "2. Test on one"
+      },
+      {
+       "t": "3. A few, then all"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "order",
+     "q": "Put the steps in order.",
+     "i": [
+      "Read every line",
+      "Test on one spare PC",
+      "Try a few PCs",
+      "Run it everywhere"
+     ],
+     "w": "Small steps, small problems."
+    },
+    {
+     "k": "swipe",
+     "q": "A script from a forum is safe if it has lots of likes.",
+     "a": false,
+     "w": "Read it yourself, and test it on one spare PC."
+    }
+   ]
+  }
+ ]
+}
