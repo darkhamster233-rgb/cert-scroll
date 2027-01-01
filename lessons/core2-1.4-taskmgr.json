@@ -1,0 +1,386 @@
+{
+ "id": "core2-1.4-taskmgr",
+ "exam": 2,
+ "s": "1.4",
+ "title": "Task Manager",
+ "scenes": {
+  "hook": {
+   "type": "count",
+   "items": [
+    {
+     "n": "5",
+     "t": "tabs that save a slow PC",
+     "icon": "@driveslow"
+    }
+   ]
+  },
+  "a": {
+   "type": "count",
+   "items": [
+    {
+     "n": "5",
+     "t": "Users",
+     "icon": "person",
+     "d": "Who is signed in"
+    },
+    {
+     "n": "4",
+     "t": "Services",
+     "icon": "gear",
+     "d": "Run with no window"
+    },
+    {
+     "n": "3",
+     "t": "Startup apps",
+     "icon": "power",
+     "d": "Open when you sign in"
+    }
+   ]
+  },
+  "b": {
+   "type": "count",
+   "items": [
+    {
+     "n": "2",
+     "t": "Performance",
+     "icon": "@drivegauge",
+     "d": "Live graphs"
+    },
+    {
+     "n": "1",
+     "t": "Processes",
+     "icon": "@pchot",
+     "d": "Everything that’s running"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Slow every morning, after sign-in",
+   "a": 1,
+   "items": [
+    {
+     "t": "Users",
+     "icon": "person"
+    },
+    {
+     "t": "Startup apps",
+     "icon": "power"
+    },
+    {
+     "t": "Services",
+     "icon": "gear"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Slow start? Startup apps"
+    },
+    {
+     "t": "Slow now? Processes"
+    },
+    {
+     "t": "Frozen app? End task"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Five tabs can save a slow PC. Number one catches the app that’s hogging it."
+  },
+  {
+   "s": "hook",
+   "x": "They’re all in Task Manager. Press Control, Shift and Escape to open it."
+  },
+  {
+   "s": "a",
+   "x": "Five. Users. It shows who’s signed in, and how much each person is using.",
+   "show": 1
+  },
+  {
+   "s": "a",
+   "x": "On a shared PC, someone else may still be signed in, with apps running.",
+   "show": 1
+  },
+  {
+   "s": "a",
+   "x": "Four. Services. They work in the background, without a window.",
+   "show": 2
+  },
+  {
+   "s": "a",
+   "x": "Print jobs are stuck? Find the print spooler service here, and restart it.",
+   "show": 2
+  },
+  {
+   "s": "a",
+   "x": "Three. Startup apps. They open by themselves when you sign in.",
+   "show": 3
+  },
+  {
+   "s": "a",
+   "x": "Turn off the ones you don’t need. That doesn’t uninstall them.",
+   "show": 3
+  },
+  {
+   "s": "b",
+   "x": "Two. Performance. Live graphs for the processor, memory, disk and network.",
+   "show": 1
+  },
+  {
+   "s": "b",
+   "x": "Is one of them stuck at 100%? Then you’ve found the slow part.",
+   "show": 1,
+   "say": "Is one of them stuck at 100 percent? Then you’ve found the slow part."
+  },
+  {
+   "s": "b",
+   "x": "And number one: Processes. It lists the apps and everything else that’s running.",
+   "show": 2
+  },
+  {
+   "s": "b",
+   "x": "Click CPU to sort the list. The hungriest one jumps to the top.",
+   "show": 2
+  },
+  {
+   "s": "b",
+   "x": "Is an app frozen? Pick it, and choose End task. Unsaved work may be lost.",
+   "show": 2
+  },
+  {
+   "s": "trap",
+   "x": "Every morning, this PC crawls for five minutes after sign-in. Which tab?",
+   "wait": 2
+  },
+  {
+   "s": "trap",
+   "x": "B. Startup apps. Too many open at once, so turn off the ones you don’t need."
+  },
+  {
+   "s": "end",
+   "x": "Slow start? Startup apps. Slow right now? Processes. That PC is saved!"
+  }
+ ],
+ "notes": {
+  "c": [
+   "Tab",
+   "What it shows"
+  ],
+  "r": [
+   [
+    "Processes",
+    "Apps and everything else that’s running. End task is here"
+   ],
+   [
+    "Performance",
+    "Live graphs for processor, memory, disk and network"
+   ],
+   [
+    "Startup apps",
+    "What opens when you sign in"
+   ],
+   [
+    "Services",
+    "Background work with no window"
+   ],
+   [
+    "Users",
+    "Who’s signed in, and what they’re using"
+   ]
+  ],
+  "t": [
+   "Open it with Ctrl + Shift + Esc.",
+   "End task closes a frozen app, but unsaved work may be lost.",
+   "Turning off a startup app doesn’t uninstall it.",
+   "Smallest number on top? Click CPU again.",
+   "In Windows 10, the tab is called Startup. No tabs? Click More details."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A PC is slow right now, and you want to know which app is using the processor most. Where do you look?",
+   "o": [
+    "Users",
+    "Startup apps",
+    "Processes",
+    "Services"
+   ],
+   "a": 2,
+   "w": "Click CPU on the Processes tab, and the hungriest one jumps to the top."
+  },
+  {
+   "q": "A music app opens every time you sign in. You want to keep it, but stop that. What do you do?",
+   "o": [
+    "Turn it off in Startup apps",
+    "Uninstall it",
+    "Restart the print spooler",
+    "Sign out the other users"
+   ],
+   "a": 0,
+   "w": "Turning it off there doesn’t uninstall it."
+  },
+  {
+   "q": "You want live graphs of the memory and the disk. Which tab is it?",
+   "o": [
+    "Services",
+    "Performance",
+    "Users",
+    "Startup apps"
+   ],
+   "a": 1,
+   "w": "Performance has live graphs for processor, memory, disk and network."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Which tab do you open?",
+   "p": [
+    [
+     "An app is frozen",
+     "Processes"
+    ],
+    [
+     "Print jobs are stuck",
+     "Services"
+    ],
+    [
+     "Too much opens at sign-in",
+     "Startup apps"
+    ],
+    [
+     "Is someone else signed in?",
+     "Users"
+    ],
+    [
+     "Is the disk at 100%?",
+     "Performance"
+    ]
+   ],
+   "w": "Five tabs, five kinds of trouble."
+  },
+  {
+   "k": "swipe",
+   "q": "Turning off a startup app removes it from the PC.",
+   "a": false,
+   "w": "It just stops opening by itself. It’s still installed."
+  }
+ ],
+ "long": true,
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Which app is slowing you down?",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "Your PC is slow right now. Two clicks, and you’ll know who did it.",
+    "scene": {
+     "type": "count",
+     "items": [
+      {
+       "n": "2",
+       "t": "tabs to find the hog",
+       "icon": "@driveslow"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Performance shows what’s slow. Processes shows who did it.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Performance: what’s slow"
+      },
+      {
+       "t": "Processes: who did it"
+      },
+      {
+       "t": "End task: close it"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "Live graphs are on the [Performance] tab. End task is on the [Processes] tab.",
+     "d": [
+      "Printer",
+      "Wallpaper"
+     ],
+     "w": "One shows what’s slow, the other shows who did it."
+    },
+    {
+     "k": "swipe",
+     "q": "If you end a task, you may lose unsaved work.",
+     "a": true,
+     "w": "So save first, if the app still lets you."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Slow start every morning?",
+   "use": [
+    "trap"
+   ],
+   "hook": {
+    "x": "You sign in, get a coffee, come back, and it’s still loading.",
+    "scene": {
+     "type": "count",
+     "items": [
+      {
+       "n": "5",
+       "t": "minutes, every morning",
+       "icon": "@driveslow"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Fewer apps at sign-in, and you get your morning back.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Open Task Manager"
+      },
+      {
+       "t": "Go to Startup apps"
+      },
+      {
+       "t": "Turn off what you don’t need"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "Too many startup apps can make a PC slow after you sign in.",
+     "a": true,
+     "w": "They all try to open at once."
+    },
+    {
+     "k": "fill",
+     "q": "Open [Task Manager], go to [Startup apps], and turn off what you don’t need.",
+     "d": [
+      "the printer",
+      "the browser history"
+     ],
+     "w": "Fewer apps open, so the PC settles down faster."
+    }
+   ]
+  }
+ ]
+}

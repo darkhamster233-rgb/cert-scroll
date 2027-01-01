@@ -1,0 +1,459 @@
+{
+ "id": "core2-1.3-editions",
+ "exam": 2,
+ "s": "1.3",
+ "title": "Windows editions",
+ "scenes": {
+  "hook": {
+   "type": "chat",
+   "h": "Max",
+   "sub": "online"
+  },
+  "a": {
+   "type": "chat",
+   "h": "Max",
+   "sub": "online"
+  },
+  "b": {
+   "type": "chat",
+   "h": "Max",
+   "sub": "online"
+  },
+  "c": {
+   "type": "chat",
+   "h": "Max",
+   "sub": "online"
+  },
+  "d": {
+   "type": "chat",
+   "h": "Max",
+   "sub": "online"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Home PC, office domain",
+   "a": 1,
+   "items": [
+    {
+     "t": "Buy a new PC",
+     "icon": "@unbox"
+    },
+    {
+     "t": "Upgrade to Pro",
+     "icon": "up"
+    },
+    {
+     "t": "Restart it twice",
+     "icon": "power"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Home: no domain",
+     "icon": "person"
+    },
+    {
+     "t": "Pro: domain, RDP, BitLocker",
+     "icon": "lock"
+    },
+    {
+     "t": "Enterprise: big companies",
+     "icon": "@tenants"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Help! There are so many kinds of Windows. Which one do I buy?",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "For family, games and homework, Home is fine.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Home",
+    "icon": "person"
+   }
+  },
+  {
+   "s": "a",
+   "x": "It’s for work. I have to join the company domain.",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "Then get Pro. Home can’t join a domain, where the company manages the PCs.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Pro",
+    "icon": "lock"
+   }
+  },
+  {
+   "s": "a",
+   "x": "Home can use a workgroup. That’s a few PCs sharing things, with no boss PC.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Workgroup",
+    "icon": "@community"
+   }
+  },
+  {
+   "s": "b",
+   "x": "What else do I get with Pro?",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "Remote Desktop, or RDP. You can use your work PC from home.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Remote Desktop",
+    "icon": "screen"
+   }
+  },
+  {
+   "s": "b",
+   "x": "A Home PC can connect to others, but others can’t connect to it that way.",
+   "who": "me",
+   "v": "am_michael"
+  },
+  {
+   "s": "b",
+   "x": "You get BitLocker too. It encrypts your whole drive.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "BitLocker",
+    "icon": "@tpm"
+   }
+  },
+  {
+   "s": "b",
+   "x": "And gpedit, the Group Policy editor. You use it to set rules on a PC.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "gpedit",
+    "icon": "gear"
+   },
+   "say": "And G P edit, the Group Policy editor. You use it to set rules on a PC."
+  },
+  {
+   "s": "c",
+   "x": "Our video team has monster PCs. Is Pro enough?",
+   "who": "them"
+  },
+  {
+   "s": "c",
+   "x": "Home stops at 128 gigabytes of RAM. Pro goes up to 2 terabytes.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Home 128 GB, Pro 2 TB",
+    "icon": "@dimm"
+   }
+  },
+  {
+   "s": "c",
+   "x": "Need more? Pro for Workstations takes up to 6 terabytes, and more processors.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Workstations: 6 TB",
+    "icon": "@cores"
+   }
+  },
+  {
+   "s": "c",
+   "x": "And our head office? They have 5,000 PCs.",
+   "who": "them"
+  },
+  {
+   "s": "c",
+   "x": "That’s Enterprise. It’s for big companies, with more security and control.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Enterprise",
+    "icon": "@tenants"
+   }
+  },
+  {
+   "s": "d",
+   "x": "I also saw Windows 11 N. Is that the newest one?",
+   "who": "them"
+  },
+  {
+   "s": "d",
+   "x": "No! N versions leave out media features, like the media player.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "N: no media player",
+    "icon": "@speaker"
+   }
+  },
+  {
+   "s": "d",
+   "x": "One more. Why is my Start button in the middle?",
+   "who": "them"
+  },
+  {
+   "s": "d",
+   "x": "That’s the Windows 11 style. In Windows 10, it’s on the left.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Windows 11 style",
+    "icon": "screen"
+   }
+  },
+  {
+   "s": "trap",
+   "x": "Your turn. A PC with Home has to join the office domain. What do you do?",
+   "wait": 2
+  },
+  {
+   "s": "trap",
+   "x": "B. Upgrade it to Pro. The files and apps can stay right where they are."
+  },
+  {
+   "s": "end",
+   "x": "Home for home, Pro for work, Enterprise for thousands. Max, go shopping!"
+  }
+ ],
+ "notes": {
+  "c": [
+   "Edition",
+   "What to know"
+  ],
+  "r": [
+   [
+    "Home",
+    "Workgroup only, no domain. Up to 128 GB of RAM"
+   ],
+   [
+    "Pro",
+    "Domain, Remote Desktop, BitLocker and gpedit. Up to 2 TB of RAM"
+   ],
+   [
+    "Pro for Workstations",
+    "Up to 6 TB of RAM, and more processors"
+   ],
+   [
+    "Enterprise",
+    "Big companies. More security and control. Up to 6 TB of RAM"
+   ],
+   [
+    "N versions",
+    "Leave out media features, like the media player"
+   ]
+  ],
+  "t": [
+   "These limits are for 64-bit Windows, 10 and 11.",
+   "A Home PC can connect to others with Remote Desktop, but it can’t be the one you connect to.",
+   "Start is normally in the middle in Windows 11, and on the left in Windows 10.",
+   "Going from Home to Pro keeps files and apps. Back up first anyway.",
+   "Some Home PCs have a simpler version of BitLocker, called device encryption."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You want to use your work PC from home with Remote Desktop. What does the work PC need?",
+   "o": [
+    "Windows Home",
+    "An N version",
+    "Windows Pro",
+    "A bigger screen"
+   ],
+   "a": 2,
+   "w": "Others can’t connect to a Home PC that way. Pro allows it."
+  },
+  {
+   "q": "A Home PC has to join the company domain. What’s the simplest fix?",
+   "o": [
+    "Upgrade it to Pro",
+    "Add more RAM",
+    "Join a workgroup",
+    "Install the media player"
+   ],
+   "a": 0,
+   "w": "Home can’t join a domain. Pro can, and the files and apps can stay."
+  },
+  {
+   "q": "A PC needs 4 TB of RAM. Which of these can use it all?",
+   "o": [
+    "Home",
+    "Pro",
+    "Any N version",
+    "Pro for Workstations"
+   ],
+   "a": 3,
+   "w": "Pro stops at 2 TB. Pro for Workstations goes up to 6 TB."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Who needs which Windows?",
+   "p": [
+    [
+     "Family PC for games",
+     "Home"
+    ],
+    [
+     "Small office with a domain",
+     "Pro"
+    ],
+    [
+     "Monster PC with 6 TB of RAM",
+     "Pro for Workstations"
+    ],
+    [
+     "Company with 5,000 PCs",
+     "Enterprise"
+    ]
+   ],
+   "w": "Look at the job first, then at the RAM."
+  },
+  {
+   "k": "swipe",
+   "q": "Windows 11 N is the newest version of Windows.",
+   "a": false,
+   "w": "N versions just leave out media features, like the media player."
+  }
+ ],
+ "long": true,
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Home or Pro?",
+   "use": [
+    "a",
+    "b"
+   ],
+   "hook": {
+    "x": "The shop has Windows Home and Windows Pro. Is Pro worth it?",
+    "who": "them",
+    "scene": {
+     "type": "chat",
+     "h": "Max",
+     "sub": "online"
+    }
+   },
+   "end": {
+    "x": "Domain, Remote Desktop, BitLocker, gpedit. Need one of those? Get Pro.",
+    "say": "Domain, Remote Desktop, BitLocker, G P edit. Need one of those? Get Pro.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Home: family PCs"
+      },
+      {
+       "t": "Pro: work PCs"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "A PC with Windows Home can join a company domain.",
+     "a": false,
+     "w": "Home can only use a workgroup. Pro can join a domain."
+    },
+    {
+     "k": "match",
+     "q": "What does each one do?",
+     "p": [
+      [
+       "BitLocker",
+       "Encrypts the drive"
+      ],
+      [
+       "Remote Desktop",
+       "Use a PC from far away"
+      ],
+      [
+       "gpedit",
+       "Set rules on a PC"
+      ]
+     ],
+     "w": "All three come with Pro."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "How much RAM can Windows use?",
+   "use": [
+    "c"
+   ],
+   "hook": {
+    "x": "I bought way too much RAM. Can Windows even use it all?",
+    "who": "them",
+    "scene": {
+     "type": "chat",
+     "h": "Max",
+     "sub": "online"
+    }
+   },
+   "end": {
+    "x": "Home 128 gigabytes, Pro 2 terabytes, Workstations 6.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Home: 128 GB"
+      },
+      {
+       "t": "Pro: 2 TB"
+      },
+      {
+       "t": "Workstations: 6 TB"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "How much RAM can it use?",
+     "p": [
+      [
+       "Home",
+       "128 GB"
+      ],
+      [
+       "Pro",
+       "2 TB"
+      ],
+      [
+       "Pro for Workstations",
+       "6 TB"
+      ]
+     ],
+     "w": "Each step up takes a lot more."
+    },
+    {
+     "k": "swipe",
+     "q": "Enterprise is made for one family PC.",
+     "a": false,
+     "w": "It’s for big companies, with more security and control."
+    }
+   ]
+  }
+ ]
+}

@@ -6,7 +6,7 @@ await p.goto('http://127.0.0.1:8123/');await p.fill('#hName','Test');await p.pre
 // n videos in a row, as if each one was watched
 const run=(x,stu,n=60)=>E(([x,stu,n])=>{exam(x);S.stu=stu;S.path={};S.les={};localStorage.removeItem('uptime-feed');vPlan=[];vSeen=[];vAt=0;vRel=false;retry=[];const o=[];while(o.length<n){const i=nextVid();if(i.only){const id=i.c.id.slice(2),l=FLS[X].find(l=>l.id===id);o.push({id,s:l?.s,rel:i.rel,long:!!l?.long});sawV(id);S.les[id]=1}}return o},[x,stu,n]);
 const secs=o=>[...new Set(o.filter(v=>!v.rel).map(v=>v.s))].sort().join();
-for(const x of[1,2]){const o=await run(x,{});t(secs(o)===(x===1?'1.1,1.2,1.3':'1.1,1.2,1.3,1.4,1.5'),'new person '+x+': '+secs(o));t(!o.some(v=>v.rel),'nothing related before studying');t(new Set((await Promise.resolve(o)).slice(0,5).map(v=>v.id)).size===5,"first five differ")}
+for(const x of[1,2]){const o=await run(x,{});t(secs(o)==='1.1,1.2,1.3','new person '+x+': '+secs(o));t(!o.some(v=>v.rel),'nothing related before studying');t(new Set((await Promise.resolve(o)).slice(0,5).map(v=>v.id)).size===5,"first five differ")}
 // further along: only studied sections, the next one, and related ones right after their own subject
 const k=await E(()=>FLS[1].filter(l=>!l.toon&&['1.1','2.2','3.3'].includes(l.s)).reduce((o,l,i)=>({...o,[l.id]:1000+i}),{}));const o=await run(1,k,200);t(secs(o)==='1.1,2.2,3.3,3.4','pool '+secs(o));const R=o.map((v,i)=>[v,o[i-1]]).filter(([v])=>v.rel);t(R.length>3,'related ones show up: '+R.length);t(R.every(([v,w])=>w.s===v.rel),'related follows its subject');
 t(await E(R=>R.every(([a,b])=>kin(a,b)),R.map(([v])=>[v.s,v.rel])),'really related');t(o.every((v,i)=>!i||v.id!==o[i-1].id),'never twice in a row');t(!o.some(v=>v.long),'no long video');

@@ -1,0 +1,437 @@
+{
+ "id": "core2-1.2-partitions",
+ "exam": 2,
+ "s": "1.2",
+ "title": "Partitions and safe upgrades",
+ "scenes": {
+  "hook": {
+   "type": "case",
+   "h": "The missing 2 terabytes",
+   "items": [
+    {
+     "t": "New drive",
+     "icon": "@hdd35",
+     "d": "4 TB bought, 2 TB usable"
+    }
+   ]
+  },
+  "a": {
+   "type": "case",
+   "h": "Two suspects",
+   "items": [
+    {
+     "t": "MBR",
+     "icon": "@k-grandpa",
+     "d": "Old. Stops at 2 TB"
+    },
+    {
+     "t": "GPT",
+     "icon": "@er-box",
+     "d": "Modern. Huge drives"
+    }
+   ]
+  },
+  "b": {
+   "type": "case",
+   "h": "Make it usable",
+   "items": [
+    {
+     "t": "Partition",
+     "icon": "@layers",
+     "d": "A space on the drive"
+    },
+    {
+     "t": "Format",
+     "icon": "@srvdata",
+     "d": "Adds a file system"
+    }
+   ]
+  },
+  "c": {
+   "type": "case",
+   "h": "Before you upgrade",
+   "items": [
+    {
+     "t": "Files",
+     "icon": "@cloudfiles",
+     "d": "Back them up"
+    },
+    {
+     "t": "Preferences",
+     "icon": "@bios",
+     "d": "Bookmarks, settings"
+    },
+    {
+     "t": "Apps",
+     "icon": "@testlab",
+     "d": "Will they still run?"
+    },
+    {
+     "t": "Drivers",
+     "icon": "@gpu",
+     "d": "Did the maker make one?"
+    }
+   ]
+  },
+  "d": {
+   "type": "case",
+   "h": "How long will it last?",
+   "items": [
+    {
+     "t": "Feature update",
+     "icon": "@p-update",
+     "d": "New things, once a year"
+    },
+    {
+     "t": "Life cycle",
+     "icon": "@calendar",
+     "d": "It has an end date"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Empty 8 TB drive, new PC",
+   "a": 1,
+   "items": [
+    {
+     "t": "MBR",
+     "icon": "@k-grandpa"
+    },
+    {
+     "t": "GPT",
+     "icon": "@er-box"
+    },
+    {
+     "t": "No partition",
+     "icon": "@drivegone"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Over 2 TB? GPT"
+    },
+    {
+     "t": "Back up before an upgrade"
+    },
+    {
+     "t": "Check the end date"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "A new 4 terabyte drive, but Windows can only use 2. Who took the rest?"
+  },
+  {
+   "s": "a",
+   "x": "Suspect one: MBR, the old way to lay out a drive. It stops at 2 terabytes.",
+   "show": 1
+  },
+  {
+   "s": "a",
+   "x": "It also allows only four primary partitions. Those are sections of a drive.",
+   "show": 1
+  },
+  {
+   "s": "a",
+   "x": "GPT is the modern way. It handles huge drives, and up to 128 partitions in Windows.",
+   "show": 2
+  },
+  {
+   "s": "a",
+   "x": "New PCs start Windows from GPT. So this empty drive gets GPT. Case closed!",
+   "show": 2
+  },
+  {
+   "s": "b",
+   "x": "A new drive needs a partition next, so Windows has a space to use.",
+   "show": 1
+  },
+  {
+   "s": "b",
+   "x": "Then format it. That puts a file system on it, like NTFS.",
+   "show": 2
+  },
+  {
+   "s": "b",
+   "x": "Formatting erases that partition. So check twice that it’s the right one.",
+   "show": 2
+  },
+  {
+   "s": "c",
+   "x": "Next case: an upgrade gone wrong. First mistake? Nobody backed up the files.",
+   "show": 1
+  },
+  {
+   "s": "c",
+   "x": "Save the user’s preferences too, like bookmarks and settings.",
+   "show": 2
+  },
+  {
+   "s": "c",
+   "x": "Check that every important app runs on the new version.",
+   "show": 3
+  },
+  {
+   "s": "c",
+   "x": "And check for drivers. Without the right one, a printer may stop working.",
+   "show": 4
+  },
+  {
+   "s": "d",
+   "x": "Feature updates add new things to Windows, about once a year.",
+   "show": 1
+  },
+  {
+   "s": "d",
+   "x": "But each version has a life cycle. After its end date, security fixes stop.",
+   "show": 2
+  },
+  {
+   "s": "d",
+   "x": "So move to a newer version before that day comes.",
+   "show": 2
+  },
+  {
+   "s": "trap",
+   "x": "An empty 8 terabyte drive goes into a new PC. What do you pick?",
+   "wait": 2
+  },
+  {
+   "s": "trap",
+   "x": "B. GPT. With MBR, 6 of those 8 terabytes would sit there unused."
+  },
+  {
+   "s": "end",
+   "x": "Big drive? GPT. Big upgrade? Back up first. Both cases are closed."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What to know"
+  ],
+  "r": [
+   [
+    "MBR",
+    "Old layout. Up to 2 TB, and four primary partitions"
+   ],
+   [
+    "GPT",
+    "Modern layout. Huge drives, and up to 128 partitions in Windows"
+   ],
+   [
+    "Partition",
+    "A section of a drive"
+   ],
+   [
+    "Format",
+    "Puts a file system on a partition, and erases it"
+   ],
+   [
+    "Feature update",
+    "Adds new things to Windows, about once a year"
+   ],
+   [
+    "Life cycle",
+    "Each version has an end date. Then security fixes stop"
+   ]
+  ],
+  "t": [
+   "Before an upgrade: back up files and preferences, then check apps and drivers.",
+   "Get to a newer version before the old one’s end date."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A new 6 TB drive shows only 2 TB that Windows can use. What’s the likely reason?",
+   "o": [
+    "It needs more RAM",
+    "It was set up with MBR",
+    "It uses GPT",
+    "The cable is too long"
+   ],
+   "a": 1,
+   "w": "MBR stops at 2 TB. GPT handles much bigger drives."
+  },
+  {
+   "q": "After an upgrade, the office printer stopped working. What did they most likely forget to check?",
+   "o": [
+    "The wallpaper",
+    "The drive’s size",
+    "The user’s bookmarks",
+    "Printer drivers for the new version"
+   ],
+   "a": 3,
+   "w": "Without the right driver, a printer may stop working."
+  },
+  {
+   "q": "Which step puts a file system on a partition?",
+   "o": [
+    "Formatting",
+    "Backing up",
+    "A feature update",
+    "Saving preferences"
+   ],
+   "a": 0,
+   "w": "Formatting adds a file system, like NTFS. It also erases the partition."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "MBR, GPT, or something else?",
+   "p": [
+    [
+     "Stops at 2 TB",
+     "MBR"
+    ],
+    [
+     "Up to 128 partitions in Windows",
+     "GPT"
+    ],
+    [
+     "A section of a drive",
+     "Partition"
+    ],
+    [
+     "Adds new things to Windows",
+     "Feature update"
+    ]
+   ],
+   "w": "Big, modern drives use GPT."
+  },
+  {
+   "k": "swipe",
+   "q": "It’s fine to upgrade first and back up later.",
+   "a": false,
+   "w": "Back up first. If the upgrade goes wrong, later is too late."
+  }
+ ],
+ "long": true,
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Where did 2 terabytes go?",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "You paid for 4 terabytes. Windows gives you 2. Somebody took the rest.",
+    "scene": {
+     "type": "case",
+     "h": "The missing 2 terabytes",
+     "items": [
+      {
+       "t": "New drive",
+       "icon": "@hdd35",
+       "d": "4 TB bought, 2 TB usable"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "MBR stops at 2 terabytes. GPT keeps going.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "MBR: up to 2 TB"
+      },
+      {
+       "t": "GPT: huge drives"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "MBR can use all of a 4 TB drive.",
+     "a": false,
+     "w": "MBR stops at 2 TB. Use GPT for bigger drives."
+    },
+    {
+     "k": "fill",
+     "q": "[MBR] allows four primary partitions. [GPT] allows up to 128 in Windows.",
+     "d": [
+      "NTFS",
+      "RAM"
+     ],
+     "w": "GPT is the modern way to lay out a drive."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Four checks before you upgrade",
+   "use": [
+    "c"
+   ],
+   "hook": {
+    "x": "One click on Upgrade, and his files were gone. Don’t be that guy.",
+    "scene": {
+     "type": "case",
+     "h": "Upgrade gone wrong",
+     "items": [
+      {
+       "t": "Max’s PC",
+       "icon": "@max-cry",
+       "d": "No backup"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Files, preferences, apps, drivers. Check all four, then click Upgrade.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Back up files"
+      },
+      {
+       "t": "Save preferences"
+      },
+      {
+       "t": "Check apps and drivers"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "What do you do with each one?",
+     "p": [
+      [
+       "Files",
+       "Back them up"
+      ],
+      [
+       "Apps",
+       "Check they run on the new version"
+      ],
+      [
+       "Drivers",
+       "Check the maker has one"
+      ]
+     ],
+     "w": "Four checks, one safe upgrade."
+    },
+    {
+     "k": "swipe",
+     "q": "A printer may stop working after an upgrade if there’s no driver for the new version.",
+     "a": true,
+     "w": "So check for drivers first."
+    }
+   ]
+  }
+ ]
+}

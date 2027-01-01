@@ -1,0 +1,530 @@
+{
+ "id": "core2-1.4-tools",
+ "exam": 2,
+ "s": "1.4",
+ "title": "Six more Windows tools",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Six tools, six problems",
+   "items": [
+    {
+     "t": "Can you pick",
+     "icon": "@pip-detect"
+    },
+    {
+     "t": "the right one?",
+     "icon": "@max-shock"
+    }
+   ]
+  },
+  "a": {
+   "type": "guess",
+   "h": "How much RAM is in here?",
+   "a": 0,
+   "w": "msinfo32: the whole PC on one page",
+   "items": [
+    {
+     "t": "msinfo32",
+     "icon": "@d-inventory"
+    },
+    {
+     "t": "cleanmgr",
+     "icon": "@h-erase"
+    }
+   ]
+  },
+  "b": {
+   "type": "guess",
+   "h": "Who’s using the disk?",
+   "a": 1,
+   "w": "resmon: every program, live",
+   "items": [
+    {
+     "t": "regedit",
+     "icon": "@r-cabinet"
+    },
+    {
+     "t": "resmon",
+     "icon": "@meter"
+    }
+   ]
+  },
+  "c": {
+   "type": "guess",
+   "h": "Start with almost nothing",
+   "a": 0,
+   "w": "msconfig: pick what starts",
+   "items": [
+    {
+     "t": "msconfig",
+     "icon": "gear"
+    },
+    {
+     "t": "dfrgui",
+     "icon": "@hdd35"
+    }
+   ]
+  },
+  "d": {
+   "type": "guess",
+   "h": "The disk is full",
+   "a": 1,
+   "w": "cleanmgr: old files out",
+   "items": [
+    {
+     "t": "msinfo32",
+     "icon": "@d-inventory"
+    },
+    {
+     "t": "cleanmgr",
+     "icon": "@h-erase"
+    }
+   ]
+  },
+  "e": {
+   "type": "guess",
+   "h": "An old hard drive is slow",
+   "a": 0,
+   "w": "dfrgui: puts the pieces together",
+   "items": [
+    {
+     "t": "dfrgui",
+     "icon": "@hdd35"
+    },
+    {
+     "t": "resmon",
+     "icon": "@meter"
+    }
+   ]
+  },
+  "f": {
+   "type": "guess",
+   "h": "Windows’ own settings list",
+   "a": 1,
+   "w": "regedit: powerful, and risky",
+   "items": [
+    {
+     "t": "msconfig",
+     "icon": "gear"
+    },
+    {
+     "t": "regedit",
+     "icon": "@r-cabinet"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "A guide says: edit the registry",
+   "a": 2,
+   "items": [
+    {
+     "t": "Just try it",
+     "icon": "@max-toss"
+    },
+    {
+     "t": "Delete the folder",
+     "icon": "folder"
+    },
+    {
+     "t": "Back it up first",
+     "icon": "@cloudfiles"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Facts: msinfo32"
+    },
+    {
+     "t": "Full disk: cleanmgr"
+    },
+    {
+     "t": "regedit: back up first"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Six problems, six hidden Windows tools. Can you pick the right one each time?"
+  },
+  {
+   "s": "a",
+   "x": "A customer calls: how much RAM do I have, and which BIOS? One tool shows it all.",
+   "wait": 2
+  },
+  {
+   "s": "a",
+   "x": "System Information. Type msinfo32. Hardware, drivers and BIOS version, in one place.",
+   "say": "System Information. Type M S info thirty two. Hardware, drivers and bios version, in one place."
+  },
+  {
+   "s": "b",
+   "x": "The disk light never stops. Which program keeps reading and writing?",
+   "wait": 2
+  },
+  {
+   "s": "b",
+   "x": "Resource Monitor, or resmon. It shows disk, network, memory and CPU for each program.",
+   "say": "Resource Monitor, or rez mon. It shows disk, network, memory and C P U for each program."
+  },
+  {
+   "s": "c",
+   "x": "A PC acts strange, and you think some extra program is to blame. How do you test that?",
+   "wait": 2
+  },
+  {
+   "s": "c",
+   "x": "System Configuration, or msconfig. Start with only the basics. Is the problem gone?",
+   "say": "System Configuration, or M S config. Start with only the basics. Is the problem gone?"
+  },
+  {
+   "s": "c",
+   "x": "It can also start the PC in Safe Mode. Turn that off again, or it comes back every time."
+  },
+  {
+   "s": "d",
+   "x": "Only 1 GB left on the drive! Old update files and trash fill it up. Which tool?",
+   "wait": 2,
+   "say": "Only one gigabyte left on the drive! Old update files and trash fill it up. Which tool?"
+  },
+  {
+   "s": "d",
+   "x": "Disk Cleanup, or cleanmgr. Look at the list before you delete anything.",
+   "say": "Disk Cleanup, or clean manager. Look at the list before you delete anything."
+  },
+  {
+   "s": "e",
+   "x": "An old spinning hard drive gets slower every year. Files lie around in pieces.",
+   "wait": 2
+  },
+  {
+   "s": "e",
+   "x": "Type dfrgui. It defragments the drive, so each file is in one place again.",
+   "say": "Type D F R G U I. It defragments the drive, so each file is in one place again."
+  },
+  {
+   "s": "e",
+   "x": "An SSD doesn’t need that. Windows just sends it a quick cleanup, called TRIM.",
+   "say": "An S S D doesn’t need that. Windows just sends it a quick cleanup, called trim."
+  },
+  {
+   "s": "f",
+   "x": "Windows and your apps keep their settings in one huge list. What opens it?",
+   "wait": 2
+  },
+  {
+   "s": "f",
+   "x": "The Registry Editor, regedit. One wrong change can stop Windows from starting.",
+   "say": "The Registry Editor, redge edit. One wrong change can stop Windows from starting."
+  },
+  {
+   "s": "trap",
+   "x": "A guide online says: change this registry key. What do you do first?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Back it up. Export the key, so you can put it back if something breaks."
+  },
+  {
+   "s": "end",
+   "x": "Six out of six? Then you’re ready for the next call."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Type this",
+   "Name",
+   "What it’s for"
+  ],
+  "r": [
+   [
+    "msinfo32",
+    "System Information",
+    "Hardware, drivers and BIOS version"
+   ],
+   [
+    "resmon",
+    "Resource Monitor",
+    "CPU, memory, disk and network for each program"
+   ],
+   [
+    "msconfig",
+    "System Configuration",
+    "Test a start with only the basics, or Safe Mode"
+   ],
+   [
+    "cleanmgr",
+    "Disk Cleanup",
+    "Removes temporary and old update files"
+   ],
+   [
+    "dfrgui",
+    "Defragment and Optimize Drives",
+    "Defragments hard drives, sends TRIM to SSDs"
+   ],
+   [
+    "regedit",
+    "Registry Editor",
+    "Changes settings deep in Windows. Back up first"
+   ]
+  ],
+  "t": [
+   "Press Windows and R, then type the name.",
+   "Starting with only Microsoft’s services is called a clean boot.",
+   "Windows already optimizes drives on a schedule.",
+   "To see old update files in Disk Cleanup, click Clean up system files.",
+   "In the Registry Editor, File and Export saves a key."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You need the BIOS version and the amount of RAM. Which tool shows both?",
+   "o": [
+    "msinfo32",
+    "cleanmgr",
+    "dfrgui",
+    "regedit"
+   ],
+   "a": 0,
+   "w": "System Information puts it all on one page."
+  },
+  {
+   "q": "The drive is almost full of old update files. Which tool helps?",
+   "o": [
+    "resmon",
+    "regedit",
+    "msinfo32",
+    "cleanmgr"
+   ],
+   "a": 3,
+   "w": "Disk Cleanup finds files you can remove."
+  },
+  {
+   "q": "After a test with msconfig, a PC starts in Safe Mode every time. Why?",
+   "o": [
+    "The drive is fragmented",
+    "The Safe Mode setting is still on",
+    "The registry is full",
+    "The RAM is broken"
+   ],
+   "a": 1,
+   "w": "Turn it off in System Configuration, and the PC starts normally again."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the tool to the problem.",
+   "p": [
+    [
+     "Which BIOS is this?",
+     "msinfo32"
+    ],
+    [
+     "What keeps the disk busy?",
+     "resmon"
+    ],
+    [
+     "The disk is full",
+     "cleanmgr"
+    ],
+    [
+     "An old hard drive is slow",
+     "dfrgui"
+    ]
+   ],
+   "w": "Four short names to type, four problems solved."
+  },
+  {
+   "k": "swipe",
+   "q": "You should defragment an SSD every week.",
+   "a": false,
+   "w": "An SSD doesn’t need it. Windows sends it TRIM instead."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Full disk or slow disk?",
+   "use": [
+    "d",
+    "e"
+   ],
+   "hook": {
+    "x": "One drive is full, the other one is slow. They need two different tools.",
+    "scene": {
+     "type": "hook",
+     "h": "Two sick drives",
+     "items": [
+      {
+       "t": "Full",
+       "icon": "server"
+      },
+      {
+       "t": "Slow",
+       "icon": "@driveslow"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Full? Clean it up. Slow and spinning? Defragment it.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Full: cleanmgr"
+      },
+      {
+       "t": "Slow hard drive: dfrgui"
+      },
+      {
+       "t": "SSD: no defrag"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "Use [cleanmgr] when the disk is full, and [dfrgui] for a slow hard drive.",
+     "d": [
+      "the trash can",
+      "a new monitor"
+     ],
+     "w": "One removes files, the other puts the pieces together."
+    },
+    {
+     "k": "swipe",
+     "q": "An SSD needs to be defragmented.",
+     "a": false,
+     "w": "It only needs TRIM, and Windows sends that."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "The tool that can break Windows",
+   "use": [
+    "f",
+    "trap"
+   ],
+   "hook": {
+    "x": "This tool can fix stubborn Windows problems. It can also stop Windows from starting.",
+    "scene": {
+     "type": "hook",
+     "h": "Handle with care",
+     "items": [
+      {
+       "t": "Registry",
+       "icon": "@r-cabinet"
+      },
+      {
+       "t": "Careful!",
+       "icon": "warn"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "The registry is powerful. Back up first, then change one thing.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "regedit opens it"
+      },
+      {
+       "t": "Export a backup first"
+      },
+      {
+       "t": "Change one thing"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "order",
+     "q": "You have to change a registry key. Put the steps in order.",
+     "i": [
+      "Open regedit",
+      "Export the key as a backup",
+      "Change the key"
+     ],
+     "w": "If it goes wrong, you can put the backup back."
+    },
+    {
+     "k": "swipe",
+     "q": "A wrong change in the registry can stop Windows from starting.",
+     "a": true,
+     "w": "So back up first."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "What is this PC up to?",
+   "use": [
+    "a",
+    "b"
+   ],
+   "hook": {
+    "x": "Two short names tell you what’s inside a PC, and what it’s doing right now.",
+    "scene": {
+     "type": "hook",
+     "h": "Ask the PC",
+     "items": [
+      {
+       "t": "What’s inside?",
+       "icon": "@d-inventory"
+      },
+      {
+       "t": "What’s busy?",
+       "icon": "@meter"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "One lists the parts. The other one catches the busy program.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Parts: msinfo32"
+      },
+      {
+       "t": "Busy right now: resmon"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "[msinfo32] shows the RAM and BIOS. [resmon] shows which program uses the disk.",
+     "d": [
+      "the clock",
+      "the recycle bin"
+     ],
+     "w": "Facts on one page, and action live."
+    },
+    {
+     "k": "swipe",
+     "q": "Resource Monitor shows how much disk each program is using.",
+     "a": true,
+     "w": "Network, memory and CPU, too."
+    }
+   ]
+  }
+ ]
+}

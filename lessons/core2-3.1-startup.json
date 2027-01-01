@@ -1,0 +1,552 @@
+{
+ "id": "core2-3.1-startup",
+ "exam": 2,
+ "s": "3.1",
+ "title": "Windows won't start right",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "pov"
+  },
+  "a": {
+   "type": "pov"
+  },
+  "b": {
+   "type": "pov"
+  },
+  "c": {
+   "type": "pov"
+  },
+  "d": {
+   "type": "pov"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "No system found. What’s first?",
+   "a": 2,
+   "items": [
+    {
+     "t": "Buy a new drive",
+     "icon": "@hdd35"
+    },
+    {
+     "t": "Reinstall Windows",
+     "icon": "@max-toss"
+    },
+    {
+     "t": "Unplug the USB stick",
+     "icon": "@flash"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Blue screen? Read the code"
+    },
+    {
+     "t": "No system? USB, then boot order"
+    },
+    {
+     "t": "Shuts down? Check heat"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Monday, eight o’clock. Five PCs, five problems, one technician. Walk with me.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "pip-tech",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Monday, 8:00"
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "Desk one: a blue screen. Take a photo of the stop code, then look it up.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "bluescreen",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Blue screen: stop code"
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "What changed yesterday? A new driver. So start in Safe Mode, and roll it back.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "c-rollback",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Safe Mode: basics only"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "Desk two: no operating system found. Is a USB stick still plugged in? Pull it out.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "flash",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "No system found"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "Still nothing? Open the BIOS. Is the drive in the list, and first in the boot order?",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "bios",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Check the boot order"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "Desk three: Windows starts, and starts again. Try Startup Repair from the recovery menu.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "bootkey",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Startup Repair"
+    }
+   ]
+  },
+  {
+   "s": "c",
+   "x": "Desk four turns off every hour. It’s hot, and the fan is full of dust. Clean it out.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "pchot",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Shuts down: heat"
+    }
+   ]
+  },
+  {
+   "s": "c",
+   "x": "Not hot? Then test the power supply, and read the errors in Event Viewer.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "psu",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Or the power"
+    }
+   ]
+  },
+  {
+   "s": "d",
+   "x": "Desk five: can’t print. The print service didn’t start. Open Services, and start it.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "pr-queue",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "A service didn’t start"
+    }
+   ]
+  },
+  {
+   "s": "d",
+   "x": "It stops again? Check the services it depends on, and the account it signs in with.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "pip-detect",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "What does it depend on?"
+    }
+   ]
+  },
+  {
+   "s": "trap",
+   "x": "Another PC says: no operating system found. What do you try first?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Pull out the USB stick. It’s free, and it takes one second. Easy things first!"
+  },
+  {
+   "s": "end",
+   "x": "Nine o’clock. Five PCs work, and I finally get my coffee."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Problem",
+   "What to check"
+  ],
+  "r": [
+   [
+    "Blue screen",
+    "Stop code, new drivers, new hardware, memory. On newer Windows 11, the screen is black"
+   ],
+   [
+    "Keeps restarting",
+    "Startup Repair, Safe Mode, remove the last update"
+   ],
+   [
+    "No OS found",
+    "USB sticks, boot order, is the drive seen?"
+   ],
+   [
+    "Shuts down often",
+    "Heat, dust, fans, power supply"
+   ],
+   [
+    "Service won’t start",
+    "Services, its dependencies, its account"
+   ],
+   [
+    "No idea yet",
+    "Event Viewer shows the errors"
+   ]
+  ],
+  "t": [
+   "Is the drive encrypted with BitLocker? Have the recovery key ready before you use Safe Mode or change the boot order.",
+   "Turn the PC off and unplug it before you clean out the dust.",
+   "Windows opens the recovery menu by itself after a few failed starts.",
+   "Safe Mode loads only basic drivers. If the PC is fine there, suspect a driver or an app.",
+   "If the BIOS doesn’t see the drive, check its cable. The drive may be dead."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A PC shows a blue screen right after a driver update. What’s a good fix?",
+   "o": [
+    "Replace the screen",
+    "Buy a new PC",
+    "Roll back the driver in Safe Mode",
+    "Turn off the Wi-Fi"
+   ],
+   "a": 2,
+   "w": "Undo the last change first."
+  },
+  {
+   "q": "A PC turns off every hour and feels hot. What do you check first?",
+   "o": [
+    "The fans and the dust",
+    "The boot order",
+    "The printer",
+    "The wallpaper"
+   ],
+   "a": 0,
+   "w": "A hot PC turns off to protect itself."
+  },
+  {
+   "q": "Where do you start a Windows service that didn’t start?",
+   "o": [
+    "In the BIOS",
+    "In Services",
+    "On the USB stick",
+    "In Safe Mode only"
+   ],
+   "a": 1,
+   "w": "Also check the services it depends on."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the problem to the first check.",
+   "p": [
+    [
+     "Blue screen",
+     "The stop code"
+    ],
+    [
+     "No system found",
+     "USB stick"
+    ],
+    [
+     "Shuts down often",
+     "Heat and dust"
+    ],
+    [
+     "Can’t print",
+     "The print service"
+    ]
+   ],
+   "w": "Different problem, different first step."
+  },
+  {
+   "k": "swipe",
+   "q": "Safe Mode starts Windows with only the basics.",
+   "a": true,
+   "w": "So a bad driver stays out of the way."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "No operating system found?",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "The PC says: no operating system found. Don’t panic. Check this first.",
+    "shots": [
+     {
+      "bg": "bgoffice",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "who": [
+       {
+        "p": "offlinepc",
+        "x": 540,
+        "y": 1330,
+        "h": 620,
+        "in": "pop"
+       }
+      ],
+      "tag": "No system found"
+     }
+    ],
+    "scene": {
+     "type": "pov"
+    }
+   },
+   "end": {
+    "x": "USB stick, boot order, Startup Repair. In that order.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "1. Pull the USB stick"
+      },
+      {
+       "t": "2. Check the boot order"
+      },
+      {
+       "t": "3. Startup Repair"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "order",
+     "q": "Put the steps in order.",
+     "i": [
+      "Pull out the USB stick",
+      "Check the drive and boot order",
+      "Try Startup Repair"
+     ],
+     "w": "The easy and free one first."
+    },
+    {
+     "k": "swipe",
+     "q": "A forgotten USB stick can stop a PC from starting.",
+     "a": true,
+     "w": "The PC tries to start from the stick."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Why does this PC keep turning off?",
+   "use": [
+    "c"
+   ],
+   "hook": {
+    "x": "This PC turns itself off every single hour. Can you guess why?",
+    "shots": [
+     {
+      "bg": "bgoffice",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "who": [
+       {
+        "p": "pcsmoke",
+        "x": 540,
+        "y": 1330,
+        "h": 620,
+        "in": "pop"
+       }
+      ],
+      "tag": "Off again!"
+     }
+    ],
+    "scene": {
+     "type": "pov"
+    }
+   },
+   "end": {
+    "x": "Heat first, then power. And Event Viewer keeps the clues.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Hot? Clean it"
+      },
+      {
+       "t": "Not hot? Power supply"
+      },
+      {
+       "t": "Clues: Event Viewer"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "A PC can turn itself off because it’s too hot.",
+     "a": true,
+     "w": "It protects its parts that way."
+    },
+    {
+     "k": "match",
+     "q": "Match the clue to the check.",
+     "p": [
+      [
+       "It’s hot",
+       "Clean the fan"
+      ],
+      [
+       "It’s not hot",
+       "Test the power supply"
+      ],
+      [
+       "You want the errors",
+       "Event Viewer"
+      ]
+     ],
+     "w": "Heat first, then power."
+    }
+   ]
+  }
+ ]
+}

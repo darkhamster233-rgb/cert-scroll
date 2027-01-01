@@ -1,0 +1,507 @@
+{
+ "id": "core2-1.9-system",
+ "exam": 2,
+ "s": "1.9",
+ "title": "Linux: network and system",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Inside Linux",
+   "items": [
+    {
+     "t": "Files",
+     "icon": "folder"
+    },
+    {
+     "t": "Startup",
+     "icon": "power"
+    }
+   ]
+  },
+  "a": {
+   "type": "swipe",
+   "h": "Is it the network?",
+   "items": [
+    {
+     "t": "ip",
+     "icon": "@nic",
+     "d": "Shows your address",
+     "tag": "First",
+     "stamp": "ME"
+    },
+    {
+     "t": "ping",
+     "icon": "radio",
+     "d": "Can I reach it?",
+     "tag": "Quick",
+     "stamp": "HELLO?"
+    },
+    {
+     "t": "traceroute",
+     "icon": "@fibercut",
+     "d": "Where does it stop?",
+     "tag": "Patient",
+     "stamp": "HOPS"
+    },
+    {
+     "t": "dig",
+     "icon": "@dnshouse",
+     "d": "What’s the address of a name?",
+     "tag": "Curious",
+     "stamp": "DNS"
+    },
+    {
+     "t": "curl",
+     "icon": "globe",
+     "d": "Gets a web page as text",
+     "tag": "Direct",
+     "stamp": "FETCH"
+    }
+   ]
+  },
+  "b": {
+   "type": "swipe",
+   "h": "Files that run the place",
+   "items": [
+    {
+     "t": "passwd",
+     "icon": "person",
+     "d": "Every account. No passwords!",
+     "tag": "Liar",
+     "stamp": "USERS"
+    },
+    {
+     "t": "shadow",
+     "icon": "@w-vault",
+     "d": "Scrambled passwords, root only",
+     "tag": "Secret",
+     "stamp": "LOCKED"
+    },
+    {
+     "t": "hosts",
+     "icon": "@dnsstreet",
+     "d": "Your own list of names",
+     "tag": "Old",
+     "stamp": "NAMES"
+    },
+    {
+     "t": "resolv.conf",
+     "icon": "@dnshouse",
+     "d": "Which DNS server to ask",
+     "tag": "Helpful",
+     "stamp": "ASK"
+    },
+    {
+     "t": "fstab",
+     "icon": "@hdd35",
+     "d": "Drives to connect at startup",
+     "tag": "Tidy",
+     "stamp": "DRIVES"
+    }
+   ]
+  },
+  "c": {
+   "type": "count",
+   "items": [
+    {
+     "n": "1",
+     "t": "Bootloader",
+     "icon": "@bootkey",
+     "d": "Finds and loads the kernel"
+    },
+    {
+     "n": "2",
+     "t": "Kernel",
+     "icon": "@cores",
+     "d": "Talks to the hardware"
+    },
+    {
+     "n": "3",
+     "t": "systemd",
+     "icon": "gear",
+     "d": "Starts the services"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Numbers work, names don’t",
+   "a": 2,
+   "items": [
+    {
+     "t": "The cable",
+     "icon": "@rj45"
+    },
+    {
+     "t": "The disk",
+     "icon": "@hdd35"
+    },
+    {
+     "t": "DNS",
+     "icon": "@dnshouse"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Names fail? DNS"
+    },
+    {
+     "t": "shadow: the passwords"
+    },
+    {
+     "t": "systemd: services"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Linux keeps its secrets in plain text files. Want to meet them?"
+  },
+  {
+   "s": "a",
+   "x": "The website’s down. First, ip shows this computer’s own address.",
+   "say": "The website’s down. First, I P shows this computer’s own address."
+  },
+  {
+   "s": "a",
+   "x": "ping asks another computer: are you there?"
+  },
+  {
+   "s": "a",
+   "x": "traceroute shows every stop on the way, and where it ends.",
+   "say": "Trace route shows every stop on the way, and where it ends."
+  },
+  {
+   "s": "a",
+   "x": "dig asks DNS: what’s the address for this name?"
+  },
+  {
+   "s": "a",
+   "x": "curl gets a web page, right in the terminal. So you see if the site answers."
+  },
+  {
+   "s": "b",
+   "x": "Now the files, all in a folder called etc. passwd lists accounts, but no passwords.",
+   "say": "Now the files, all in a folder called etsy. Pass W D lists accounts, but no passwords."
+  },
+  {
+   "s": "b",
+   "x": "Those are in shadow, scrambled. Only root may read it."
+  },
+  {
+   "s": "b",
+   "x": "hosts is your own little list of names and addresses. Linux usually looks there first."
+  },
+  {
+   "s": "b",
+   "x": "resolv.conf says which DNS server to ask.",
+   "say": "Resolve dot conf says which D N S server to ask."
+  },
+  {
+   "s": "b",
+   "x": "fstab lists the drives to connect at startup. A typo here can stop the start.",
+   "say": "F S tab lists the drives to connect at startup. A typo here can stop the start."
+  },
+  {
+   "s": "c",
+   "x": "And how does Linux start? First, the bootloader finds the kernel and loads it."
+  },
+  {
+   "s": "c",
+   "x": "The kernel is the heart. It talks to the processor, the memory and the devices."
+  },
+  {
+   "s": "c",
+   "x": "Then systemd starts the services, like the web server. It can restart them, too.",
+   "say": "Then system D starts the services, like the web server. It can restart them, too."
+  },
+  {
+   "s": "trap",
+   "x": "You can ping 8.8.8.8, but not a website’s name. What’s broken?",
+   "wait": 2.5,
+   "say": "You can ping eight, eight, eight, eight, but not a website’s name. What’s broken?"
+  },
+  {
+   "s": "trap",
+   "x": "DNS. The network works, but names don’t become addresses. Check resolv.conf.",
+   "say": "D N S. The network works, but names don’t become addresses. Check resolve dot conf."
+  },
+  {
+   "s": "end",
+   "x": "Ten small tools and files, and now Linux has no secrets from you."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Name",
+   "What it is"
+  ],
+  "r": [
+   [
+    "ip a",
+    "Shows network addresses"
+   ],
+   [
+    "ping",
+    "Tests if another computer answers"
+   ],
+   [
+    "traceroute",
+    "Shows the stops on the way. Some stops don’t answer and show as stars"
+   ],
+   [
+    "dig",
+    "Asks DNS about a name"
+   ],
+   [
+    "curl",
+    "Gets a web page or file"
+   ],
+   [
+    "/etc/passwd",
+    "Accounts. No passwords in it"
+   ],
+   [
+    "/etc/shadow",
+    "Scrambled passwords. Only for root"
+   ],
+   [
+    "/etc/hosts",
+    "Your own list of names and addresses"
+   ],
+   [
+    "/etc/fstab",
+    "Drives to connect at startup"
+   ],
+   [
+    "/etc/resolv.conf",
+    "Which DNS server to ask"
+   ],
+   [
+    "Bootloader",
+    "Loads the kernel. Often GRUB. The PC’s BIOS or UEFI starts it"
+   ],
+   [
+    "Kernel",
+    "The core. Talks to the hardware"
+   ],
+   [
+    "systemd",
+    "Starts and manages services"
+   ]
+  ],
+  "t": [
+   "Example: systemctl restart nginx restarts a web server.",
+   "On many systems, another program writes resolv.conf. Your own changes may not last.",
+   "Make a copy before you edit fstab."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where does Linux keep scrambled passwords?",
+   "o": [
+    "/etc/hosts",
+    "/etc/shadow",
+    "/etc/fstab",
+    "/etc/passwd"
+   ],
+   "a": 1,
+   "w": "passwd only lists the accounts."
+  },
+  {
+   "q": "What starts services, like a web server, on many Linux systems?",
+   "o": [
+    "curl",
+    "The bootloader",
+    "dig",
+    "systemd"
+   ],
+   "a": 3,
+   "w": "It can also stop and restart them."
+  },
+  {
+   "q": "Which file lists the drives to connect at startup?",
+   "o": [
+    "/etc/fstab",
+    "/etc/resolv.conf",
+    "/etc/shadow",
+    "/etc/hosts"
+   ],
+   "a": 0,
+   "w": "A typo in it can stop the PC from starting."
+  }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "Put the Linux startup in order.",
+   "i": [
+    "Bootloader",
+    "Kernel",
+    "systemd",
+    "Services"
+   ],
+   "w": "Each one hands over to the next."
+  },
+  {
+   "k": "match",
+   "q": "Match the file to what’s in it.",
+   "p": [
+    [
+     "passwd",
+     "Accounts"
+    ],
+    [
+     "shadow",
+     "Scrambled passwords"
+    ],
+    [
+     "fstab",
+     "Drives"
+    ],
+    [
+     "resolv.conf",
+     "The DNS server"
+    ]
+   ],
+   "w": "Four small files that run the place."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "The file that lies about its name",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "This Linux file is called passwd. It has no passwords in it.",
+    "scene": {
+     "type": "hook",
+     "h": "passwd?",
+     "items": [
+      {
+       "t": "Accounts",
+       "icon": "person"
+      },
+      {
+       "t": "Passwords?",
+       "icon": "key"
+      }
+     ]
+    },
+    "say": "This Linux file is called pass W D. It has no passwords in it."
+   },
+   "end": {
+    "x": "Accounts in passwd, secrets in shadow.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "passwd: accounts"
+      },
+      {
+       "t": "shadow: passwords"
+      },
+      {
+       "t": "fstab: drives"
+      }
+     ]
+    },
+    "say": "Accounts in pass W D, secrets in shadow."
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "The passwords are in the passwd file.",
+     "a": false,
+     "w": "They’re in shadow, scrambled, and only root may read it."
+    },
+    {
+     "k": "match",
+     "q": "Match the file to what’s in it.",
+     "p": [
+      [
+       "hosts",
+       "Your own list of names"
+      ],
+      [
+       "resolv.conf",
+       "The DNS server"
+      ],
+      [
+       "fstab",
+       "Drives to connect"
+      ]
+     ],
+     "w": "Small files, big jobs."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "What happens when Linux starts?",
+   "use": [
+    "c"
+   ],
+   "hook": {
+    "x": "You press the power button. Three things happen before you can sign in.",
+    "scene": {
+     "type": "hook",
+     "h": "Power on!",
+     "items": [
+      {
+       "t": "Who’s first?",
+       "icon": "power"
+      },
+      {
+       "t": "Who’s last?",
+       "icon": "gear"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Loader, heart, helper. And Linux is ready.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "1. Bootloader"
+      },
+      {
+       "t": "2. Kernel"
+      },
+      {
+       "t": "3. systemd"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "order",
+     "q": "Put the startup in order.",
+     "i": [
+      "Bootloader",
+      "Kernel",
+      "systemd"
+     ],
+     "w": "Each one hands over to the next."
+    },
+    {
+     "k": "swipe",
+     "q": "The kernel talks to the hardware.",
+     "a": true,
+     "w": "It’s the heart of Linux."
+    }
+   ]
+  }
+ ]
+}

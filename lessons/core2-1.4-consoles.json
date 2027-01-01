@@ -1,0 +1,474 @@
+{
+ "id": "core2-1.4-consoles",
+ "exam": 2,
+ "s": "1.4",
+ "title": "The admin consoles",
+ "long": true,
+ "call": [
+  {
+   "n": "Max, shop owner",
+   "p": "max-panic"
+  },
+  {
+   "n": "Pip, help desk",
+   "p": "pip-headset"
+  }
+ ],
+ "callname": "Help desk",
+ "scenes": {
+  "hook": {
+   "type": "call"
+  },
+  "a": {
+   "type": "call"
+  },
+  "b": {
+   "type": "call"
+  },
+  "c": {
+   "type": "call"
+  },
+  "mmc": {
+   "type": "swipe",
+   "h": "One box for all of them",
+   "items": [
+    {
+     "t": "MMC",
+     "icon": "@d-library",
+     "d": "Put your favorite consoles in one window",
+     "tag": "Organized",
+     "stamp": "TOOLBOX"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "New drive, not in File Explorer",
+   "a": 1,
+   "items": [
+    {
+     "t": "Event Viewer",
+     "icon": "log"
+    },
+    {
+     "t": "Disk Management",
+     "icon": "@hdd35"
+    },
+    {
+     "t": "Task Scheduler",
+     "icon": "@calendar"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Crash? Event Viewer"
+    },
+    {
+     "t": "Driver? Device Manager"
+    },
+    {
+     "t": "New drive? Disk Management"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Help! My shop PC crashed last night, and I need help with six other things.",
+   "who": "them",
+   "v": "am_michael"
+  },
+  {
+   "s": "hook",
+   "x": "Breathe, Max. Windows has a console for each one. Press Windows and R, then type.",
+   "who": "me"
+  },
+  {
+   "s": "a",
+   "x": "First, the crash. Nobody was here. How do I find out what happened?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-worry"
+  },
+  {
+   "s": "a",
+   "x": "Event Viewer. Windows writes down errors there, with the time they happened.",
+   "who": "me",
+   "note": {
+    "t": "Event Viewer: eventvwr.msc",
+    "icon": "log"
+   }
+  },
+  {
+   "s": "a",
+   "x": "It says the graphics driver failed.",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-shock"
+  },
+  {
+   "s": "a",
+   "x": "Then open Device Manager. Update that driver, or roll it back to the old one.",
+   "who": "me",
+   "note": {
+    "t": "Device Manager: devmgmt.msc",
+    "icon": "@gpu"
+   }
+  },
+  {
+   "s": "a",
+   "x": "I also put in a second drive. Windows doesn’t show it!",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-worry"
+  },
+  {
+   "s": "a",
+   "x": "Disk Management. There you set up a new drive and give it a letter.",
+   "who": "me",
+   "note": {
+    "t": "Disk Management: diskmgmt.msc",
+    "icon": "@hdd35"
+   }
+  },
+  {
+   "s": "b",
+   "x": "Can the backup start by itself, every night?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-me"
+  },
+  {
+   "s": "b",
+   "x": "Yes, with Task Scheduler. It starts programs at a time you choose.",
+   "who": "me",
+   "note": {
+    "t": "Task Scheduler: taskschd.msc",
+    "icon": "@calendar"
+   }
+  },
+  {
+   "s": "b",
+   "x": "And every afternoon, the PC gets slow. But never when I look!",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-worry"
+  },
+  {
+   "s": "b",
+   "x": "Performance Monitor can record for hours. Then you see what happened at three.",
+   "who": "me",
+   "note": {
+    "t": "Performance Monitor: perfmon.msc",
+    "icon": "@meter"
+   }
+  },
+  {
+   "s": "c",
+   "x": "I hired a helper. Can she get her own account?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-proud"
+  },
+  {
+   "s": "c",
+   "x": "Local Users and Groups. Make the account there, and pick her group.",
+   "who": "me",
+   "note": {
+    "t": "Users and Groups: lusrmgr.msc",
+    "icon": "person"
+   }
+  },
+  {
+   "s": "c",
+   "x": "And I don’t want anyone changing my settings.",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-me"
+  },
+  {
+   "s": "c",
+   "x": "That’s the Group Policy editor. It sets rules for the PC.",
+   "who": "me",
+   "note": {
+    "t": "Group Policy: gpedit.msc",
+    "icon": "@r-filter"
+   }
+  },
+  {
+   "s": "c",
+   "x": "Those last two need Windows Pro or higher. They don’t work on Home.",
+   "who": "me",
+   "note": {
+    "t": "Not on Windows Home",
+    "icon": "warn"
+   }
+  },
+  {
+   "s": "c",
+   "x": "Last one. An app says my certificate has expired.",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-shock"
+  },
+  {
+   "s": "c",
+   "x": "Certificate Manager shows your certificates, and their end dates.",
+   "who": "me",
+   "note": {
+    "t": "Certificates: certmgr.msc",
+    "icon": "@h-cert"
+   }
+  },
+  {
+   "s": "mmc",
+   "x": "Tired of opening them one by one? MMC is an empty box. Add the consoles you use most.",
+   "say": "Tired of opening them one by one? M M C is an empty box. Add the consoles you use most."
+  },
+  {
+   "s": "trap",
+   "x": "Your turn. A new drive is connected, but it isn’t in File Explorer. Which console?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Disk Management. A brand new drive has to be set up before you can use it."
+  },
+  {
+   "s": "end",
+   "x": "Crash, driver, drive. Know which console to open, and you look like a wizard."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Console",
+   "Type this",
+   "What it’s for"
+  ],
+  "r": [
+   [
+    "Event Viewer",
+    "eventvwr.msc",
+    "Errors, warnings and when they happened"
+   ],
+   [
+    "Device Manager",
+    "devmgmt.msc",
+    "Drivers: update, roll back, disable"
+   ],
+   [
+    "Disk Management",
+    "diskmgmt.msc",
+    "Set up drives, partitions and letters"
+   ],
+   [
+    "Task Scheduler",
+    "taskschd.msc",
+    "Start programs at a set time"
+   ],
+   [
+    "Performance Monitor",
+    "perfmon.msc",
+    "Record performance over time"
+   ],
+   [
+    "Local Users and Groups",
+    "lusrmgr.msc",
+    "Accounts and groups on this PC. Not on Home"
+   ],
+   [
+    "Group Policy editor",
+    "gpedit.msc",
+    "Rules for this PC and its users. Not on Home"
+   ],
+   [
+    "Certificate Manager",
+    "certmgr.msc",
+    "Your certificates and their end dates"
+   ],
+   [
+    "MMC",
+    "mmc",
+    "An empty window you add consoles to"
+   ]
+  ],
+  "t": [
+   "Press Windows and R, then type the name.",
+   "MMC stands for Microsoft Management Console. The consoles you add to it are called snap-ins.",
+   "Task Manager shows right now. Performance Monitor can record for hours."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A PC crashed overnight, and nobody saw it. Where do you look first?",
+   "o": [
+    "Task Scheduler",
+    "Event Viewer",
+    "Certificate Manager",
+    "Disk Management"
+   ],
+   "a": 1,
+   "w": "It keeps the errors, with the time they happened."
+  },
+  {
+   "q": "A backup program should start every night at 2. Which console sets that up?",
+   "o": [
+    "Device Manager",
+    "Performance Monitor",
+    "Task Scheduler",
+    "Event Viewer"
+   ],
+   "a": 2,
+   "w": "It starts programs at the time you choose."
+  },
+  {
+   "q": "You type gpedit.msc on a Windows Home PC, and it isn’t there. Why?",
+   "o": [
+    "Home doesn’t include it",
+    "The disk is full",
+    "The PC needs a new driver",
+    "A certificate has expired"
+   ],
+   "a": 0,
+   "w": "The Group Policy editor needs Pro or higher."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the problem to the console.",
+   "p": [
+    [
+     "It crashed last night",
+     "Event Viewer"
+    ],
+    [
+     "The graphics driver failed",
+     "Device Manager"
+    ],
+    [
+     "A new drive has no letter",
+     "Disk Management"
+    ],
+    [
+     "Start a backup every night",
+     "Task Scheduler"
+    ]
+   ],
+   "w": "Each problem has its own console."
+  },
+  {
+   "k": "swipe",
+   "q": "MMC lets you put several consoles in one window.",
+   "a": true,
+   "w": "It starts empty, and you add the ones you use most."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Last night’s crash",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "Max’s PC crashed in the night. Windows kept a log of what went wrong.",
+    "scene": {
+     "type": "call"
+    }
+   },
+   "end": {
+    "x": "Event Viewer for the crash, Device Manager for the driver.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Crash? eventvwr.msc"
+      },
+      {
+       "t": "Driver? devmgmt.msc"
+      },
+      {
+       "t": "New drive? diskmgmt.msc"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the problem to the console.",
+     "p": [
+      [
+       "What happened last night?",
+       "Event Viewer"
+      ],
+      [
+       "A bad driver",
+       "Device Manager"
+      ],
+      [
+       "A new drive doesn’t show up",
+       "Disk Management"
+      ]
+     ],
+     "w": "Three problems, three consoles."
+    },
+    {
+     "k": "swipe",
+     "q": "Event Viewer shows when an error happened.",
+     "a": true,
+     "w": "Every entry has a date and a time."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Slow, but never when you look",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "Max has two jobs that need to run without him.",
+    "scene": {
+     "type": "call"
+    }
+   },
+   "end": {
+    "x": "One starts things for you. The other one watches for you.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Starts programs: Task Scheduler"
+      },
+      {
+       "t": "Records: Performance Monitor"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "[Task Scheduler] starts a backup every night. [Performance Monitor] records what slows the PC.",
+     "d": [
+      "Device Manager",
+      "Event Viewer"
+     ],
+     "w": "One starts, one watches."
+    },
+    {
+     "k": "swipe",
+     "q": "Performance Monitor can record for hours.",
+     "a": true,
+     "w": "So you can look later at what happened at three."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,442 @@
+{
+ "id": "core2-3.4-browsersec",
+ "exam": 2,
+ "s": "3.4",
+ "title": "Browser warning signs",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Safe or not?",
+   "items": [
+    {
+     "t": "Your browser",
+     "icon": "globe"
+    },
+    {
+     "t": "A trap",
+     "icon": "@crook-disguise"
+    }
+   ]
+  },
+  "a": {
+   "type": "guess",
+   "h": "Pop-ups everywhere?",
+   "a": 1,
+   "w": "An extension you added",
+   "items": [
+    {
+     "t": "The websites",
+     "icon": "globe"
+    },
+    {
+     "t": "An extension",
+     "icon": "@k-chain"
+    }
+   ]
+  },
+  "b": {
+   "type": "guess",
+   "h": "Bank site: not private!",
+   "a": 0,
+   "w": "Don’t go on",
+   "items": [
+    {
+     "t": "Leave the page",
+     "icon": "@vestibule"
+    },
+    {
+     "t": "Go on anyway",
+     "icon": "@max-run"
+    }
+   ]
+  },
+  "c": {
+   "type": "guess",
+   "h": "Every site: not private?",
+   "a": 1,
+   "w": "Check the date first",
+   "items": [
+    {
+     "t": "All are bad",
+     "icon": "@crook-grin"
+    },
+    {
+     "t": "The PC’s clock",
+     "icon": "clock"
+    }
+   ]
+  },
+  "d": {
+   "type": "guess",
+   "h": "Wrong page, again?",
+   "a": 0,
+   "w": "That’s a redirect",
+   "items": [
+    {
+     "t": "Redirect",
+     "icon": "@b-plugin"
+    },
+    {
+     "t": "A faster way",
+     "icon": "@fast"
+    }
+   ]
+  },
+  "e": {
+   "type": "guess",
+   "h": "Just a slow browser?",
+   "a": 1,
+   "w": "Extensions and cache",
+   "items": [
+    {
+     "t": "Buy a new PC",
+     "icon": "@oldpc"
+    },
+    {
+     "t": "Clean it up",
+     "icon": "@b-clean"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Odd search page. You didn’t choose it",
+   "a": 1,
+   "items": [
+    {
+     "t": "Get used to it",
+     "icon": "@max-me"
+    },
+    {
+     "t": "Remove the extension, reset",
+     "icon": "@b-clean"
+    },
+    {
+     "t": "Buy a new screen",
+     "icon": "@blankmon"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Pop-ups: extensions",
+     "icon": "@k-chain"
+    },
+    {
+     "t": "Not private: stop",
+     "icon": "warn"
+    },
+    {
+     "t": "Redirects: scan the PC",
+     "icon": "@defender"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Your browser is trying to warn you. Let’s see if you can read the signs."
+  },
+  {
+   "s": "a",
+   "x": "Pop-ups on every website you open. Who’s behind it?",
+   "wait": 2
+  },
+  {
+   "s": "a",
+   "x": "Probably an extension you added. Remove the ones you don’t know, and block pop-ups."
+  },
+  {
+   "s": "b",
+   "x": "Your bank’s website says: your connection is not private. What do you do?",
+   "wait": 2
+  },
+  {
+   "s": "b",
+   "x": "Leave, and don’t type your password. Maybe it’s just expired. Maybe the site is fake."
+  },
+  {
+   "s": "c",
+   "x": "But what if every website says that? What’s wrong now?",
+   "wait": 2
+  },
+  {
+   "s": "c",
+   "x": "Check the PC’s clock. With a wrong date, good certificates look expired, too."
+  },
+  {
+   "s": "d",
+   "x": "You type one address, and land on another page. What’s that called?",
+   "wait": 2
+  },
+  {
+   "s": "d",
+   "x": "A redirect. If it keeps happening, something changed your settings. Scan the PC."
+  },
+  {
+   "s": "d",
+   "x": "Also look at the proxy, the DNS and the hosts file. Malware likes to change those.",
+   "say": "Also look at the proxy, the D N S and the hosts file. Malware likes to change those."
+  },
+  {
+   "s": "e",
+   "x": "Everything’s fast, only the browser is slow. What now?",
+   "wait": 2
+  },
+  {
+   "s": "e",
+   "x": "Close some tabs, remove extensions, clear the cache, and update the browser."
+  },
+  {
+   "s": "trap",
+   "x": "A strange search page opens each time, and you never picked it. What helps?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Remove the extension that did it, and reset the browser. Then scan for malware."
+  },
+  {
+   "s": "end",
+   "x": "Read the signs, and your browser is on your side."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Sign",
+   "What to do"
+  ],
+  "r": [
+   [
+    "Pop-ups everywhere",
+    "Remove extensions, block pop-ups, scan"
+   ],
+   [
+    "Certificate warning, one site",
+    "Don’t sign in. Tell the site’s owner, or IT"
+   ],
+   [
+    "Certificate warning, every site",
+    "Check the date and time"
+   ],
+   [
+    "Redirects",
+    "Scan, then check extensions, proxy, DNS and hosts file"
+   ],
+   [
+    "Slow browser",
+    "Fewer tabs and extensions, clear the cache, update"
+   ],
+   [
+    "New search page",
+    "Remove the extension, reset the browser"
+   ]
+  ],
+  "t": [
+   "In Chrome, a reset turns off extensions and clears cookies. It keeps bookmarks and saved passwords.",
+   "Some company websites use their own certificate. Ask IT if you see a warning at work.",
+   "On hotel or café Wi-Fi, sign in to the Wi-Fi first. Until then, you can get this warning.",
+   "Some redirects are normal, like after you sign in."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Every website shows a certificate warning on one PC. What do you check first?",
+   "o": [
+    "The printer",
+    "The PC’s date and time",
+    "The monitor cable",
+    "The speakers"
+   ],
+   "a": 1,
+   "w": "With a wrong date, good certificates look expired."
+  },
+  {
+   "q": "You type one address, but land on a different page. What is that?",
+   "o": [
+    "A redirect",
+    "A download",
+    "A bookmark",
+    "A backup"
+   ],
+   "a": 0,
+   "w": "If it keeps happening, scan the PC."
+  },
+  {
+   "q": "Your bank’s website shows “not private”. What do you do?",
+   "o": [
+    "Type the password fast",
+    "Turn off the antivirus",
+    "Leave, and don’t sign in",
+    "Change the wallpaper"
+   ],
+   "a": 2,
+   "w": "The certificate may be expired, or the site may be fake."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the sign to the first check.",
+   "p": [
+    [
+     "Pop-ups everywhere",
+     "Extensions"
+    ],
+    [
+     "Warnings on every site",
+     "Date and time"
+    ],
+    [
+     "Keeps redirecting",
+     "Scan the PC"
+    ],
+    [
+     "Slow browser",
+     "Tabs and cache"
+    ]
+   ],
+   "w": "Each sign points somewhere."
+  },
+  {
+   "k": "swipe",
+   "q": "A strange extension can show pop-ups on every website.",
+   "a": true,
+   "w": "Remove the ones you don’t know."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "“Your connection is not private”",
+   "use": [
+    "b",
+    "c"
+   ],
+   "hook": {
+    "x": "Your connection is not private. Is it the website, or is it you?",
+    "scene": {
+     "type": "hook",
+     "h": "Who’s wrong?",
+     "items": [
+      {
+       "t": "The website",
+       "icon": "globe"
+      },
+      {
+       "t": "Your PC",
+       "icon": "@oldpc"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "One website? Stay out. Every website? Fix your clock.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "One site: leave"
+      },
+      {
+       "t": "Every site: check the date"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "If every website shows a certificate warning, check the PC’s date first.",
+     "a": true,
+     "w": "A wrong clock makes good certificates look expired."
+    },
+    {
+     "k": "fill",
+     "q": "One bad website? [Leave] the page. Every website? Check the PC’s [clock].",
+     "d": [
+      "Print",
+      "speakers"
+     ],
+     "w": "One site is its problem. Every site is yours."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Why do I land on the wrong page?",
+   "use": [
+    "a",
+    "d"
+   ],
+   "hook": {
+    "x": "Pop-ups everywhere, and pages you never asked for. Who’s driving here?",
+    "scene": {
+     "type": "hook",
+     "h": "Who’s driving?",
+     "items": [
+      {
+       "t": "You",
+       "icon": "person"
+      },
+      {
+       "t": "An extension",
+       "icon": "@k-chain"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Remove strange extensions, scan the PC, and check the settings.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Pop-ups: extensions"
+      },
+      {
+       "t": "Redirects: scan"
+      },
+      {
+       "t": "Check proxy and DNS"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "Landing on a page you didn’t type is called a [redirect]. If it keeps happening, [scan] the PC.",
+     "d": [
+      "bookmark",
+      "paint"
+     ],
+     "w": "Something may have changed your settings."
+    },
+    {
+     "k": "match",
+     "q": "Match the sign to the fix.",
+     "p": [
+      [
+       "Pop-ups on every site",
+       "Remove strange extensions"
+      ],
+      [
+       "You keep landing elsewhere",
+       "Scan for malware"
+      ],
+      [
+       "Settings were changed",
+       "Check proxy and DNS"
+      ]
+     ],
+     "w": "Three signs, three places to look."
+    }
+   ]
+  }
+ ]
+}

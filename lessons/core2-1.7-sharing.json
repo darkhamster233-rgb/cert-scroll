@@ -1,0 +1,416 @@
+{
+ "id": "core2-1.7-sharing",
+ "exam": 2,
+ "s": "1.7",
+ "title": "Domains, workgroups and shares",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "case",
+   "h": "The missing S drive",
+   "items": [
+    {
+     "t": "Max’s PC",
+     "icon": "@drivegone",
+     "d": "S: was here yesterday"
+    }
+   ]
+  },
+  "a": {
+   "type": "case",
+   "h": "Who’s in charge?",
+   "items": [
+    {
+     "t": "Workgroup",
+     "icon": "@community",
+     "d": "Every PC for itself"
+    },
+    {
+     "t": "Domain",
+     "icon": "@srvdata",
+     "d": "A server in charge"
+    }
+   ]
+  },
+  "b": {
+   "type": "case",
+   "h": "Where are the files?",
+   "items": [
+    {
+     "t": "File server",
+     "icon": "@srvdata",
+     "d": "Keeps everyone’s files"
+    },
+    {
+     "t": "Shared folder",
+     "icon": "folder",
+     "d": "Has a path"
+    },
+    {
+     "t": "Mapped drive",
+     "icon": "@hdd35",
+     "d": "A path with a letter"
+    }
+   ]
+  },
+  "c": {
+   "type": "case",
+   "h": "Ask the neighbors",
+   "items": [
+    {
+     "t": "Server on?",
+     "icon": "power",
+     "d": "Yes"
+    },
+    {
+     "t": "Others see it?",
+     "icon": "person",
+     "d": "Yes, so it’s Max’s PC"
+    },
+    {
+     "t": "Printer?",
+     "icon": "@printserver",
+     "d": "Shared, and it works"
+    }
+   ]
+  },
+  "d": {
+   "type": "case",
+   "h": "Case closed",
+   "items": [
+    {
+     "t": "Not saved",
+     "icon": "@drivegone",
+     "d": "Gone after a restart"
+    },
+    {
+     "t": "Mapped again",
+     "icon": "@nettap",
+     "d": "Same path, same letter"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Two hundred PCs, one rule for all",
+   "a": 0,
+   "items": [
+    {
+     "t": "A domain",
+     "icon": "@srvdata"
+    },
+    {
+     "t": "A workgroup",
+     "icon": "@community"
+    },
+    {
+     "t": "200 sticky notes",
+     "icon": "@txtnote"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Few PCs: workgroup"
+    },
+    {
+     "t": "Many PCs: domain"
+    },
+    {
+     "t": "Path: two backslashes"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Yesterday, Max had a drive called S. Today, it’s gone. Who took it?"
+  },
+  {
+   "s": "a",
+   "x": "First, who’s in charge? In a workgroup, each PC keeps its own accounts.",
+   "show": 1
+  },
+  {
+   "s": "a",
+   "x": "Max’s office has a domain. A server checks every sign-in, and sets the rules.",
+   "show": 2
+  },
+  {
+   "s": "a",
+   "x": "With a domain, one account works on every PC in the office.",
+   "show": 2
+  },
+  {
+   "s": "b",
+   "x": "So where are the files? On a file server, a computer that keeps them for everyone."
+  },
+  {
+   "s": "b",
+   "x": "Each shared folder has a path: two backslashes, the server, a backslash, the folder."
+  },
+  {
+   "s": "b",
+   "x": "Drive S is a mapped drive. That’s the same path, with a letter."
+  },
+  {
+   "s": "c",
+   "x": "Is the server on? Yes. So it isn’t the server."
+  },
+  {
+   "s": "c",
+   "x": "Can the others open the folder? Yes. So the trouble is on Max’s PC."
+  },
+  {
+   "s": "c",
+   "x": "And the shared printer? It works, so his PC can reach the network."
+  },
+  {
+   "s": "d",
+   "x": "Here’s why. S was mapped for one day only. He restarted, and it was gone."
+  },
+  {
+   "s": "d",
+   "x": "Map it again. Pick the letter S, type the path, and tick Reconnect at sign-in."
+  },
+  {
+   "s": "trap",
+   "x": "A company has 200 PCs, and wants one set of rules for all. Domain or workgroup?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "A domain. Nobody wants to walk to 200 desks to change one password rule."
+  },
+  {
+   "s": "end",
+   "x": "Case closed. Nobody stole the S drive. Nobody saved it, either."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Workgroup",
+    "A few PCs, each with its own accounts"
+   ],
+   [
+    "Domain",
+    "A server checks sign-ins and sets rules"
+   ],
+   [
+    "File server",
+    "A computer that keeps files for everyone"
+   ],
+   [
+    "Shared folder",
+    "A folder that other PCs can open"
+   ],
+   [
+    "Network path",
+    "\\\\server\\folder"
+   ],
+   [
+    "Mapped drive",
+    "A network path with its own letter"
+   ],
+   [
+    "Shared printer",
+    "A printer that other PCs can use"
+   ]
+  ],
+  "t": [
+   "By command: net use S: \\\\server\\folder",
+   "A share also needs the right permissions. Seeing it doesn’t mean you can open it.",
+   "Windows Home can’t join a domain.",
+   "A red X on a mapped drive means it’s saved, but couldn’t connect. Open it to try again."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Four PCs in a small shop share a printer. No server is in charge. What is that?",
+   "o": [
+    "A domain",
+    "A workgroup",
+    "A mapped drive",
+    "A file server"
+   ],
+   "a": 1,
+   "w": "Each PC keeps its own accounts."
+  },
+  {
+   "q": "Everyone can open a shared folder, except one person. Where do you look first?",
+   "o": [
+    "That person’s PC and account",
+    "The server’s power cable",
+    "Every other PC",
+    "The printer"
+   ],
+   "a": 0,
+   "w": "It works for the others, so the server is up and sharing."
+  },
+  {
+   "q": "Which one is a network path?",
+   "o": [
+    "C:\\Photos",
+    "S:",
+    "\\\\server\\photos",
+    "www.photos.com"
+   ],
+   "a": 2,
+   "w": "Two backslashes, the server, a backslash, and the folder."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the word to its meaning.",
+   "p": [
+    [
+     "Workgroup",
+     "Each PC keeps its own accounts"
+    ],
+    [
+     "Domain",
+     "A server checks every sign-in"
+    ],
+    [
+     "File server",
+     "Keeps files for everyone"
+    ],
+    [
+     "Mapped drive",
+     "A path with a letter"
+    ]
+   ],
+   "w": "Four words, and half of office tech makes sense."
+  },
+  {
+   "k": "swipe",
+   "q": "In a domain, one account can work on every PC in the office.",
+   "a": true,
+   "w": "The server checks it, whichever PC you use."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Who’s the boss here?",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "Two offices, ten PCs each. One has a boss computer, and one doesn’t.",
+    "scene": {
+     "type": "hook",
+     "h": "Who’s in charge?",
+     "items": [
+      {
+       "t": "Nobody?",
+       "icon": "@community"
+      },
+      {
+       "t": "A server?",
+       "icon": "@srvdata"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "No boss? Workgroup. A server in charge? Domain.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Workgroup: no boss"
+      },
+      {
+       "t": "Domain: a server"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "In a workgroup, a server checks every sign-in.",
+     "a": false,
+     "w": "Each PC keeps its own accounts."
+    },
+    {
+     "k": "fill",
+     "q": "A [domain] has a server in charge. In a [workgroup], every PC is on its own.",
+     "d": [
+      "printer",
+      "backslash"
+     ],
+     "w": "That’s the whole difference."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "What is drive S?",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "Your PC has a drive C. So where is drive S?",
+    "scene": {
+     "type": "hook",
+     "h": "Two drives?",
+     "items": [
+      {
+       "t": "C: in here",
+       "icon": "@hdd35"
+      },
+      {
+       "t": "S: where?",
+       "icon": "@max-worry"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Drive S isn’t in your PC. It’s a folder on a server, with a nickname.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "File server: the home"
+      },
+      {
+       "t": "Path: the address"
+      },
+      {
+       "t": "Letter: the nickname"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "A mapped drive is a second hard drive inside your PC.",
+     "a": false,
+     "w": "It’s a folder on the network, with a letter."
+    },
+    {
+     "k": "fill",
+     "q": "A [file server] keeps everyone’s files. A [mapped drive] gives the folder a letter.",
+     "d": [
+      "printer",
+      "keyboard"
+     ],
+     "w": "So you don’t have to type the path."
+    }
+   ]
+  }
+ ]
+}

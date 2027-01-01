@@ -1,0 +1,437 @@
+{
+ "id": "core2-1.11-cloud",
+ "exam": 2,
+ "s": "1.11",
+ "title": "Cloud work tools",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "chat",
+   "h": "Nia, office manager",
+   "sub": "online"
+  },
+  "a": {
+   "type": "chat",
+   "h": "Nia, office manager",
+   "sub": "online"
+  },
+  "b": {
+   "type": "chat",
+   "h": "Nia, office manager",
+   "sub": "online"
+  },
+  "c": {
+   "type": "chat",
+   "h": "Nia, office manager",
+   "sub": "online"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Someone leaves the company",
+   "a": 0,
+   "items": [
+    {
+     "t": "Block it, then save the data",
+     "icon": "@k-lockout"
+    },
+    {
+     "t": "Do nothing",
+     "icon": "@pip-relax"
+    },
+    {
+     "t": "Delete all shared files",
+     "icon": "@h-erase"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Files: synced",
+     "icon": "@cloudfiles"
+    },
+    {
+     "t": "One account for everything",
+     "icon": "key"
+    },
+    {
+     "t": "Licenses: one per person",
+     "icon": "@y-license"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Ten people start on Monday! They need email, files, everything. Help?",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "Use a cloud suite, like Microsoft 365 or Google Workspace. Start with email.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Email",
+    "icon": "mail"
+   }
+  },
+  {
+   "s": "a",
+   "x": "Do I need a mail server in the closet?",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "No. It runs in the cloud. You add the people, and point your domain’s mail there.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "No server needed",
+    "icon": "@pubcloud"
+   }
+  },
+  {
+   "s": "a",
+   "x": "And the files?",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "Cloud storage. A sync app keeps a copy on the PC and in the cloud.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Storage sync",
+    "icon": "@cloudfiles"
+   }
+  },
+  {
+   "s": "a",
+   "x": "My files stopped syncing, and I see an error.",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "Look at the sync icon. Often the storage is full, or the app is signed out.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Check the sync icon",
+    "icon": "warn"
+   }
+  },
+  {
+   "s": "b",
+   "x": "Two people have to work on the same budget.",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "Open the spreadsheet online. Both can type at the same time. Documents, too.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Spreadsheets, documents",
+    "icon": "@d-inventory"
+   }
+  },
+  {
+   "s": "b",
+   "x": "And the boss wants slides.",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "Presentations work the same way: one file, many hands.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Presentations",
+    "icon": "@max-present"
+   }
+  },
+  {
+   "s": "b",
+   "x": "How do we talk? Two of them work from home.",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "Chat for quick things, video calls for the rest. It’s all in the same suite.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Chat and video calls",
+    "icon": "@webcam"
+   }
+  },
+  {
+   "s": "c",
+   "x": "Do they need ten new passwords each?",
+   "who": "them"
+  },
+  {
+   "s": "c",
+   "x": "No. Identity sync copies your office accounts to the cloud. One sign-in for both.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Identity sync",
+    "icon": "key"
+   }
+  },
+  {
+   "s": "c",
+   "x": "Someone can sign in, but has no email.",
+   "who": "them"
+  },
+  {
+   "s": "c",
+   "x": "Then the license is missing. Give each person one that includes email.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Assign a license",
+    "icon": "@y-license"
+   }
+  },
+  {
+   "s": "trap",
+   "x": "Someone leaves the company on Friday. What do you do with the account?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Block it, save the files and email, then give the license to someone else."
+  },
+  {
+   "s": "end",
+   "x": "Monday, nine o’clock. Ten people sign in, and everything just works."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Tool",
+   "What to know"
+  ],
+  "r": [
+   [
+    "Email",
+    "Runs in the cloud. Point your domain’s mail there"
+   ],
+   [
+    "Storage sync",
+    "A copy on the PC and in the cloud"
+   ],
+   [
+    "Spreadsheets and documents",
+    "Many people, one file, at the same time"
+   ],
+   [
+    "Presentations",
+    "Same idea, for slides"
+   ],
+   [
+    "Chat",
+    "Quick messages in a team"
+   ],
+   [
+    "Video calls",
+    "Meetings from anywhere"
+   ],
+   [
+    "Identity sync",
+    "Office accounts work in the cloud, too"
+   ],
+   [
+    "Licenses",
+    "One per person. No license, no app"
+   ]
+  ],
+  "t": [
+   "Mail for your domain is pointed to the cloud with an MX record in DNS.",
+   "Sync isn’t a backup. Delete a file on the PC, and it goes in the cloud, too.",
+   "Turn on MFA for every account.",
+   "When someone leaves, save the email before you remove the license. In Microsoft 365 it’s deleted after 30 days.",
+   "Only one file fails to sync? Check its name, and close it if it’s open."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A new worker can sign in, but doesn’t have email. What’s the likely cause?",
+   "o": [
+    "A broken screen",
+    "No license",
+    "A slow mouse",
+    "Too many chats"
+   ],
+   "a": 1,
+   "w": "The license decides which apps a person gets."
+  },
+  {
+   "q": "What lets people use their office account to sign in to the cloud?",
+   "o": [
+    "Storage sync",
+    "Video calls",
+    "Identity sync",
+    "Presentations"
+   ],
+   "a": 2,
+   "w": "It copies the accounts to the cloud."
+  },
+  {
+   "q": "Your files stopped syncing to the cloud. What do you check first?",
+   "o": [
+    "If the storage is full, or the app is signed out",
+    "If the printer has paper",
+    "If the slides have pictures",
+    "If the chat is open"
+   ],
+   "a": 0,
+   "w": "Those two are common, and quick to check."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the need to the tool.",
+   "p": [
+    [
+     "Two people, one budget",
+     "Spreadsheet online"
+    ],
+    [
+     "A meeting from home",
+     "Video call"
+    ],
+    [
+     "The same files everywhere",
+     "Storage sync"
+    ],
+    [
+     "One sign-in",
+     "Identity sync"
+    ]
+   ],
+   "w": "One suite, many tools."
+  },
+  {
+   "k": "swipe",
+   "q": "With a cloud suite, you need your own mail server in the office.",
+   "a": false,
+   "w": "The email runs in the cloud."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Signed in, but no email?",
+   "use": [
+    "c"
+   ],
+   "hook": {
+    "x": "I made a new account, but the email just isn’t there. Why?",
+    "who": "them",
+    "scene": {
+     "type": "chat",
+     "h": "Nia, office manager",
+     "sub": "online"
+    }
+   },
+   "end": {
+    "x": "One sign-in, and the right license. That’s all it takes.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Identity sync: one sign-in"
+      },
+      {
+       "t": "License: which apps"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "[Identity sync] gives people one sign-in, and a [license] gives them the apps.",
+     "d": [
+      "A printer",
+      "screen saver"
+     ],
+     "w": "You need both."
+    },
+    {
+     "k": "swipe",
+     "q": "Someone without the right license can still be able to sign in.",
+     "a": true,
+     "w": "But the apps that need the license are missing."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Two people, one file",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "We emailed the budget back and forth. Now there are nine versions!",
+    "who": "them",
+    "scene": {
+     "type": "chat",
+     "h": "Nia, office manager",
+     "sub": "online"
+    }
+   },
+   "end": {
+    "x": "One file, online, for everyone. No more final, final, version nine.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "One file online"
+      },
+      {
+       "t": "Everyone types at once"
+      },
+      {
+       "t": "Chat and calls, too"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "Two people can work on the same online spreadsheet at the same time.",
+     "a": true,
+     "w": "So there’s only one version."
+    },
+    {
+     "k": "match",
+     "q": "Match the need to the tool.",
+     "p": [
+      [
+       "Plan a budget",
+       "Spreadsheet"
+      ],
+      [
+       "Show slides",
+       "Presentation"
+      ],
+      [
+       "Ask a quick question",
+       "Chat"
+      ]
+     ],
+     "w": "It’s all in one suite."
+    }
+   ]
+  }
+ ]
+}

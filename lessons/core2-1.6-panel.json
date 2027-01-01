@@ -1,0 +1,518 @@
+{
+ "id": "core2-1.6-panel",
+ "exam": 2,
+ "s": "1.6",
+ "title": "Control Panel",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "swipe",
+   "h": "Find your match",
+   "items": [
+    {
+     "t": "Control Panel",
+     "icon": "@k-switches",
+     "d": "Old, but still full of answers",
+     "tag": "Classic",
+     "stamp": "STILL HERE"
+    }
+   ]
+  },
+  "a": {
+   "type": "swipe",
+   "h": "Things you hear and hold",
+   "items": [
+    {
+     "t": "Programs",
+     "icon": "@unbox",
+     "d": "Remove or repair a program",
+     "tag": "Tidy",
+     "stamp": "CLEANER"
+    },
+    {
+     "t": "Printers",
+     "icon": "print",
+     "d": "Printers and plugged-in gear",
+     "tag": "Paper fan",
+     "stamp": "PRINTS"
+    },
+    {
+     "t": "Sound",
+     "icon": "@speaker",
+     "d": "Pick the speaker and the mic",
+     "tag": "Listener",
+     "stamp": "LOUD"
+    },
+    {
+     "t": "Mail",
+     "icon": "mail",
+     "d": "Outlook accounts and profiles",
+     "tag": "Writer",
+     "stamp": "OUTLOOK"
+    }
+   ]
+  },
+  "b": {
+   "type": "swipe",
+   "h": "Getting online",
+   "items": [
+    {
+     "t": "Internet Options",
+     "icon": "globe",
+     "d": "Proxy, security zones and history",
+     "tag": "Classic",
+     "stamp": "PROXY"
+    },
+    {
+     "t": "Sharing Center",
+     "icon": "@nic",
+     "d": "See and change your connection",
+     "tag": "Social",
+     "stamp": "ONLINE"
+    },
+    {
+     "t": "Firewall",
+     "icon": "@firewall",
+     "d": "Let an app through, or block it",
+     "tag": "Strict",
+     "stamp": "BLOCKS"
+    }
+   ]
+  },
+  "c": {
+   "type": "swipe",
+   "h": "Behind the scenes",
+   "items": [
+    {
+     "t": "User Accounts",
+     "icon": "person",
+     "d": "Change the name, type or password",
+     "tag": "Friendly",
+     "stamp": "WHO"
+    },
+    {
+     "t": "Device Manager",
+     "icon": "@gpu",
+     "d": "Drivers for every part",
+     "tag": "Handy",
+     "stamp": "DRIVERS"
+    },
+    {
+     "t": "Indexing",
+     "icon": "@d-library",
+     "d": "Which folders search knows",
+     "tag": "Sharp",
+     "stamp": "FAST"
+    },
+    {
+     "t": "Windows Tools",
+     "icon": "gear",
+     "d": "Once: Administrative Tools",
+     "tag": "Boss",
+     "stamp": "ADMIN"
+    }
+   ]
+  },
+  "d": {
+   "type": "swipe",
+   "h": "The one with secrets",
+   "items": [
+    {
+     "t": "General tab",
+     "icon": "folder",
+     "d": "One click or two, and where it opens",
+     "tag": "Options",
+     "stamp": "HABITS"
+    },
+    {
+     "t": "Hidden files",
+     "icon": "eye",
+     "d": "View tab: show what Windows hides",
+     "tag": "Options",
+     "stamp": "PEEK"
+    },
+    {
+     "t": "File extensions",
+     "icon": "@ftype",
+     "d": "View tab: see the real file type",
+     "tag": "Options",
+     "stamp": "HONEST"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "invoice.pdf looks odd",
+   "a": 1,
+   "items": [
+    {
+     "t": "Open it and see",
+     "icon": "@max-toss"
+    },
+    {
+     "t": "Show the extension",
+     "icon": "@ftype"
+    },
+    {
+     "t": "Turn up the sound",
+     "icon": "@speaker"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Programs: remove an app",
+     "icon": "@unbox"
+    },
+    {
+     "t": "Internet Options: proxy",
+     "icon": "globe"
+    },
+    {
+     "t": "View tab: real file types",
+     "icon": "@ftype"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Looking for someone who can fix your PC? Control Panel has plenty of matches.",
+   "say": "Looking for someone who can fix your P C? Control Panel has plenty of matches."
+  },
+  {
+   "s": "a",
+   "x": "Programs and Features removes an old program, or repairs a broken one."
+  },
+  {
+   "s": "a",
+   "x": "Devices and Printers. Is the wrong printer the default? Look here."
+  },
+  {
+   "s": "a",
+   "x": "Sound. The meeting is silent, because Windows picked the wrong speaker."
+  },
+  {
+   "s": "a",
+   "x": "Mail. It looks after Outlook: new profiles, and accounts that won’t connect."
+  },
+  {
+   "s": "b",
+   "x": "Internet Options. Nothing loads, because a strange proxy is set? Check here."
+  },
+  {
+   "s": "b",
+   "x": "Network and Sharing Center shows your connection, and the way to its settings."
+  },
+  {
+   "s": "b",
+   "x": "Windows Defender Firewall. It’s blocking a game you trust? Let just that app through."
+  },
+  {
+   "s": "c",
+   "x": "User Accounts. Change a password, or make someone a standard user."
+  },
+  {
+   "s": "c",
+   "x": "Device Manager. A part doesn’t work? Look for a yellow warning sign."
+  },
+  {
+   "s": "c",
+   "x": "Indexing Options. Search can’t find a file? Maybe its folder isn’t on the list."
+  },
+  {
+   "s": "c",
+   "x": "Windows Tools holds the admin tools. It used to be called Administrative Tools."
+  },
+  {
+   "s": "d",
+   "x": "File Explorer Options has two tabs to know. General: one click to open, or two?"
+  },
+  {
+   "s": "d",
+   "x": "The View tab shows hidden files. Some folders are hidden so nobody breaks them."
+  },
+  {
+   "s": "d",
+   "x": "View also shows file extensions, the letters at the end. Windows hides them at first."
+  },
+  {
+   "s": "trap",
+   "x": "An email brings a file called invoice.pdf. It looks odd. What do you do?",
+   "wait": 2.5,
+   "say": "An email brings a file called invoice dot P D F. It looks odd. What do you do?"
+  },
+  {
+   "s": "trap",
+   "x": "Show the extension. It’s really invoice.pdf.exe, so it’s a program. Delete it!",
+   "say": "Show the extension. It’s really invoice dot P D F dot E X E, so it’s a program. Delete it!"
+  },
+  {
+   "s": "end",
+   "x": "Found your match? Swipe right on the View tab. It helps you spot a fake."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Open this",
+   "When"
+  ],
+  "r": [
+   [
+    "Programs and Features",
+    "Remove or repair a program"
+   ],
+   [
+    "Devices and Printers",
+    "Default printer, connected gear"
+   ],
+   [
+    "Sound",
+    "Wrong speaker or microphone"
+   ],
+   [
+    "Mail",
+    "Outlook profiles and accounts"
+   ],
+   [
+    "Internet Options",
+    "Proxy, security zones, browsing history"
+   ],
+   [
+    "Network and Sharing Center",
+    "See and change a connection"
+   ],
+   [
+    "Windows Defender Firewall",
+    "Let an app through, or block it"
+   ],
+   [
+    "User Accounts",
+    "Name, type or password"
+   ],
+   [
+    "Device Manager",
+    "Drivers, and parts with a warning sign"
+   ],
+   [
+    "Indexing Options",
+    "Folders that search looks through"
+   ],
+   [
+    "Windows Tools",
+    "Admin tools. Called Administrative Tools in Windows 10"
+   ],
+   [
+    "File Explorer Options, General",
+    "One or two clicks, and where it opens"
+   ],
+   [
+    "File Explorer Options, View",
+    "Hidden files and file extensions"
+   ]
+  ],
+  "t": [
+   "In Windows 11, some of these open the Settings app instead, like Devices and Printers.",
+   "Mail only shows up when the classic Outlook app is installed.",
+   "A name like invoice.pdf.exe is a program dressed up as a document."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Search can’t find files in a new folder. Where do you look?",
+   "o": [
+    "Sound",
+    "Indexing Options",
+    "Mail",
+    "Programs and Features"
+   ],
+   "a": 1,
+   "w": "It lists the folders that search looks through."
+  },
+  {
+   "q": "No website loads, and you think someone set a strange proxy. Where do you check?",
+   "o": [
+    "Device Manager",
+    "User Accounts",
+    "Devices and Printers",
+    "Internet Options"
+   ],
+   "a": 3,
+   "w": "The proxy setting is in there."
+  },
+  {
+   "q": "You want to see if a file is really a PDF. What do you turn on?",
+   "o": [
+    "File extensions, on the View tab",
+    "One click to open, on the General tab",
+    "The default printer",
+    "A standard user account"
+   ],
+   "a": 0,
+   "w": "The extension shows the real type, like .pdf or .exe."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the problem to the place.",
+   "p": [
+    [
+     "The meeting is silent",
+     "Sound"
+    ],
+    [
+     "An old program has to go",
+     "Programs and Features"
+    ],
+    [
+     "Outlook needs a new profile",
+     "Mail"
+    ],
+    [
+     "A game is blocked",
+     "Windows Defender Firewall"
+    ]
+   ],
+   "w": "Know the place, and the fix is close."
+  },
+  {
+   "k": "swipe",
+   "q": "Windows shows file extensions from the start.",
+   "a": false,
+   "w": "It hides them for types it knows. You turn them on in the View tab."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "The file that lied",
+   "use": [
+    "d",
+    "trap"
+   ],
+   "hook": {
+    "x": "This file says it’s an invoice. It’s lying. One setting shows you why.",
+    "scene": {
+     "type": "hook",
+     "h": "invoice.pdf?",
+     "items": [
+      {
+       "t": "The file",
+       "icon": "@lockpage"
+      },
+      {
+       "t": "Really?",
+       "icon": "@pip-detect"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Show file extensions, and this trick stops working.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "File Explorer Options"
+      },
+      {
+       "t": "View tab"
+      },
+      {
+       "t": "Show extensions"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "A file called invoice.pdf.exe is a program.",
+     "a": true,
+     "w": "Only the last part counts."
+    },
+    {
+     "k": "fill",
+     "q": "You turn on file [extensions] on the [View] tab.",
+     "d": [
+      "colors",
+      "Sound"
+     ],
+     "w": "It’s in File Explorer Options."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Nothing loads?",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "The Wi-Fi is fine, but something won’t connect. Meet three places to look.",
+    "scene": {
+     "type": "hook",
+     "h": "Online, but not really",
+     "items": [
+      {
+       "t": "Wi-Fi: fine",
+       "icon": "wifi"
+      },
+      {
+       "t": "The app: no",
+       "icon": "warn"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Proxy, connection, firewall. Check all three.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Proxy: Internet Options"
+      },
+      {
+       "t": "Connection: Sharing Center"
+      },
+      {
+       "t": "Blocked app: Firewall"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the problem to the place.",
+     "p": [
+      [
+       "A strange proxy",
+       "Internet Options"
+      ],
+      [
+       "A blocked game",
+       "Windows Defender Firewall"
+      ],
+      [
+       "See your connection",
+       "Network and Sharing Center"
+      ]
+     ],
+     "w": "Three places for network trouble."
+    },
+    {
+     "k": "swipe",
+     "q": "To let one app through, you have to turn off the whole firewall.",
+     "a": false,
+     "w": "Let just that app through. The rest stays protected."
+    }
+   ]
+  }
+ ]
+}

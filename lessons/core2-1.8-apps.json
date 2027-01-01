@@ -1,0 +1,499 @@
+{
+ "id": "core2-1.8-apps",
+ "exam": 2,
+ "s": "1.8",
+ "title": "Mac apps and folders",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Where did it go?",
+   "items": [
+    {
+     "t": "The app",
+     "icon": "@unbox"
+    },
+    {
+     "t": "Your Mac",
+     "icon": "@laptop"
+    }
+   ]
+  },
+  "a": {
+   "type": "tier",
+   "h": "Easiest way in",
+   "items": [
+    {
+     "t": "App Store",
+     "icon": "globe",
+     "tier": "S",
+     "d": "Apple checks it"
+    },
+    {
+     "t": ".dmg",
+     "icon": "@layers",
+     "tier": "A",
+     "d": "Open, then drag"
+    },
+    {
+     "t": ".pkg",
+     "icon": "@unbox",
+     "tier": "B",
+     "d": "Installer with steps"
+    },
+    {
+     "t": "Email link",
+     "icon": "hook",
+     "tier": "D",
+     "d": "Never do this"
+    }
+   ]
+  },
+  "app": {
+   "type": "guess",
+   "h": "What is a .app?",
+   "a": 0,
+   "w": "The app itself, in one icon",
+   "items": [
+    {
+     "t": "The app itself",
+     "icon": "@er-healthy"
+    },
+    {
+     "t": "An installer",
+     "icon": "@unbox"
+    }
+   ]
+  },
+  "b": {
+   "type": "tier",
+   "h": "Safe to touch?",
+   "items": [
+    {
+     "t": "/Users",
+     "icon": "person",
+     "tier": "S",
+     "d": "Your own files"
+    },
+    {
+     "t": "/Applications",
+     "icon": "@d-library",
+     "tier": "A",
+     "d": "Your apps"
+    },
+    {
+     "t": "/Library",
+     "icon": "gear",
+     "tier": "C",
+     "d": "Settings for everyone"
+    },
+    {
+     "t": "/System",
+     "icon": "lock",
+     "tier": "D",
+     "d": "Keep out"
+    }
+   ]
+  },
+  "c": {
+   "type": "case",
+   "h": "Gone for good?",
+   "items": [
+    {
+     "t": "To the Trash",
+     "icon": "@h-erase",
+     "d": "From Applications"
+    },
+    {
+     "t": "Its leftovers",
+     "icon": "folder",
+     "d": "In the hidden Library"
+    },
+    {
+     "t": "Own uninstaller",
+     "icon": "@d-recipe",
+     "d": "Some apps bring one"
+    }
+   ]
+  },
+  "d": {
+   "type": "case",
+   "h": "The work Mac says no",
+   "items": [
+    {
+     "t": "Work account",
+     "icon": "person",
+     "d": "The company manages it"
+    },
+    {
+     "t": "App blocked",
+     "icon": "lock",
+     "d": "Ask IT for it"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "You opened a .dmg. What now?",
+   "a": 1,
+   "items": [
+    {
+     "t": "Run it from there",
+     "icon": "@max-run"
+    },
+    {
+     "t": "Drag to Applications",
+     "icon": "@d-library"
+    },
+    {
+     "t": "Put it in System",
+     "icon": "lock"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": ".dmg: open, then drag"
+    },
+    {
+     "t": ".pkg: follow the steps"
+    },
+    {
+     "t": "/System: hands off"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "You installed an app on your Mac. After a restart, it’s gone. What happened?"
+  },
+  {
+   "s": "a",
+   "x": "Let’s rank the ways to install. Top: the App Store. Apple checks it, and updates it."
+  },
+  {
+   "s": "a",
+   "x": "A .dmg is a disk image. You open it, and drag the app into your Applications folder.",
+   "say": "A D M G is a disk image. You open it, and drag the app into your Applications folder."
+  },
+  {
+   "s": "a",
+   "x": "A .pkg is an installer. Click through the steps, and it puts files where they belong.",
+   "say": "A package file is an installer. Click through the steps, and it puts files where they belong."
+  },
+  {
+   "s": "a",
+   "x": "Last place: an app from a link in an email. Get it from the maker’s own website."
+  },
+  {
+   "s": "app",
+   "x": "And a file that ends in .app. Is that the app itself, or an installer?",
+   "wait": 2,
+   "say": "And a file that ends in dot app. Is that the app itself, or an installer?"
+  },
+  {
+   "s": "app",
+   "x": "It’s the app itself. It looks like one icon, but it’s a folder full of parts."
+  },
+  {
+   "s": "b",
+   "x": "Now the folders. Users holds everyone’s home folder, with documents and photos."
+  },
+  {
+   "s": "b",
+   "x": "Applications. Here live the apps that everyone on this Mac can use."
+  },
+  {
+   "s": "b",
+   "x": "Library holds settings and helper files for everyone. Only touch it with a reason."
+  },
+  {
+   "s": "b",
+   "x": "System belongs to macOS. It’s locked, so leave it alone.",
+   "say": "System belongs to mac O S. It’s locked, so leave it alone."
+  },
+  {
+   "s": "c",
+   "x": "To remove an app, drag it from Applications to the Trash."
+  },
+  {
+   "s": "c",
+   "x": "Your settings stay behind in a second Library, hidden in your own home folder."
+  },
+  {
+   "s": "c",
+   "x": "Some apps bring their own uninstaller. Use that one, because it gets the leftovers, too."
+  },
+  {
+   "s": "d",
+   "x": "On a work Mac, your Apple ID, now called Apple Account, may belong to the company.",
+   "say": "On a work Mac, your Apple I D, now called Apple Account, may belong to the company."
+  },
+  {
+   "s": "d",
+   "x": "Then the company can block the App Store, or some apps. Ask IT, don’t look for a trick.",
+   "say": "Then the company can block the App Store, or some apps. Ask I T, don’t look for a trick."
+  },
+  {
+   "s": "trap",
+   "x": "Back to your missing app. You opened the .dmg, and see its icon. What now?",
+   "wait": 2.5,
+   "say": "Back to your missing app. You opened the D M G, and see its icon. What now?"
+  },
+  {
+   "s": "trap",
+   "x": "Drag it to Applications. Before, you ran it from the image, and that closed."
+  },
+  {
+   "s": "end",
+   "x": "Drag it over, throw the image away, and your app stays where it belongs."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Name",
+   "What it is"
+  ],
+  "r": [
+   [
+    ".dmg",
+    "Disk image. Open it, drag the app to Applications"
+   ],
+   [
+    ".pkg",
+    "Installer with steps"
+   ],
+   [
+    ".app",
+    "The app itself"
+   ],
+   [
+    "App Store",
+    "Checked by Apple, updates from there"
+   ],
+   [
+    "/Applications",
+    "Apps for everyone on this Mac"
+   ],
+   [
+    "/Users",
+    "Everyone’s home folder"
+   ],
+   [
+    "/Library",
+    "Settings and helper files for everyone"
+   ],
+   [
+    "/Users/name/Library",
+    "Hidden. Your own app settings"
+   ],
+   [
+    "/System",
+    "Belongs to macOS. Locked"
+   ]
+  ],
+  "t": [
+   "After you drag the app over, eject the disk image. Then you can delete the .dmg file.",
+   "Apple now calls an Apple ID an Apple Account. Companies can give out managed ones with limits.",
+   "To open your own Library: in Finder, hold Option and open the Go menu."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You open a .dmg file. What’s usually the next step?",
+   "o": [
+    "Drag the app to Applications",
+    "Restart the Mac",
+    "Move it to System",
+    "Delete the Library folder"
+   ],
+   "a": 0,
+   "w": "The disk image is only the box it came in."
+  },
+  {
+   "q": "Which file is an installer that takes you through steps?",
+   "o": [
+    ".app",
+    ".dmg",
+    ".pkg",
+    ".jpg"
+   ],
+   "a": 2,
+   "w": "A .pkg puts all the files in the right places."
+  },
+  {
+   "q": "An app is blocked on a work Mac. What do you do?",
+   "o": [
+    "Change files in System",
+    "Ask IT",
+    "Get it from an email link",
+    "Delete the Users folder"
+   ],
+   "a": 1,
+   "w": "The company manages that account and decides which apps are allowed."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the folder to what’s inside.",
+   "p": [
+    [
+     "/Applications",
+     "Apps for everyone"
+    ],
+    [
+     "/Users",
+     "Everyone’s home folder"
+    ],
+    [
+     "/Library",
+     "Settings for everyone"
+    ],
+    [
+     "/System",
+     "macOS itself"
+    ]
+   ],
+   "w": "Four folders, four jobs."
+  },
+  {
+   "k": "swipe",
+   "q": "A .dmg is the app itself.",
+   "a": false,
+   "w": "It’s a disk image, like a box. The app is inside."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Two Mac files, one app store",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "Two files with strange names, one app store, and one big mistake.",
+    "scene": {
+     "type": "hook",
+     "h": "Which is which?",
+     "items": [
+      {
+       "t": ".dmg",
+       "icon": "@layers"
+      },
+      {
+       "t": ".pkg",
+       "icon": "@unbox"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "The store is easiest. Then drag a disk image, or follow an installer.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": ".dmg: drag it over"
+      },
+      {
+       "t": ".pkg: follow the steps"
+      },
+      {
+       "t": "Email link: no"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "You drag the app out of a .dmg, into Applications.",
+     "a": true,
+     "w": "The disk image is only the box."
+    },
+    {
+     "k": "fill",
+     "q": "A [.dmg] is a disk image, and a [.pkg] is an installer.",
+     "d": [
+      ".jpg",
+      ".mp3"
+     ],
+     "w": "One you drag, one you click through."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Don’t touch this folder",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "Four folders on your Mac. One of them is off limits.",
+    "scene": {
+     "type": "hook",
+     "h": "Hands off?",
+     "items": [
+      {
+       "t": "Users",
+       "icon": "person"
+      },
+      {
+       "t": "System",
+       "icon": "lock"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Your files are in Users. System belongs to the Mac.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Users: yours"
+      },
+      {
+       "t": "Applications: apps"
+      },
+      {
+       "t": "System: hands off"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the folder to what’s inside.",
+     "p": [
+      [
+       "/Users",
+       "Home folders"
+      ],
+      [
+       "/Applications",
+       "Apps"
+      ],
+      [
+       "/System",
+       "macOS itself"
+      ]
+     ],
+     "w": "And leave the last one alone."
+    },
+    {
+     "k": "swipe",
+     "q": "It’s fine to clean up the System folder yourself.",
+     "a": false,
+     "w": "It belongs to macOS. Leave it alone."
+    }
+   ]
+  }
+ ]
+}

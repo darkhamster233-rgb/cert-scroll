@@ -57,7 +57,31 @@ core1-5.5-wireless: Interference, Limited connectivity, 2.4 GHz, 5 GHz, APIPA
 core1-5.5-slow: Latency, Jitter, VoIP, QoS, Port flapping
 core1-5.6-quality: Drum, Printer driver, Toner, Fuser, Orientation
 core1-5.6-paper: Paper jam, Pickup roller, Print spooler, Print queue
+core2-1.1-os: Linux, Chrome OS, Android, End of life, Compatibility
+core2-1.1-filesystems: NTFS, FAT32, exFAT, ext4, APFS
+core2-1.2-boot: PXE, Multiboot, Boot order, Partition
+core2-1.2-installs: Clean install, Image deployment, Zero-touch, Recovery partition
+core2-1.2-partitions: Partition, GPT, MBR, Feature update, Backup
+core2-1.3-editions: Workgroup, Domain, RDP, BitLocker, Group Policy
+core2-1.3-win11: TPM, UEFI, Secure Boot, In-place upgrade, Clean install
+core2-1.4-taskmgr: Task Manager, Process, Service, Startup apps
+core2-1.4-consoles: MMC, Event Viewer, Device Manager, Disk Management, Task Scheduler
+core2-1.4-tools: msinfo32, resmon, msconfig, Registry, Defragment
 core2-1.5-commands: ipconfig, ping, sfc, chkdsk, gpupdate
+core2-1.5-files: robocopy, net use, netstat, whoami
+core2-1.6-panel: Control Panel, File extension, Hidden file, Internet Options
+core2-1.6-power: Hibernate, Sleep, Fast Startup, USB selective suspend
+core2-1.6-settings: Settings app, Personalization, Accessibility
+core2-1.7-sharing: Workgroup, Domain, Mapped drive, File server
+core2-1.7-connect: Static IP, Metered connection, Proxy, WWAN
+core2-1.8-apps: Disk image, PKG file, Applications folder
+core2-1.8-features: Finder, Spotlight, Keychain, Mission Control, Continuity
+core2-1.8-care: Time Machine, FileVault, Disk Utility, Force Quit, RSR
+core2-1.9-files: chmod, chown, grep, rm, man
+core2-1.9-admin: sudo, root, apt, df, fsck
+core2-1.9-system: Kernel, systemd, Bootloader, dig, curl
+core2-1.10-apps: 64-bit, VRAM, USB license key, ISO file
+core2-1.11-cloud: Cloud suite, Storage sync, Identity sync, License
 core2-2.4-malware: Trojan, Ransomware, Rootkit, Keylogger, Fileless malware
 core2-2.4-villains: Ransomware, Cryptominer, Rootkit, Boot sector virus, PUP
 core2-2.4-defenses: EDR, MDR, XDR, Email gateway, Recovery environment
@@ -96,6 +120,13 @@ core2-4.8-types: Script, Batch file, PowerShell, Shell script, Python
 core2-4.8-uses: Script, Automation, Mapped drive, Loop, Malware
 core2-4.9-remote: VPN, SSH, RDP, VNC, RMM
 core2-4.10-ai: Hallucination, AI bias, Plagiarism, AI policy, PII
+core2-3.1-startup: Stop code, Safe mode, Startup Repair, Boot order
+core2-3.1-slow: Time drift, Slow profile, sfc, USB controller
+core2-3.2-apps: Force stop, App cache, App store account
+core2-3.2-phone: Rotation lock, Battery health, Network reset, Airplane mode
+core2-3.3-phonesec: Spoofed app, Jailbreak, Rooting, Developer mode, Sideloading
+core2-3.4-pcsec: Ransomware, Fake antivirus alert, Browser notification, Windows Security
+core2-3.4-browsersec: Redirect, Certificate warning, Extension, Browser reset
 
 SODIMM | The short kind of memory stick, made for laptops and other small computers.
 SSD | Solid-state drive. Storage with no moving parts, so it is much faster than a hard drive.
@@ -420,6 +451,29 @@ BIOS password | Asked for before the operating system even starts.
 Lockout | Blocks an account after too many wrong passwords.
 Timeout | Locks the PC when nobody has used it for a while.
 AutoRun | An old Windows feature that could start programs from a disc or USB stick by itself. Turn it off.
+Linux | An open source system. It comes in versions called distros, like Ubuntu, and many servers run it.
+Chrome OS | The system on Chromebooks. It’s built around the web browser.
+Android | A system for phones and tablets from many different makers.
+Compatibility | Whether a program works with your system, its version and your hardware.
+FAT32 | An older file system that works almost everywhere. It can’t hold a file of 4 GB or more.
+exFAT | A file system for USB sticks and cards. It takes huge files, and works on Windows and Mac.
+ext4 | The everyday file system on many Linux computers.
+APFS | Apple’s file system for modern Macs, iPhones and iPads.
+PXE | Starting a computer from a server on the network. Say it like “pixie”.
+Multiboot | Two or more systems on one computer. You pick one when it starts.
+Partition | A section of a drive that works like a drive of its own.
+Clean install | An install that wipes the drive and starts over.
+Image deployment | Copying one finished setup to many computers.
+Zero-touch | A new computer sets itself up after the person signs in.
+Recovery partition | A hidden part of the drive that can put the computer back to how it came.
+GPT | The modern way to lay out a drive. It handles huge drives and many partitions.
+MBR | The old way to lay out a drive. It stops at 2 TB and four primary partitions.
+Feature update | A Windows update that adds new things, about once a year.
+Workgroup | A few computers that share things, with no central computer in charge.
+In-place upgrade | Putting a newer Windows over the old one. Files, apps and settings stay.
+Process | A program, or part of one, that’s running right now.
+Service | A program that works in the background, without a window.
+Startup apps | Apps that open by themselves when you sign in.
 Remote wipe | Erasing a lost phone or laptop from afar. It works once the device is online.
 Locator app | Shows a lost phone on a map, and can often make it ring.
 Configuration profile | A bundle of settings, like Wi-Fi, email and rules, sent to a device all at once.
@@ -493,3 +547,89 @@ Hallucination | An AI answer that’s made up, but sounds true.
 AI bias | Unfair AI results, often because it learned from unfair data.
 Plagiarism | Passing off someone else’s work, or AI text, as your own.
 AI policy | Company rules about which AI tools you may use, and what you may put in them.
+MMC | Microsoft Management Console. An empty window you fill with the admin consoles you use most.
+Event Viewer | Shows the errors and warnings Windows wrote down, and when. Type eventvwr.msc.
+Device Manager | Lists every part of the PC and its driver. Update, roll back or disable drivers here.
+Disk Management | Sets up drives, partitions and drive letters. Type diskmgmt.msc.
+Task Scheduler | Starts programs by itself at the time you choose. Type taskschd.msc.
+msinfo32 | System Information. Hardware, drivers and BIOS version in one place.
+resmon | Resource Monitor. Shows which program uses the CPU, memory, disk and network.
+msconfig | System Configuration. Starts Windows with only the basics, to find a troublemaker.
+Registry | The huge list where Windows and apps keep their settings. Back up before you change it.
+Defragment | Putting the pieces of files back together on a hard drive. An SSD doesn’t need it.
+robocopy | A Windows command that copies lots of files, and tries again after an error.
+net use | A Windows command that connects a shared folder to a drive letter.
+netstat | A command that shows the PC’s network connections.
+whoami | A command that shows which account you’re using.
+Control Panel | The older place for Windows settings. Many are moving to the Settings app.
+File extension | The letters at the end of a file name, like .pdf or .exe. They show the file type.
+Hidden file | A file that File Explorer doesn’t show until you turn that on in the View tab.
+Internet Options | The Control Panel page for the proxy, security zones and browsing history.
+Hibernate | Saves your open work to the drive and turns the PC off. Uses no battery.
+Sleep | Keeps your open work in memory. Wakes fast, but uses a little power.
+Fast Startup | Saves part of Windows at shutdown, so the PC starts quicker. Restart skips it.
+USB selective suspend | Turns off USB devices that aren’t doing anything, to save power.
+Settings app | The newer place for Windows settings. Press Windows and I to open it.
+Personalization | The Settings page for the background, colors, lock screen and taskbar.
+Accessibility | Settings that make Windows easier to see, hear and use. Called Ease of Access in Windows 10.
+Mapped drive | A shared network folder that shows up with a drive letter, like S:.
+File server | A computer that keeps files for everyone on the network.
+Static IP | A network address you type in yourself. It stays the same.
+Metered connection | Tells Windows that data is limited, so it uses less in the background.
+WWAN | Wireless wide area network. Mobile data in a laptop, like on a phone.
+Disk image | A file that opens like a disk. On a Mac it ends in .dmg, and you drag the app out of it.
+PKG file | A Mac installer. It takes you through steps and puts the files in the right places.
+Applications folder | The folder on a Mac with the apps that everyone can use.
+Finder | The Mac app for looking through files and folders.
+Spotlight | Search on a Mac. Press Command and Space, then type.
+Keychain | Where a Mac saves passwords and fills them in for you.
+Mission Control | Shows every open window and desktop on a Mac.
+Continuity | Apple devices working together, like copying on a phone and pasting on a Mac.
+Time Machine | The backup tool on a Mac. It saves older versions to an external drive.
+FileVault | Encrypts the whole drive of a Mac. Keep the recovery key somewhere safe.
+Disk Utility | The Mac tool for drives. First Aid checks and repairs them.
+Force Quit | Closes a frozen app on a Mac. Press Command, Option and Escape.
+RSR | Rapid Security Response. A small, fast security fix from Apple between big updates.
+chmod | A Linux command that changes who may read, write or run a file.
+chown | A Linux command that changes who owns a file.
+grep | A Linux command that finds words inside files.
+rm | A Linux command that removes files. There’s no trash can.
+man | A Linux command that opens the manual for another command.
+sudo | A Linux command that runs one command as admin.
+root | The Linux account that may do anything. Don’t work as root all day.
+apt | Installs and updates software on Debian and Ubuntu Linux.
+df | A Linux command that shows how full each disk is.
+fsck | A Linux command that checks and repairs a file system. Unmount the drive first.
+Kernel | The heart of an operating system. It talks to the hardware.
+systemd | Starts and manages services on many Linux systems.
+Bootloader | The small program that finds the kernel and loads it at startup.
+dig | A Linux command that asks DNS for the address of a name.
+curl | A command that gets a web page or a file, right in the terminal.
+64-bit | The kind of processor and system in almost every PC today. 64-bit apps need 64-bit Windows.
+VRAM | Memory just for graphics. Dedicated graphics cards have their own.
+USB license key | A small USB key that some expensive apps need before they start.
+ISO file | A whole disc in one file. Windows can open it like a drive.
+Cloud suite | Email, files, documents, chat and calls in one package, like Microsoft 365.
+Storage sync | Keeps the same files on the PC and in the cloud. It isn’t a backup.
+Identity sync | Copies office accounts to the cloud, so one sign-in works for both.
+License | Permission to use an app or service. In a cloud suite, each person needs one.
+Startup Repair | A recovery tool that tries to fix a Windows that won’t start.
+Time drift | A computer clock that slowly runs wrong. Sync it, and check the small battery.
+Slow profile | A user profile that takes long to load, often because it’s big and comes from a server.
+USB controller | The chip that runs the USB ports. Too many devices can use it up.
+Force stop | Closes a stuck Android app completely.
+App cache | Saved bits that help an app load faster. Clearing it doesn’t delete your data.
+App store account | The account a phone uses to get and update apps.
+Rotation lock | A switch that stops the screen from turning.
+Network reset | Clears saved Wi-Fi networks, and often Bluetooth devices. Photos and apps stay.
+Spoofed app | A fake app that looks like a real one, like a copy of a bank’s app.
+Jailbreak | Removes Apple’s limits from an iPhone. It takes away protection, too.
+Rooting | Getting full control of an Android phone. It takes away protection, too.
+Developer mode | Extra settings for programmers. Leave it off if you don’t need it.
+Sideloading | Installing an app from outside the official store.
+Fake antivirus alert | A scary message, often with a phone number, that wants you to call, click or pay.
+Browser notification | A message from a website you allowed. Take away its permission to stop it.
+Windows Security | The Windows app with the real antivirus and its alerts.
+Redirect | You ask for one page and land on another. If it keeps happening, scan the PC.
+Certificate warning | The browser can’t be sure a site is real. Don’t sign in.
+Browser reset | Puts the browser’s settings back and turns off extensions.

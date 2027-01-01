@@ -1,0 +1,411 @@
+{
+ "id": "core2-3.2-apps",
+ "exam": 2,
+ "s": "3.2",
+ "title": "Phone app problems",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "chat",
+   "h": "Dot, café owner",
+   "sub": "online"
+  },
+  "a": {
+   "type": "chat",
+   "h": "Dot, café owner",
+   "sub": "online"
+  },
+  "b": {
+   "type": "chat",
+   "h": "Dot, café owner",
+   "sub": "online"
+  },
+  "c": {
+   "type": "chat",
+   "h": "Dot, café owner",
+   "sub": "online"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Delete the app? Think first!",
+   "a": 1,
+   "items": [
+    {
+     "t": "Yes, right away",
+     "icon": "@max-run"
+    },
+    {
+     "t": "First, is the data saved?",
+     "icon": "@cloudfiles"
+    },
+    {
+     "t": "Throw the phone away",
+     "icon": "@max-toss"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Force close, then restart",
+     "icon": "@powerhold"
+    },
+    {
+     "t": "Check space and updates",
+     "icon": "@drivegauge"
+    },
+    {
+     "t": "Save data, then reinstall",
+     "icon": "@cloudfiles"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "My phone hates me. Every app is broken, and the café opens in an hour!",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "The order app won’t even open.",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "Force close it, and open it again. If that doesn’t help, restart the phone.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Force close, restart",
+    "icon": "@powerhold"
+   }
+  },
+  {
+   "s": "a",
+   "x": "And the music app won’t close!",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "Same trick. On Android, it’s called Force stop, in the app’s settings.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Android: Force stop",
+    "icon": "power"
+   }
+  },
+  {
+   "s": "a",
+   "x": "Now the calendar crashes each time I open it.",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "Update the app. On Android, you can also clear its cache. That keeps your data.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Update, clear the cache",
+    "icon": "@p-update"
+   }
+  },
+  {
+   "s": "b",
+   "x": "The bank app won’t update.",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "Check three things: free space, the Wi-Fi, and if you’re signed in to the store.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Space, Wi-Fi, store",
+    "icon": "@drivegauge"
+   }
+  },
+  {
+   "s": "b",
+   "x": "It says my phone isn’t supported.",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "Then the phone’s system is probably too old. Update the phone first, if it still can.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Update the phone",
+    "icon": "@p-update"
+   }
+  },
+  {
+   "s": "b",
+   "x": "On my work phone, I can’t install a game.",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "That’s on purpose. Your company decides which apps are allowed there.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Blocked by the company",
+    "icon": "@mdm"
+   }
+  },
+  {
+   "s": "c",
+   "x": "And everything is so slow.",
+   "who": "them"
+  },
+  {
+   "s": "c",
+   "x": "How full is it? Delete old videos. Then look at which app uses the most battery.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Free up space",
+    "icon": "@drivegauge"
+   }
+  },
+  {
+   "s": "c",
+   "x": "It’s in battery saver. Does that matter?",
+   "who": "them"
+  },
+  {
+   "s": "c",
+   "x": "Yes! Battery saver slows the phone down. Charge it, and turn that off.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Battery saver is on",
+    "icon": "@battery"
+   }
+  },
+  {
+   "s": "trap",
+   "x": "One app still crashes. Dot wants to delete it, and install it again. Good idea?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Yes, but first make sure the data is saved. Deleting an app can delete its data, too."
+  },
+  {
+   "s": "end",
+   "x": "Five to eight. The order app works, and the first customer wants a coffee."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Problem",
+   "What to try"
+  ],
+  "r": [
+   [
+    "App won’t open",
+    "Force close, restart the phone"
+   ],
+   [
+    "App won’t close",
+    "Force close. Android: Force stop"
+   ],
+   [
+    "App crashes",
+    "Update it, clear the cache, reinstall"
+   ],
+   [
+    "App won’t update",
+    "Free space, Wi-Fi, store account"
+   ],
+   [
+    "App won’t install",
+    "System too old, no space, or blocked by the company"
+   ],
+   [
+    "Everything is slow",
+    "Free space, battery saver, restart"
+   ]
+  ],
+  "t": [
+   "Clearing the cache keeps your data. “Clear data” or “Clear storage” doesn’t.",
+   "iPhones have no cache button for most apps. Offload App removes the app but keeps its data. Deleting removes both.",
+   "Only get apps from the official store."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A phone app won’t open. What do you try first?",
+   "o": [
+    "A factory reset",
+    "Force close it, and open it again",
+    "A new battery",
+    "A new phone"
+   ],
+   "a": 1,
+   "w": "If that doesn’t help, restart the phone."
+  },
+  {
+   "q": "An app says the phone isn’t supported. What’s the likely cause?",
+   "o": [
+    "The phone’s system is too old",
+    "The screen is too bright",
+    "The music is on",
+    "The charger is wrong"
+   ],
+   "a": 0,
+   "w": "Update the phone first, if it still can."
+  },
+  {
+   "q": "What should you check before you delete an app and install it again?",
+   "o": [
+    "If the phone is in a case",
+    "If the Wi-Fi is slow",
+    "If the data is saved",
+    "If the screen is clean"
+   ],
+   "a": 2,
+   "w": "Deleting an app can delete its data."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the problem to the fix.",
+   "p": [
+    [
+     "Won’t open",
+     "Force close, restart"
+    ],
+    [
+     "Won’t update",
+     "Check free space"
+    ],
+    [
+     "Blocked on a work phone",
+     "Ask the company"
+    ],
+    [
+     "Battery saver is on",
+     "Charge, and turn it off"
+    ]
+   ],
+   "w": "Four problems from one morning."
+  },
+  {
+   "k": "swipe",
+   "q": "Clearing an app’s cache on Android deletes all your data in it.",
+   "a": false,
+   "w": "The cache is only saved bits. Your data stays."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "App won’t open? Do this",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "The order app won’t open, and my café opens in an hour. Help!",
+    "who": "them",
+    "scene": {
+     "type": "chat",
+     "h": "Dot, café owner",
+     "sub": "online"
+    }
+   },
+   "end": {
+    "x": "Force close, restart, update. Three steps, most apps.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "1. Force close"
+      },
+      {
+       "t": "2. Restart"
+      },
+      {
+       "t": "3. Update"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "order",
+     "q": "Put the steps in order.",
+     "i": [
+      "Force close the app",
+      "Restart the phone",
+      "Update the app"
+     ],
+     "w": "Quick and easy first."
+    },
+    {
+     "k": "swipe",
+     "q": "On Android, closing a stuck app is called Force stop.",
+     "a": true,
+     "w": "You find it in the app’s settings."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Why won’t this app update?",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "My bank app won’t update, and my work phone won’t install a thing!",
+    "who": "them",
+    "scene": {
+     "type": "chat",
+     "h": "Dot, café owner",
+     "sub": "online"
+    }
+   },
+   "end": {
+    "x": "Space, Wi-Fi, store, system. And on a work phone, ask first.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Space and Wi-Fi"
+      },
+      {
+       "t": "Store account"
+      },
+      {
+       "t": "System too old?"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "An app may refuse to install because the phone’s system is too old.",
+     "a": true,
+     "w": "Update the phone first, if it still can."
+    },
+    {
+     "k": "fill",
+     "q": "If an app won’t update, check the free [space], the Wi-Fi, and if you’re signed in to the [store].",
+     "d": [
+      "ringtone",
+      "wallpaper"
+     ],
+     "w": "Three quick checks."
+    }
+   ]
+  }
+ ]
+}

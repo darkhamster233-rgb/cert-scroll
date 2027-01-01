@@ -1,0 +1,439 @@
+{
+ "id": "core2-3.3-phonesec",
+ "exam": 2,
+ "s": "3.3",
+ "title": "Is this phone infected?",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "case",
+   "h": "The case of the strange phone",
+   "items": [
+    {
+     "t": "Max’s phone",
+     "icon": "@er-sick",
+     "d": "Hot, slow, full of ads"
+    }
+   ]
+  },
+  "a": {
+   "type": "case",
+   "h": "How did it get in?",
+   "items": [
+    {
+     "t": "Strange store",
+     "icon": "@unbox",
+     "d": "Not the official one"
+    },
+    {
+     "t": "Fake app",
+     "icon": "@crook-disguise",
+     "d": "Looks like the real one"
+    },
+    {
+     "t": "Developer mode",
+     "icon": "gear",
+     "d": "Opens extra doors"
+    },
+    {
+     "t": "Root or jailbreak",
+     "icon": "@bootkey",
+     "d": "Protection is gone"
+    }
+   ]
+  },
+  "b": {
+   "type": "case",
+   "h": "The clues",
+   "items": [
+    {
+     "t": "Ads everywhere",
+     "icon": "@mal-adware",
+     "d": "Even on the home screen"
+    },
+    {
+     "t": "Fake warning",
+     "icon": "warn",
+     "d": "“You have 9 viruses!”"
+    },
+    {
+     "t": "Data is all used up",
+     "icon": "@drivegauge",
+     "d": "Who sends so much?"
+    }
+   ]
+  },
+  "b2": {
+   "type": "case",
+   "h": "More clues",
+   "items": [
+    {
+     "t": "Slow, or no internet",
+     "icon": "wifi",
+     "d": "Something’s in the way"
+    },
+    {
+     "t": "Private photos online",
+     "icon": "@mal-spy",
+     "d": "A leak"
+    }
+   ]
+  },
+  "c": {
+   "type": "case",
+   "h": "Case closed",
+   "items": [
+    {
+     "t": "Cut it off",
+     "icon": "@airplane",
+     "d": "Airplane mode"
+    },
+    {
+     "t": "Remove the app",
+     "icon": "@h-erase",
+     "d": "Then scan"
+    },
+    {
+     "t": "Still strange?",
+     "icon": "@p-wipe",
+     "d": "Factory reset"
+    },
+    {
+     "t": "New passwords",
+     "icon": "key",
+     "d": "From a clean device"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "“Your phone has 9 viruses! Tap here!”",
+   "a": 1,
+   "items": [
+    {
+     "t": "Tap it, quick!",
+     "icon": "@max-panic"
+    },
+    {
+     "t": "Close the page",
+     "icon": "@pip-relax"
+    },
+    {
+     "t": "Call the number",
+     "icon": "phone"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Official store only",
+     "icon": "@defender"
+    },
+    {
+     "t": "Warning on a website? Fake",
+     "icon": "warn"
+    },
+    {
+     "t": "Still strange? Reset",
+     "icon": "@p-wipe"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Max’s phone is hot, slow, and full of ads. What happened? Let’s open the case."
+  },
+  {
+   "s": "a",
+   "x": "Clue one. An app from an unofficial store. Nobody checked it well."
+  },
+  {
+   "s": "a",
+   "x": "Clue two. It looks like his bank’s app, but it’s a copy. That’s a spoofed app."
+  },
+  {
+   "s": "a",
+   "x": "Clue three. Developer mode is on. It’s made for programmers, and opens extra doors."
+  },
+  {
+   "s": "a",
+   "x": "Clue four. The phone is rooted. On an iPhone, that’s called a jailbreak."
+  },
+  {
+   "s": "b",
+   "x": "Now the signs. Ads pop up everywhere, even when no app is open."
+  },
+  {
+   "s": "b",
+   "x": "A page says he has nine viruses. A website can’t know that. It’s a fake warning."
+  },
+  {
+   "s": "b",
+   "x": "His data is gone after five days. A hidden app sends things out, day and night."
+  },
+  {
+   "s": "b2",
+   "x": "Pages are slow, or don’t load at all. Bad apps can get in the way of the internet."
+  },
+  {
+   "s": "b2",
+   "x": "And his private photos show up online. Somebody has his files, or his password."
+  },
+  {
+   "s": "c",
+   "x": "First, airplane mode, and check that Wi-Fi is off, too. Now nothing gets out."
+  },
+  {
+   "s": "c",
+   "x": "Remove the strange app. Then go back online, update the phone, and run a scan."
+  },
+  {
+   "s": "c",
+   "x": "Still strange? Save the photos, and do a factory reset. Don’t bring back the bad app."
+  },
+  {
+   "s": "c",
+   "x": "Change your passwords right away, too, but from a clean device."
+  },
+  {
+   "s": "trap",
+   "x": "A loud page says: nine viruses! Tap here to clean your phone. What do you do?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Close it. The button is the trap. It installs the bad app, or asks for money."
+  },
+  {
+   "s": "end",
+   "x": "Case closed. Max only uses the official store now. He promised. Twice."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Sign",
+   "What it can mean"
+  ],
+  "r": [
+   [
+    "Lots of ads",
+    "An app that shows ads, or a bad website"
+   ],
+   [
+    "Fake virus warning",
+    "A trick to make you tap or pay"
+   ],
+   [
+    "High data use",
+    "A hidden app sends or loads data"
+   ],
+   [
+    "Slow phone, hot battery",
+    "Something runs in the background"
+   ],
+   [
+    "Slow or no internet",
+    "A bad app, VPN or proxy in the way"
+   ],
+   [
+    "Apps act strange",
+    "Close by themselves, or ask for too much"
+   ],
+   [
+    "Files or photos leaked",
+    "Stolen data, or a stolen password"
+   ],
+   [
+    "Root or jailbreak",
+    "The phone’s own protection is off"
+   ]
+  ],
+  "t": [
+   "Company tools, called MDM, can block rooted and jailbroken phones.",
+   "Check what an app may use. A flashlight doesn’t need your contacts.",
+   "Before a factory reset, save your photos and know your account password. The phone may ask for it after.",
+   "Android has a built-in scan, called Play Protect. iPhones have no virus scan, so update them and remove strange apps.",
+   "Installing apps from outside the official store is called sideloading."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A website says your phone has nine viruses. What is it?",
+   "o": [
+    "A real scan",
+    "A message from your phone company",
+    "A fake warning",
+    "A system update"
+   ],
+   "a": 2,
+   "w": "A website can’t see that. Close the page."
+  },
+  {
+   "q": "What does a jailbreak do to an iPhone?",
+   "o": [
+    "It removes protection",
+    "It makes the battery bigger",
+    "It blocks all ads",
+    "It cleans out viruses"
+   ],
+   "a": 0,
+   "w": "On Android, it’s called rooting."
+  },
+  {
+   "q": "You think a phone is infected. What do you do first?",
+   "o": [
+    "Change passwords on that phone",
+    "Cut it off with airplane mode",
+    "Install more apps",
+    "Buy more data"
+   ],
+   "a": 1,
+   "w": "Then nothing else gets out."
+  }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "Put the cleanup in order.",
+   "i": [
+    "Turn on airplane mode",
+    "Remove the strange app",
+    "Factory reset, if it’s still strange"
+   ],
+   "w": "Cut it off first. A factory reset is the last step."
+  },
+  {
+   "k": "swipe",
+   "q": "A spoofed app is a copy that looks like the real one.",
+   "a": true,
+   "w": "So check who made it, and get it from the official store."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "“Your phone has 9 viruses!”",
+   "use": [
+    "b",
+    "b2"
+   ],
+   "hook": {
+    "x": "Is your phone infected? Five clues, and number two is a lie.",
+    "scene": {
+     "type": "case",
+     "h": "Infected?",
+     "items": [
+      {
+       "t": "The phone",
+       "icon": "@er-sick",
+       "d": "Hot and slow"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Ads, data and leaks are real clues. The loud warning is just a trick.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Ads everywhere"
+      },
+      {
+       "t": "Data used up"
+      },
+      {
+       "t": "Website warning: fake"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "A website can see how many viruses your phone has.",
+     "a": false,
+     "w": "It’s a fake warning. Close the page."
+    },
+    {
+     "k": "match",
+     "q": "Match the clue to what it can mean.",
+     "p": [
+      [
+       "Data used up",
+       "A hidden app sends things out"
+      ],
+      [
+       "“Nine viruses!”",
+       "A trick"
+      ],
+      [
+       "Photos online",
+       "Someone has your files"
+      ]
+     ],
+     "w": "Clues from one phone."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "How bad apps get in",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "Four doors let bad apps into your phone. Is one of them open?",
+    "scene": {
+     "type": "case",
+     "h": "Who let it in?",
+     "items": [
+      {
+       "t": "A bad app",
+       "icon": "@crook-disguise",
+       "d": "Came through a door"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Official store, real apps, no root. Keep the doors shut.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Official store only"
+      },
+      {
+       "t": "Check who made it"
+      },
+      {
+       "t": "Don’t root or jailbreak"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "On Android it’s called [root], and on an iPhone it’s called a [jailbreak].",
+     "d": [
+      "ringtone",
+      "screensaver"
+     ],
+     "w": "Both take protection away."
+    },
+    {
+     "k": "swipe",
+     "q": "Developer mode is made for programmers.",
+     "a": true,
+     "w": "Most people should leave it off."
+    }
+   ]
+  }
+ ]
+}

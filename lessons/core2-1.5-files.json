@@ -1,0 +1,493 @@
+{
+ "id": "core2-1.5-files",
+ "exam": 2,
+ "s": "1.5",
+ "title": "Files and facts by command",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "board",
+   "h": "Command airport",
+   "items": [
+    {
+     "t": "14",
+     "d": "Commands now boarding"
+    }
+   ]
+  },
+  "a": {
+   "type": "board",
+   "h": "Gate A: folders",
+   "items": [
+    {
+     "t": "CD",
+     "d": "Go to a folder"
+    },
+    {
+     "t": "DIR",
+     "d": "Show what’s inside"
+    },
+    {
+     "t": "MD",
+     "d": "Make a folder"
+    },
+    {
+     "t": "RMDIR",
+     "d": "Remove a folder"
+    }
+   ]
+  },
+  "b": {
+   "type": "board",
+   "h": "Gate B: big jobs",
+   "items": [
+    {
+     "t": "ROBOCOPY",
+     "d": "Copy lots of files"
+    },
+    {
+     "t": "FORMAT",
+     "d": "Empties a drive"
+    }
+   ]
+  },
+  "c": {
+   "type": "board",
+   "h": "Gate C: network",
+   "items": [
+    {
+     "t": "NET USE",
+     "d": "Connect a shared folder"
+    },
+    {
+     "t": "NET USER",
+     "d": "Accounts on this PC"
+    },
+    {
+     "t": "NETSTAT",
+     "d": "Open connections"
+    },
+    {
+     "t": "PATHPING",
+     "d": "Where packets get lost"
+    }
+   ]
+  },
+  "d": {
+   "type": "board",
+   "h": "Gate D: who and what",
+   "items": [
+    {
+     "t": "HOSTNAME",
+     "d": "This PC’s name"
+    },
+    {
+     "t": "WHOAMI",
+     "d": "Who’s signed in"
+    },
+    {
+     "t": "WINVER",
+     "d": "Windows version"
+    },
+    {
+     "t": "GPRESULT",
+     "d": "Which policies apply"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "You forgot how robocopy works",
+   "a": 0,
+   "items": [
+    {
+     "t": "Type robocopy /?",
+     "icon": "term"
+    },
+    {
+     "t": "Guess",
+     "icon": "@max-toss"
+    },
+    {
+     "t": "Format the drive",
+     "icon": "@drivegone"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Lost? cd and dir"
+    },
+    {
+     "t": "Big copy? robocopy"
+    },
+    {
+     "t": "Forgot? Add /?"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Welcome to Command Airport! 14 commands are boarding. Don’t miss yours.",
+   "say": "Welcome to Command Airport! Fourteen commands are boarding. Don’t miss yours."
+  },
+  {
+   "s": "a",
+   "x": "cd takes you to another folder. cd and two dots takes you back up one.",
+   "say": "C D takes you to another folder. C D and two dots takes you back up one."
+  },
+  {
+   "s": "a",
+   "x": "dir lists the files and folders where you are.",
+   "say": "Dir lists the files and folders where you are."
+  },
+  {
+   "s": "a",
+   "x": "md makes a new folder.",
+   "say": "M D makes a new folder."
+  },
+  {
+   "s": "a",
+   "x": "rmdir removes an empty one. Add /s, and everything inside goes, too.",
+   "say": "R M dir removes an empty one. Add slash S, and everything inside goes, too."
+  },
+  {
+   "s": "b",
+   "x": "Copying 2,000 photos? robocopy. If the network drops, it tries again.",
+   "say": "Copying two thousand photos? Robo copy. If the network drops, it tries again."
+  },
+  {
+   "s": "b",
+   "x": "format gets a drive ready for files. Anything on it is gone, so check the letter twice.",
+   "say": "Format gets a drive ready for files. Anything on it is gone, so check the letter twice."
+  },
+  {
+   "s": "c",
+   "x": "net use connects a shared folder, and gives it a letter, like S.",
+   "say": "Net use connects a shared folder, and gives it a letter, like S."
+  },
+  {
+   "s": "c",
+   "x": "net user, with an R, is about people. It lists the accounts on this PC.",
+   "say": "Net user, with an R, is about people. It lists the accounts on this P C."
+  },
+  {
+   "s": "c",
+   "x": "netstat shows who this PC is connected to right now.",
+   "say": "Net stat shows who this P C is connected to right now."
+  },
+  {
+   "s": "c",
+   "x": "pathping takes a few minutes. Then it shows where on the way packets get lost.",
+   "say": "Path ping takes a few minutes. Then it shows where on the way packets get lost."
+  },
+  {
+   "s": "d",
+   "x": "hostname tells you the name of this PC.",
+   "say": "Host name tells you the name of this P C."
+  },
+  {
+   "s": "d",
+   "x": "whoami tells you which account you’re using. Handy when you’ve got two.",
+   "say": "Who am I tells you which account you’re using. Handy when you’ve got two."
+  },
+  {
+   "s": "d",
+   "x": "winver opens a window with the exact Windows version.",
+   "say": "Win ver opens a window with the exact Windows version."
+  },
+  {
+   "s": "d",
+   "x": "gpresult /r shows which group policies reached this PC, and this person.",
+   "say": "G P result, slash R, shows which group policies reached this P C, and this person."
+  },
+  {
+   "s": "trap",
+   "x": "You forgot how robocopy works, and there’s no internet. What now?",
+   "wait": 2.5,
+   "say": "You forgot how robo copy works, and there’s no internet. What now?"
+  },
+  {
+   "s": "trap",
+   "x": "Add a slash and a question mark. Most commands then explain themselves."
+  },
+  {
+   "s": "end",
+   "x": "Now boarding: you, and a black window full of answers."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Command",
+   "What it does"
+  ],
+  "r": [
+   [
+    "cd",
+    "Goes to another folder. cd .. goes up one"
+   ],
+   [
+    "dir",
+    "Lists files and folders"
+   ],
+   [
+    "md",
+    "Makes a folder"
+   ],
+   [
+    "rmdir",
+    "Removes an empty folder. /s removes everything in it"
+   ],
+   [
+    "robocopy",
+    "Copies lots of files, and tries again after an error"
+   ],
+   [
+    "format",
+    "Gets a drive ready for files, and empties it"
+   ],
+   [
+    "net use",
+    "Connects a shared folder to a letter"
+   ],
+   [
+    "net user",
+    "Lists and changes accounts on this PC"
+   ],
+   [
+    "netstat",
+    "Shows network connections"
+   ],
+   [
+    "pathping",
+    "Shows where packets get lost"
+   ],
+   [
+    "hostname",
+    "Shows the PC’s name"
+   ],
+   [
+    "whoami",
+    "Shows the account you’re using"
+   ],
+   [
+    "winver",
+    "Shows the Windows version"
+   ],
+   [
+    "gpresult /r",
+    "Shows which group policies apply"
+   ],
+   [
+    "/?",
+    "Shows help for a command"
+   ]
+  ],
+  "t": [
+   "Example: net use S: \\\\server\\photos",
+   "robocopy /mir makes an exact mirror. It also deletes files in the target that aren’t in the source.",
+   "robocopy only copies subfolders if you add /s, or /e to include empty ones.",
+   "Run gpresult as administrator to see the PC’s policies, too.",
+   "Format and some others need a command prompt run as administrator."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You need to copy thousands of files over a network that sometimes drops. Which command?",
+   "o": [
+    "robocopy",
+    "hostname",
+    "winver",
+    "md"
+   ],
+   "a": 0,
+   "w": "It tries again when a copy fails."
+  },
+  {
+   "q": "Is the user signed in with the right account? Which command tells you?",
+   "o": [
+    "dir",
+    "format",
+    "whoami",
+    "pathping"
+   ],
+   "a": 2,
+   "w": "It shows the account you’re using right now."
+  },
+  {
+   "q": "A shared folder should show up as drive S. Which command connects it?",
+   "o": [
+    "net user",
+    "net use",
+    "netstat",
+    "cd"
+   ],
+   "a": 1,
+   "w": "net use is for shares. net user is for accounts."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the command to its job.",
+   "p": [
+    [
+     "dir",
+     "Lists files"
+    ],
+    [
+     "md",
+     "Makes a folder"
+    ],
+    [
+     "netstat",
+     "Shows connections"
+    ],
+    [
+     "winver",
+     "Shows the Windows version"
+    ],
+    [
+     "pathping",
+     "Shows where packets get lost"
+    ]
+   ],
+   "w": "Short names, clear jobs."
+  },
+  {
+   "k": "swipe",
+   "q": "rmdir /s only removes empty folders.",
+   "a": false,
+   "w": "With /s, it removes everything inside, too."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Four commands for folders",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "No mouse? No problem. Four commands get you around every folder.",
+    "scene": {
+     "type": "board",
+     "h": "Command airport",
+     "items": [
+      {
+       "t": "GATE A",
+       "d": "Folders, now boarding"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Go, look, make, remove. That’s the whole tour.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Go: cd"
+      },
+      {
+       "t": "Look: dir"
+      },
+      {
+       "t": "Make: md, remove: rmdir"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the command to its job.",
+     "p": [
+      [
+       "cd",
+       "Go to a folder"
+      ],
+      [
+       "dir",
+       "See what’s inside"
+      ],
+      [
+       "md",
+       "Make a folder"
+      ],
+      [
+       "rmdir",
+       "Remove a folder"
+      ]
+     ],
+     "w": "Go, look, make, remove."
+    },
+    {
+     "k": "swipe",
+     "q": "rmdir /s also deletes what’s inside the folder.",
+     "a": true,
+     "w": "So look with dir first."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "One letter apart",
+   "use": [
+    "c"
+   ],
+   "hook": {
+    "x": "net use and net user look almost the same. They do very different jobs.",
+    "say": "Net use and net user look almost the same. They do very different jobs.",
+    "scene": {
+     "type": "board",
+     "h": "Command airport",
+     "items": [
+      {
+       "t": "GATE C",
+       "d": "Network, now boarding"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Use is for shares. User, with an R, is for people.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "net use: shared folders"
+      },
+      {
+       "t": "net user: accounts"
+      },
+      {
+       "t": "netstat: connections"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "[net use] connects a shared folder, and [net user] lists the accounts.",
+     "d": [
+      "net fish",
+      "net stop sign"
+     ],
+     "w": "One letter makes all the difference."
+    },
+    {
+     "k": "swipe",
+     "q": "pathping gives its answer in one second.",
+     "a": false,
+     "w": "It measures for a few minutes first."
+    }
+   ]
+  }
+ ]
+}

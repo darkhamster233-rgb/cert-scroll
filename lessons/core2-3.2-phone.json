@@ -1,0 +1,406 @@
+{
+ "id": "core2-3.2-phone",
+ "exam": 2,
+ "s": "3.2",
+ "title": "Phone system problems",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "count",
+   "items": [
+    {
+     "n": "7",
+     "t": "Phone problems",
+     "icon": "@ph-fix"
+    }
+   ]
+  },
+  "a": {
+   "type": "count",
+   "items": [
+    {
+     "n": "7",
+     "t": "Won’t rotate",
+     "icon": "phone",
+     "d": "Rotation lock"
+    },
+    {
+     "n": "6",
+     "t": "Won’t tap to pay",
+     "icon": "@tappay",
+     "d": "NFC, lock, case"
+    },
+    {
+     "n": "5",
+     "t": "No Bluetooth",
+     "icon": "@hotspot",
+     "d": "Pair it again"
+    }
+   ]
+  },
+  "b": {
+   "type": "count",
+   "items": [
+    {
+     "n": "4",
+     "t": "No Wi-Fi",
+     "icon": "@wifiold",
+     "d": "Airplane mode, forget, rejoin"
+    },
+    {
+     "n": "3",
+     "t": "Won’t update",
+     "icon": "@p-update",
+     "d": "Space, power, Wi-Fi"
+    }
+   ]
+  },
+  "c": {
+   "type": "count",
+   "items": [
+    {
+     "n": "2",
+     "t": "Restarts by itself",
+     "icon": "@er-sick",
+     "d": "App, heat, battery"
+    },
+    {
+     "n": "1",
+     "t": "Battery dies early",
+     "icon": "@battery",
+     "d": "Which app uses it?"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Network reset: what’s gone?",
+   "a": 2,
+   "items": [
+    {
+     "t": "Your photos",
+     "icon": "@h-erase"
+    },
+    {
+     "t": "Your apps",
+     "icon": "@appcrack"
+    },
+    {
+     "t": "Wi-Fi passwords",
+     "icon": "wifi"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Check the switch first"
+    },
+    {
+     "t": "Forget, then join again"
+    },
+    {
+     "t": "Old battery? Replace it"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Seven phone problems, from funny to scary. You’ve had at least three."
+  },
+  {
+   "s": "a",
+   "x": "Seven. The screen won’t turn. Turn off the rotation lock. Some apps never turn."
+  },
+  {
+   "s": "a",
+   "x": "Six. Tap to pay fails. Is NFC on? Unlock the phone, and take off a thick case.",
+   "say": "Six. Tap to pay fails. Is N F C on? Unlock the phone, and take off a thick case."
+  },
+  {
+   "s": "a",
+   "x": "Five. Bluetooth won’t connect. Move closer. Then forget the device, and pair it again."
+  },
+  {
+   "s": "b",
+   "x": "Four. No Wi-Fi. Is airplane mode on? If not, forget the network, and join again.",
+   "show": 1
+  },
+  {
+   "s": "b",
+   "x": "Three. The system won’t update. It needs free space, a charged battery and Wi-Fi.",
+   "show": 2
+  },
+  {
+   "s": "b",
+   "x": "Still won’t? The phone may be too old. Then it gets no more security updates.",
+   "show": 2
+  },
+  {
+   "s": "c",
+   "x": "Two. It restarts by itself. Update it, remove new apps, and keep it cool.",
+   "show": 1
+  },
+  {
+   "s": "c",
+   "x": "One. The battery dies by noon. Look in the battery settings. Which app eats it?",
+   "show": 2
+  },
+  {
+   "s": "c",
+   "x": "No app to blame? Check the battery’s health. An old battery can be replaced.",
+   "show": 2
+  },
+  {
+   "s": "trap",
+   "x": "Nothing helps, so you reset the network settings. What do you lose?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "The saved Wi-Fi passwords, and often Bluetooth devices. Your photos and apps stay."
+  },
+  {
+   "s": "end",
+   "x": "Most of the time, it’s one little switch. So look there first."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Problem",
+   "What to try"
+  ],
+  "r": [
+   [
+    "Screen won’t rotate",
+    "Rotation lock, try another app, restart"
+   ],
+   [
+    "NFC fails",
+    "Turn it on, unlock, thick case off"
+   ],
+   [
+    "Bluetooth fails",
+    "Range, forget and pair again"
+   ],
+   [
+    "Wi-Fi fails",
+    "Airplane mode, forget and join again"
+   ],
+   [
+    "System won’t update",
+    "Space, charge, Wi-Fi, age of the phone"
+   ],
+   [
+    "Random restarts",
+    "Update, remove new apps, heat, battery"
+   ],
+   [
+    "Battery dies early",
+    "Battery use by app, brightness, battery health"
+   ]
+  ],
+  "t": [
+   "A swollen battery is dangerous. Stop using the phone and don’t charge it.",
+   "On iPhones, NFC is always on, so there’s no switch to check.",
+   "On many Android phones, Safe Mode turns off the apps you added. Good for finding a bad one."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A phone’s screen won’t rotate. What do you check first?",
+   "o": [
+    "The battery",
+    "The rotation lock",
+    "The Wi-Fi password",
+    "The charger"
+   ],
+   "a": 1,
+   "w": "It’s one tap, and it’s often the cause."
+  },
+  {
+   "q": "What do you lose when you reset a phone’s network settings?",
+   "o": [
+    "Your photos",
+    "Your apps",
+    "Your contacts",
+    "Saved Wi-Fi passwords"
+   ],
+   "a": 3,
+   "w": "Saved Bluetooth devices are often gone, too."
+  },
+  {
+   "q": "A battery dies by noon. Where do you look first?",
+   "o": [
+    "In the battery settings",
+    "In the photo album",
+    "Under the case",
+    "In the app store"
+   ],
+   "a": 0,
+   "w": "They show which app uses the most power."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the problem to the first check.",
+   "p": [
+    [
+     "Won’t rotate",
+     "Rotation lock"
+    ],
+    [
+     "No Wi-Fi",
+     "Airplane mode"
+    ],
+    [
+     "Won’t tap to pay",
+     "NFC"
+    ],
+    [
+     "Won’t update",
+     "Free space"
+    ]
+   ],
+   "w": "The small switches first."
+  },
+  {
+   "k": "swipe",
+   "q": "If Bluetooth won’t connect, you can forget the device and pair it again.",
+   "a": true,
+   "w": "And move closer first."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Is it just a switch?",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "Won’t turn, won’t pay, won’t connect. Maybe it’s just one little switch.",
+    "scene": {
+     "type": "hook",
+     "h": "One switch?",
+     "items": [
+      {
+       "t": "Rotation",
+       "icon": "phone"
+      },
+      {
+       "t": "NFC",
+       "icon": "@tappay"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Rotation lock, NFC, pairing. Look there before you call anyone.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Turn: rotation lock"
+      },
+      {
+       "t": "Pay: NFC"
+      },
+      {
+       "t": "Connect: pair again"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the problem to the fix.",
+     "p": [
+      [
+       "Won’t rotate",
+       "Rotation lock off"
+      ],
+      [
+       "Won’t pay",
+       "NFC on"
+      ],
+      [
+       "Won’t connect",
+       "Pair it again"
+      ]
+     ],
+     "w": "Three little switches."
+    },
+    {
+     "k": "swipe",
+     "q": "A thick case can stop tap to pay.",
+     "a": true,
+     "w": "NFC only works very close up."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Dead by noon?",
+   "use": [
+    "c"
+   ],
+   "hook": {
+    "x": "Your phone is dead by noon, or restarts when it wants. Here’s where to look.",
+    "scene": {
+     "type": "hook",
+     "h": "Dead by noon?",
+     "items": [
+      {
+       "t": "Bad app",
+       "icon": "@appcrack"
+      },
+      {
+       "t": "Old battery",
+       "icon": "@battery"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "First the apps, then the heat, then the battery.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Which app eats it?"
+      },
+      {
+       "t": "Keep it cool"
+      },
+      {
+       "t": "Old battery? Replace"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "The battery settings show which app uses the most power.",
+     "a": true,
+     "w": "So look there first."
+    },
+    {
+     "k": "fill",
+     "q": "If no app is to blame, check the battery’s [health]. An old battery can be [replaced].",
+     "d": [
+      "color",
+      "painted"
+     ],
+     "w": "Batteries wear out."
+    }
+   ]
+  }
+ ]
+}
