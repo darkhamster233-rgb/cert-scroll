@@ -39,10 +39,11 @@ K.keep=(root,draw)=>{const a=root.getRootNode().activeElement,k=a&&a!==root&&roo
 K.after=(f,ms)=>{const t=tok,i=setTimeout(()=>{if(t==tok)f()},ms);timers.push(i);return i};K.every=(f,ms)=>{const t=tok,i=setInterval(()=>{if(t==tok)f();else clearInterval(i)},ms);timers.push(i);return i};
 const wipe=()=>{tok++;timers.forEach(i=>{clearTimeout(i);clearInterval(i)});timers=[];K.key=null};
 // ---- player
-K.open=html=>{play.hidden=false;hub.inert=true;play.innerHTML=html;play.scrollTop=0};
+const inlab=v=>document.documentElement.classList.toggle('inlab',!!v);
+K.open=html=>{inlab(0);play.hidden=false;hub.inert=true;play.innerHTML=html;play.scrollTop=0};
 function start(id,o){wipe();cur={id,o:o||{}};play.className='play '+({tk:'tk',port:'pt',lab:'lb'})[slot(id)];play.style.setProperty('--k',tint(id));isT(id)?K.ticket(id):isP(id)?K.startPort(id):K.startLab(id)}
 K.again=()=>start(cur.id,cur.o);K.restart=K.again;
-function shut(){wipe();const id=cur?.id;cur=null;if(!play)return;play.hidden=true;play.innerHTML='';hub.inert=false;page();const b=id&&hub.querySelector(`[data-id="${id}"]`);b&&b.focus({preventScroll:true})}
+function shut(){wipe();inlab(0);const id=cur?.id;cur=null;if(!play)return;play.hidden=true;play.innerHTML='';hub.inert=false;page();const b=id&&hub.querySelector(`[data-id="${id}"]`);b&&b.focus({preventScroll:true})}
 function leave(v=null){const f=cur?.o.onDone;shut();if(f)f(v)}
 // the one win screen. why is html
 K.win=({n,title,line,pts,why,who,whyT})=>{const id=cur.id,o=cur.o,p=P()[slot(id)];p[id]=Math.max(p[id]||0,n);const v=K.xp(pts),L=listOf(id),nx=L[L.findIndex(x=>x.id==id)+1];wipe();H.sfx.win();row=0;K.burst(50,.5,.35);
@@ -50,7 +51,7 @@ K.win=({n,title,line,pts,why,who,whyT})=>{const id=cur.id,o=cur.o,p=P()[slot(id)
  $('#re').onclick=K.again;$('#nx').onclick=()=>o.onDone?leave(n):nx?start(nx.id,o):shut();$('#nx').focus({preventScroll:true})};
 // ---- lab shell
 K.startLab=id=>{const L=find(id);let miss=0,hints=0,over=false;
- K.open(`${K.top(L.t).replace('</div>',`<div class="row lbt"><button class="btn s" id="hint">Hint</button><button class="btn s" id="again"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7.500 7.500 0 1 0 2.600-5.700M7 2.500v4.300h4.300" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Start over</span></button></div></div>`)}<div class="lab"><div class="brief"><div class="ask1"><span class="tile">${picOf(id)}</span><div class="say">${esc(L.say)}</div></div><ol id="goals"></ol><div class="log" id="log" aria-live="polite">${esc(L.first||'Look around and start when you\'re ready.')}</div></div><div id="stage"></div></div>`);
+ K.open(`${K.top(L.t).replace('</div>',`<div class="row lbt"><button class="btn s" id="hint">Hint</button><button class="btn s" id="again"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7.500 7.500 0 1 0 2.600-5.700M7 2.500v4.300h4.300" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Start over</span></button></div></div>`)}<div class="lab"><div class="brief"><div class="ask1"><span class="tile">${picOf(id)}</span><div class="say">${esc(L.say)}</div></div><ol id="goals"></ol><div class="log" id="log" aria-live="polite">${L.v?`<span class="story">${esc(L.say)}</span>`:''}<span class="how">${esc(L.first||'Look around and start when you\'re ready.')}</span></div></div><div id="stage"></div></div>`);if(L.v){play.classList.add('fit');inlab(1)}
  const api={say(t,k=''){const l=$('#log');if(l){l.textContent=t;l.className='log '+k;if(k){void l.offsetWidth;l.classList.add('pop')}}},miss(t){miss++;K.beep(0);api.say(t,'bad')},ok(t){K.tap();api.say(t,'ok')},
   goals(st){const g=$('#goals');if(g)g.innerHTML=L.goals.map((x,i)=>{const d=x[1](st);return `<li class="${d?'d':''}"><i aria-hidden="true">${d?'<svg viewBox="0 0 24 24"><path d="M5 12.500l5 5L19.500 7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>':i+1}</i><span>${esc(x[0])}${d?'<span class="vh"> (done)</span>':''}</span></li>`}).join('');api.st=st;if(!over&&L.goals.every(x=>x[1](st))){over=true;K.after(win,900)}}};
  const win=()=>{const n=Math.max(1,3-Math.floor((miss+hints)/2)-(miss+hints==1?1:0));K.win({n,title:'Fixed it',line:`${miss?miss+(miss>1?' slips':' slip'):'No slips'}, ${hints} ${hints==1?'hint':'hints'}.`,pts:20+n*10,why:`<p>${esc(L.why)}</p>`})};

@@ -96,17 +96,21 @@ button,input,select,textarea{font-size:inherit;color:inherit}button{cursor:point
 .bust.tn{overflow:hidden}
 /* repair bench with dragging */
 .bench.v{position:relative}
-@container app (max-width:640px){.bench.v .tray{display:grid;grid-template-columns:1fr 1fr}.bench.v .tray button{padding-right:8px}.bench.v .trayh p{font-size:16px}}
+@container app (max-width:640px){}
+.log .story{display:none}@container app (min-width:821px){.bench.v .tray{flex-wrap:nowrap}.bench.v .tray button{min-width:0}}.bench.v .zoom:not(.zin)>svg{max-height:calc(100cqh - 250px)}
+/* on a phone the whole job fits on one screen, so nothing has to be scrolled to */
+@container app (max-width:640px){.fit{overflow:hidden}.fit .ptop{padding-top:6px;padding-bottom:6px}.fit .ptop h2{font-size:19px}.fit .lab{display:flex;flex-direction:column;align-items:stretch;gap:8px;min-height:0;padding:0 10px calc(10px + env(safe-area-inset-bottom))}.fit .ask1,.fit .trayh,.fit .log .how{display:none}.fit .log .story{display:inline}.fit #goals{display:grid;align-content:center;overflow:visible;height:42px;flex:none}.fit #goals li.d,.fit #goals li:not(.d)~li:not(.d){display:none}.fit #log{position:static;box-shadow:none;height:74px;flex:none;overflow:auto;padding:8px 13px;font-size:16px;line-height:1.25;border-radius:15px;display:grid;align-content:center}.fit #stage{flex:1;min-height:0}.fit .bench{height:100%;display:flex;flex-direction:column;gap:8px}.fit .bframe{flex:1;min-height:0}.fit .zoom{height:100%;border-radius:20px}.fit .zoom>svg{display:block;width:100%;height:100%;max-height:none!important}.fit .tray{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 21px)/4);gap:7px;height:96px}.fit .tray button{flex-direction:column;justify-content:flex-start;gap:4px;padding:6px 3px;text-align:center;font-size:14px;border-radius:15px;min-width:0}.fit .tray button>:first-child{width:58px;height:44px}}
 .bench.v .tray button,.grab{touch-action:none;cursor:grab}
 .bench.v .tray button>:first-child{width:60px;height:52px}
 .bench .gone{opacity:.25}
 g.gone{opacity:0!important}
 .ghost{position:absolute;z-index:5;pointer-events:none;width:0;height:0}
 .ghost>*{position:absolute;width:132px;height:112px;object-fit:contain;left:-66px;top:-92px;transform:rotate(-5deg) scale(1.06);filter:drop-shadow(0 20px 9px #0007);transition:transform .14s}
-.ghost.over>*{transform:rotate(-90deg) scale(.9);filter:drop-shadow(-8px 0 5px #0006)}
+.ghost.over>*{top:-56px;opacity:.9;transform:rotate(-90deg) scale(var(--z,.9));filter:drop-shadow(-8px 0 5px #0006)}
 .can .hl{stroke:#ffc93c;stroke-dasharray:9 8}
 .can.hot .hl{stroke:#fff;stroke-width:8;stroke-dasharray:none;fill:#ffc93c55}
 [data-p=case].can.hot .hl{fill:none}
 @keyframes snapin{0%{transform:translate(-14px,-20px)}60%{transform:translate(2px,2px)}100%{transform:none}}
 .snap .stk{animation:snapin .22s ease-out}
 @media(prefers-reduced-motion:reduce){.snap .stk{animation:none}.ghost>*{transition:none}}
+@container app (max-width:640px) and (max-height:660px){.fit .ptop h2{font-size:17px}.fit .lab{gap:6px;padding-bottom:6px}.fit #log{height:62px;font-size:15px;line-height:1.2;padding:4px 12px}.fit #goals{height:38px}.fit .tray{height:88px}.fit .tray button>:first-child{height:38px}.fit .bench{gap:6px}}
