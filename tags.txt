@@ -572,7 +572,6 @@ USB selective suspend | Turns off USB devices that aren’t doing anything, to s
 Settings app | The newer place for Windows settings. Press Windows and I to open it.
 Personalization | The Settings page for the background, colors, lock screen and taskbar.
 Accessibility | Settings that make Windows easier to see, hear and use. Called Ease of Access in Windows 10.
-Mapped drive | A shared network folder that shows up with a drive letter, like S:.
 File server | A computer that keeps files for everyone on the network.
 Static IP | A network address you type in yourself. It stays the same.
 Metered connection | Tells Windows that data is limited, so it uses less in the background.
