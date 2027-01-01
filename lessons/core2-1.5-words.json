@@ -1,0 +1,441 @@
+{
+ "id": "core2-1.5-words",
+ "exam": 2,
+ "s": "1.5",
+ "title": "The black window: command words",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Scary?",
+   "items": [
+    {
+     "t": "Black window",
+     "icon": "@blankmon"
+    },
+    {
+     "t": "Just typing",
+     "icon": "@keyboard"
+    }
+   ]
+  },
+  "a": {
+   "type": "swipe",
+   "h": "The window",
+   "items": [
+    {
+     "t": "Command line",
+     "icon": "@blankmon",
+     "d": "You type, it answers",
+     "tag": "Black",
+     "stamp": "TYPE"
+    },
+    {
+     "t": "Prompt",
+     "icon": "@txtnote",
+     "d": "It waits for you here",
+     "tag": "Ready",
+     "stamp": "C:\\>"
+    },
+    {
+     "t": "Command",
+     "icon": "@keyboard",
+     "d": "A word it knows",
+     "tag": "Short",
+     "stamp": "ORDER"
+    },
+    {
+     "t": "Output",
+     "icon": "@receipt",
+     "d": "What it writes back",
+     "tag": "Answer",
+     "stamp": "RESULT"
+    }
+   ]
+  },
+  "b": {
+   "type": "swipe",
+   "h": "More than one word",
+   "items": [
+    {
+     "t": "Option",
+     "icon": "gear",
+     "d": "Changes what it does",
+     "tag": "/ or -",
+     "stamp": "EXTRA"
+    },
+    {
+     "t": "Current folder",
+     "icon": "@dnsstreet",
+     "d": "Where you are now",
+     "tag": "Here",
+     "stamp": "PLACE"
+    },
+    {
+     "t": "Typo",
+     "icon": "@d-vague",
+     "d": "One wrong letter",
+     "tag": "Oops",
+     "stamp": "ERROR"
+    }
+   ]
+  },
+  "c": {
+   "type": "swipe",
+   "h": "Who is asking?",
+   "items": [
+    {
+     "t": "Administrator",
+     "icon": "@admincrown",
+     "d": "May change everything",
+     "tag": "Careful",
+     "stamp": "POWER"
+    },
+    {
+     "t": "Elevated",
+     "icon": "@uac",
+     "d": "Opened as administrator",
+     "tag": "Shield",
+     "stamp": "YES?"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "“Access is denied”",
+   "a": 0,
+   "items": [
+    {
+     "t": "Open it as administrator",
+     "icon": "@admincrown"
+    },
+    {
+     "t": "Type it in red",
+     "icon": "@keyboard"
+    },
+    {
+     "t": "Buy a new PC",
+     "icon": "@oldpc"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Command: what you type",
+     "icon": "@keyboard"
+    },
+    {
+     "t": "Option: how it does it",
+     "icon": "gear"
+    },
+    {
+     "t": "Output: the answer",
+     "icon": "@receipt"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "It’s black, it’s full of text, and movies use it to look scary. Let’s open it."
+  },
+  {
+   "s": "a",
+   "x": "The command line is a window where you type, and the computer answers with text."
+  },
+  {
+   "s": "a",
+   "x": "The prompt shows that it’s ready. In Windows, it ends with a small arrow."
+  },
+  {
+   "s": "a",
+   "x": "A command is a word the computer knows. You type it, and press Enter."
+  },
+  {
+   "s": "a",
+   "x": "What it writes back is the output. That’s your answer. Read it slowly."
+  },
+  {
+   "s": "b",
+   "x": "An option changes what a command does. In Windows, it often starts with a slash."
+  },
+  {
+   "s": "b",
+   "x": "You’re always inside one folder. That’s the current folder. Commands often work there."
+  },
+  {
+   "s": "b",
+   "x": "One wrong letter, and it usually just doesn’t understand you. Type it again."
+  },
+  {
+   "s": "c",
+   "x": "An administrator may change everything on the PC. Some commands need that.",
+   "say": "An administrator may change everything on the P C. Some commands need that."
+  },
+  {
+   "s": "c",
+   "x": "Then you open it elevated: right-click the app, and choose Run as administrator."
+  },
+  {
+   "s": "trap",
+   "x": "You typed the right command, and it says: access is denied. What do you try?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Open it as administrator, if you’re allowed to. This command needs more rights."
+  },
+  {
+   "s": "end",
+   "x": "Type, press Enter, read the answer. That’s all the magic there is."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Command line",
+    "A window where you type commands"
+   ],
+   [
+    "Terminal",
+    "The app that window runs in"
+   ],
+   [
+    "Prompt",
+    "Shows that it’s ready, like C:\\>"
+   ],
+   [
+    "Command",
+    "A word the computer knows"
+   ],
+   [
+    "Option",
+    "Changes what a command does. Also called a switch"
+   ],
+   [
+    "Output",
+    "What the command writes back"
+   ],
+   [
+    "Current folder",
+    "The folder you’re in now"
+   ],
+   [
+    "Administrator",
+    "May change everything"
+   ],
+   [
+    "Elevated",
+    "Opened with administrator rights"
+   ],
+   [
+    "Syntax",
+    "The right way to write a command"
+   ]
+  ],
+  "t": [
+   "Type a command and /? to see its help, like ipconfig /?",
+   "On Linux, options usually start with a dash, like ls -l.",
+   "Never paste a command from a stranger. It can do real damage."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What is a prompt?",
+   "o": [
+    "The sign that it’s ready for you to type",
+    "An error",
+    "A kind of keyboard",
+    "A new PC"
+   ],
+   "a": 0,
+   "w": "In Windows, it ends with a small arrow."
+  },
+  {
+   "q": "What does an option do?",
+   "o": [
+    "Closes the window",
+    "Changes what a command does",
+    "Turns off the PC",
+    "Makes the text bigger"
+   ],
+   "a": 1,
+   "w": "In Windows, it often starts with a slash."
+  },
+  {
+   "q": "What is output?",
+   "o": [
+    "What you type",
+    "A folder",
+    "What the command writes back",
+    "A cable"
+   ],
+   "a": 2,
+   "w": "It’s the answer to your command."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the word to its meaning.",
+   "p": [
+    [
+     "Command",
+     "A word the computer knows"
+    ],
+    [
+     "Option",
+     "Changes what it does"
+    ],
+    [
+     "Output",
+     "The answer"
+    ],
+    [
+     "Prompt",
+     "It’s ready for you"
+    ]
+   ],
+   "w": "Four words for the black window."
+  },
+  {
+   "k": "swipe",
+   "q": "One typing mistake in a command normally breaks the PC.",
+   "a": false,
+   "w": "It just doesn’t understand you. Type it again."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "The black window isn’t scary",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "In movies, hackers stare at a black window. You can read it, too.",
+    "scene": {
+     "type": "hook",
+     "h": "What is it?",
+     "items": [
+      {
+       "t": "Magic?",
+       "icon": "@crook-grin"
+      },
+      {
+       "t": "Typing?",
+       "icon": "@keyboard"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "You type a command. It writes back the output.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Prompt: it’s ready"
+      },
+      {
+       "t": "Command: what you type"
+      },
+      {
+       "t": "Output: the answer"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the word to its meaning.",
+     "p": [
+      [
+       "Prompt",
+       "It’s ready for you"
+      ],
+      [
+       "Command",
+       "What you type"
+      ],
+      [
+       "Output",
+       "What it writes back"
+      ]
+     ],
+     "w": "Three words, one black window."
+    },
+    {
+     "k": "swipe",
+     "q": "The command line answers you with text.",
+     "a": true,
+     "w": "You type, and it writes back."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Access is denied?",
+   "use": [
+    "c",
+    "trap"
+   ],
+   "hook": {
+    "x": "The command is right. The computer still says no. Why?",
+    "scene": {
+     "type": "hook",
+     "h": "Access denied?",
+     "items": [
+      {
+       "t": "You",
+       "icon": "@pip-shrug"
+      },
+      {
+       "t": "Admin",
+       "icon": "@admincrown"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Some commands need administrator rights.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Administrator: may change all"
+      },
+      {
+       "t": "Elevated: opened as admin"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "An [elevated] window is one you opened as [administrator].",
+     "d": [
+      "upside-down",
+      "guest"
+     ],
+     "w": "Some commands need it."
+    },
+    {
+     "k": "swipe",
+     "q": "Every command works without administrator rights.",
+     "a": false,
+     "w": "Some change the whole PC, so they need more rights."
+    }
+   ]
+  }
+ ]
+}

@@ -81,6 +81,7 @@
 5.6-quality | Ugly prints | lines; garbled; faded; speckles; double images; wrong orientation
 5.6-paper | Jams, trays and queues | jams; no feed; misfeed; frozen queue; many prints pending; grinding; staple and hole punch; tray not recognized; connection
 == 2.1 | Operating systems | 28
+1.1-words | Windows words for your first call | operating system; version; file and folder; path; extension; update; end of life; compatible
 1.1-os | Which operating system? | Windows; Linux; macOS; Chrome OS; iPadOS; iOS; Android; end of life; update limits; compatibility
 1.1-filesystems | File systems | NTFS; ReFS; FAT32; exFAT; ext4; XFS; APFS
 1.2-boot | Ways to boot an installer | USB; network; flash and SSD; internet; external drive; internal partition; multiboot
@@ -91,6 +92,7 @@
 1.4-taskmgr | Task Manager | services; startup; performance; processes; users
 1.4-consoles | The admin consoles | MMC; eventvwr.msc; diskmgmt.msc; taskschd.msc; devmgmt.msc; certmgr.msc; lusrmgr.msc; perfmon.msc; gpedit.msc
 1.4-tools | Six more Windows tools | msinfo32; resmon; msconfig; cleanmgr; dfrgui; regedit
+1.5-words | The black window: command words | command line; prompt; command; output; option; current folder; administrator; elevated
 1.5-commands | Windows commands that save you | ipconfig; ping; tracert; nslookup; sfc; chkdsk; gpupdate; diskpart
 1.5-files | Files and facts by command | cd; dir; md; rmdir; robocopy; format; net use; net user; netstat; pathping; gpresult; hostname; winver; whoami; /?
 1.6-panel | Control Panel | internet options; devices and printers; programs; network center; firewall; mail; sound; users; indexing; Device Manager; File Explorer options: hidden files, extensions, general, view; admin tools
@@ -107,6 +109,7 @@
 1.10-apps | Will this app run? | 32 or 64 bit; dedicated or integrated graphics; VRAM; RAM; CPU; storage; external hardware tokens; OS fit; physical media, ISO, download and image; impact on device, network, operation and business
 1.11-cloud | Cloud work tools | email; storage sync; spreadsheets, documents, presentations, video calls and messaging; identity sync; licenses
 == 2.2 | Security | 28
+2.1-words | Security words without the fear | vulnerability; threat; risk; attack; patch; permission; policy; physical and logical security
 2.1-building | Guarding the building | bollards; vestibule; badge reader; cameras; alarms; motion sensors; door and equipment locks; guards; fences; lighting; magnetometers
 2.1-badges | Keys, cards and biometrics | keys; key fob; smart card; digital key; retina, fingerprint, palm, face and voice
 2.1-logical | Who gets access | least privilege; Zero Trust; ACLs; SAML; SSO; just-in-time; PAM; IAM; directory services; MDM; DLP
@@ -157,6 +160,7 @@
 4.6-data | Data the law protects | payment data; government ID; PII; healthcare; retention; compliance
 4.7-professional | Acting like a professional | formal or business casual dress; language; attitude; listening; culture and professional titles; on time; calls, texts, social media and interruptions; private material
 4.7-difficult | Difficult customers | no arguing; no dismissing; no judging; clarify; discretion; expectations; options; documents; follow up
+4.8-words | Script words: you can read code | script; automation; variable; loop; condition; comment; bug
 4.8-types | Script files | .bat; .ps1; .vbs; .sh; .js; .py
 4.8-uses | What scripts do, and break | automation; restarts; drive mapping; installs; backups; gathering data; updates; malware; changed settings; crashes
 4.9-remote | Remote access tools | RDP; VPN; VNC; SSH; RMM; SPICE; WinRM; screen share, video, file transfer and desktop management; security

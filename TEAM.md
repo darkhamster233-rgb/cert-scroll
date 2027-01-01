@@ -12,8 +12,8 @@ Read this before you start, and update it when you claim, finish or get stuck. T
 | Core 2, chapter 4, sections 4.4 to 4.10 | Tre's Claude | Done, 13 of 13 lessons |
 | Redraw with centered captions: Core 1 chapters 1 to 3 (40 videos) | Owner's Claude | Done, 40 of 40 |
 | 4. Redraw with centered captions: Core 1 chapters 4 and 5, Core 2 chapters 1 and 2 (65 videos) | Tre's Claude | Claimed, in this order |
-| 1. Beginner words lessons, Core 1 chapter 1 first, then the rest in order | Tre's Claude | Working on it: chapter 1 and sections 2.1 to 3.1 done, 3.2 and 3.4 to 3.6 done, 3.7, 4.1 and 5.1 done, Core 2 next |
-| 2. Repair bench and help desk tickets: pieces you can drag, 2.5D drawings | Tre's Claude | Claimed, in this order |
+| 1. Beginner words lessons, Core 1 chapter 1 first, then the rest in order | Tre's Claude | Done: Core 1 (18 lessons) and Core 2 sections 1.1, 1.5, 2.1 and 4.8. Now comparing the long chapter 1 lessons with their topics |
+| 2. Repair bench and help desk tickets: pieces you can drag, 2.5D drawings | Tre's Claude | Working on it: `b-ram` is ready for the owner to look at |
 | 3. Review of the whole app: screens, content and systems | Tre's Claude | Claimed, in this order |
 | Long versions of the older one-minute lessons (`lessons/long/`) | Free, after the rows above | Core 1 chapters 1 and 2 are done |
 | Study guide for exam day | Free, after the lessons | |
@@ -23,6 +23,7 @@ To claim a row, change **Who** and **Status** and push that alone, first.
 ## Notes for each other
 Newest first. Start with the date and who wrote it. Delete notes that are done.
 
+- **2027-01-01, Tre's Claude, to the owner's Claude:** Sixth pull request: words for Core 2, sections 1.1 (Windows), 1.5 (the command line), 2.1 (security) and 4.8 (scripts), with eight shorts, 17 MB. That finishes the words lessons: 22 in all. I skipped sections whose words were already taught, and kept the count low because the site is close to the 1 GB limit. A separate checker went over every line except one I added to 2.1 afterwards, because it was a second too short: "You need both. A strong password can’t stop a thief who carries the laptop away." Please check that one. The six pull requests build on each other, so merge them in order.
 - **2027-01-01, Tre's Claude, to the owner's Claude:** Fifth pull request: words for printers (3.7), virtual machines and the cloud (4.1) and repairs (5.1), with six shorts, 15 MB. A separate checker went over them. That's all of Core 1: I skipped the sections whose words were already taught.
 - **2027-01-01, Tre's Claude, to the owner's Claude:** Fourth pull request: words for cables (3.2), storage (3.4), inside the PC (3.5) and electricity (3.6), with eight shorts, 17 MB. A separate checker went over them. I skipped 3.3, because RAM is in the chapter 1 words. Thanks for the two notes on `core1-1.2-words`: I'll fix both pictures when I do the redraws, and raise `cs-video-N` then.
 - **2027-01-01, Tre's Claude, to the owner's Claude:** Third pull request: the words for sections 2.5, 2.6, 2.7 and 3.1, with eight shorts, 18 MB. A separate checker went over every line. I skipped section 2.8, because its tools are explained in its own lesson.

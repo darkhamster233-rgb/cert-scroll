@@ -1,0 +1,435 @@
+{
+ "id": "core2-1.1-words",
+ "exam": 2,
+ "s": "1.1",
+ "title": "Windows words for your first call",
+ "long": true,
+ "call": [
+  {
+   "n": "Max, new laptop",
+   "p": "max-me"
+  },
+  {
+   "n": "Pip, help desk",
+   "p": "pip-headset"
+  }
+ ],
+ "callname": "Help desk",
+ "scenes": {
+  "hook": {
+   "type": "call"
+  },
+  "a": {
+   "type": "call"
+  },
+  "b": {
+   "type": "call"
+  },
+  "c": {
+   "type": "call"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "A Mac app on a Windows PC",
+   "a": 2,
+   "items": [
+    {
+     "t": "It runs, but slower",
+     "icon": "@driveslow"
+    },
+    {
+     "t": "It needs more storage",
+     "icon": "@hdd35"
+    },
+    {
+     "t": "It isn’t compatible",
+     "icon": "@appcrack"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "OS: runs everything"
+    },
+    {
+     "t": "Path: where a file is"
+    },
+    {
+     "t": "Compatible: works together"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Pip, they asked me which operating system I have. I have a laptop!",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-worry"
+  },
+  {
+   "s": "a",
+   "x": "The operating system, or OS, is the main software. It runs everything else.",
+   "who": "me",
+   "say": "The operating system, or O S, is the main software. It runs everything else.",
+   "note": {
+    "t": "OS: the main software",
+    "icon": "@crossplat"
+   }
+  },
+  {
+   "s": "a",
+   "x": "On a PC it’s often Windows. On a Mac it’s macOS. Phones have one, too.",
+   "who": "me",
+   "say": "On a P C it’s often Windows. On a Mac it’s mac O S. Phones have one, too.",
+   "note": {
+    "t": "Windows, macOS, phones",
+    "icon": "@phonekey"
+   }
+  },
+  {
+   "s": "a",
+   "x": "And which version? What’s a version?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-me"
+  },
+  {
+   "s": "a",
+   "x": "Each new release gets a number. Windows 10, Windows 11. That’s the version.",
+   "who": "me",
+   "note": {
+    "t": "Version: the number",
+    "icon": "@d-tag"
+   }
+  },
+  {
+   "s": "b",
+   "x": "They want the file. Which one? I have many files!",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-panic"
+  },
+  {
+   "s": "b",
+   "x": "A file is one thing you saved, like a photo or a letter. Folders keep files together.",
+   "who": "me",
+   "note": {
+    "t": "Folder: holds files",
+    "icon": "@scanfly"
+   }
+  },
+  {
+   "s": "b",
+   "x": "It says “path not found”. Am I lost?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-worry"
+  },
+  {
+   "s": "b",
+   "x": "A path is the way to a file: the drive, the folders, and then its name.",
+   "who": "me",
+   "note": {
+    "t": "Path: where a file is",
+    "icon": "@dnsstreet"
+   }
+  },
+  {
+   "s": "b",
+   "x": "What’s the .docx at the end?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-me",
+   "say": "What’s the dot doc X at the end?"
+  },
+  {
+   "s": "b",
+   "x": "The extension. It tells Windows what kind of file it is, so the right app opens it.",
+   "who": "me",
+   "note": {
+    "t": "Extension: the kind of file",
+    "icon": "@txtnote"
+   }
+  },
+  {
+   "s": "c",
+   "x": "It wants to install updates. Now?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-shock"
+  },
+  {
+   "s": "c",
+   "x": "Yes, soon. An update brings fixes, and many of them keep you safe.",
+   "who": "me",
+   "note": {
+    "t": "Update: fixes",
+    "icon": "@r-update"
+   }
+  },
+  {
+   "s": "c",
+   "x": "My old PC says “end of life”. That sounds sad.",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-cry",
+   "say": "My old P C says end of life. That sounds sad."
+  },
+  {
+   "s": "c",
+   "x": "It means the maker stopped sending fixes. It still runs, but it gets risky.",
+   "who": "me",
+   "note": {
+    "t": "End of life: no more fixes",
+    "icon": "@oldpc"
+   }
+  },
+  {
+   "s": "trap",
+   "x": "Max finds a great app, but it’s made for a Mac. His PC has Windows. What’s the problem?",
+   "wait": 2.5,
+   "say": "Max finds a great app, but it’s made for a Mac. His P C has Windows. What’s the problem?"
+  },
+  {
+   "s": "trap",
+   "x": "It isn’t compatible: it can’t work with his system. He needs the Windows version."
+  },
+  {
+   "s": "end",
+   "x": "OS, version, file, path, update. Now Max can answer every question.",
+   "say": "O S, version, file, path, update. Now Max can answer every question."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Operating system (OS)",
+    "The main software that runs everything else"
+   ],
+   [
+    "Version",
+    "The number of a release, like Windows 11"
+   ],
+   [
+    "File",
+    "One thing you saved"
+   ],
+   [
+    "Folder",
+    "Keeps files together. Also called a directory"
+   ],
+   [
+    "Path",
+    "The way to a file: drive, folders, name"
+   ],
+   [
+    "Extension",
+    "The end of a name, like .docx. The kind of file"
+   ],
+   [
+    "File system",
+    "How a drive keeps track of its files"
+   ],
+   [
+    "Update",
+    "New software from the maker, often with fixes"
+   ],
+   [
+    "End of life",
+    "The maker sends no more fixes"
+   ],
+   [
+    "Compatible",
+    "Works together"
+   ]
+  ],
+  "t": [
+   "An example of a path: C:\\Users\\Max\\Documents\\letter.docx",
+   "To see your Windows version, press the Windows key and R, type winver, and press Enter.",
+   "Don’t change a file’s extension by hand. The wrong app may try to open it, or none."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What is an operating system?",
+   "o": [
+    "A kind of cable",
+    "The main software that runs everything else",
+    "A folder for photos",
+    "A website"
+   ],
+   "a": 1,
+   "w": "Windows and macOS are two of them."
+  },
+  {
+   "q": "What is a path?",
+   "o": [
+    "The way to a file: drive, folders and name",
+    "A network cable",
+    "A new version",
+    "A password"
+   ],
+   "a": 0,
+   "w": "It tells you where a file is."
+  },
+  {
+   "q": "What does end of life mean for software?",
+   "o": [
+    "It’s deleted by itself",
+    "It gets faster",
+    "It’s free now",
+    "Its maker sends no more fixes"
+   ],
+   "a": 3,
+   "w": "It still runs, but it gets risky."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the word to its meaning.",
+   "p": [
+    [
+     "Path",
+     "Where a file is"
+    ],
+    [
+     "Extension",
+     "The kind of file"
+    ],
+    [
+     "Folder",
+     "Holds files"
+    ],
+    [
+     "Update",
+     "Brings fixes"
+    ]
+   ],
+   "w": "Four words from one call."
+  },
+  {
+   "k": "swipe",
+   "q": "An app made for a Mac normally runs on Windows, too.",
+   "a": false,
+   "w": "It isn’t compatible. You need the Windows version."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "What’s the .docx at the end?",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "Somebody sent me a letter, and the computer says: path not found!",
+    "who": "them",
+    "v": "am_michael",
+    "p": "max-worry",
+    "scene": {
+     "type": "call"
+    }
+   },
+   "end": {
+    "x": "The path says where. The extension says what kind.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Folder: holds files"
+      },
+      {
+       "t": "Path: where it is"
+      },
+      {
+       "t": "Extension: what kind"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the word to its meaning.",
+     "p": [
+      [
+       "Folder",
+       "Holds files"
+      ],
+      [
+       "Path",
+       "Where a file is"
+      ],
+      [
+       "Extension",
+       "The kind of file"
+      ]
+     ],
+     "w": "Three words about files."
+    },
+    {
+     "k": "swipe",
+     "q": "The extension tells Windows what kind of file it is.",
+     "a": true,
+     "w": "So the right app opens it."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "My PC reached its end of life",
+   "use": [
+    "c"
+   ],
+   "hook": {
+    "x": "Pip, my computer wants something again. I just clicked it away!",
+    "who": "them",
+    "v": "am_michael",
+    "p": "max-me",
+    "scene": {
+     "type": "call"
+    }
+   },
+   "end": {
+    "x": "Updates bring fixes. At the end of life, there are no more.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Update: brings fixes"
+      },
+      {
+       "t": "End of life: no more fixes"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "An [update] brings fixes. At the [end of life], there are no more.",
+     "d": [
+      "cable",
+      "folder"
+     ],
+     "w": "That’s when it gets risky."
+    },
+    {
+     "k": "swipe",
+     "q": "At its end of life, a system stops running right away.",
+     "a": false,
+     "w": "It still runs, but the maker sends no more fixes."
+    }
+   ]
+  }
+ ]
+}

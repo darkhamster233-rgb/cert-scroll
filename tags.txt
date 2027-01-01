@@ -75,6 +75,7 @@ core1-5.5-wireless: Interference, Limited connectivity, 2.4 GHz, 5 GHz, APIPA
 core1-5.5-slow: Latency, Jitter, VoIP, QoS, Port flapping
 core1-5.6-quality: Drum, Printer driver, Toner, Fuser, Orientation
 core1-5.6-paper: Paper jam, Pickup roller, Print spooler, Print queue
+core2-1.1-words: Operating system, File, Path, File extension, Compatibility
 core2-1.1-os: Linux, Chrome OS, Android, End of life, Compatibility
 core2-1.1-filesystems: NTFS, FAT32, exFAT, ext4, APFS
 core2-1.2-boot: PXE, Multiboot, Boot order, Partition
@@ -85,6 +86,7 @@ core2-1.3-win11: TPM, UEFI, Secure Boot, In-place upgrade, Clean install
 core2-1.4-taskmgr: Task Manager, Process, Service, Startup apps
 core2-1.4-consoles: MMC, Event Viewer, Device Manager, Disk Management, Task Scheduler
 core2-1.4-tools: msinfo32, resmon, msconfig, Registry, Defragment
+core2-1.5-words: Command line, Command, Prompt, Output, Administrator
 core2-1.5-commands: ipconfig, ping, sfc, chkdsk, gpupdate
 core2-1.5-files: robocopy, net use, netstat, whoami
 core2-1.6-panel: Control Panel, File extension, Hidden file, Internet Options
@@ -109,6 +111,7 @@ core2-2.5-weak: Unpatched, End of life, BYOD, MDM
 core2-2.6-removal: Quarantine, System Restore, Safe mode, Reimage
 core2-2.7-passwords: Password manager, Encryption at rest, PII, BIOS password
 core2-2.7-accounts: Least privilege, Lockout, Timeout, AutoRun
+core2-2.1-words: Vulnerability, Threat, Risk, Patch, Permission
 core2-2.1-building: Bollard, Vestibule, Magnetometer, Tailgating, Motion sensor
 core2-2.1-badges: Biometrics, Smart card, Key fob, Retina scan
 core2-2.1-logical: Least privilege, Zero Trust, ACL, SSO, DLP
@@ -134,6 +137,7 @@ core2-4.6-licenses: EULA, DRM, Open source, NDA, AUP
 core2-4.6-data: PII, PCI DSS, HIPAA, Data retention, Compliance
 core2-4.7-professional: Business casual, Jargon, Active listening, Discretion
 core2-4.7-difficult: De-escalation, Open-ended question, Discretion, Follow-up
+core2-4.8-words: Script, Variable, Loop, Condition, Comment
 core2-4.8-types: Script, Batch file, PowerShell, Shell script, Python
 core2-4.8-uses: Script, Automation, Mapped drive, Loop, Malware
 core2-4.9-remote: VPN, SSH, RDP, VNC, RMM
@@ -745,3 +749,18 @@ Boot | Starting up, from the power button until you can sign in.
 Crash | When a program or a whole computer stops by itself.
 Intermittent | It comes and goes, so it’s hard to find.
 Troubleshoot | Find the cause of a problem step by step, and fix it.
+Operating system | The main software on a device. It runs everything else, like Windows or macOS.
+File | One thing you saved, like a photo or a letter.
+Path | The way to a file: the drive, the folders, and its name.
+Command line | A window where you type commands, and the computer answers with text.
+Command | A word the computer knows. You type it and press Enter.
+Prompt | The sign that the command line is ready for you, like C:\>
+Output | What a command writes back.
+Vulnerability | A weak spot that somebody could use, like an open window.
+Threat | Somebody or something that could do harm.
+Risk | How likely something bad is, and how bad it would be.
+Patch | An update that closes a weak spot.
+Permission | What you may open or change.
+Variable | A named box in a script that keeps a value, like a name or a number.
+Condition | A part of a script that checks if something is true, and then decides.
+Comment | A note for people inside a script. The computer skips it.
