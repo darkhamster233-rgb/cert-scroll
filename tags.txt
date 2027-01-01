@@ -52,14 +52,17 @@ core1-3.5-bios: UEFI, Secure Boot, TPM, HSM, Boot order
 core1-3.5-cards: Capture card, NIC, Heat sink, Thermal paste
 core1-3.6-words: Voltage, Current, Watt, AC and DC
 core1-3.6-psu: PSU, Wattage, 80 Plus, Modular, Redundant PSU
+core1-3.7-words: Inkjet, Toner, Duplex, Print queue, Driver
 core1-3.7-setup: PCL, PostScript, Firmware, Duplex, Orientation
 core1-3.7-sharing: Print server, Badging, Audit log, ADF, SMB
 core1-3.8-laser: Toner, Fuser, Maintenance kit, Calibration
 core1-3.8-printers: Inkjet, Printhead, Thermal printer, Impact printer, Multipart paper
+core1-4.1-words: Virtual machine, Guest, Hypervisor, Cloud, Data center
 core1-4.1-vms: Virtual machine, Sandbox, Cross-platform, Legacy software, Snapshot
 core1-4.1-hypervisors: Hypervisor, Type 1, Type 2, Container, VDI
 core1-4.2-models: Private cloud, Hybrid cloud, IaaS, PaaS, SaaS
 core1-4.2-traits: Elasticity, Egress, Metered use, Multitenancy, Availability
+core1-5.1-words: Symptom, Boot, Crash, Intermittent, Troubleshoot
 core1-5.1-boot: POST, Stop code, Reseat, CMOS battery
 core1-5.1-running: Task Manager, Capacitor, Overheating, PSU
 core1-5.2-drives: S.M.A.R.T., IOPS, Bad sector, Boot order, Backup
@@ -734,3 +737,11 @@ Voltage | The pressure of electricity, counted in volts.
 Current | How much electricity flows, counted in amps.
 Watt | How we count power. Volts times amps.
 AC and DC | AC comes from the wall. DC is what computer parts need.
+Guest | A virtual machine and its system. It uses the host’s CPU and memory.
+Cloud | Computers in a data center that you use over the internet.
+Data center | A building full of servers.
+Symptom | What you can see, hear or smell when something is wrong.
+Boot | Starting up, from the power button until you can sign in.
+Crash | When a program or a whole computer stops by itself.
+Intermittent | It comes and goes, so it’s hard to find.
+Troubleshoot | Find the cause of a problem step by step, and fix it.

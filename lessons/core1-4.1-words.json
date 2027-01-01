@@ -1,0 +1,446 @@
+{
+ "id": "core1-4.1-words",
+ "exam": 1,
+ "s": "4.1",
+ "title": "Virtual and cloud: what’s real?",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Is it real?",
+   "items": [
+    {
+     "t": "A real PC",
+     "icon": "@oldpc"
+    },
+    {
+     "t": "A PC inside",
+     "icon": "@vminside"
+    }
+   ]
+  },
+  "a": {
+   "type": "guess",
+   "h": "A PC inside a PC",
+   "a": 0,
+   "w": "VM: virtual machine",
+   "items": [
+    {
+     "t": "A virtual machine",
+     "icon": "@vminside"
+    },
+    {
+     "t": "A new monitor",
+     "icon": "@lcd"
+    }
+   ]
+  },
+  "b": {
+   "type": "guess",
+   "h": "Who shares its parts?",
+   "a": 0,
+   "w": "Host: the real one",
+   "items": [
+    {
+     "t": "The host",
+     "icon": "@oldpc"
+    },
+    {
+     "t": "The guest",
+     "icon": "@vminside"
+    }
+   ]
+  },
+  "c": {
+   "type": "guess",
+   "h": "Who shares it out?",
+   "a": 1,
+   "w": "Hypervisor: the manager",
+   "items": [
+    {
+     "t": "The mouse",
+     "icon": "@trackpad"
+    },
+    {
+     "t": "The hypervisor",
+     "icon": "@vmshare"
+    }
+   ]
+  },
+  "d": {
+   "type": "guess",
+   "h": "Files in the cloud",
+   "a": 1,
+   "w": "In a data center",
+   "items": [
+    {
+     "t": "In the sky",
+     "icon": "@cloudfiles"
+    },
+    {
+     "t": "On a server",
+     "icon": "@srvdata"
+    }
+   ]
+  },
+  "e": {
+   "type": "hook",
+   "h": "Or on-premises?",
+   "items": [
+    {
+     "t": "Your building",
+     "icon": "@tenants"
+    },
+    {
+     "t": "Your servers",
+     "icon": "@tidyrack"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "The host PC loses power",
+   "a": 1,
+   "items": [
+    {
+     "t": "The VM keeps running",
+     "icon": "@vminside"
+    },
+    {
+     "t": "The VM stops, too",
+     "icon": "@blankmon"
+    },
+    {
+     "t": "The VM gets faster",
+     "icon": "@fast"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Host: the real one"
+    },
+    {
+     "t": "Guest: the VM"
+    },
+    {
+     "t": "Cloud: servers you rent"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Some computers aren’t real. You can’t touch them, but they work. Let’s find them."
+  },
+  {
+   "s": "a",
+   "x": "A window on your PC shows a whole second PC, with its own Windows. What is it?",
+   "wait": 2,
+   "say": "A window on your P C shows a whole second P C, with its own Windows. What is it?"
+  },
+  {
+   "s": "a",
+   "x": "A virtual machine, or VM. Virtual means it’s made with software.",
+   "say": "A virtual machine, or V M. Virtual means it’s made with software."
+  },
+  {
+   "s": "b",
+   "x": "One is the real computer, one is the VM. Which one shares its parts with the other?",
+   "wait": 2,
+   "say": "One is the real computer, one is the V M. Which one shares its parts with the other?"
+  },
+  {
+   "s": "b",
+   "x": "The host, the real one. The VM is the guest, and it uses the host’s CPU and memory.",
+   "say": "The host, the real one. The V M is the guest, and it uses the host’s C P U and memory."
+  },
+  {
+   "s": "c",
+   "x": "Who decides how much CPU and memory each guest gets?",
+   "wait": 2,
+   "say": "Who decides how much C P U and memory each guest gets?"
+  },
+  {
+   "s": "c",
+   "x": "The hypervisor. It’s the software that runs the VMs and shares things out.",
+   "say": "The hypervisor. It’s the software that runs the V Ms and shares things out."
+  },
+  {
+   "s": "d",
+   "x": "Your photos are in the cloud. Where are they really?",
+   "wait": 2
+  },
+  {
+   "s": "d",
+   "x": "On a server in a data center: a big building full of computers."
+  },
+  {
+   "s": "d",
+   "x": "So the cloud is somebody else’s computers, and you use them over the internet."
+  },
+  {
+   "s": "e",
+   "x": "The opposite is on-premises: computers in your own building."
+  },
+  {
+   "s": "trap",
+   "x": "The power goes out, and the host PC turns off. What happens to the VM inside?",
+   "wait": 2.5,
+   "say": "The power goes out, and the host P C turns off. What happens to the V M inside?"
+  },
+  {
+   "s": "trap",
+   "x": "It stops, too. A guest needs its host. No house, no guest room."
+  },
+  {
+   "s": "end",
+   "x": "Host, guest, hypervisor, cloud. There’s always a real computer somewhere."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Virtual",
+    "Made with software"
+   ],
+   [
+    "Virtual machine (VM)",
+    "A whole computer that runs inside another one"
+   ],
+   [
+    "Host",
+    "The real computer. In networking, it means any device with an address"
+   ],
+   [
+    "Guest",
+    "The VM and its system"
+   ],
+   [
+    "Hypervisor",
+    "Software that runs VMs and shares the host’s CPU and memory"
+   ],
+   [
+    "Resources",
+    "CPU, memory, storage and network"
+   ],
+   [
+    "Cloud",
+    "Computers you use over the internet"
+   ],
+   [
+    "Data center",
+    "A building full of servers"
+   ],
+   [
+    "Provider",
+    "The company that owns the cloud"
+   ],
+   [
+    "On-premises",
+    "In your own building, not in the cloud"
+   ]
+  ],
+  "t": [
+   "One host can run many VMs, if it has enough memory.",
+   "If a VM breaks, you can delete it and make a new one. Save its files first. The host is normally fine.",
+   "Cloud files need the internet, unless your device keeps a copy."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What is a virtual machine?",
+   "o": [
+    "A robot",
+    "A fast laptop",
+    "A computer made with software",
+    "A game"
+   ],
+   "a": 2,
+   "w": "It runs inside a real computer."
+  },
+  {
+   "q": "What does a hypervisor do?",
+   "o": [
+    "Runs VMs and shares the host’s CPU and memory",
+    "Cools the CPU",
+    "Sends email",
+    "Prints files"
+   ],
+   "a": 0,
+   "w": "It decides how much each guest gets."
+  },
+  {
+   "q": "Where are your files when they’re “in the cloud”?",
+   "o": [
+    "In the sky",
+    "On your screen",
+    "In a cable",
+    "On servers in a data center"
+   ],
+   "a": 3,
+   "w": "The cloud is somebody else’s computers."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the word to its meaning.",
+   "p": [
+    [
+     "Host",
+     "The real computer"
+    ],
+    [
+     "Guest",
+     "The VM"
+    ],
+    [
+     "Hypervisor",
+     "Shares things out"
+    ]
+   ],
+   "w": "Three words about virtual machines."
+  },
+  {
+   "k": "swipe",
+   "q": "A VM keeps running when its host is off.",
+   "a": false,
+   "w": "A guest needs its host."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "A computer inside a computer",
+   "use": [
+    "a",
+    "b"
+   ],
+   "hook": {
+    "x": "This PC has a second PC inside. You can’t touch it, but it works.",
+    "say": "This P C has a second P C inside. You can’t touch it, but it works.",
+    "scene": {
+     "type": "hook",
+     "h": "Which is real?",
+     "items": [
+      {
+       "t": "This one",
+       "icon": "@oldpc"
+      },
+      {
+       "t": "That one",
+       "icon": "@vminside"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "The host is real. The guest is made with software.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "VM: virtual machine"
+      },
+      {
+       "t": "Host: the real one"
+      },
+      {
+       "t": "Guest: the VM"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "The [host] is the real computer. The [guest] is the VM.",
+     "d": [
+      "printer",
+      "cloud"
+     ],
+     "w": "The guest uses the host’s CPU and memory."
+    },
+    {
+     "k": "swipe",
+     "q": "Virtual means made with software.",
+     "a": true,
+     "w": "You can’t touch a virtual machine."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Where is the cloud?",
+   "use": [
+    "d"
+   ],
+   "hook": {
+    "x": "Your photos are in the cloud. So what happens when it rains?",
+    "scene": {
+     "type": "hook",
+     "h": "What’s up there?",
+     "items": [
+      {
+       "t": "Sky?",
+       "icon": "@cloudfiles"
+      },
+      {
+       "t": "Servers?",
+       "icon": "@srvdata"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "No rain. The cloud is a building full of computers.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Cloud: others’ computers"
+      },
+      {
+       "t": "Data center: the building"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "Files in the cloud are on real computers.",
+     "a": true,
+     "w": "They’re on servers in a data center."
+    },
+    {
+     "k": "match",
+     "q": "Match the word to its meaning.",
+     "p": [
+      [
+       "Cloud",
+       "Somebody else’s computers"
+      ],
+      [
+       "Data center",
+       "A building full of servers"
+      ],
+      [
+       "Internet",
+       "How you reach them"
+      ]
+     ],
+     "w": "Three words from one short."
+    }
+   ]
+  }
+ ]
+}

@@ -55,16 +55,19 @@
 3.5-cards | Expansion cards and cooling | sound, video, capture and network cards; fans; heat sink; thermal paste and pads; liquid cooling
 3.6-words | Electricity words, with water | voltage; current; power and watts; AC and DC; PSU; efficiency
 3.6-psu | Choosing a power supply | 110 to 120 and 220 to 240 volts; 3.3, 5 and 12 volts; 20+4 pin; redundant; modular; wattage; efficiency
+3.7-words | Printer words before the paper jam | inkjet; laser and toner; thermal; tray; duplex; cartridge; driver; print queue; scanner
 3.7-setup | Setting up a printer | unboxing and placement; PCL and PostScript drivers; firmware; USB, Ethernet and wireless; duplex, orientation, trays and quality
 3.7-sharing | Shared printers and scanning | printer share; print server; sign-in, badges, audit logs and secured prints; scan to email, SMB and cloud; ADF and flatbed
 3.8-laser | Laser printer care | toner; maintenance kit; calibration; cleaning
 3.8-printers | Inkjet, thermal and impact care | inkjet printhead, roller, feeder, cartridges, calibration and jams; thermal feed assembly, special paper, heating element and debris; impact ribbon, printhead and multipart paper
 == 1.4 | Virtualization and cloud | 11
+4.1-words | Virtual and cloud: what’s real? | virtual; virtual machine; host and guest; hypervisor; cloud; data center; on-premises
 4.1-vms | A computer inside a computer | sandbox; test and development; old software; cross-platform; security, network and storage needs
 4.1-hypervisors | Hypervisors, containers and VDI | type 1; type 2; containers; VDI
 4.2-models | Cloud models | private; public; hybrid; community; IaaS; PaaS; SaaS
 4.2-traits | How cloud works and bills | shared and dedicated; metered use; ingress and egress; elasticity; availability; file sync; multitenancy
 == 1.5 | Hardware and network troubleshooting | 28
+5.1-words | Repair words: say what’s wrong | symptom; error message; cause; boot; POST; crash; intermittent; troubleshoot; reboot; known-good part
 5.1-boot | It won't start | POST beeps; crash screens; blank screen; no power; wrong date and time
 5.1-running | It starts, then fails | sluggish; overheating; burning smell; random shutdown; app crashes; odd noise; swollen capacitors
 5.2-drives | Drives that are dying | LED status; grinding; clicking; boot device not found; data loss and corruption; S.M.A.R.T.; slow reads and writes; low IOPS; missing drives
