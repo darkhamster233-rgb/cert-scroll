@@ -60,6 +60,10 @@ core2-1.1-os: Linux, Chrome OS, Android, End of life, Compatibility
 core2-1.1-filesystems: NTFS, FAT32, exFAT, ext4, APFS
 core2-1.2-boot: PXE, Multiboot, Boot order, Partition
 core2-1.2-installs: Clean install, Image deployment, Zero-touch, Recovery partition
+core2-1.2-partitions: Partition, GPT, MBR, Feature update, Backup
+core2-1.3-editions: Workgroup, Domain, RDP, BitLocker, Group Policy
+core2-1.3-win11: TPM, UEFI, Secure Boot, In-place upgrade, Clean install
+core2-1.4-taskmgr: Task Manager, Process, Service, Startup apps
 core2-1.5-commands: ipconfig, ping, sfc, chkdsk, gpupdate
 core2-2.4-malware: Trojan, Ransomware, Rootkit, Keylogger, Fileless malware
 core2-2.4-villains: Ransomware, Cryptominer, Rootkit, Boot sector virus, PUP
@@ -419,3 +423,11 @@ Clean install | An install that wipes the drive and starts over.
 Image deployment | Copying one finished setup to many computers.
 Zero-touch | A new computer sets itself up after the person signs in.
 Recovery partition | A hidden part of the drive that can put the computer back to how it came.
+GPT | The modern way to lay out a drive. It handles huge drives and many partitions.
+MBR | The old way to lay out a drive. It stops at 2 TB and four primary partitions.
+Feature update | A Windows update that adds new things, about once a year.
+Workgroup | A few computers that share things, with no central computer in charge.
+In-place upgrade | Putting a newer Windows over the old one. Files, apps and settings stay.
+Process | A program, or part of one, that’s running right now.
+Service | A program that works in the background, without a window.
+Startup apps | Apps that open by themselves when you sign in.

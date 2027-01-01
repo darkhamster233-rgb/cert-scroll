@@ -1,0 +1,391 @@
+{
+ "id": "core2-1.3-win11",
+ "exam": 2,
+ "s": "1.3",
+ "title": "Can it run Windows 11?",
+ "scenes": {
+  "hook": {
+   "type": "er"
+  },
+  "a": {
+   "type": "er"
+  },
+  "b": {
+   "type": "er"
+  },
+  "c": {
+   "type": "er"
+  },
+  "d": {
+   "type": "er"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "No TPM at all. Now what?",
+   "a": 1,
+   "items": [
+    {
+     "t": "Force it on anyway",
+     "icon": "warn"
+    },
+    {
+     "t": "Replace the PC",
+     "icon": "@unbox"
+    },
+    {
+     "t": "Turn off the firewall",
+     "icon": "@firewall"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "TPM 2.0: maybe just off"
+    },
+    {
+     "t": "UEFI and Secure Boot"
+    },
+    {
+     "t": "Upgrade keeps, clean wipes"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "A PC rolls into the emergency room. It wants Windows 11. Will it make it?",
+   "p": "er-sick",
+   "vit": "bad",
+   "num": "Help!",
+   "t": "Windows 11 ER"
+  },
+  {
+   "s": "a",
+   "x": "First, the heart. It needs a 64-bit processor from Microsoft’s list.",
+   "p": "cores",
+   "vit": "ok",
+   "num": "CPU",
+   "t": "Processor",
+   "d": "64-bit, and on the list"
+  },
+  {
+   "s": "a",
+   "x": "Then at least 4 gigabytes of RAM, and 64 gigabytes of storage.",
+   "p": "dimm",
+   "vit": "ok",
+   "num": "4 and 64",
+   "t": "RAM and storage",
+   "d": "4 GB RAM, 64 GB storage"
+  },
+  {
+   "s": "b",
+   "x": "Next, the TPM. It’s a security chip that keeps encryption keys safe.",
+   "p": "tpm",
+   "vit": "bad",
+   "num": "TPM",
+   "t": "TPM 2.0",
+   "d": "Windows 11 needs it"
+  },
+  {
+   "s": "b",
+   "x": "Uh-oh. No TPM found! Is this PC finished?",
+   "p": "er-stuck",
+   "vit": "flat",
+   "num": "Not found",
+   "t": "No TPM?"
+  },
+  {
+   "s": "b",
+   "x": "Not yet. On many PCs it’s there, but turned off. Turn it on in the UEFI settings.",
+   "p": "bios",
+   "vit": "ok",
+   "num": "Found!",
+   "t": "It was only off",
+   "d": "Turn it on in UEFI"
+  },
+  {
+   "s": "c",
+   "x": "What’s UEFI? It starts the PC, before Windows. It replaced the old BIOS.",
+   "p": "bios",
+   "vit": "ok",
+   "num": "UEFI",
+   "t": "UEFI, not old BIOS",
+   "d": "Starts the PC"
+  },
+  {
+   "s": "c",
+   "x": "It must support Secure Boot too. That blocks untrusted software at startup.",
+   "p": "er-wall",
+   "vit": "ok",
+   "num": "Secure",
+   "t": "Secure Boot",
+   "d": "Only trusted software"
+  },
+  {
+   "s": "c",
+   "x": "Don’t check it all by hand. Microsoft’s PC Health Check app does it for you.",
+   "p": "er-doctor",
+   "vit": "ok",
+   "num": "Passed",
+   "t": "PC Health Check",
+   "d": "Free from Microsoft"
+  },
+  {
+   "s": "d",
+   "x": "It passed! An in-place upgrade keeps the files, apps and settings.",
+   "p": "er-healthy",
+   "vit": "ok",
+   "num": "Upgrade",
+   "t": "In-place upgrade",
+   "d": "Keeps your files"
+  },
+  {
+   "s": "d",
+   "x": "A clean install wipes the drive, and starts fresh. Good for a messy PC.",
+   "p": "er-box",
+   "vit": "ok",
+   "num": "Fresh",
+   "t": "Clean install",
+   "d": "Wipes the drive"
+  },
+  {
+   "s": "d",
+   "x": "Either way, back up before the operation.",
+   "p": "cloudfiles",
+   "vit": "ok",
+   "num": "Backup",
+   "t": "Back up first"
+  },
+  {
+   "s": "trap",
+   "x": "The next PC has no TPM at all, not even in the settings. What do you do?",
+   "wait": 2
+  },
+  {
+   "s": "trap",
+   "x": "B. Replace it. If you force it on, Microsoft doesn’t promise any updates."
+  },
+  {
+   "s": "end",
+   "x": "Processor, memory, storage, TPM, UEFI. Check all five, and the patient goes home."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Windows 11 needs",
+   "How much or what"
+  ],
+  "r": [
+   [
+    "Processor",
+    "64-bit, and on Microsoft’s list"
+   ],
+   [
+    "RAM",
+    "4 GB or more"
+   ],
+   [
+    "Storage",
+    "64 GB or more"
+   ],
+   [
+    "TPM",
+    "Version 2.0. It may only be turned off"
+   ],
+   [
+    "UEFI",
+    "With support for Secure Boot"
+   ]
+  ],
+  "t": [
+   "The PC Health Check app tests a PC for you.",
+   "In-place upgrade: keeps files, apps and settings. Clean install: wipes the drive.",
+   "Back up before both.",
+   "It also needs DirectX 12 graphics and a 720p screen. Most PCs have both."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "PC Health Check says a fairly new PC has no TPM 2.0. What do you try first?",
+   "o": [
+    "Buy a new PC",
+    "Look for it in the UEFI settings",
+    "Add more RAM",
+    "Format the drive"
+   ],
+   "a": 1,
+   "w": "On many PCs, the TPM is there but turned off."
+  },
+  {
+   "q": "She wants Windows 11 with all her files, apps and settings still in place. Which one is it?",
+   "o": [
+    "Clean install",
+    "Secure Boot",
+    "PC Health Check",
+    "In-place upgrade"
+   ],
+   "a": 3,
+   "w": "An in-place upgrade keeps them. A clean install wipes the drive."
+  },
+  {
+   "q": "What’s the least RAM Windows 11 asks for?",
+   "o": [
+    "4 GB",
+    "64 GB",
+    "1 GB",
+    "128 GB"
+   ],
+   "a": 0,
+   "w": "It’s 4 GB of RAM and 64 GB of storage."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "What’s it for?",
+   "p": [
+    [
+     "TPM",
+     "Keeps encryption keys safe"
+    ],
+    [
+     "UEFI",
+     "Starts the PC before Windows"
+    ],
+    [
+     "Secure Boot",
+     "Blocks untrusted software at startup"
+    ],
+    [
+     "PC Health Check",
+     "Tests if a PC is ready"
+    ]
+   ],
+   "w": "Windows 11 wants the first three."
+  },
+  {
+   "k": "swipe",
+   "q": "A clean install keeps your files and apps.",
+   "a": false,
+   "w": "It wipes the drive. An in-place upgrade keeps them."
+  }
+ ],
+ "long": true,
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "No TPM? Don’t panic",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "Windows 11 says this PC isn’t good enough. It may be wrong.",
+    "scene": {
+     "type": "er"
+    },
+    "p": "er-sick",
+    "vit": "bad",
+    "num": "Denied",
+    "t": "Can’t upgrade?"
+   },
+   "end": {
+    "x": "So before you buy a new PC, look for one little switch.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Windows 11 needs TPM 2.0"
+      },
+      {
+       "t": "It may only be turned off"
+      },
+      {
+       "t": "Look in the UEFI settings"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "If Windows finds no TPM, the PC can never run Windows 11.",
+     "a": false,
+     "w": "On many PCs, it’s only turned off in the UEFI settings."
+    },
+    {
+     "k": "fill",
+     "q": "A [TPM] is a security chip. You can turn it on in the [UEFI] settings.",
+     "d": [
+      "printer",
+      "Wi-Fi"
+     ],
+     "w": "Windows 11 needs TPM 2.0."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Upgrade or start fresh?",
+   "use": [
+    "d"
+   ],
+   "hook": {
+    "x": "This PC is ready for Windows 11. Keep everything, or wipe it all?",
+    "scene": {
+     "type": "er"
+    },
+    "p": "er-tower",
+    "vit": "ok",
+    "num": "Ready",
+    "t": "Two ways in"
+   },
+   "end": {
+    "x": "Upgrade to keep it all. Clean install to start over.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "In-place: keeps files"
+      },
+      {
+       "t": "Clean: wipes the drive"
+      },
+      {
+       "t": "Back up first"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "What happens to your files?",
+     "p": [
+      [
+       "In-place upgrade",
+       "They stay"
+      ],
+      [
+       "Clean install",
+       "They’re wiped"
+      ],
+      [
+       "Backup",
+       "You have a second copy"
+      ]
+     ],
+     "w": "Back up either way."
+    },
+    {
+     "k": "swipe",
+     "q": "With an in-place upgrade, your apps stay too.",
+     "a": true,
+     "w": "It keeps files, apps and settings."
+    }
+   ]
+  }
+ ]
+}
