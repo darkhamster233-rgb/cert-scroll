@@ -1,0 +1,489 @@
+{
+ "id": "core2-2.4-defenses",
+ "exam": 2,
+ "s": "2.4",
+ "title": "The malware emergency room",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "er"
+  },
+  "meds": {
+   "type": "er"
+  },
+  "watch": {
+   "type": "er"
+  },
+  "gate": {
+   "type": "er"
+  },
+  "people": {
+   "type": "er"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Windows won’t start. Now what?",
+   "a": 0,
+   "items": [
+    {
+     "t": "Recovery environment",
+     "icon": "@er-usb"
+    },
+    {
+     "t": "Throw the PC away",
+     "icon": "@er-box"
+    },
+    {
+     "t": "Keep pressing power",
+     "icon": "@er-stuck"
+    }
+   ]
+  },
+  "wipe": {
+   "type": "er"
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "EDR: one PC, watched"
+    },
+    {
+     "t": "MDR: a team watches"
+    },
+    {
+     "t": "XDR: everything together"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "A sick PC rolls into the emergency room. What does the doctor reach for?",
+   "p": "er-sick",
+   "vit": "bad",
+   "num": "Help!",
+   "t": "Malware ER"
+  },
+  {
+   "s": "meds",
+   "x": "Antivirus and anti-malware first. They scan files, and stop the ones they know.",
+   "p": "er-doctor",
+   "vit": "ok",
+   "num": "Scan",
+   "t": "Antivirus",
+   "d": "Scans and removes"
+  },
+  {
+   "s": "meds",
+   "x": "But they need fresh updates. An old scanner misses new malware.",
+   "p": "er-sick",
+   "vit": "bad",
+   "num": "Old",
+   "t": "Out of date?",
+   "d": "Update it first"
+  },
+  {
+   "s": "watch",
+   "x": "EDR keeps watching the PC, and can cut it off when something looks strange.",
+   "p": "er-tower",
+   "vit": "ok",
+   "num": "EDR",
+   "t": "Watches one device",
+   "d": "Endpoint detection and response"
+  },
+  {
+   "s": "watch",
+   "x": "MDR is the same kind of watching, with a hired team of experts behind it.",
+   "p": "er-team",
+   "vit": "ok",
+   "num": "MDR",
+   "t": "Experts watch for you",
+   "d": "Managed detection and response"
+  },
+  {
+   "s": "watch",
+   "x": "XDR connects the dots. PCs, email, cloud and network, all in one view.",
+   "p": "er-octopus",
+   "vit": "ok",
+   "num": "XDR",
+   "t": "Sees everything together",
+   "d": "Extended detection and response"
+  },
+  {
+   "s": "gate",
+   "x": "A lot of trouble arrives by email. An email gateway filters it before you see it.",
+   "p": "er-net",
+   "vit": "ok",
+   "num": "Email",
+   "t": "Email gateway",
+   "d": "Filters before the inbox"
+  },
+  {
+   "s": "gate",
+   "x": "A software firewall runs on the PC itself, and blocks traffic you didn’t allow.",
+   "p": "er-wall",
+   "vit": "ok",
+   "num": "Gate",
+   "t": "Software firewall",
+   "d": "Blocks traffic on this PC"
+  },
+  {
+   "s": "people",
+   "x": "And the best medicine? Training. People who know phishing don’t click.",
+   "p": "er-class",
+   "vit": "ok",
+   "num": "People",
+   "t": "User training",
+   "d": "Spot it, don’t click it"
+  },
+  {
+   "s": "trap",
+   "x": "This one’s so sick that Windows won’t start. What do you open?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "The recovery environment! It starts without Windows, so you can repair from there."
+  },
+  {
+   "s": "wipe",
+   "x": "And if nothing helps, wipe the PC, and install the operating system again.",
+   "p": "er-box",
+   "vit": "ok",
+   "num": "Fresh",
+   "t": "Last resort",
+   "d": "Reinstall, then restore files"
+  },
+  {
+   "s": "wipe",
+   "x": "Restore your files from a clean backup, and the patient goes home.",
+   "p": "er-healthy",
+   "vit": "ok",
+   "num": "100%",
+   "t": "All better",
+   "d": "Clean backup"
+  },
+  {
+   "s": "end",
+   "x": "EDR watches a device, MDR adds a team, and XDR sees it all together."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Tool",
+   "What it does"
+  ],
+  "r": [
+   [
+    "Antivirus, anti-malware",
+    "Scans files and stops known malware. Needs updates"
+   ],
+   [
+    "EDR",
+    "Endpoint detection and response. Watches a device and can cut it off"
+   ],
+   [
+    "MDR",
+    "Managed detection and response. A hired team of experts watches for you"
+   ],
+   [
+    "XDR",
+    "Extended detection and response. Joins PCs, email, cloud and network"
+   ],
+   [
+    "Email gateway",
+    "Filters bad email before it reaches the inbox"
+   ],
+   [
+    "Software firewall",
+    "Runs on the PC and blocks traffic you didn’t allow"
+   ],
+   [
+    "User training",
+    "Teaches people to spot phishing"
+   ],
+   [
+    "Recovery environment",
+    "Starts without Windows, for repairs"
+   ],
+   [
+    "Reinstall",
+    "The last resort when cleaning fails"
+   ]
+  ],
+  "t": [
+   "An endpoint is a device people use, like a PC or a phone.",
+   "The recovery environment has a command line, the recovery console of today."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A small company has no security staff. It wants experts to watch its PCs day and night. What fits best?",
+   "o": [
+    "EDR only",
+    "MDR",
+    "A software firewall",
+    "A newer antivirus"
+   ],
+   "a": 1,
+   "w": "The M stands for managed: a hired team watches for you."
+  },
+  {
+   "q": "Malware has damaged Windows so badly that it won’t start. Where do you begin the repair?",
+   "o": [
+    "The email gateway",
+    "User training",
+    "The recovery environment",
+    "XDR"
+   ],
+   "a": 2,
+   "w": "It starts without Windows, so you can repair from there."
+  },
+  {
+   "q": "Staff keep clicking links in fake emails that slip past the filter. What helps most?",
+   "o": [
+    "User training",
+    "A bigger monitor",
+    "Reinstalling every PC each week",
+    "Turning the filter off"
+   ],
+   "a": 0,
+   "w": "People who know what phishing looks like don’t click."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the letters to the idea.",
+   "p": [
+    [
+     "EDR",
+     "Watches one device"
+    ],
+    [
+     "MDR",
+     "A hired team watches for you"
+    ],
+    [
+     "XDR",
+     "PCs, email, cloud and network together"
+    ]
+   ],
+   "w": "Endpoint, managed, extended."
+  },
+  {
+   "k": "swipe",
+   "q": "An antivirus that hasn’t been updated can miss new malware.",
+   "a": true,
+   "w": "It stops the malware it knows, so it needs fresh updates."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "EDR, MDR or XDR?",
+   "use": [
+    "watch"
+   ],
+   "hook": {
+    "x": "Three tools, one letter apart. Do you know which is which?",
+    "scene": {
+     "type": "hook",
+     "h": "One letter apart",
+     "items": [
+      {
+       "t": "EDR",
+       "icon": "@er-tower"
+      },
+      {
+       "t": "MDR",
+       "icon": "@er-team"
+      },
+      {
+       "t": "XDR",
+       "icon": "@er-octopus"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "E for endpoint, M for managed, X for extended.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "E: endpoint"
+      },
+      {
+       "t": "M: managed"
+      },
+      {
+       "t": "X: extended"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the letters to the idea.",
+     "p": [
+      [
+       "EDR",
+       "Watches one device"
+      ],
+      [
+       "MDR",
+       "A hired team watches for you"
+      ],
+      [
+       "XDR",
+       "PCs, email, cloud and network together"
+      ]
+     ],
+     "w": "Endpoint, managed, extended."
+    },
+    {
+     "k": "fill",
+     "q": "The M in MDR stands for [managed]: a team of [experts] does the watching.",
+     "d": [
+      "memory",
+      "robots"
+     ],
+     "w": "You pay someone to keep watch."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Stop malware at the door",
+   "use": [
+    "gate",
+    "people"
+   ],
+   "hook": {
+    "x": "The best way to beat malware? Never let it in.",
+    "scene": {
+     "type": "hook",
+     "h": "Three doors",
+     "items": [
+      {
+       "t": "Email",
+       "icon": "@er-net"
+      },
+      {
+       "t": "Network",
+       "icon": "@er-wall"
+      },
+      {
+       "t": "People",
+       "icon": "@er-class"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Filter the email, block the traffic, and train the people.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Email gateway"
+      },
+      {
+       "t": "Software firewall"
+      },
+      {
+       "t": "User training"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Who guards what?",
+     "p": [
+      [
+       "Email gateway",
+       "Filters mail before you see it"
+      ],
+      [
+       "Software firewall",
+       "Blocks traffic on the PC itself"
+      ],
+      [
+       "User training",
+       "Helps people spot phishing"
+      ]
+     ],
+     "w": "Three doors, three guards."
+    },
+    {
+     "k": "swipe",
+     "q": "A software firewall runs on the PC itself.",
+     "a": true,
+     "w": "It blocks traffic you didn’t allow on that PC."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Windows won’t start. Now what?",
+   "use": [
+    "trap",
+    "wipe"
+   ],
+   "hook": {
+    "x": "Malware wrecked this PC. It powers on, but Windows never loads.",
+    "scene": {
+     "type": "hook",
+     "h": "Any pulse?",
+     "items": [
+      {
+       "t": "Won’t start",
+       "icon": "@er-stuck"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Try the recovery environment. If that fails, wipe, reinstall, and restore.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "1. Recovery environment"
+      },
+      {
+       "t": "2. Wipe and reinstall"
+      },
+      {
+       "t": "3. Clean backup"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "order",
+     "q": "Windows won’t start after malware. What’s the order?",
+     "i": [
+      "Try a repair in the recovery environment",
+      "Wipe the PC and reinstall",
+      "Restore your files from a clean backup"
+     ],
+     "w": "Repair first. Wiping is the last resort, and files come back at the end."
+    },
+    {
+     "k": "swipe",
+     "q": "The recovery environment only works if Windows starts.",
+     "a": false,
+     "w": "It starts without Windows. That’s the whole point."
+    }
+   ]
+  }
+ ]
+}

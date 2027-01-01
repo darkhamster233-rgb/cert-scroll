@@ -59,9 +59,13 @@ core1-5.6-paper: Paper jam, Pickup roller, Print spooler, Print queue
 core2-1.5-commands: ipconfig, ping, sfc, chkdsk, gpupdate
 core2-2.4-malware: Trojan, Ransomware, Rootkit, Keylogger, Fileless malware
 core2-2.4-villains: Ransomware, Cryptominer, Rootkit, Boot sector virus, PUP
+core2-2.4-defenses: EDR, MDR, XDR, Email gateway, Recovery environment
 core2-2.5-social: Phishing, Vishing, Tailgating, Whaling, Evil twin
 core2-2.5-attacks: DDoS, On-path attack, SQL injection, XSS, Zero-day
+core2-2.5-weak: Unpatched, End of life, BYOD, MDM
 core2-2.6-removal: Quarantine, System Restore, Safe mode, Reimage
+core2-2.7-passwords: Password manager, Encryption at rest, PII, BIOS password
+core2-2.7-accounts: Least privilege, Lockout, Timeout, AutoRun
 core2-2.1-building: Bollard, Vestibule, Magnetometer, Tailgating, Motion sensor
 core2-2.1-badges: Biometrics, Smart card, Key fob, Retina scan
 core2-2.1-logical: Least privilege, Zero Trust, ACL, SSO, DLP
@@ -71,6 +75,7 @@ core2-2.2-accounts: Standard user, Administrator, UAC, Windows Hello, Microsoft 
 core2-2.2-permissions: NTFS, Share permission, Inheritance, Attributes
 core2-2.2-encryption: BitLocker, BitLocker To Go, EFS, TPM, Recovery key
 core2-2.2-directory: Active Directory, Domain, OU, Group Policy, Security group
+core2-2.3-wifi: WPA3, TKIP, RADIUS, TACACS+, Kerberos
 
 SODIMM | The short kind of memory stick, made for laptops and other small computers.
 SSD | Solid-state drive. Storage with no moving parts, so it is much faster than a hard drive.
@@ -376,3 +381,22 @@ On-path attack | Someone sits between you and the other side and reads or change
 SQL injection | Database commands typed into a form on a website. If the site doesn’t check them, the database obeys.
 XSS | Cross-site scripting. A script hidden in a website runs in the browsers of the people who visit.
 Zero-day | A security hole that has no patch yet, because the maker only just found out or doesn’t know.
+WPA3 | The newest Wi-Fi security. It makes passwords much harder to guess.
+TKIP | Old, weak scrambling from the first WPA. Pick AES instead.
+RADIUS | A central server that checks who may join the network, person by person.
+TACACS+ | Checks admins who sign in to network gear, and what they may do, command by command.
+Kerberos | Ticket system that Windows domains use. You sign in once, then show your ticket.
+EDR | Endpoint detection and response. Watches a device and can cut it off when something looks strange.
+MDR | Managed detection and response. A hired team of experts watches your devices for you.
+XDR | Extended detection and response. Joins PCs, email, cloud and network in one view.
+Email gateway | Checks mail before it reaches the inbox, and stops spam, phishing and malware.
+Recovery environment | Starts without Windows, so you can repair a PC that won’t start.
+Unpatched | A fix exists, but nobody installed it, so the hole is still open.
+End of life | The maker has stopped sending fixes, so new holes stay open. Upgrade or replace it.
+Password manager | An app that makes and remembers a different password for every account.
+Encryption at rest | Scrambling stored data, so a stolen drive can’t be read.
+PII | Personally identifiable information. Anything that points to one person, like a name with an ID number.
+BIOS password | Asked for before the operating system even starts.
+Lockout | Blocks an account after too many wrong passwords.
+Timeout | Locks the PC when nobody has used it for a while.
+AutoRun | An old Windows feature that could start programs from a disc or USB stick by itself. Turn it off.

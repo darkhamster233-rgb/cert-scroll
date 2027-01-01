@@ -1,0 +1,460 @@
+{
+ "id": "core2-2.5-weak",
+ "exam": 2,
+ "s": "2.5",
+ "title": "Five PCs every crook loves",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "count",
+   "items": [
+    {
+     "n": "5",
+     "t": "PCs every crook loves",
+     "icon": "@k-holes"
+    }
+   ]
+  },
+  "a": {
+   "type": "count",
+   "items": [
+    {
+     "n": "5",
+     "t": "Brought from home",
+     "icon": "@k-byod",
+     "d": "BYOD: set rules, use MDM"
+    },
+    {
+     "n": "4",
+     "t": "Breaks the rules",
+     "icon": "@k-rebel",
+     "d": "Non-compliant: fix or block"
+    },
+    {
+     "n": "3",
+     "t": "No protection",
+     "icon": "@k-naked",
+     "d": "Turn on antivirus and firewall"
+    }
+   ]
+  },
+  "b": {
+   "type": "count",
+   "items": [
+    {
+     "n": "2",
+     "t": "Unpatched",
+     "icon": "@k-holes",
+     "d": "Install the updates"
+    },
+    {
+     "n": "1",
+     "t": "End of life",
+     "icon": "@k-grandpa",
+     "d": "No more patches: replace it"
+    }
+   ]
+  },
+  "c": {
+   "type": "guess",
+   "h": "A new hole. A fix is out.",
+   "a": 0,
+   "w": "The fix is there. Install it!",
+   "items": [
+    {
+     "t": "Unpatched",
+     "icon": "@k-holes"
+    },
+    {
+     "t": "End of life",
+     "icon": "@k-grandpa"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "The old PC runs a big machine",
+   "a": 2,
+   "items": [
+    {
+     "t": "Ignore it",
+     "icon": "@k-grandpa"
+    },
+    {
+     "t": "Go online to find updates",
+     "icon": "@k-holes"
+    },
+    {
+     "t": "Cut it off from the network",
+     "icon": "@offlinepc"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Unpatched: update it"
+    },
+    {
+     "t": "End of life: replace it"
+    },
+    {
+     "t": "Can’t replace? Isolate it"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Crooks love these five PCs. Number one will never be safe again. Is it yours?"
+  },
+  {
+   "s": "a",
+   "x": "Five. A phone or laptop from home, used for work. That’s BYOD: bring your own device.",
+   "show": 1
+  },
+  {
+   "s": "a",
+   "x": "The company doesn’t control it. So set rules, and manage it with MDM.",
+   "show": 1
+  },
+  {
+   "s": "a",
+   "x": "Four. The PC that breaks the company’s security rules. It’s called non-compliant.",
+   "show": 2
+  },
+  {
+   "s": "a",
+   "x": "Fix it, or keep it off the network until it follows the rules.",
+   "show": 2
+  },
+  {
+   "s": "a",
+   "x": "Three. No protection. The antivirus is off, or the firewall is.",
+   "show": 3
+  },
+  {
+   "s": "b",
+   "x": "Two. Unpatched. The fix came out, but nobody installed it.",
+   "show": 1
+  },
+  {
+   "s": "b",
+   "x": "Crooks read update notes, too. They know exactly where the hole is.",
+   "show": 1
+  },
+  {
+   "s": "b",
+   "x": "And number one: end of life. The maker has stopped sending fixes, for good.",
+   "show": 2
+  },
+  {
+   "s": "b",
+   "x": "So every new hole stays open. Upgrade it, or replace it.",
+   "show": 2
+  },
+  {
+   "s": "c",
+   "x": "Quick check. There’s a new hole, and the fix is out. Unpatched, or end of life?",
+   "wait": 2.5
+  },
+  {
+   "s": "c",
+   "x": "Unpatched. An update closes it. At end of life, there’s no update to install."
+  },
+  {
+   "s": "trap",
+   "x": "An end-of-life PC runs a factory machine, and nobody can replace it. What now?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Cut it off from the rest of the network. What can’t be reached is harder to attack."
+  },
+  {
+   "s": "end",
+   "x": "Update it, protect it, replace it. And if you can’t replace it, isolate it."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Weak spot",
+   "What to do"
+  ],
+  "r": [
+   [
+    "BYOD",
+    "Personal device used for work. Set rules and manage it with MDM"
+   ],
+   [
+    "Non-compliant",
+    "Breaks the security rules. Fix it or keep it off the network"
+   ],
+   [
+    "Unprotected",
+    "No antivirus or firewall. Turn them on"
+   ],
+   [
+    "Unpatched",
+    "A fix exists but isn’t installed. Update"
+   ],
+   [
+    "End of life",
+    "No more fixes from the maker. Upgrade or replace"
+   ]
+  ],
+  "t": [
+   "Can’t replace an old system? Isolate it from the rest of the network.",
+   "BYOD stands for bring your own device. MDM stands for mobile device management."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A maker announces that it will never again send fixes for an operating system you use. What is that system now?",
+   "o": [
+    "Non-compliant",
+    "End of life",
+    "BYOD",
+    "Encrypted"
+   ],
+   "a": 1,
+   "w": "No more fixes, ever, means end of life. Plan to upgrade or replace it."
+  },
+  {
+   "q": "The security rules say every laptop needs a firewall. One laptop has it switched off. What should happen?",
+   "o": [
+    "Nothing, one laptop is fine",
+    "Delete the rule",
+    "Throw the laptop away",
+    "Fix it, or keep it off the network"
+   ],
+   "a": 3,
+   "w": "It’s unprotected and non-compliant until the firewall is back on."
+  },
+  {
+   "q": "Three weeks ago, an update closed a dangerous hole. Your server never got it. Why is that so risky?",
+   "o": [
+    "Crooks can learn where the hole is from the update",
+    "Updates make servers slower",
+    "The server is now end of life",
+    "The server counts as BYOD"
+   ],
+   "a": 0,
+   "w": "Once the fix is public, so is the hole. Install the update."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the weak spot to the cure.",
+   "p": [
+    [
+     "Unpatched",
+     "Install the update"
+    ],
+    [
+     "End of life",
+     "Upgrade or replace it"
+    ],
+    [
+     "No protection",
+     "Turn on antivirus and firewall"
+    ],
+    [
+     "BYOD",
+     "Set rules and use MDM"
+    ]
+   ],
+   "w": "Every weak spot has its own cure."
+  },
+  {
+   "k": "swipe",
+   "q": "An end-of-life system gets a fix as soon as someone finds a new hole.",
+   "a": false,
+   "w": "The maker stopped sending fixes, so the hole stays open."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Unpatched or end of life?",
+   "use": [
+    "b",
+    "c"
+   ],
+   "hook": {
+    "x": "The top two PCs every crook loves. One you can fix today, the other you can’t.",
+    "scene": {
+     "type": "hook",
+     "h": "Two kinds of old",
+     "items": [
+      {
+       "t": "Unpatched",
+       "icon": "@k-holes"
+      },
+      {
+       "t": "End of life",
+       "icon": "@k-grandpa"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Unpatched? Update it. End of life? Say goodbye.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Unpatched: update"
+      },
+      {
+       "t": "End of life: replace"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "A fix exists, but nobody installed it: [unpatched]. No more fixes, ever: [end of life].",
+     "d": [
+      "BYOD",
+      "encrypted"
+     ],
+     "w": "One needs an update, the other needs a replacement."
+    },
+    {
+     "k": "swipe",
+     "q": "Crooks can learn about a hole from the notes of an update.",
+     "a": true,
+     "w": "That’s why you shouldn’t wait to install it."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "The PC nobody can replace",
+   "use": [
+    "trap"
+   ],
+   "hook": {
+    "x": "This PC is ancient. Its maker stopped sending fixes, and the factory needs it.",
+    "scene": {
+     "type": "hook",
+     "h": "Too old to fix",
+     "items": [
+      {
+       "t": "End of life",
+       "icon": "@k-grandpa"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Can’t fix it, can’t replace it? Isolate it.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Can’t replace it?"
+      },
+      {
+       "t": "Isolate it"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "An old PC that can’t be replaced is safer when it’s cut off from the network.",
+     "a": true,
+     "w": "What can’t be reached is harder to attack."
+    },
+    {
+     "k": "fill",
+     "q": "Can’t fix it, can’t replace it? [Isolate] it from the rest of the [network].",
+     "d": [
+      "Paint",
+      "keyboard"
+     ],
+     "w": "It can keep running its machine, out of reach."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Your own phone at work",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "Crooks love five kinds of PC. Here are the first three in the countdown.",
+    "scene": {
+     "type": "hook",
+     "h": "Who let them in?",
+     "items": [
+      {
+       "t": "From home",
+       "icon": "@k-byod"
+      },
+      {
+       "t": "Rule breaker",
+       "icon": "@k-rebel"
+      },
+      {
+       "t": "No shield",
+       "icon": "@k-naked"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Manage it, fix it, protect it. Then let it in.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "BYOD: manage it"
+      },
+      {
+       "t": "Non-compliant: fix it"
+      },
+      {
+       "t": "Unprotected: shields up"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "What’s wrong with it?",
+     "p": [
+      [
+       "A laptop from home, used for work",
+       "BYOD"
+      ],
+      [
+       "Breaks the company’s security rules",
+       "Non-compliant"
+      ],
+      [
+       "The firewall is off",
+       "No protection"
+      ]
+     ],
+     "w": "Three devices, three problems."
+    },
+    {
+     "k": "swipe",
+     "q": "BYOD means the company bought the device for you.",
+     "a": false,
+     "w": "Bring your own device: it’s yours, and you use it for work."
+    }
+   ]
+  }
+ ]
+}

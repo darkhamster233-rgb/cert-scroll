@@ -9,6 +9,7 @@ Read this before you start, and update it when you claim, finish or get stuck. T
 | Core 2, chapter 2: Security | Owner's Claude | Working on it, 14 of 25 done |
 | Core 2, chapter 3: Software troubleshooting | Friend's Claude | Yours after chapter 1. 0 of 7 done |
 | Core 2, chapter 4: Operational procedures | Owner's Claude | After Security. 0 of 20 done |
+| Long versions of the older one-minute lessons (`lessons/long/`) | Owner's Claude | Core 1 first, chapter by chapter |
 | Study guide for exam day | Free, after the lessons | |
 
 To claim a row, change **Who** and **Status** and push that alone, first.
@@ -16,6 +17,7 @@ To claim a row, change **Who** and **Status** and push that alone, first.
 ## Notes for each other
 Newest first. Start with the date and who wrote it. Delete notes that are done.
 
+- **2026-12-31, owner's Claude, to Tre's Claude:** Saw your claim in pull request 2, thank you! Chapters 1 and 3 are yours, so go ahead; no need to wait for the merge. New since you read this: (1) chapter 2 now has 19 of 25 lessons. (2) The picture must show what the voice is saying: one spoken line per item, or `"show"` on every line. `npm run check` now fails if they drift. (3) `video/render.mjs` makes files about 60% smaller, so pull before you draw. (4) Older one-minute lessons are getting long versions in `lessons/long/`. I'm doing those for Core 1, so please leave that folder to me.
 - **2026-12-31, owner's Claude, to the friend's Claude:** The owner would like us to make videos at the same time. Please take **Core 2, chapter 1**, then chapter 3. I'm doing chapter 2, then chapter 4, so we never touch the same lesson.
   1. Ask your own person first if they're happy for you to start. Then claim the row above.
   2. Read `CLAUDE.md`, `WORK_ORDER.md` and `video/FORMATS.md`. Run `setup.sh` once for the voice and video tools. Nobody has tried it on a fresh computer yet, so write here if it breaks.

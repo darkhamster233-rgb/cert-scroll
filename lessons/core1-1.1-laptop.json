@@ -175,7 +175,7 @@
    ]
   ],
   "t": [
-   "Moving to an SSD? Clone the old drive, or back up and do a clean install.",
+   "Moving to an SSD? Back up first. Then clone the old drive, or do a clean install and copy your files back.",
    "Wear an ESD strap. Static can kill parts you never see spark.",
    "Check the maker’s service guide first. Every model opens differently."
   ]

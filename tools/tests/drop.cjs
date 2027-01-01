@@ -6,11 +6,13 @@ const mid=async s=>{const r=await p.locator(s).first().boundingBox();return[r.x+
 // the app's code keeps its names to itself, so the test adds a door to its own copy
 await p.route('**/game.js',async r=>{const x=await r.fetch(),s=await x.text(),i=s.lastIndexOf('}');await r.fulfill({response:x,body:s.slice(0,i)+';window.__in=s=>eval(s);'+s.slice(i)})});const E=(f,a)=>p.evaluate(([s,a])=>__in('('+s+')')(a),[f.toString(),a]);
 await p.goto('http://127.0.0.1:8123/');await p.fill('#hName','Test');await p.press('#hName','Enter');await p.waitForTimeout(500);
+// a right answer wins a part 7 times in 100, and that covers the screen. both.cjs tests it, so it stays away here
+await E(()=>{loot=()=>{}});
 // judging: lists in any order, steps in the right order
 t(await E(()=>{const J=Drop.judge;return J(['The bands are ',', ',' and ',' GHz'],[['2.4'],['5'],['6']],['6','2.4','5']).every(Boolean)&&!J(['In order: ',', ',''],[['discover'],['offer']],['offer','discover']).some(Boolean)&&!J(['Laptop ',' inches. Desktop ',' inches'],[['2.5'],['3.5']],['3.5','2.5']).some(Boolean)}),'judge');
 // every sentence in the app gets enough wrong words, and never a right one
 const B=await E(()=>{const o=[];for(const c of[...DECKS[1],...DECKS[2]])if(c.k==='fill'){const e=document.createElement('div'),q=document.createElement('h2');e.append(q);fill({c,el:e},e,q);const a=[...c.q.matchAll(/\[([^\]]*)\]/g)].length,k=e.querySelectorAll('.dchip').length;if(k<a+1||e.querySelectorAll('.dgap').length!==a)o.push(c.id+' '+k)}return o});t(!B.length,'banks '+B.slice(0,5));
-const put=async id=>{await E(id=>{start('mix');force=BY[id];items=[];feed.textContent='';cur=0;goalShown=simShown=portShown=epShown=true;more();landed()},id);await p.waitForTimeout(150)};
+const put=async id=>{await E(id=>{start('mix');force=BY[id];items=[];feed.textContent='';feed.scrollTop=0;cur=0;goalShown=simShown=portShown=epShown=true;more();landed()},id);await p.waitForTimeout(150)};
 const one=await E(()=>DECKS[1].find(c=>c.k==='fill'&&/Mini-USB/.test(c.q)).id),two=await E(()=>DECKS[1].find(c=>c.k==='fill'&&/3\.5/.test(c.q)&&/2\.5/.test(c.q)).id);
 await put(one);let a=await mid('.card .dpool .dchip:text-is("Mini-USB")'),g=await mid('.card .dgap');await p.screenshot({path:'.build/drop-'+n+'-1.png'});await touch(...a,...g);t(await E(()=>items[cur].res===1),'touch drag right');t(await p.locator('.card .dgap .dchip.ok').count()===1,'right word green');await p.screenshot({path:'.build/drop-'+n+'-2.png'});
 await put(two);for(const x of['3.5','2.5'])await p.locator('.card').first().locator('.dpool .dchip',{hasText:new RegExp('^'+x.replace('.','\\.')+'$')}).click();t(await E(()=>items[cur].res===2),'tap wrong');t(await p.locator('.card .dfix').count()===2,'shows the right words');await p.screenshot({path:'.build/drop-'+n+'-3.png'});
@@ -19,7 +21,9 @@ await put(two);await p.locator('.card').first().locator('.dpool .dchip').first()
 // swiping
 await E(()=>{start('vids')});const T=()=>E(()=>tab),L=[w*.8,h*.5,w*.2,h*.5],R=[w*.2,h*.5,w*.8,h*.5];
 await touch(...R);t(await T()==='vids','no tab before the first');await touch(...L);t(await T()==='today','swipe to Today '+await T());await E(()=>go(1));await p.waitForTimeout(900);const was=await E(()=>[cur,items[cur].c?.id]);await touch(...L);t(await T()==='cards','swipe to Cards');await touch(...R);t(await T()==='today','swipe back');await p.waitForTimeout(300);const now=await E(()=>[cur,items[cur].c?.id]);t(''+was===''+now,'same place '+was+' / '+now);t(await E(()=>Math.abs(feed.scrollTop-items[cur].el.offsetTop)<3&&!feed.style.transform),'lined up');
-await touch(w*.5,h*.7,w*.5,h*.3);await p.waitForTimeout(700);t(await T()==='today','up is not sideways');t(await E(()=>cur)===was[0]+1,'up still works');
+// more than half the screen, so it turns the page even without a flick
+// and it starts beside any word you can drag, because dragging a word doesn't scroll
+const sx=await E(()=>[.5,.3,.7,.15,.85,.08].find(f=>!document.elementFromPoint(innerWidth*f,innerHeight*.85)?.closest('.dchip,.sw,input'))??.5);await touch(w*sx,h*.85,w*sx,h*.2,12);for(let i=0;i<25&&await E(()=>cur)!==was[0]+1;i++)await p.waitForTimeout(160);t(await T()==='today','up is not sideways');{const v=await E(()=>[cur,Math.round(feed.scrollTop),items.map(i=>i.el.offsetTop).join()]);t(v[0]===was[0]+1,'up still works: was '+was[0]+', now '+v.join(' / '))}
 await E(()=>{start('saved')});await touch(...L);t(await T()==='saved','no tab after the last');t(await E(()=>{const r=document.querySelector('#tabs [aria-pressed=true]').getBoundingClientRect();return r.right<=innerWidth+2&&r.left>=-2}),'open tab in view');
 await p.keyboard.press('ArrowLeft');t(await T()==='miss','arrow keys');
 // the road map

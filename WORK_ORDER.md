@@ -13,7 +13,7 @@ Live: https://darkhamster233-rgb.github.io/cert-scroll/ (every push to `main` go
 - One pipeline that makes every video look and sound the same: `make-lesson.sh`
 
 ## What the owner has decided
-- Long videos (over a minute, 3:30 at most) are for Lessons. Short ones (up to a minute) are for the feed. Every long lesson gets at least two shorts cut from it
+- Long videos (over a minute, 3:30 at most) are for Lessons. Short ones (up to a minute) are for the feed. Every long lesson gets at least two shorts cut from it. Older one-minute lessons are getting long versions in `lessons/long/`, chapter by chapter, and their short videos stay in the feed
 - The feed follows what the person has studied, in random order, with something new after every refresh. Videos from further ahead only show up right after one on the same subject
 - Videos have big pop-up word captions and the spoken word lit up
 - Output is consistent. Every lesson comes from the shared template in `video/`
