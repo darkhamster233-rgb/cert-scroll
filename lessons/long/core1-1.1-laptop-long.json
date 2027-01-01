@@ -57,6 +57,28 @@
     }
    ]
   },
+  "newbat": {
+   "type": "steps",
+   "h": "Bonus fix: a worn battery",
+   "items": [
+    {
+     "t": "Worn out?",
+     "d": "It empties fast"
+    },
+    {
+     "t": "Exact model",
+     "d": "Shape, plug and voltage match"
+    },
+    {
+     "t": "Out and in",
+     "d": "Slides out, or held by screws"
+    },
+    {
+     "t": "Recycle",
+     "d": "Never the trash"
+    }
+   ]
+  },
   "parts": {
    "type": "count",
    "items": [
@@ -92,6 +114,42 @@
     }
    ]
   },
+  "card": {
+   "type": "steps",
+   "h": "Swap the wireless card",
+   "items": [
+    {
+     "t": "Its job",
+     "d": "Wi-Fi, and usually Bluetooth"
+    },
+    {
+     "t": "Unclip, unscrew",
+     "d": "Two wires, one small screw"
+    },
+    {
+     "t": "No Wi-Fi after?",
+     "d": "Install the driver"
+    }
+   ]
+  },
+  "keys": {
+   "type": "steps",
+   "h": "Swap the keyboard",
+   "items": [
+    {
+     "t": "Screws or clips",
+     "d": "Every model is different"
+    },
+    {
+     "t": "The ribbon cable",
+     "d": "Open its tiny latch first"
+    },
+    {
+     "t": "One key only?",
+     "d": "The cap clips on"
+    }
+   ]
+  },
   "ram": {
    "type": "guess",
    "h": "Which one is for laptops?",
@@ -105,6 +163,54 @@
     {
      "t": "SODIMM",
      "icon": "@sodimm"
+    }
+   ]
+  },
+  "ramin": {
+   "type": "steps",
+   "h": "Put the RAM in",
+   "items": [
+    {
+     "t": "Open the clips",
+     "d": "The old stick pops up"
+    },
+    {
+     "t": "Match the notch",
+     "d": "And the DDR type"
+    },
+    {
+     "t": "Angle, then press",
+     "d": "Until both clips snap"
+    },
+    {
+     "t": "Check it",
+     "d": "All the memory shows up"
+    }
+   ]
+  },
+  "drive": {
+   "type": "case",
+   "h": "Which drive is it?",
+   "items": [
+    {
+     "t": "Hard drive",
+     "icon": "@hdd25",
+     "d": "Spinning disks inside"
+    },
+    {
+     "t": "SSD",
+     "icon": "@ssd",
+     "d": "Nothing moves"
+    },
+    {
+     "t": "M.2 SSD",
+     "icon": "@m2",
+     "d": "As small as a stick of gum"
+    },
+    {
+     "t": "Swap it",
+     "icon": "@screws",
+     "d": "Connector, or one screw"
     }
    ]
   },
@@ -195,6 +301,26 @@
    "x": "Have a trained tech replace it. It needs special battery disposal, never the trash."
   },
   {
+   "s": "newbat",
+   "x": "Does it just run out too fast? It’s probably worn. Maker’s apps often show its health.",
+   "show": 1
+  },
+  {
+   "s": "newbat",
+   "x": "You can swap a worn one. Buy the exact model, so the shape, plug and voltage match.",
+   "show": 2
+  },
+  {
+   "s": "newbat",
+   "x": "On older laptops, it slides out. On most new ones, it’s inside, held by screws.",
+   "show": 3
+  },
+  {
+   "s": "newbat",
+   "x": "Connect the new one, close the laptop, and charge it. Recycle the old one.",
+   "show": 4
+  },
+  {
    "s": "parts",
    "x": "Five. The keyboard. A thin ribbon cable joins it to the board, so lift it gently."
   },
@@ -215,6 +341,36 @@
    "x": "And number one. Swap the hard drive for an SSD, and everything starts faster."
   },
   {
+   "s": "card",
+   "x": "Let’s look closer. The wireless card gives a laptop its Wi-Fi, and usually Bluetooth.",
+   "show": 1
+  },
+  {
+   "s": "card",
+   "x": "Unclip the two wires, take out one small screw, and slide the card out.",
+   "show": 2
+  },
+  {
+   "s": "card",
+   "x": "New card in, wires back on, and still no Wi-Fi? Windows may need its driver.",
+   "show": 3
+  },
+  {
+   "s": "keys",
+   "x": "The keyboard? Take out its screws or clips, and lift it. But don’t pull yet!",
+   "show": 1
+  },
+  {
+   "s": "keys",
+   "x": "Open the tiny latch, and slide the ribbon cable out. For the new keyboard, do the reverse.",
+   "show": 2
+  },
+  {
+   "s": "keys",
+   "x": "Just one key? Lift the cap off gently, and press the new one on until it clicks.",
+   "show": 3
+  },
+  {
    "s": "ram",
    "x": "Quick check. Which memory fits a laptop? DIMM, or SODIMM?",
    "wait": 2
@@ -222,6 +378,49 @@
   {
    "s": "ram",
    "x": "SODIMM. It’s about half as long as the DIMM in a desktop."
+  },
+  {
+   "s": "ramin",
+   "x": "Pull the two small clips apart, and the old stick pops up at an angle.",
+   "show": 1
+  },
+  {
+   "s": "ramin",
+   "x": "Find the notch on the new one. It only fits if the DDR type is right, like DDR5.",
+   "show": 2,
+   "say": "Find the notch on the new one. It only fits if the D D R type is right, like D D R 5."
+  },
+  {
+   "s": "ramin",
+   "x": "Slide it in at an angle, then press it down, until both clips snap.",
+   "show": 3
+  },
+  {
+   "s": "ramin",
+   "x": "Start the laptop, and check that Windows shows all of the new memory.",
+   "show": 4
+  },
+  {
+   "s": "drive",
+   "x": "Now the drive. A hard drive has spinning disks inside, and a drop can kill it.",
+   "show": 1
+  },
+  {
+   "s": "drive",
+   "x": "An SSD has no moving parts. It’s faster, silent, and it handles bumps better.",
+   "show": 2
+  },
+  {
+   "s": "drive",
+   "x": "Some are flat 2.5-inch drives. M.2 ones are tiny sticks. Check which one fits.",
+   "show": 3,
+   "say": "Some are flat two and a half inch drives. M dot 2 ones are tiny sticks. Check which one fits."
+  },
+  {
+   "s": "drive",
+   "x": "A flat drive slides out of its connector. An M.2 stick is held by one small screw.",
+   "show": 4,
+   "say": "A flat drive slides out of its connector. An M dot 2 stick is held by one small screw."
   },
   {
    "s": "move",
