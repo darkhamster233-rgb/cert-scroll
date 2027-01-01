@@ -60,6 +60,7 @@ core2-1.5-commands: ipconfig, ping, sfc, chkdsk, gpupdate
 core2-2.4-malware: Trojan, Ransomware, Rootkit, Keylogger, Fileless malware
 core2-2.4-villains: Ransomware, Cryptominer, Rootkit, Boot sector virus, PUP
 core2-2.5-social: Phishing, Vishing, Tailgating, Whaling, Evil twin
+core2-2.5-attacks: DDoS, On-path attack, SQL injection, XSS, Zero-day
 core2-2.6-removal: Quarantine, System Restore, Safe mode, Reimage
 core2-2.1-building: Bollard, Vestibule, Magnetometer, Tailgating, Motion sensor
 core2-2.1-badges: Biometrics, Smart card, Key fob, Retina scan
@@ -370,3 +371,8 @@ Security group | A list of users that gets access together, so you set permissio
 Cryptominer | Malware that uses your computer to make digital coins for someone else. The PC runs hot and slow.
 Boot sector virus | A virus that loads before the operating system, so it’s awake before your antivirus.
 PUP | Potentially unwanted program. Software you didn’t really ask for that came along with something else.
+DDoS | Distributed denial of service. Many hacked computers flood a service at once, so nobody else can use it.
+On-path attack | Someone sits between you and the other side and reads or changes what you send. Once called man-in-the-middle.
+SQL injection | Database commands typed into a form on a website. If the site doesn’t check them, the database obeys.
+XSS | Cross-site scripting. A script hidden in a website runs in the browsers of the people who visit.
+Zero-day | A security hole that has no patch yet, because the maker only just found out or doesn’t know.
