@@ -1,0 +1,389 @@
+{
+ "id": "core1-1.2-connectors-long",
+ "of": "core1-1.2-connectors",
+ "exam": 1,
+ "s": "1.2",
+ "title": "USB, USB-C and Lightning",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Which cable fits?",
+   "items": [
+    {
+     "t": "Mini",
+     "icon": "@miniusb"
+    },
+    {
+     "t": "Micro",
+     "icon": "@microusb"
+    },
+    {
+     "t": "USB-C",
+     "icon": "@usbc"
+    }
+   ]
+  },
+  "cards": {
+   "type": "swipe",
+   "h": "Find the match",
+   "items": [
+    {
+     "t": "USB-A",
+     "icon": "@usba",
+     "d": "On almost every computer",
+     "tag": "Big and flat",
+     "stamp": "ONE WAY"
+    },
+    {
+     "t": "MiniUSB",
+     "icon": "@miniusb",
+     "d": "Old cameras and music players",
+     "tag": "Chunky",
+     "stamp": "ONE WAY"
+    },
+    {
+     "t": "MicroUSB",
+     "icon": "@microusb",
+     "d": "Older Android phones",
+     "tag": "Thin",
+     "stamp": "ONE WAY"
+    },
+    {
+     "t": "USB-C",
+     "icon": "@usbc",
+     "d": "New phones, tablets, laptops",
+     "tag": "Easygoing",
+     "stamp": "BOTH"
+    },
+    {
+     "t": "Lightning",
+     "icon": "@lightning",
+     "d": "iPhone 5 to 14, older iPads",
+     "tag": "Apple only",
+     "stamp": "BOTH"
+    }
+   ]
+  },
+  "dot": {
+   "type": "choose",
+   "h": "Dot’s old camera needs a cable",
+   "a": 1,
+   "items": [
+    {
+     "t": "Lightning",
+     "icon": "@lightning"
+    },
+    {
+     "t": "MiniUSB",
+     "icon": "@miniusb"
+    },
+    {
+     "t": "USB-C",
+     "icon": "@usbc"
+    }
+   ]
+  },
+  "phone": {
+   "type": "guess",
+   "h": "A friend’s iPhone 13",
+   "a": 0,
+   "w": "iPhone 15 and later use USB-C",
+   "items": [
+    {
+     "t": "Lightning",
+     "icon": "@lightning"
+    },
+    {
+     "t": "USB-C",
+     "icon": "@usbc"
+    }
+   ]
+  },
+  "more": {
+   "type": "duo",
+   "h": "USB-C does more",
+   "items": [
+    {
+     "t": "Power",
+     "icon": "@laptop",
+     "d": "It can charge a laptop"
+    },
+    {
+     "t": "Picture",
+     "icon": "@lcd",
+     "d": "It can feed a monitor"
+    }
+   ]
+  },
+  "files": {
+   "type": "choose",
+   "h": "It charges, but no files move",
+   "a": 2,
+   "items": [
+    {
+     "t": "Buy a new phone",
+     "icon": "@ph-fix"
+    },
+    {
+     "t": "Clean the screen",
+     "icon": "@digitizer"
+    },
+    {
+     "t": "Try another cable",
+     "icon": "@usbc"
+    }
+   ]
+  },
+  "stuck": {
+   "type": "steps",
+   "h": "The plug won’t go in?",
+   "items": [
+    {
+     "t": "Turn it over",
+     "d": "Most plugs fit one way"
+    },
+    {
+     "t": "Look for lint",
+     "d": "Pockets are full of it"
+    },
+    {
+     "t": "Never push",
+     "d": "Ports cost more than cables"
+    }
+   ]
+  },
+  "trap": {
+   "type": "guess",
+   "h": "Two USB-C cables",
+   "a": 1,
+   "w": "A shape, not a speed",
+   "items": [
+    {
+     "t": "Same speed",
+     "icon": "@usbc"
+    },
+    {
+     "t": "Maybe not",
+     "icon": "@tbolt"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Both ways: USB-C, Lightning",
+     "icon": "@usbc"
+    },
+    {
+     "t": "One way: A, mini, micro",
+     "icon": "@usba"
+    },
+    {
+     "t": "Same shape, other speed",
+     "icon": "@tbolt"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Dot found an old camera full of photos. And a drawer full of cables. Which one fits?"
+  },
+  {
+   "s": "cards",
+   "x": "Meet the cables. USB-A is the big flat one. Almost every computer has it.",
+   "show": 1
+  },
+  {
+   "s": "cards",
+   "x": "It only goes in one way. Somehow, the first try is always wrong.",
+   "show": 1
+  },
+  {
+   "s": "cards",
+   "x": "MiniUSB is small and chunky. Look for it on old cameras and music players.",
+   "show": 2
+  },
+  {
+   "s": "cards",
+   "x": "MicroUSB came later. It’s thinner, and it charged older Android phones.",
+   "show": 3
+  },
+  {
+   "s": "cards",
+   "x": "Both fit only one way up. Force them, and you can break the port.",
+   "show": 3
+  },
+  {
+   "s": "cards",
+   "x": "USB-C has rounded ends, and no wrong way up. It’s on most new devices.",
+   "show": 4
+  },
+  {
+   "s": "cards",
+   "x": "Lightning belongs to Apple. It also fits both ways.",
+   "show": 5
+  },
+  {
+   "s": "cards",
+   "x": "You’ll find it on the iPhone 5 through 14, and on older iPads.",
+   "show": 5
+  },
+  {
+   "s": "dot",
+   "x": "So, Dot’s camera is about twenty years old. Which cable does she try?",
+   "wait": 2.5
+  },
+  {
+   "s": "dot",
+   "x": "MiniUSB! Out come the photos. Mostly of her thumb."
+  },
+  {
+   "s": "phone",
+   "x": "A friend needs to charge an iPhone 13. Lightning, or USB-C?",
+   "wait": 2
+  },
+  {
+   "s": "phone",
+   "x": "Lightning. Apple moved to USB-C with the iPhone 15."
+  },
+  {
+   "s": "more",
+   "x": "USB-C has more tricks. With enough power, one cable charges a laptop."
+  },
+  {
+   "s": "more",
+   "x": "It can carry a picture to a monitor, if the port and the cable support it."
+  },
+  {
+   "s": "files",
+   "x": "Now a strange one. A cable charges the phone, but no files move. What do you do?",
+   "wait": 2.5
+  },
+  {
+   "s": "files",
+   "x": "Try another cable. Some cheap ones carry power, and no data at all."
+  },
+  {
+   "s": "stuck",
+   "x": "And if a plug won’t go in? First, turn it over."
+  },
+  {
+   "s": "stuck",
+   "x": "Then shine a light into the port. Pocket lint hides in there."
+  },
+  {
+   "s": "stuck",
+   "x": "But never push hard. A cable is cheap. A new port isn’t."
+  },
+  {
+   "s": "trap",
+   "x": "Two USB-C cables look the same. Are they equally fast?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Maybe not! USB-C is only the shape. One can be many times slower."
+  },
+  {
+   "s": "end",
+   "x": "C and Lightning fit both ways. The others don’t, and the shape tells you no speed."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Plug",
+   "Fits both ways?",
+   "Where you see it"
+  ],
+  "r": [
+   [
+    "USB-A",
+    "No",
+    "Computers, chargers, flash drives"
+   ],
+   [
+    "USB-C",
+    "Yes",
+    "Newer phones, tablets and laptops, iPhone 15 and later"
+   ],
+   [
+    "MicroUSB",
+    "No",
+    "Older Android phones, small gadgets"
+   ],
+   [
+    "MiniUSB",
+    "No",
+    "Older cameras and players"
+   ],
+   [
+    "Lightning",
+    "Yes",
+    "iPhone 5 through iPhone 14, older iPads"
+   ]
+  ],
+  "t": [
+   "Not every USB-C port can send video or charge a laptop. Check the device’s specs.",
+   "A cable that charges but won’t move files may be a power-only cable. Try another one.",
+   "If a plug won’t go in, look for lint in the port before you push.",
+   "A USB-C port can look right and still not send video. The port and the cable both have to support it."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You find a small, chunky plug on the cable of a very old music player. It only fits one way. What is it?",
+   "o": [
+    "Lightning",
+    "USB-C",
+    "MiniUSB",
+    "A docking station"
+   ],
+   "a": 2,
+   "w": "MiniUSB is the small, chunky one from old cameras and music players."
+  },
+  {
+   "q": "A phone charges fine from a laptop, but the laptop never sees its photos. What is the cheapest thing to try?",
+   "o": [
+    "A new phone",
+    "Another cable",
+    "A new laptop",
+    "An iPhone 15"
+   ],
+   "a": 1,
+   "w": "Some cables only carry power. A cable with data lines fixes it."
+  },
+  {
+   "q": "A family has an iPhone 14 and an iPhone 16. What do they need to charge both by cable?",
+   "o": [
+    "Two MicroUSB cables",
+    "One Lightning cable for both",
+    "One MiniUSB cable for both",
+    "One Lightning and one USB-C cable"
+   ],
+   "a": 3,
+   "w": "Apple switched to USB-C with the iPhone 15, so the two phones differ."
+  }
+ ],
+ "play": [
+  {
+   "k": "fill",
+   "q": "Apple’s [Lightning] and the newer [USB-C] fit either way up. MicroUSB fits only [one] way.",
+   "d": [
+    "USB-A",
+    "MiniUSB",
+    "three"
+   ],
+   "w": "No wrong way up for these two. The rest make you turn the plug over."
+  },
+  {
+   "k": "swipe",
+   "q": "A plug won’t go into your phone. Pushing harder is a good second step.",
+   "a": false,
+   "w": "Turn it over and look for lint. Pushing can break the port."
+  }
+ ]
+}

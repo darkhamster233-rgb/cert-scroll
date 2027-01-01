@@ -1,0 +1,396 @@
+{
+ "id": "core1-1.2-accessories-long",
+ "of": "core1-1.2-accessories",
+ "exam": 1,
+ "s": "1.2",
+ "title": "Docks, pens and wireless gear",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "ticket",
+   "h": "The gadget desk",
+   "waiting": 12,
+   "items": [
+    {
+     "t": "I want a real desk!",
+     "icon": "@dock"
+    }
+   ]
+  },
+  "desk": {
+   "type": "ticket",
+   "h": "On the desk",
+   "waiting": 12,
+   "items": [
+    {
+     "t": "Two screens, one plug",
+     "icon": "@dock",
+     "d": "Docking station"
+    },
+    {
+     "t": "I only need more ports",
+     "icon": "@replicator",
+     "d": "Port replicator"
+    },
+    {
+     "t": "Calls in a loud office",
+     "icon": "@headset",
+     "d": "Headset with a microphone"
+    },
+    {
+     "t": "Music for the whole room",
+     "icon": "@speaker",
+     "d": "Speakers"
+    },
+    {
+     "t": "I look blurry in calls",
+     "icon": "@webcam",
+     "d": "A better webcam, by USB"
+    }
+   ]
+  },
+  "dock": {
+   "type": "guess",
+   "h": "Screens, network, power",
+   "a": 0,
+   "w": "One plug for the whole desk",
+   "items": [
+    {
+     "t": "Docking station",
+     "icon": "@dock"
+    },
+    {
+     "t": "Port replicator",
+     "icon": "@replicator"
+    }
+   ]
+  },
+  "draw": {
+   "type": "ticket",
+   "h": "Point and draw",
+   "waiting": 7,
+   "items": [
+    {
+     "t": "No room for a mouse",
+     "icon": "@trackpad",
+     "d": "Use the trackpad"
+    },
+    {
+     "t": "What’s this red dot?",
+     "icon": "@trackpoint",
+     "d": "Track point: push to steer"
+    },
+    {
+     "t": "I draw all day",
+     "icon": "@drawpad",
+     "d": "Drawing pad"
+    },
+    {
+     "t": "Notes on my tablet",
+     "icon": "@stylus",
+     "d": "Stylus"
+    }
+   ]
+  },
+  "pen": {
+   "type": "choose",
+   "h": "The stylus stopped writing",
+   "a": 1,
+   "items": [
+    {
+     "t": "Buy a new tablet",
+     "icon": "@digitizer"
+    },
+    {
+     "t": "Charge the stylus",
+     "icon": "@ph-pen"
+    },
+    {
+     "t": "Press much harder",
+     "icon": "@powerhold"
+    }
+   ]
+  },
+  "air": {
+   "type": "ticket",
+   "h": "No cables, please",
+   "waiting": 3,
+   "items": [
+    {
+     "t": "A headset with no wire",
+     "icon": "@headset",
+     "d": "Bluetooth: about one room"
+    },
+    {
+     "t": "Pay with my phone",
+     "icon": "@tappay",
+     "d": "NFC: nearly touching"
+    },
+    {
+     "t": "No Wi-Fi on the train",
+     "icon": "@hotspot",
+     "d": "Tethering: use the phone’s data"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "The hotspot runs all day. Who pays?",
+   "a": 2,
+   "items": [
+    {
+     "t": "The café next door",
+     "icon": "@cafe"
+    },
+    {
+     "t": "Nobody, it’s free",
+     "icon": "@w-open"
+    },
+    {
+     "t": "Your phone’s data plan",
+     "icon": "@meter"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Dock: the full desk"
+    },
+    {
+     "t": "NFC: nearly touching"
+    },
+    {
+     "t": "Hotspot: your data"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Twelve people are waiting at the gadget desk. Everyone wants something else."
+  },
+  {
+   "s": "desk",
+   "x": "One plug for two screens, network and power? That’s a docking station."
+  },
+  {
+   "s": "desk",
+   "x": "Just a few more ports? A port replicator. It’s simpler, and does less."
+  },
+  {
+   "s": "desk",
+   "x": "Taking calls in a loud office? A headset. It puts the microphone near your mouth."
+  },
+  {
+   "s": "desk",
+   "x": "Music for the whole room? Speakers, by Bluetooth, USB or the audio jack."
+  },
+  {
+   "s": "desk",
+   "x": "Blurry in every meeting? A webcam on USB beats most built-in ones."
+  },
+  {
+   "s": "dock",
+   "x": "Quick check. Someone wants two monitors, wired network and charging. Which one?",
+   "wait": 2.5
+  },
+  {
+   "s": "dock",
+   "x": "The docking station. A replicator mainly copies common ports."
+  },
+  {
+   "s": "draw",
+   "x": "No room for a mouse on the plane? Slide a finger on the trackpad."
+  },
+  {
+   "s": "draw",
+   "x": "That little dot between the keys is a track point. Push it, and the pointer moves."
+  },
+  {
+   "s": "draw",
+   "x": "An artist gets a drawing pad. You draw on the pad, and lines appear on the screen."
+  },
+  {
+   "s": "draw",
+   "x": "And a stylus is a pen for touch screens. It’s great for notes on a tablet."
+  },
+  {
+   "s": "pen",
+   "x": "That same stylus came back an hour later. It stopped writing. What do you try first?",
+   "wait": 2.5
+  },
+  {
+   "s": "pen",
+   "x": "Charge it. Many pens have a battery. Then check the pairing."
+  },
+  {
+   "s": "pen",
+   "x": "And make sure it’s made for that tablet. Not every pen fits every screen."
+  },
+  {
+   "s": "air",
+   "x": "Now the people who hate cables. A wireless headset uses Bluetooth, across a room.",
+   "show": 1
+  },
+  {
+   "s": "air",
+   "x": "Paying with a phone is NFC. The two devices nearly have to touch.",
+   "show": 2
+  },
+  {
+   "s": "air",
+   "x": "No Wi-Fi on the train? Tethering lets a laptop use the phone’s internet.",
+   "show": 3
+  },
+  {
+   "s": "air",
+   "x": "It works by USB or Bluetooth. Over Wi-Fi, it’s called a hotspot.",
+   "show": 3
+  },
+  {
+   "s": "trap",
+   "x": "A happy customer leaves the hotspot on all day. What gets used up?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "The phone’s data plan. It empties the phone’s battery faster, too."
+  },
+  {
+   "s": "end",
+   "x": "Dock for the desk, tap for NFC, and watch your data on a hotspot. Next, please!"
+  }
+ ],
+ "notes": {
+  "c": [
+   "Accessory",
+   "What it’s for"
+  ],
+  "r": [
+   [
+    "Docking station",
+    "Turns a laptop into a desktop: screens, network, USB, often power"
+   ],
+   [
+    "Port replicator",
+    "Mainly copies common ports so you plug in once. A dock usually does more"
+   ],
+   [
+    "Stylus",
+    "A pen for a touch screen or drawing pad. Some need charging"
+   ],
+   [
+    "Headset",
+    "Sound and microphone, by Bluetooth, USB or audio jack"
+   ],
+   [
+    "Speakers",
+    "Louder sound, by Bluetooth, USB or audio jack"
+   ],
+   [
+    "Webcam",
+    "A better camera for calls, usually by USB"
+   ],
+   [
+    "Trackpad",
+    "Moves the pointer with a finger"
+   ],
+   [
+    "Track point",
+    "A small stick in the keyboard that moves the pointer"
+   ],
+   [
+    "Drawing pad",
+    "Turns pen strokes into lines on the screen"
+   ],
+   [
+    "Hotspot",
+    "Shares a phone’s cellular data over Wi-Fi"
+   ],
+   [
+    "Bluetooth",
+    "Short-range wireless for headsets, speakers, mice and keyboards"
+   ],
+   [
+    "NFC",
+    "A tap at a few centimeters: payments, badges and pairing"
+   ]
+  ],
+  "t": [
+   "Tethering can use USB, Bluetooth or Wi-Fi. Over Wi-Fi it’s called a hotspot.",
+   "Hotspots use the phone’s data plan, so watch the limit.",
+   "Stylus not working? Check its battery, its pairing and that it’s made for that screen.",
+   "Makers use the words dock and replicator loosely, so check what the product really does.",
+   "A hotspot drains the phone’s battery faster, so plug the phone in."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A designer has a laptop without a touch screen and wants to sketch by hand. What do you hand over?",
+   "o": [
+    "A drawing pad",
+    "A track point",
+    "A port replicator",
+    "A headset"
+   ],
+   "a": 0,
+   "w": "You draw on the pad, and the lines show up on the laptop’s screen."
+  },
+  {
+   "q": "A laptop has to go online through a phone, but its Wi-Fi is broken. What still works?",
+   "o": [
+    "NFC",
+    "A port replicator",
+    "A drawing pad",
+    "Tethering by USB"
+   ],
+   "a": 3,
+   "w": "Tethering also works over a USB cable, so the laptop doesn’t need Wi-Fi."
+  },
+  {
+   "q": "A phone won’t pay at a terminal when it’s held an arm’s length away. What’s wrong?",
+   "o": [
+    "The stylus is empty",
+    "It’s too far away for NFC",
+    "The hotspot is off",
+    "The dock is missing"
+   ],
+   "a": 1,
+   "w": "With NFC, the two devices nearly have to touch."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Hand out the right gadget.",
+   "p": [
+    [
+     "Two screens, network and power from one plug",
+     "Docking station"
+    ],
+    [
+     "A pen for a tablet",
+     "Stylus"
+    ],
+    [
+     "Calls in a loud office",
+     "Headset"
+    ],
+    [
+     "Move the pointer with a dot between the keys",
+     "Track point"
+    ]
+   ],
+   "w": "Listen to what people need, then pick the gadget."
+  },
+  {
+   "k": "swipe",
+   "q": "A hotspot uses the data plan of the phone that shares it.",
+   "a": true,
+   "w": "The laptop borrows the phone’s internet, so the phone’s plan pays."
+  }
+ ]
+}
