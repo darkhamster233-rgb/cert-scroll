@@ -94,3 +94,19 @@ button,input,select,textarea{font-size:inherit;color:inherit}button{cursor:point
 .lab{align-content:start}.bins .no{opacity:1}.opt:disabled{opacity:.72}.seg button{border-radius:18px}.btn,.opt{box-shadow:var(--sh)}.icons button{background:#0c243399}
 @container app (max-width:640px){.play.lb .ask1{grid-template-columns:1fr}.play.lb .ask1 .tile{display:none}.brief{grid-template-columns:minmax(0,1fr)}#goals{position:relative;min-width:0;display:flex;overflow-x:auto;scrollbar-width:none}#goals li{flex:0 0 74%}}
 .bust.tn{overflow:hidden}
+/* repair bench with dragging */
+.bench.v{position:relative}
+@container app (max-width:640px){.bench.v .tray{display:grid;grid-template-columns:1fr 1fr}.bench.v .tray button{padding-right:8px}.bench.v .trayh p{font-size:16px}}
+.bench.v .tray button,.grab{touch-action:none;cursor:grab}
+.bench.v .tray button>:first-child{width:60px;height:52px}
+.bench .gone{opacity:.25}
+g.gone{opacity:0!important}
+.ghost{position:absolute;z-index:5;pointer-events:none;width:0;height:0}
+.ghost>*{position:absolute;width:132px;height:112px;object-fit:contain;left:-66px;top:-92px;transform:rotate(-5deg) scale(1.06);filter:drop-shadow(0 20px 9px #0007);transition:transform .14s}
+.ghost.over>*{transform:rotate(-90deg) scale(.9);filter:drop-shadow(-8px 0 5px #0006)}
+.can .hl{stroke:#ffc93c;stroke-dasharray:9 8}
+.can.hot .hl{stroke:#fff;stroke-width:8;stroke-dasharray:none;fill:#ffc93c55}
+[data-p=case].can.hot .hl{fill:none}
+@keyframes snapin{0%{transform:translate(-14px,-20px)}60%{transform:translate(2px,2px)}100%{transform:none}}
+.snap .stk{animation:snapin .22s ease-out}
+@media(prefers-reduced-motion:reduce){.snap .stk{animation:none}.ghost>*{transition:none}}
