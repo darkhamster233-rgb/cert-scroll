@@ -8,6 +8,8 @@ const run=(name,a=[])=>new Promise(r=>{const c=spawn(process.execPath,['tools/te
 const both=(o,re,n)=>(o.match(re)||[]).length===n,clean=o=>both(o,/errors:? \[\]/g,2);
 const jobs=[];for(let i=0;i<ids.length;i+=3){const g=ids.slice(i,i+3);jobs.push(['lesson',[g.join()],o=>clean(o)&&both(o,/plays\/len\/w true/g,2*g.length)&&both(o,/right 3\/3/g,2*g.length)&&both(o,/overflow false,false/g,2*g.length)&&o.includes('offline lessons '+made.size)])}
 jobs.push(['sim',['390x844'],o=>o.includes('ALL PASS')],['sim',['1280x800'],o=>o.includes('ALL PASS')],['path',[],o=>o.includes('"bad":[]')&&/errors \[\]\s*$/.test(o)],['both',[],o=>clean(o)&&both(o,/problems \[\]/g,2)]);
+jobs.push(['bench',[],o=>o.includes('ALL GOOD errors []')]);
+jobs.push(['desk',[],o=>o.includes('ALL GOOD errors []')]);
 jobs.push(['usage',[],o=>clean(o)&&both(o,/ALL GOOD/g,2)]);
 jobs.push(['reset',[],o=>o.includes('ALL GOOD errors []')]);
 jobs.push(['drop',[],o=>clean(o)&&both(o,/ALL GOOD/g,2)]);
