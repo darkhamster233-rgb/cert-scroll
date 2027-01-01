@@ -34,6 +34,44 @@
    "type": "news",
    "tag": "HOW MDM WORKS"
   },
+  "why": {
+   "type": "duo",
+   "h": "Why those rules?",
+   "items": [
+    {
+     "t": "The PIN",
+     "icon": "lock",
+     "d": "Keeps strangers out"
+    },
+    {
+     "t": "Encryption",
+     "icon": "@bootkey",
+     "d": "Scrambles the data"
+    }
+   ]
+  },
+  "join": {
+   "type": "steps",
+   "h": "How a phone joins",
+   "items": [
+    {
+     "t": "Install",
+     "d": "The company’s app or profile"
+    },
+    {
+     "t": "Sign in",
+     "d": "With the work account"
+    },
+    {
+     "t": "Read, then agree",
+     "d": "What can the company do?"
+    },
+    {
+     "t": "Company phones",
+     "d": "Often set up in advance"
+    }
+   ]
+  },
   "wipe": {
    "type": "choose",
    "h": "Sam’s own phone is lost. IT should",
@@ -166,6 +204,36 @@
    "icon": "@saas"
   },
   {
+   "s": "why",
+   "x": "Why a PIN? It’s the first thing a stranger would have to get past.",
+   "show": 1
+  },
+  {
+   "s": "why",
+   "x": "And encryption scrambles the data. Without the key, a finder can’t read it.",
+   "show": 2
+  },
+  {
+   "s": "join",
+   "x": "How does a phone join? You install the company’s app, or a settings profile.",
+   "show": 1
+  },
+  {
+   "s": "join",
+   "x": "Then you sign in with your work account, and the rules arrive by themselves.",
+   "show": 2
+  },
+  {
+   "s": "join",
+   "x": "Read what the company can see and do before you agree. It’s your phone, after all.",
+   "show": 3
+  },
+  {
+   "s": "join",
+   "x": "A phone that the company owns is often set up before anybody even opens the box.",
+   "show": 4
+  },
+  {
    "s": "wipe",
    "x": "Back to the taxi. Sam’s own phone is gone. What should IT do?",
    "wait": 2.5
@@ -269,6 +337,10 @@
    [
     "Data cap",
     "The most data a plan includes before extra cost or slow speed"
+   ],
+   [
+    "Enrolling",
+    "Installing the company’s app or profile and signing in, so MDM can manage the phone"
    ]
   ],
   "t": [

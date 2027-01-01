@@ -24,6 +24,22 @@
     }
    ]
   },
+  "usb": {
+   "type": "duo",
+   "h": "One cable, two jobs",
+   "items": [
+    {
+     "t": "Data",
+     "icon": "@scanfly",
+     "d": "Photos, files, a mouse"
+    },
+    {
+     "t": "Power",
+     "icon": "@battery",
+     "d": "Charging"
+    }
+   ]
+  },
   "cards": {
    "type": "swipe",
    "h": "Find the match",
@@ -116,6 +132,24 @@
     }
    ]
   },
+  "watt": {
+   "type": "steps",
+   "h": "Charge a laptop",
+   "items": [
+    {
+     "t": "Watts",
+     "d": "How much power it can give"
+    },
+    {
+     "t": "Too few?",
+     "d": "Slow charging, or none"
+    },
+    {
+     "t": "The cable",
+     "d": "It has a limit, too"
+    }
+   ]
+  },
   "files": {
    "type": "choose",
    "h": "It charges, but no files move",
@@ -169,6 +203,32 @@
     }
    ]
   },
+  "speed": {
+   "type": "case",
+   "h": "How fast is it?",
+   "items": [
+    {
+     "t": "USB 2.0",
+     "icon": "@driveslow",
+     "d": "480 megabits a second"
+    },
+    {
+     "t": "USB 3",
+     "icon": "@ssd",
+     "d": "From 5 gigabits a second"
+    },
+    {
+     "t": "Blue inside?",
+     "icon": "@usb3",
+     "d": "Often USB 3, not always"
+    },
+    {
+     "t": "The slowest wins",
+     "icon": "@usbc",
+     "d": "Port, cable and device"
+    }
+   ]
+  },
   "end": {
    "type": "endlock",
    "items": [
@@ -191,6 +251,21 @@
   {
    "s": "hook",
    "x": "Dot found an old camera full of photos. And a drawer full of cables. Which one fits?"
+  },
+  {
+   "s": "usb",
+   "x": "USB means universal serial bus. The idea: one kind of cable for almost everything.",
+   "show": 1
+  },
+  {
+   "s": "usb",
+   "x": "It has two jobs. It moves data, like photos, and the clicks of your mouse.",
+   "show": 1
+  },
+  {
+   "s": "usb",
+   "x": "And it brings power. That’s how it charges your phone.",
+   "show": 2
   },
   {
    "s": "cards",
@@ -259,6 +334,21 @@
    "x": "It can carry a picture to a monitor, if the port and the cable support it."
   },
   {
+   "s": "watt",
+   "x": "Chargers show a number in watts. That’s how much power they can give.",
+   "show": 1
+  },
+  {
+   "s": "watt",
+   "x": "A phone is happy with a little. On a phone charger, a laptop may not charge at all.",
+   "show": 2
+  },
+  {
+   "s": "watt",
+   "x": "The cable matters, too. Not every USB-C cable can carry enough for a big laptop.",
+   "show": 3
+  },
+  {
    "s": "files",
    "x": "Now a strange one. A cable charges the phone, but no files move. What do you do?",
    "wait": 2.5
@@ -287,6 +377,28 @@
   {
    "s": "trap",
    "x": "Maybe not! USB-C is only the shape. One can be many times slower."
+  },
+  {
+   "s": "speed",
+   "x": "So what makes USB fast? USB 2.0 moves 480 megabits a second. Fine for a mouse.",
+   "show": 1,
+   "say": "So what makes U S B fast? U S B two point oh moves 480 megabits a second. Fine for a mouse."
+  },
+  {
+   "s": "speed",
+   "x": "USB 3 starts at 5 gigabits, or 5,000 megabits. That’s about ten times more.",
+   "show": 2,
+   "say": "U S B 3 starts at 5 gigabits, or five thousand megabits. That’s about ten times more."
+  },
+  {
+   "s": "speed",
+   "x": "A big USB port that’s blue inside is often USB 3. It’s a good hint, but not a rule.",
+   "show": 3
+  },
+  {
+   "s": "speed",
+   "x": "And the slowest part wins. A fast drive on a slow cable is a slow drive.",
+   "show": 4
   },
   {
    "s": "end",
