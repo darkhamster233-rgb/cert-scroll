@@ -1,0 +1,532 @@
+{
+ "id": "core1-1.1-cloning",
+ "exam": 1,
+ "s": "1.1",
+ "title": "Migration and cloning",
+ "scenes": {
+  "hook": {
+   "type": "case",
+   "h": "The four-minute laptop",
+   "items": [
+    {
+     "t": "Max’s laptop",
+     "icon": "@driveslow",
+     "d": "Keep everything, please"
+    }
+   ]
+  },
+  "a": {
+   "type": "swipe",
+   "h": "Three ways to move",
+   "items": [
+    {
+     "t": "Clone",
+     "icon": "@crossplat",
+     "d": "An exact copy, ready to start",
+     "tag": "Twin",
+     "stamp": "KEEP IT ALL"
+    },
+    {
+     "t": "Image",
+     "icon": "@layers",
+     "d": "The whole drive in one file",
+     "tag": "Saves for later",
+     "stamp": "BACKUP"
+    },
+    {
+     "t": "Fresh start",
+     "icon": "@er-box",
+     "d": "New Windows, then your files",
+     "tag": "Tidy",
+     "stamp": "CLEAN"
+    }
+   ]
+  },
+  "b": {
+   "type": "case",
+   "h": "Before you clone",
+   "items": [
+    {
+     "t": "Backup",
+     "icon": "@cloudfiles",
+     "d": "Always first"
+    },
+    {
+     "t": "Size",
+     "icon": "@drivegauge",
+     "d": "Room for it all"
+    },
+    {
+     "t": "Fit",
+     "icon": "@m2",
+     "d": "Right shape and slot"
+    },
+    {
+     "t": "Encryption",
+     "icon": "@bootkey",
+     "d": "Save key, turn off"
+    }
+   ]
+  },
+  "c": {
+   "type": "case",
+   "h": "Moving day",
+   "items": [
+    {
+     "t": "Connect",
+     "icon": "@usb3",
+     "d": "SSD on a USB adapter"
+    },
+    {
+     "t": "Clone",
+     "icon": "@ssd25",
+     "d": "Old drive to new SSD"
+    },
+    {
+     "t": "Swap",
+     "icon": "@screws",
+     "d": "Power off first"
+    },
+    {
+     "t": "Test",
+     "icon": "@er-healthy",
+     "d": "Does it all work?"
+    }
+   ]
+  },
+  "d": {
+   "type": "guess",
+   "h": "It won’t start!",
+   "a": 1,
+   "w": "Put the new SSD first",
+   "items": [
+    {
+     "t": "Bad clone",
+     "icon": "@corrupt"
+    },
+    {
+     "t": "Boot order",
+     "icon": "@bios"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "The SSD works. The old drive?",
+   "a": 1,
+   "items": [
+    {
+     "t": "Erase it right away",
+     "icon": "@h-erase"
+    },
+    {
+     "t": "Keep it for a while",
+     "icon": "@hdd25"
+    },
+    {
+     "t": "Put it in the trash",
+     "icon": "@p-wipe"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Back up first"
+    },
+    {
+     "t": "Clone: old to new"
+    },
+    {
+     "t": "Test, then erase the old one"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Max’s laptop takes four minutes to start. He has a new SSD, and wants to keep it all."
+  },
+  {
+   "s": "hook",
+   "x": "Moving everything to a new drive is called migration. What’s the best way?"
+  },
+  {
+   "s": "a",
+   "x": "Way one: clone it. That copies Windows, programs, settings and files.",
+   "show": 1
+  },
+  {
+   "s": "a",
+   "x": "The new drive starts up just like the old one. There’s nothing to reinstall.",
+   "show": 1
+  },
+  {
+   "s": "a",
+   "x": "Way two: an image. The whole drive is saved as one big file.",
+   "show": 2
+  },
+  {
+   "s": "a",
+   "x": "You can’t start from that file. You put it back on a drive when you need it.",
+   "show": 2
+  },
+  {
+   "s": "a",
+   "x": "Way three: a fresh start. Install Windows, then copy only your files.",
+   "show": 3
+  },
+  {
+   "s": "a",
+   "x": "It’s nice and tidy, but you have to install every program again.",
+   "show": 3
+  },
+  {
+   "s": "b",
+   "x": "Going with the clone? First, back up. If this goes wrong, the files are safe.",
+   "show": 1
+  },
+  {
+   "s": "b",
+   "x": "Check the size. The SSD needs room for everything on the old drive, and some to spare.",
+   "show": 2
+  },
+  {
+   "s": "b",
+   "x": "Check the fit. A flat 2.5-inch drive won’t go into a tiny M.2 slot.",
+   "show": 3,
+   "say": "Check the fit. A flat two and a half inch drive won’t go into a tiny M dot 2 slot."
+  },
+  {
+   "s": "b",
+   "x": "Is BitLocker on? Save the recovery key, then turn it off. Turn it on again after.",
+   "show": 4
+  },
+  {
+   "s": "c",
+   "x": "Now, plug in the SSD with a USB adapter. The laptop can see both drives.",
+   "show": 1
+  },
+  {
+   "s": "c",
+   "x": "Open the cloning software. Copy from the old drive, to the new SSD.",
+   "show": 2
+  },
+  {
+   "s": "c",
+   "x": "Look twice! Whatever was on the new one gets erased.",
+   "show": 2
+  },
+  {
+   "s": "c",
+   "x": "Then shut down, unplug, and disconnect the battery. Now swap the drives.",
+   "show": 3
+  },
+  {
+   "s": "c",
+   "x": "Start it up, and check the programs and the files.",
+   "show": 4
+  },
+  {
+   "s": "d",
+   "x": "Uh-oh, it won’t start. Is it a bad clone, or the boot order?",
+   "wait": 2
+  },
+  {
+   "s": "d",
+   "x": "Check the boot order first, in the UEFI settings. It may still want the old drive."
+  },
+  {
+   "s": "trap",
+   "x": "Fixed! It starts in seconds. So what do you do with the old drive?",
+   "wait": 2
+  },
+  {
+   "s": "trap",
+   "x": "B. Keep it until you’re sure nothing is missing. Then erase it securely."
+  },
+  {
+   "s": "end",
+   "x": "Back up, clone, swap, test. Max kept everything, except the waiting."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Way to move",
+   "What you get"
+  ],
+  "r": [
+   [
+    "Clone",
+    "An exact copy on the new drive. Nothing to reinstall"
+   ],
+   [
+    "Image",
+    "The whole drive saved as one file, to put on a drive later"
+   ],
+   [
+    "Fresh start",
+    "New Windows. Copy your files, and install your programs again"
+   ]
+  ],
+  "t": [
+   "Migration means moving everything to a new drive or device.",
+   "Before you clone: back up, then check the size, the fit and the encryption.",
+   "The SSD can be smaller than the old drive, if everything on it fits. Some cloning tools are stricter.",
+   "BitLocker on? Save the recovery key and turn it off before cloning. It can take hours. Turn it on again on the new SSD.",
+   "M.2 comes in SATA and NVMe types. Check which one the laptop takes.",
+   "Cloning erases whatever was on the new drive. Check which one is which.",
+   "Won’t start? Check the boot order.",
+   "Keep the old drive until everything works. Then erase it securely."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You’re moving a laptop to an SSD, and the owner doesn’t want to reinstall anything. What do you do?",
+   "o": [
+    "Copy only the Documents folder",
+    "Install Windows fresh",
+    "Clone the old drive",
+    "Buy more RAM"
+   ],
+   "a": 2,
+   "w": "A clone copies Windows, programs, settings and files."
+  },
+  {
+   "q": "You’re about to click Start in the cloning software. What do you check one more time?",
+   "o": [
+    "Which drive is the old one, and which is new",
+    "The screen brightness",
+    "The laptop’s color",
+    "The Wi-Fi password"
+   ],
+   "a": 0,
+   "w": "Whatever is on the new drive gets erased. Mix them up, and you lose the files."
+  },
+  {
+   "q": "The clone is done and the SSD is in, but the laptop won’t start from it. What do you check first?",
+   "o": [
+    "The speakers",
+    "The USB adapter",
+    "The keyboard",
+    "The boot order"
+   ],
+   "a": 3,
+   "w": "The laptop may still be looking for the old drive."
+  }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "Put moving day in order.",
+   "i": [
+    "Back up the files",
+    "Connect the SSD with a USB adapter",
+    "Clone the old drive to the SSD",
+    "Swap the drives",
+    "Check that everything works"
+   ],
+   "w": "Back up, clone, swap, test."
+  },
+  {
+   "k": "match",
+   "q": "Which way to move is it?",
+   "p": [
+    [
+     "An exact copy that’s ready to start",
+     "Clone"
+    ],
+    [
+     "The whole drive in one big file",
+     "Image"
+    ],
+    [
+     "New Windows, then your files",
+     "Fresh start"
+    ]
+   ],
+   "w": "Only a fresh start makes you install your programs again."
+  }
+ ],
+ "long": true,
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Clone, image or fresh start?",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "New drive, old laptop. There are three ways to move in.",
+    "scene": {
+     "type": "case",
+     "h": "Which way?",
+     "items": [
+      {
+       "t": "New SSD",
+       "icon": "@ssd25",
+       "d": "How do you move in?"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Want it all, just faster? Clone it.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Clone: an exact copy"
+      },
+      {
+       "t": "Image: one big file"
+      },
+      {
+       "t": "Fresh start: tidy, more work"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Which way to move is it?",
+     "p": [
+      [
+       "Nothing to reinstall",
+       "Clone"
+      ],
+      [
+       "One big file for later",
+       "Image"
+      ],
+      [
+       "Install every program again",
+       "Fresh start"
+      ]
+     ],
+     "w": "Want it all, just faster? Clone it."
+    },
+    {
+     "k": "swipe",
+     "q": "You can start a PC straight from an image file.",
+     "a": false,
+     "w": "You put the image back on a drive first."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Check these before you clone",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "Don’t click Clone yet. Four checks can save your files.",
+    "scene": {
+     "type": "case",
+     "h": "Wait!",
+     "items": [
+      {
+       "t": "Not so fast",
+       "icon": "@k-sticky",
+       "d": "Four checks first"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Backup, size, fit, encryption. Now you can click Clone.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Back up first"
+      },
+      {
+       "t": "Size and fit"
+      },
+      {
+       "t": "Save the key, BitLocker off"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "A 2.5-inch drive fits into an M.2 slot.",
+     "a": false,
+     "w": "They have different shapes. Check the fit before you buy."
+    },
+    {
+     "k": "fill",
+     "q": "Before you clone, save the BitLocker [recovery key], then turn BitLocker [off].",
+     "d": [
+      "screws",
+      "sideways"
+     ],
+     "w": "Many cloning tools can’t copy a drive while BitLocker is on."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "The clone won’t start",
+   "use": [
+    "d",
+    "trap"
+   ],
+   "hook": {
+    "x": "The clone finished. The new SSD is in. And the laptop won’t start.",
+    "scene": {
+     "type": "case",
+     "h": "Dead on arrival?",
+     "items": [
+      {
+       "t": "New SSD",
+       "icon": "@er-stuck",
+       "d": "It was fine a minute ago"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Boot order first. And hang on to that old drive for a while.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Check the boot order"
+      },
+      {
+       "t": "Keep the old drive"
+      },
+      {
+       "t": "Erase it when you’re sure"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "If the new SSD won’t start, check the boot order first.",
+     "a": true,
+     "w": "The laptop may still be looking for the old drive."
+    },
+    {
+     "k": "fill",
+     "q": "Keep the [old drive] until you’re sure nothing is missing. Then [erase] it securely.",
+     "d": [
+      "USB adapter",
+      "clone"
+     ],
+     "w": "It’s your safety net while you test."
+    }
+   ]
+  }
+ ]
+}
