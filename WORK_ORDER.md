@@ -74,6 +74,7 @@ For each batch of about four:
 - Add new app files to the list in `sw.js`, or they won't work offline. Add them to `dist.sh` too.
 - Phones keep every video they have played. If you replace a video that was already live, raise `cs-video-N` in both `sw.js` and `game.js` (same number), or friends keep seeing the old one. Do it once per push.
 - `RESET` in `game.js` starts everyone over when it goes up. Only the owner decides that.
+- Play every hands-on lab or ticket from start to finish in the real app, by touch at phone size, before you push it. `tools/tests/bench.cjs` has to pass, but it doesn't replace looking.
 
 ## Working rules
 - One finished example before a set.
