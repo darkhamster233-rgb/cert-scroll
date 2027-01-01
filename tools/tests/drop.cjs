@@ -16,6 +16,10 @@ const put=async id=>{await E(id=>{start('mix');force=BY[id];items=[];feed.textCo
 const one=await E(()=>DECKS[1].find(c=>c.k==='fill'&&/Mini-USB/.test(c.q)).id),two=await E(()=>DECKS[1].find(c=>c.k==='fill'&&/3\.5/.test(c.q)&&/2\.5/.test(c.q)).id);
 await put(one);let a=await mid('.card .dpool .dchip:text-is("Mini-USB")'),g=await mid('.card .dgap');await p.screenshot({path:'.build/drop-'+n+'-1.png'});await touch(...a,...g);t(await E(()=>items[cur].res===1),'touch drag right');t(await p.locator('.card .dgap .dchip.ok').count()===1,'right word green');await p.screenshot({path:'.build/drop-'+n+'-2.png'});
 await put(two);for(const x of['3.5','2.5'])await p.locator('.card').first().locator('.dpool .dchip',{hasText:new RegExp('^'+x.replace('.','\\.')+'$')}).click();t(await E(()=>items[cur].res===2),'tap wrong');t(await p.locator('.card .dfix').count()===2,'shows the right words');await p.screenshot({path:'.build/drop-'+n+'-3.png'});
+// a swipe that starts on a word turns the page: always once it's answered, and before that when it's quick and not aimed at a gap
+{const turn=async(x,m)=>{const[u,v]=await mid(x);await touch(u,v,u,Math.max(8,v-h*.75),10);for(let i=0;i<20&&await E(()=>cur)!==1;i++)await p.waitForTimeout(100);t(await E(()=>cur)===1,m)};await turn('.card .dchip:disabled','swipe on an answered word');
+await put(one);await turn('.card .dpool .dchip','flick on a word');t(await E(()=>!items[0].res&&!items[0].el.querySelector('.dgap .dchip')),'the flick moved the word')}
+t(await E(()=>{start('vids');const b=[...feed.querySelectorAll('.tags button')];return b.length&&b.every(b=>b.getBoundingClientRect().height>=40)}),'small tags');
 // take a word out again, and drop one outside
 await put(two);await p.locator('.card').first().locator('.dpool .dchip').first().click();await p.locator('.card').first().locator('.dgap .dchip').click();t(await p.locator('.card').first().locator('.dgap .dchip').count()===0,'taken out');a=await mid('.card .dpool .dchip');await touch(...a,a[0]+5,h-90);t(await E(()=>!items[cur].res&&!feed.querySelector('.dgap .dchip')&&tab==='mix'),'dropped outside');
 // swiping

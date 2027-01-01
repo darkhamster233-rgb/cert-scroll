@@ -14,15 +14,16 @@ function judge(parts,ans,v){const ok=v.map((x,i)=>ans[i].some(a=>low(a)===low(x)
     if(j>i){const left=[];for(let k=i;k<=j;k++)left.push(k);for(let k=i;k<=j;k++){const h=left.findIndex(m=>ans[m].some(a=>low(a)===low(v[k])));ok[k]=h>=0;if(h>=0)left.splice(h,1)}}i=j+1}
   return ok}
 // q: the heading that gets the sentence. host: where the words go. change(values or null) runs after every move
-function make({q,host,parts,ans,words,change,tap}){
+// flick(1 or -1): a quick swipe up or down that started on a word and didn't end at a gap. The feed turns the page with it
+function make({q,host,parts,ans,words,change,tap,flick}){
   const gaps=[],pool=document.createElement('div'),chips=words.map((w,i)=>{const b=document.createElement('button');b.type='button';b.className='dchip';b.textContent=w;b.dataset.w=i;return b});let locked=false,skip=0;
   pool.className='dpool';pool.append(...chips);q.textContent='';parts.forEach((t,i)=>{if(i){const g=document.createElement('span');g.className='dgap';g.dataset.g=i-1;gaps.push(g);q.append(g)}q.append(t)});host.append(pool);
   const at=g=>g.querySelector('.dchip'),vals=()=>gaps.map(g=>at(g)?.textContent??null);
   const tell=()=>{gaps.forEach((g,i)=>{const c=at(g);if(c)c.setAttribute('aria-label',c.textContent+', in gap '+(i+1)+'. Tap to take it out');});chips.forEach(c=>{if(c.parentNode===pool)c.removeAttribute('aria-label')});const v=vals();change(v.every(x=>x!==null)?v:null)};
   const put=(c,g)=>{const from=c.parentNode,old=g&&at(g);if(g===from)return;if(g){if(old&&old!==c)(from.classList.contains('dgap')?from:pool).append(old);g.append(c)}else pool.append(c);tap?.();tell()};
   chips.forEach(c=>{let s=null,over=null;
-    const end=e=>{if(!s)return;const moved=s.moved;s=null;c.classList.remove('dheld');c.style.transform='';over?.classList.remove('dover');if(moved){skip=Date.now();if(e.type==='pointerup')put(c,over)}over=null};
-    c.onpointerdown=e=>{if(locked||e.button)return;s={x:e.clientX,y:e.clientY,moved:false}};
+    const end=e=>{if(!s)return;const moved=s.moved,x=e.clientX-s.x,y=e.clientY-s.y,fast=e.type==='pointerup'&&e.pointerType!=='mouse'&&!over&&Date.now()-s.t<450&&Math.abs(y)>70&&Math.abs(y)>1.5*Math.abs(x);s=null;c.classList.remove('dheld');c.style.transform='';over?.classList.remove('dover');if(moved){skip=Date.now();if(fast&&flick)flick(y<0?1:-1);else if(e.type==='pointerup')put(c,over)}over=null};
+    c.onpointerdown=e=>{if(locked||e.button)return;s={x:e.clientX,y:e.clientY,t:Date.now(),moved:false}};
     c.onpointermove=e=>{if(!s||locked)return;const x=e.clientX-s.x,y=e.clientY-s.y;if(!s.moved){if(Math.hypot(x,y)<7)return;s.moved=true;c.classList.add('dheld');try{c.setPointerCapture(e.pointerId)}catch{}}
       c.style.transform=`translate(${x}px,${y}px) rotate(-3deg)`;let best=null,d=70;for(const g of gaps){const r=g.getBoundingClientRect(),h=Math.hypot(Math.max(r.left-e.clientX,0,e.clientX-r.right),Math.max(r.top-e.clientY,0,e.clientY-r.bottom));if(h<d){d=h;best=g}}if(best!==over){over?.classList.remove('dover');over=best;over?.classList.add('dover')}};
     c.onpointerup=end;c.onpointercancel=end;c.ondragstart=()=>false;
