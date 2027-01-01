@@ -12,12 +12,16 @@
 1.3-connect | Getting a phone online | turning wireless and cellular data on and off; 3G, 4G and 5G; Wi-Fi; hotspot; SIM and eSIM; Bluetooth: turn on, enable pairing, find the device, enter the PIN, test; GPS and cellular location
 1.3-mdm | Work phones and syncing | MDM; corporate and BYOD setup; policy enforcement; corporate apps; mail, calendar, contacts and cloud sync; data caps
 == 1.2 | Networking | 23
+2.1-words | Network words, from zero | network; LAN; internet; client; server; packet; IP address; port number; protocol; encrypted
 2.1-ports | Ports worth knowing | SSH 22; Telnet 23; SMTP 25; DNS 53; DHCP 67 and 68; HTTP 80; POP3 110; IMAP 143; LDAP 389; HTTPS 443; RDP 3389
 2.1-tcpudp | TCP or UDP? | TCP vs UDP; FTP 20 and 21; NetBIOS (NetBT) 137 to 139; SMB (CIFS) 445
+2.2-words | Wi-Fi words on the box | radio waves; band and GHz; range; channel; interference; Mbps; standard; access point; SSID
 2.2-wireless | Wi-Fi bands and short-range wireless | 2.4, 5 and 6 GHz; Bluetooth; NFC; RFID
 2.2-standards | Wi-Fi generations and channels | 802.11a, b, g, n, ac, ax and be; channel width; channel choice; regional rules
+2.3-words | Ten server words | service; host; traffic; database; log; authentication; authorization; gateway; legacy; embedded
 2.3-services | Who does what on a network | DNS; DHCP; file and print; AAA; syslog; proxy; load balancer; legacy and embedded systems; SCADA
 2.3-servers | Mail, web, data and time | mail server; web server; database server; NTP; spam gateway; UTM; IoT devices
+2.4-words | Names, mail and tunnels: the words | domain name; DNS; record; spam; spoofing; digital signature; DHCP; lease; virtual; tunnel
 2.4-dns | DNS records | A; AAAA; CNAME; MX; TXT
 2.4-spam | Stopping fake email | SPF; DKIM; DMARC
 2.4-dhcp | How a device gets its address | DORA; leases; reservations; scope; exclusions

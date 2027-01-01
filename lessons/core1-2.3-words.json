@@ -1,0 +1,458 @@
+{
+ "id": "core1-2.3-words",
+ "exam": 1,
+ "s": "2.3",
+ "title": "Ten server words",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Ten server words",
+   "items": [
+    {
+     "t": "Files",
+     "icon": "@srvdata"
+    },
+    {
+     "t": "Websites",
+     "icon": "@srvweb"
+    }
+   ]
+  },
+  "ten": {
+   "type": "hook",
+   "h": "10. Service",
+   "items": [
+    {
+     "t": "Printing",
+     "icon": "@printserver"
+    },
+    {
+     "t": "Email",
+     "icon": "@srvmail"
+    }
+   ]
+  },
+  "a": {
+   "type": "count",
+   "items": [
+    {
+     "n": "9",
+     "t": "Host",
+     "icon": "@laptop",
+     "d": "A device with an address"
+    },
+    {
+     "n": "8",
+     "t": "Traffic",
+     "icon": "@fast",
+     "d": "Data on the move"
+    }
+   ]
+  },
+  "b": {
+   "type": "count",
+   "items": [
+    {
+     "n": "7",
+     "t": "Database",
+     "icon": "@d-inventory",
+     "d": "Neat tables of facts"
+    },
+    {
+     "n": "6",
+     "t": "Log",
+     "icon": "log",
+     "d": "A diary of what happened"
+    },
+    {
+     "n": "5",
+     "t": "Authentication",
+     "icon": "@facescan",
+     "d": "Who are you?"
+    },
+    {
+     "n": "4",
+     "t": "Authorization",
+     "icon": "@r-allow",
+     "d": "What may you do?"
+    }
+   ]
+  },
+  "c": {
+   "type": "count",
+   "items": [
+    {
+     "n": "3",
+     "t": "Gateway",
+     "icon": "@metalgate",
+     "d": "The way out"
+    },
+    {
+     "n": "2",
+     "t": "Legacy",
+     "icon": "@oldpc",
+     "d": "Old, but still needed"
+    },
+    {
+     "n": "1",
+     "t": "Embedded",
+     "icon": "@iot",
+     "d": "A computer inside a thing"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "You sign in, but can’t open payroll",
+   "a": 1,
+   "items": [
+    {
+     "t": "Authentication failed",
+     "icon": "@facescan"
+    },
+    {
+     "t": "You’re not authorized",
+     "icon": "@r-password"
+    },
+    {
+     "t": "The database is gone",
+     "icon": "@drivegone"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Authentication: who are you?",
+     "icon": "@facescan"
+    },
+    {
+     "t": "Authorization: what may you do?",
+     "icon": "@r-allow"
+    },
+    {
+     "t": "Log: what happened?",
+     "icon": "log"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Ten words that server people use all day. Two of them sound almost the same."
+  },
+  {
+   "s": "ten",
+   "x": "Ten. Service: a job that runs in the background, like printing or email."
+  },
+  {
+   "s": "a",
+   "x": "Nine. Host: any device on a network that has an address. Even your phone."
+  },
+  {
+   "s": "a",
+   "x": "Eight. Traffic: the data that moves through a network. Like cars on a road."
+  },
+  {
+   "s": "b",
+   "x": "Seven. Database: facts in neat tables, so a program can find them fast."
+  },
+  {
+   "s": "b",
+   "x": "Six. Log: a diary the computer keeps. It writes down what happened, and when."
+  },
+  {
+   "s": "b",
+   "x": "Five. Authentication: proving who you are. A password does that, or your face."
+  },
+  {
+   "s": "b",
+   "x": "Four. Authorization: what you may do, once the system knows who you are."
+  },
+  {
+   "s": "c",
+   "x": "Three. Gateway: the way out of your network. Traffic for the internet goes through it."
+  },
+  {
+   "s": "c",
+   "x": "Two. Legacy: an old system that people still need. Nobody dares to turn it off."
+  },
+  {
+   "s": "c",
+   "x": "One. Embedded: a small computer inside a thing, like an elevator or a washing machine."
+  },
+  {
+   "s": "trap",
+   "x": "Your password works. But the payroll folder says: access denied. What is that?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "You’re not authorized. It knows who you are, but you may not open that folder."
+  },
+  {
+   "s": "end",
+   "x": "First who you are, then what you may do. Now the servers can come."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Service",
+    "A job that runs in the background"
+   ],
+   [
+    "Host",
+    "Any device on a network with an address"
+   ],
+   [
+    "Traffic",
+    "Data moving through a network"
+   ],
+   [
+    "Database",
+    "Facts kept in tables"
+   ],
+   [
+    "Log",
+    "A record of what happened, with times"
+   ],
+   [
+    "Authentication",
+    "Proving who you are"
+   ],
+   [
+    "Authorization",
+    "What you’re allowed to do"
+   ],
+   [
+    "Gateway",
+    "The way from one network to another"
+   ],
+   [
+    "Legacy system",
+    "Old, but still in use"
+   ],
+   [
+    "Embedded system",
+    "A small computer inside a machine"
+   ]
+  ],
+  "t": [
+   "Memory trick: authentication comes first, because it has to know you before it lets you do things.",
+   "One server can run many services at the same time.",
+   "A server is a role. Even an old laptop can be one."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Which word means proving who you are?",
+   "o": [
+    "Authorization",
+    "Authentication",
+    "Database",
+    "Traffic"
+   ],
+   "a": 1,
+   "w": "A password or your face can do that."
+  },
+  {
+   "q": "Where do you look to see what happened on a server last night?",
+   "o": [
+    "In the log",
+    "In the gateway",
+    "In the database",
+    "On the monitor cable"
+   ],
+   "a": 0,
+   "w": "It’s like a diary, with times."
+  },
+  {
+   "q": "What’s a legacy system?",
+   "o": [
+    "A new phone",
+    "A fast network",
+    "An old system that’s still needed",
+    "A kind of password"
+   ],
+   "a": 2,
+   "w": "Nobody dares to turn it off."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the word to its meaning.",
+   "p": [
+    [
+     "Log",
+     "A diary"
+    ],
+    [
+     "Database",
+     "Facts in tables"
+    ],
+    [
+     "Legacy",
+     "Old, but needed"
+    ],
+    [
+     "Embedded",
+     "A computer inside a thing"
+    ]
+   ],
+   "w": "Four words you’ll hear at every help desk."
+  },
+  {
+   "k": "fill",
+   "q": "[Authentication] is who you are. [Authorization] is what you may do.",
+   "d": [
+    "Traffic",
+    "A log"
+   ],
+   "w": "First it knows you, then it decides what you may do."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Two words everyone mixes up",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "Authentication, authorization. They sound the same. They’re not.",
+    "scene": {
+     "type": "hook",
+     "h": "Same thing?",
+     "items": [
+      {
+       "t": "Who?",
+       "icon": "@facescan"
+      },
+      {
+       "t": "May I?",
+       "icon": "@r-allow"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Who are you? And what may you do? That’s the whole difference.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Authentication: who?"
+      },
+      {
+       "t": "Authorization: may I?"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "Authorization means proving who you are.",
+     "a": false,
+     "w": "That’s authentication. Authorization is what you may do."
+    },
+    {
+     "k": "match",
+     "q": "Match the word to the question.",
+     "p": [
+      [
+       "Authentication",
+       "Who are you?"
+      ],
+      [
+       "Authorization",
+       "What may you do?"
+      ],
+      [
+       "Log",
+       "What happened?"
+      ]
+     ],
+     "w": "Three words, three questions."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "There’s a computer in your washing machine",
+   "use": [
+    "c"
+   ],
+   "hook": {
+    "x": "There’s a computer in the elevator, and maybe in your washing machine.",
+    "scene": {
+     "type": "hook",
+     "h": "Is it a computer?",
+     "items": [
+      {
+       "t": "Elevator",
+       "icon": "@iot"
+      },
+      {
+       "t": "Old PC",
+       "icon": "@oldpc"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "The way out, the old one, and the hidden one.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Gateway: the way out"
+      },
+      {
+       "t": "Legacy: old"
+      },
+      {
+       "t": "Embedded: inside a thing"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "An elevator can have an embedded computer inside.",
+     "a": true,
+     "w": "It does one job, all day."
+    },
+    {
+     "k": "match",
+     "q": "Match the word to its meaning.",
+     "p": [
+      [
+       "Gateway",
+       "The way out"
+      ],
+      [
+       "Legacy",
+       "Old, but needed"
+      ],
+      [
+       "Embedded",
+       "Inside a thing"
+      ]
+     ],
+     "w": "Three words from one short."
+    }
+   ]
+  }
+ ]
+}

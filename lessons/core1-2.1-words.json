@@ -1,0 +1,643 @@
+{
+ "id": "core1-2.1-words",
+ "exam": 1,
+ "s": "2.1",
+ "title": "Network words, from zero",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "story"
+  },
+  "a": {
+   "type": "story"
+  },
+  "b": {
+   "type": "story"
+  },
+  "c": {
+   "type": "story"
+  },
+  "d": {
+   "type": "story"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Right server, wrong program",
+   "a": 2,
+   "items": [
+    {
+     "t": "The IP address",
+     "icon": "@dnsstreet"
+    },
+    {
+     "t": "The cable",
+     "icon": "@rj45"
+    },
+    {
+     "t": "The port number",
+     "icon": "@doorkey"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Client asks, server answers"
+    },
+    {
+     "t": "IP address: the building"
+    },
+    {
+     "t": "Port: the door"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "A web page crosses the world in less than a second. It works a lot like the mail.",
+   "shots": [
+    {
+     "bg": "bgmailroom",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "pip-parcel",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Like the mail"
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "A network is two or more devices, connected so they can share things.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "switchbox",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Network"
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "Yours at home or at work is a LAN, a local area network. Local means close by.",
+   "say": "Yours at home or at work is a lan, a local area network. Local means close by.",
+   "shots": [
+    {
+     "bg": "bgden",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "routerbox",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "LAN: close by"
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "The internet is many, many networks, all linked together.",
+   "shots": [
+    {
+     "bg": "bgstreet",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "community",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Internet: linked networks"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "Two roles. The client is the one that asks, like your laptop or phone.",
+   "shots": [
+    {
+     "bg": "bgcafe",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "laptop",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Client: asks"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "The server is the one that answers. It’s a computer that’s ready to help others.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "srvweb",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Server: answers"
+    }
+   ]
+  },
+  {
+   "s": "c",
+   "x": "Data doesn’t travel in one piece. It’s cut into packets, like small parcels.",
+   "shots": [
+    {
+     "bg": "bgmailroom",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "pip-parcel",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Packet: a small piece"
+    }
+   ]
+  },
+  {
+   "s": "c",
+   "x": "Every packet carries two addresses: where it’s from, and where it’s going.",
+   "shots": [
+    {
+     "bg": "bgmailroom",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "mail",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "From and to"
+    }
+   ]
+  },
+  {
+   "s": "c",
+   "x": "That’s the IP address. It works like the street address on a parcel.",
+   "say": "That’s the I P address. It works like the street address on a parcel.",
+   "shots": [
+    {
+     "bg": "bgstreet",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "dnshouse",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "IP address: the building"
+    }
+   ]
+  },
+  {
+   "s": "c",
+   "x": "The port number is the door. It picks the program. Secure web pages use door 443.",
+   "say": "The port number is the door. It picks the program. Secure web pages use door four forty-three.",
+   "shots": [
+    {
+     "bg": "bgdoors",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "doorkey",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Port: the door"
+    }
+   ]
+  },
+  {
+   "s": "c",
+   "x": "You can’t touch this port. The one for your cable just has the same name.",
+   "shots": [
+    {
+     "bg": "bgdoors",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "usbc",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Not this port"
+    }
+   ]
+  },
+  {
+   "s": "d",
+   "x": "A protocol is a set of rules, like a shared language. The P in IP stands for it.",
+   "say": "A protocol is a set of rules, like a shared language. The P in I P stands for it.",
+   "shots": [
+    {
+     "bg": "bgmeeting",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "d-handshake",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Protocol: the rules"
+    }
+   ]
+  },
+  {
+   "s": "d",
+   "x": "Encrypted means scrambled. People on the way can’t read it.",
+   "shots": [
+    {
+     "bg": "bgmailroom",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "p-encrypt",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "Encrypted: scrambled"
+    }
+   ]
+  },
+  {
+   "s": "trap",
+   "x": "A packet reaches the right server, but the wrong program. Which part was wrong?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "The port number. Right building, wrong door!"
+  },
+  {
+   "s": "end",
+   "x": "Client, server, packet, address, door. Now you can read the next lesson like a pro."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Word",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Network",
+    "Two or more connected devices that share things"
+   ],
+   [
+    "LAN",
+    "Local area network: one home, office or building"
+   ],
+   [
+    "Internet",
+    "Many networks, linked together"
+   ],
+   [
+    "Client",
+    "The device or program that asks"
+   ],
+   [
+    "Server",
+    "The computer or program that answers"
+   ],
+   [
+    "Packet",
+    "A small piece of data with addresses on it"
+   ],
+   [
+    "IP address",
+    "Internet Protocol address. Where a device is on the network"
+   ],
+   [
+    "Port number",
+    "Which program or service gets the packet"
+   ],
+   [
+    "Protocol",
+    "Rules both sides follow"
+   ],
+   [
+    "Encrypted",
+    "Scrambled, so others can’t read it"
+   ],
+   [
+    "Firewall",
+    "Decides which traffic may pass, often by port"
+   ]
+  ],
+  "t": [
+   "One computer can be a client and a server at the same time.",
+   "“Port” has two meanings: the opening for a cable, and the number in this lesson.",
+   "In the next lessons, most protocols come with a port number to remember."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Your laptop asks for a web page. What is your laptop here?",
+   "o": [
+    "The server",
+    "The packet",
+    "The client",
+    "The protocol"
+   ],
+   "a": 2,
+   "w": "The client asks, and the server answers."
+  },
+  {
+   "q": "What picks the right program on a server?",
+   "o": [
+    "The port number",
+    "The cable",
+    "The screen",
+    "The LAN"
+   ],
+   "a": 0,
+   "w": "The address finds the building. The port finds the door."
+  },
+  {
+   "q": "What’s a protocol?",
+   "o": [
+    "A kind of cable",
+    "A fast computer",
+    "A home network",
+    "A set of rules both sides follow"
+   ],
+   "a": 3,
+   "w": "It’s like speaking the same language."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the word to the mail.",
+   "p": [
+    [
+     "Packet",
+     "A parcel"
+    ],
+    [
+     "IP address",
+     "The street address"
+    ],
+    [
+     "Port number",
+     "The door"
+    ],
+    [
+     "Protocol",
+     "The rules"
+    ]
+   ],
+   "w": "A network works a lot like the post office."
+  },
+  {
+   "k": "swipe",
+   "q": "Data travels across a network in one big piece.",
+   "a": false,
+   "w": "It’s cut into small packets."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Packets, addresses and doors",
+   "use": [
+    "c"
+   ],
+   "hook": {
+    "x": "How does a web page find your laptop, out of billions of devices?",
+    "shots": [
+     {
+      "bg": "bgmailroom",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "who": [
+       {
+        "p": "pip-shrug",
+        "x": 540,
+        "y": 1330,
+        "h": 620,
+        "in": "pop"
+       }
+      ],
+      "tag": "How does it find me?"
+     }
+    ],
+    "scene": {
+     "type": "story"
+    }
+   },
+   "end": {
+    "x": "Cut into packets, sent to an address, delivered to a door.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Packet: a small piece"
+      },
+      {
+       "t": "IP address: the building"
+      },
+      {
+       "t": "Port: the door"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the word to the mail.",
+     "p": [
+      [
+       "Packet",
+       "A parcel"
+      ],
+      [
+       "IP address",
+       "The street address"
+      ],
+      [
+       "Port number",
+       "The door"
+      ]
+     ],
+     "w": "Three words, one delivery."
+    },
+    {
+     "k": "swipe",
+     "q": "A port number is the same as the hole for a USB cable.",
+     "a": false,
+     "w": "It’s a number that picks the program."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Who asks, who answers?",
+   "use": [
+    "a",
+    "b"
+   ],
+   "hook": {
+    "x": "Every time you open a website, somebody asks, and somebody answers.",
+    "shots": [
+     {
+      "bg": "bgcafe",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "who": [
+       {
+        "p": "pip-wave",
+        "x": 540,
+        "y": 1330,
+        "h": 620,
+        "in": "pop"
+       }
+      ],
+      "tag": "Ask and answer"
+     }
+    ],
+    "scene": {
+     "type": "story"
+    }
+   },
+   "end": {
+    "x": "You’re the client. The website lives on a server.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "LAN: close by"
+      },
+      {
+       "t": "Client: asks"
+      },
+      {
+       "t": "Server: answers"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "The [client] asks, and the [server] answers.",
+     "d": [
+      "cable",
+      "screen"
+     ],
+     "w": "Your laptop is usually the client."
+    },
+    {
+     "k": "swipe",
+     "q": "LAN stands for local area network.",
+     "a": true,
+     "w": "Local means close by, like one home or office."
+    }
+   ]
+  }
+ ]
+}

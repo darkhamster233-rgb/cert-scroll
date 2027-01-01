@@ -10,9 +10,13 @@ core1-1.2-accessories: Docking station, Port replicator, Tethering, Stylus, NFC
 core1-1.3-words: NFC, Bluetooth, Carrier, SIM, Hotspot
 core1-1.3-connect: SIM, eSIM, 5G, GPS, Bluetooth
 core1-1.3-mdm: MDM, BYOD, Sync, Data cap
+core1-2.1-words: Client, Server, Packet, IP address, Protocol
 core1-2.1-ports: Port, SSH, DNS, HTTPS, RDP
+core1-2.2-words: Wi-Fi band, Channel, Interference, SSID, Mbps
 core1-2.2-wireless: 2.4 GHz, 5 GHz, 6 GHz, NFC, RFID
+core1-2.3-words: Service, Log, Authentication, Authorization, Legacy system
 core1-2.3-services: AAA, Syslog, Proxy, Load balancer, SCADA
+core1-2.4-words: Domain name, DNS, Spam, Lease, Tunnel
 core1-2.4-dhcp: DHCP, Lease, IP address, Reservation
 core1-2.5-devices: Switch, Router, Access point, PoE, ONT
 core1-2.6-addresses: Private IP, Public IP, APIPA, Loopback, Subnet mask
@@ -334,7 +338,7 @@ UDP | User Datagram Protocol. Sends without checking. Fast, so it’s good for c
 FTP | File Transfer Protocol. Moves files on TCP ports 20 and 21. It isn’t encrypted.
 NetBIOS | An old Windows way to find names and share files on a local network. Ports 137 to 139.
 802.11ax | Wi-Fi 6. Works well in crowded places, with a top speed of 9.6 Gbps on paper.
-Channel | A slice of a Wi-Fi band. Networks nearby should use channels that don’t overlap.
+Channel | A lane inside a Wi-Fi band. Networks nearby should use lanes that don’t overlap.
 Channel width | How much of the band one channel uses. Wider is faster, but clashes more.
 Wi-Fi 6E | Wi-Fi 6 with the extra 6 GHz band, which has more room and fewer old devices.
 NTP | Network Time Protocol. Keeps the clocks on a network in step. UDP port 123.
@@ -682,3 +686,16 @@ Input device | Sends information into a computer: a keyboard, mouse or microphon
 Output device | Brings information out to you: a screen, speakers or printer.
 Carrier | The phone company that sells you mobile service.
 Hotspot | Shares a phone’s internet with other devices, like a small router.
+Client | The device or program that asks for something, like your laptop asking for a web page.
+Server | A computer or program that answers other computers, like the one a website lives on.
+Packet | A small piece of data with an address on it. Files and pages travel as many packets.
+Protocol | A set of rules both sides follow, so they understand each other.
+Wi-Fi band | The group of radio waves Wi-Fi uses: 2.4, 5 or 6 GHz. Low reaches far, high is fast.
+Mbps | Megabits per second: how much data gets through each second.
+Log | A diary a computer keeps: what happened, and when.
+Authentication | Proving who you are, with a password, a code or your face.
+Authorization | What you’re allowed to do, once the system knows who you are.
+Legacy system | An old system that’s still in use, because people need it.
+Domain name | A website’s name for people, like example.com.
+Spam | Email you never asked for.
+Tunnel | A private, encrypted path through another network, like the internet.
