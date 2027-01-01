@@ -1,0 +1,360 @@
+{
+ "id": "core2-3.4-pcsec",
+ "exam": 2,
+ "s": "3.4",
+ "title": "Is this PC infected?",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "news"
+  },
+  "a": {
+   "type": "news"
+  },
+  "b": {
+   "type": "news"
+  },
+  "c": {
+   "type": "news"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Files end in .locked!",
+   "a": 0,
+   "items": [
+    {
+     "t": "Unplug the network",
+     "icon": "@stripoff"
+    },
+    {
+     "t": "Pay, fast",
+     "icon": "@max-bill"
+    },
+    {
+     "t": "Restart ten times",
+     "icon": "@max-panic"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Strange files? Unplug"
+    },
+    {
+     "t": "Loud alert? Check the real antivirus"
+    },
+    {
+     "t": "Updates fail? Be suspicious"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Breaking news! The PCs at Max’s office act strange. Are they infected?",
+   "v": "bm_george",
+   "head": "Strange PCs at Max’s office",
+   "icon": "@siren"
+  },
+  {
+   "s": "a",
+   "x": "Our first report: a big red alert says, call this number now!",
+   "v": "bm_george",
+   "head": "“Call now!” says red alert",
+   "icon": "warn"
+  },
+  {
+   "s": "a",
+   "x": "It’s fake. A real antivirus never asks you to call. Open the real one, and check.",
+   "v": "bm_george",
+   "head": "Alert was fake, experts say",
+   "icon": "@defender"
+  },
+  {
+   "s": "a",
+   "x": "More fake news: notifications in the corner, all day. They come from a website.",
+   "v": "bm_george",
+   "head": "Corner pop-ups won’t stop",
+   "icon": "@mal-adware"
+  },
+  {
+   "s": "a",
+   "x": "The fix? Open the browser’s settings, and take away that site’s permission.",
+   "v": "bm_george",
+   "head": "Permission taken away",
+   "icon": "@r-hidden"
+  },
+  {
+   "s": "b",
+   "x": "Now the serious part. Files have new names, and some are missing.",
+   "v": "bm_george",
+   "head": "Files renamed, others missing",
+   "icon": "folder"
+  },
+  {
+   "s": "b",
+   "x": "Nobody can open them. And system files were changed, too. That looks like ransomware.",
+   "v": "bm_george",
+   "head": "Files won’t open!",
+   "icon": "@mal-ransom"
+  },
+  {
+   "s": "c",
+   "x": "One PC can’t get online at all. Malware can change the network settings.",
+   "v": "bm_george",
+   "head": "One PC is cut off",
+   "icon": "@offlinepc"
+  },
+  {
+   "s": "c",
+   "x": "Another can’t install updates, and its antivirus is off. Nobody turned it off.",
+   "v": "bm_george",
+   "head": "Updates fail, antivirus off",
+   "icon": "@p-update"
+  },
+  {
+   "s": "c",
+   "x": "One small sign can be a simple error. Three signs together? Treat it as infected.",
+   "v": "bm_george",
+   "head": "Three signs: treat as infected",
+   "icon": "@pip-detect"
+  },
+  {
+   "s": "trap",
+   "x": "Your files suddenly end in .locked. What’s the very first step?",
+   "wait": 2.5,
+   "say": "Your files suddenly end in dot locked. What’s the very first step?"
+  },
+  {
+   "s": "trap",
+   "x": "Unplug the network, and turn off Wi-Fi. That stops it from reaching other PCs."
+  },
+  {
+   "s": "end",
+   "x": "Then report it, clean it, and get the files from the backup. Good night!",
+   "v": "bm_george",
+   "head": "Backup saves the day",
+   "icon": "@cloudfiles"
+  }
+ ],
+ "notes": {
+  "c": [
+   "Sign",
+   "What it can mean"
+  ],
+  "r": [
+   [
+    "Can’t reach the network",
+    "Changed DNS, proxy or network settings"
+   ],
+   [
+    "Loud alert with a phone number",
+    "A fake antivirus alert"
+   ],
+   [
+    "Notifications in the corner",
+    "A website you once allowed"
+   ],
+   [
+    "Files renamed or won’t open",
+    "Ransomware"
+   ],
+   [
+    "Files missing",
+    "Malware, or a person. Check the backup"
+   ],
+   [
+    "System files changed",
+    "Malware. Run a full scan"
+   ],
+   [
+    "Updates fail",
+    "Malware can block them"
+   ],
+   [
+    "Antivirus is off",
+    "Malware often tries that first"
+   ]
+  ],
+  "t": [
+   "In Windows, the real antivirus lives in the Windows Security app.",
+   "If a browser fills the whole screen, press Alt and F4, or close it in Task Manager.",
+   "Can’t cut off the network? Only then turn the PC off. Memory can hold clues.",
+   "Don’t connect the backup drive until the PC is clean. Ransomware goes after backups, too.",
+   "Report it to IT, even if you clicked on something. Fast reports save files."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A red alert tells you to call a phone number. What is it, most likely?",
+   "o": [
+    "A Windows update",
+    "A printer error",
+    "A backup message",
+    "A fake alert"
+   ],
+   "a": 3,
+   "w": "A real antivirus doesn’t ask you to call."
+  },
+  {
+   "q": "Files have new names and nobody can open them. What does it look like?",
+   "o": [
+    "Ransomware",
+    "A full recycle bin",
+    "A slow printer",
+    "Low battery"
+   ],
+   "a": 0,
+   "w": "Cut that PC off from the network right away."
+  },
+  {
+   "q": "A website keeps sending notifications. How do you stop them?",
+   "o": [
+    "Buy more RAM",
+    "Take away its permission in the browser",
+    "Rename your files",
+    "Turn off the monitor"
+   ],
+   "a": 1,
+   "w": "You once allowed it, so you can also block it."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the sign to what it can mean.",
+   "p": [
+    [
+     "“Call this number!”",
+     "Fake alert"
+    ],
+    [
+     "Files won’t open",
+     "Ransomware"
+    ],
+    [
+     "Corner pop-ups",
+     "A website you allowed"
+    ],
+    [
+     "Updates fail",
+     "Malware can block them"
+    ]
+   ],
+   "w": "Know the signs, act fast."
+  },
+  {
+   "k": "swipe",
+   "q": "If a PC may have ransomware, cut it off from the network first.",
+   "a": true,
+   "w": "So it can’t reach the other PCs."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Is this virus alert real?",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "Breaking news! A red alert tells Max to call right now. Is it real?",
+    "v": "bm_george",
+    "head": "Is this alert real?",
+    "icon": "warn",
+    "scene": {
+     "type": "news"
+    }
+   },
+   "end": {
+    "x": "Loud, red, and with a phone number? It’s fake. Check the real antivirus.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Phone number? Fake"
+      },
+      {
+       "t": "Open the real antivirus"
+      },
+      {
+       "t": "Block that website"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "A real antivirus tells you to call a phone number.",
+     "a": false,
+     "w": "That’s how you spot a fake alert."
+    },
+    {
+     "k": "fill",
+     "q": "To stop a website’s notifications, open the [browser] settings and take away its [permission].",
+     "d": [
+      "printer",
+      "battery"
+     ],
+     "w": "You allowed it once. Now block it."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "My files have new names!",
+   "use": [
+    "b",
+    "trap"
+   ],
+   "hook": {
+    "x": "Breaking news! Files at the office changed their names overnight.",
+    "v": "bm_george",
+    "head": "Files renamed overnight",
+    "icon": "folder",
+    "scene": {
+     "type": "news"
+    }
+   },
+   "end": {
+    "x": "New names, locked files? Cut off the network first, not the power.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Renamed files: danger"
+      },
+      {
+       "t": "Unplug the network"
+      },
+      {
+       "t": "Turn off Wi-Fi"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "Files that suddenly have new names and won’t open can mean ransomware.",
+     "a": true,
+     "w": "Act fast, and cut the PC off."
+    },
+    {
+     "k": "fill",
+     "q": "First unplug the [network], and turn off [Wi-Fi].",
+     "d": [
+      "keyboard",
+      "sleep"
+     ],
+     "w": "Cut it off, so it can’t spread to other PCs."
+    }
+   ]
+  }
+ ],
+ "ticker": "Antivirus says it never calls anyone   •   Backup drive enjoys quiet night   •   Max asks if files can be un-renamed"
+}

@@ -111,6 +111,9 @@ core2-3.1-startup: Stop code, Safe mode, Startup Repair, Boot order
 core2-3.1-slow: Time drift, Slow profile, sfc, USB controller
 core2-3.2-apps: Force stop, App cache, App store account
 core2-3.2-phone: Rotation lock, Battery health, Network reset, Airplane mode
+core2-3.3-phonesec: Spoofed app, Jailbreak, Rooting, Developer mode, Sideloading
+core2-3.4-pcsec: Ransomware, Fake antivirus alert, Browser notification, Windows Security
+core2-3.4-browsersec: Redirect, Certificate warning, Extension, Browser reset
 
 SODIMM | The short kind of memory stick, made for laptops and other small computers.
 SSD | Solid-state drive. Storage with no moving parts, so it is much faster than a hard drive.
@@ -558,3 +561,14 @@ App cache | Saved bits that help an app load faster. Clearing it doesn’t delet
 App store account | The account a phone uses to get and update apps.
 Rotation lock | A switch that stops the screen from turning.
 Network reset | Clears saved Wi-Fi networks, and often Bluetooth devices. Photos and apps stay.
+Spoofed app | A fake app that looks like a real one, like a copy of a bank’s app.
+Jailbreak | Removes Apple’s limits from an iPhone. It takes away protection, too.
+Rooting | Getting full control of an Android phone. It takes away protection, too.
+Developer mode | Extra settings for programmers. Leave it off if you don’t need it.
+Sideloading | Installing an app from outside the official store.
+Fake antivirus alert | A scary message, often with a phone number, that wants you to call, click or pay.
+Browser notification | A message from a website you allowed. Take away its permission to stop it.
+Windows Security | The Windows app with the real antivirus and its alerts.
+Redirect | You ask for one page and land on another. If it keeps happening, scan the PC.
+Certificate warning | The browser can’t be sure a site is real. Don’t sign in.
+Browser reset | Puts the browser’s settings back and turns off extensions.
