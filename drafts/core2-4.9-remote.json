@@ -1,0 +1,654 @@
+{
+ "id": "core2-4.9-remote",
+ "exam": 2,
+ "s": "4.9",
+ "title": "Remote access tools",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "story"
+  },
+  "rank": {
+   "type": "tier",
+   "h": "Safety rank (unofficial)",
+   "items": [
+    {
+     "t": "VPN",
+     "icon": "@vpntunnel",
+     "d": "Encrypted tunnel",
+     "tier": "S"
+    },
+    {
+     "t": "SSH",
+     "icon": "term",
+     "d": "Encrypted command line",
+     "tier": "A"
+    },
+    {
+     "t": "RDP",
+     "icon": "@y-remote",
+     "d": "Safe behind a VPN",
+     "tier": "B"
+    },
+    {
+     "t": "VNC",
+     "icon": "@fast",
+     "d": "Check the encryption",
+     "tier": "C"
+    },
+    {
+     "t": "RDP, no VPN",
+     "icon": "@crook-hole",
+     "d": "Never do this",
+     "tier": "D"
+    }
+   ]
+  },
+  "pros": {
+   "type": "case",
+   "h": "Tools for the pros",
+   "items": [
+    {
+     "t": "WinRM",
+     "icon": "@y-script",
+     "d": "PowerShell, admins only"
+    },
+    {
+     "t": "SPICE",
+     "icon": "@vminside",
+     "d": "Virtual PCs, encrypt it"
+    }
+   ]
+  },
+  "many": {
+   "type": "case",
+   "h": "Hundreds of PCs at once",
+   "items": [
+    {
+     "t": "RMM",
+     "icon": "@er-tower",
+     "d": "All your PCs, use MFA"
+    },
+    {
+     "t": "Desktop manager",
+     "icon": "@d-inventory",
+     "d": "Apps, updates, settings"
+    }
+   ]
+  },
+  "apps": {
+   "type": "swipe",
+   "h": "Easy apps",
+   "items": [
+    {
+     "t": "Sharing",
+     "icon": "@y-remote",
+     "d": "See or control their screen",
+     "tag": "Helper",
+     "stamp": "ASK FIRST"
+    },
+    {
+     "t": "Video call",
+     "icon": "@webcam",
+     "d": "Talk, and show a screen",
+     "tag": "Chatty",
+     "stamp": "HIDE TABS"
+    },
+    {
+     "t": "File transfer",
+     "icon": "@cloudfiles",
+     "d": "Sends files to a far-away PC",
+     "tag": "Mover",
+     "stamp": "ENCRYPT"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "The server’s desktop, from home",
+   "a": 1,
+   "items": [
+    {
+     "t": "RDP, straight in",
+     "icon": "@crook-hole"
+    },
+    {
+     "t": "VPN first, then RDP",
+     "icon": "@vpntunnel"
+    },
+    {
+     "t": "Ask for a photo of it",
+     "icon": "@webcam"
+    }
+   ]
+  },
+  "fix": {
+   "type": "story"
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "VPN first, then RDP"
+    },
+    {
+     "t": "SSH: command line"
+    },
+    {
+     "t": "RMM: many PCs, use MFA"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "It’s ten at night. A clinic’s server is down, and Pip is at home. How does she get in?",
+   "shots": [
+    {
+     "bg": "bgtv",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "pip-phone",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "up"
+      }
+     ]
+    },
+    {
+     "bg": "bghall",
+     "z": [
+      1.2,
+      1.4
+     ],
+     "tag": "Server down!",
+     "who": [
+      {
+       "p": "er-sick",
+       "x": 540,
+       "y": 1330,
+       "h": 560,
+       "in": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "rank",
+   "x": "Let’s rank five ways in by how safe they are. It’s our own list, not an official one.",
+   "show": 0
+  },
+  {
+   "s": "rank",
+   "x": "Top spot: a VPN. It’s an encrypted tunnel into the office network.",
+   "show": 1
+  },
+  {
+   "s": "rank",
+   "x": "It only gets you onto the network. You still need a tool to control the PC.",
+   "show": 1
+  },
+  {
+   "s": "rank",
+   "x": "Next, SSH. It’s an encrypted command line, mostly for Linux, switches and routers.",
+   "show": 2
+  },
+  {
+   "s": "rank",
+   "x": "Use keys and turn off password sign-in. Then there’s no password to guess.",
+   "show": 2
+  },
+  {
+   "s": "rank",
+   "x": "RDP shows you the whole Windows desktop. It’s encrypted, but crooks love to attack it.",
+   "show": 3
+  },
+  {
+   "s": "rank",
+   "x": "VNC shows almost any system’s screen. Some versions don’t encrypt it, so use a tunnel.",
+   "say": "V N C shows almost any system's screen. Some versions don't encrypt it, so use a tunnel.",
+   "show": 4
+  },
+  {
+   "s": "rank",
+   "x": "Last place: RDP, open to the whole internet. Password guessers will knock all day.",
+   "show": 5
+  },
+  {
+   "s": "pros",
+   "x": "WinRM runs PowerShell commands on far-away Windows PCs. Let only admins use it.",
+   "say": "Win R M runs PowerShell commands on far-away Windows P Cs. Let only admins use it.",
+   "show": 1
+  },
+  {
+   "s": "pros",
+   "x": "SPICE shows you the desktop of a virtual machine. Turn on encryption for it.",
+   "show": 2
+  },
+  {
+   "s": "many",
+   "x": "RMM watches and fixes hundreds of PCs, for many customers, from one screen.",
+   "say": "R M M watches and fixes hundreds of P Cs, for many customers, from one screen.",
+   "show": 1
+  },
+  {
+   "s": "many",
+   "x": "That’s also the danger. A crook with that login gets every PC. So use MFA.",
+   "show": 1
+  },
+  {
+   "s": "many",
+   "x": "Desktop management software sends out apps, updates and settings. Few admins, please.",
+   "show": 2
+  },
+  {
+   "s": "apps",
+   "x": "With screen sharing, you see a user’s screen, or control it. Always ask first."
+  },
+  {
+   "s": "apps",
+   "x": "Video calls can share a screen, too. Close your private tabs before you do."
+  },
+  {
+   "s": "apps",
+   "x": "File transfer software sends files to a far-away PC. Pick one that encrypts them."
+  },
+  {
+   "s": "trap",
+   "x": "Back to Pip. She needs the server’s Windows desktop, from home. What’s the safe way?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "VPN first, then RDP. She goes through the tunnel, and the crooks see no open door."
+  },
+  {
+   "s": "fix",
+   "x": "Ten minutes later, the server is up. And Pip never left the couch.",
+   "shots": [
+    {
+     "bg": "bgtv",
+     "z": [
+      1.2,
+      1.05
+     ],
+     "tag": "Fixed!",
+     "who": [
+      {
+       "p": "pip-relax",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "end",
+   "x": "Pick the tool for the job, encrypt it, and never leave remote access wide open."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Tool",
+   "What it does",
+   "Keep it safe"
+  ],
+  "r": [
+   [
+    "VPN",
+    "Encrypted tunnel into a network",
+    "MFA, and keep it updated"
+   ],
+   [
+    "SSH",
+    "Encrypted command line, port 22",
+    "Keys instead of passwords"
+   ],
+   [
+    "RDP",
+    "Full Windows desktop, port 3389",
+    "Only through a VPN or a gateway"
+   ],
+   [
+    "VNC",
+    "Screen and mouse on almost any system",
+    "Encryption differs, so tunnel it"
+   ],
+   [
+    "RMM",
+    "Watch and fix many PCs for customers",
+    "MFA, few admins"
+   ],
+   [
+    "SPICE",
+    "Desktop of a virtual machine",
+    "Turn on TLS encryption"
+   ],
+   [
+    "WinRM",
+    "PowerShell commands from far away, ports 5985 and 5986",
+    "Admins only"
+   ],
+   [
+    "Screen sharing, video",
+    "See, show or control a screen",
+    "Ask first, close private things"
+   ],
+   [
+    "File transfer",
+    "Move files between PCs",
+    "Encrypt it"
+   ],
+   [
+    "Desktop management",
+    "Apps, updates and settings for many PCs",
+    "Few admins"
+   ]
+  ],
+  "t": [
+   "The ranking is ours, and it’s about safety. CompTIA has no official tier list.",
+   "The exam likes this one: RDP open to the internet is a problem. Put it behind a VPN."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You need to type commands on a far-away Linux server, safely. What do you use?",
+   "o": [
+    "A video call",
+    "SSH",
+    "RDP",
+    "A very long cable"
+   ],
+   "a": 1,
+   "w": "SSH is an encrypted command line."
+  },
+  {
+   "q": "A company looks after 300 PCs for its customers, from one screen. What’s that tool?",
+   "o": [
+    "SPICE",
+    "A VPN",
+    "VNC",
+    "RMM"
+   ],
+   "a": 3,
+   "w": "RMM watches and fixes many PCs from one place."
+  },
+  {
+   "q": "Somebody opened RDP to the whole internet “to make it easy.” What’s the problem?",
+   "o": [
+    "Strangers can try passwords all day",
+    "The desktop gets smaller",
+    "RDP only works at night",
+    "It turns into SSH"
+   ],
+   "a": 0,
+   "w": "Put it behind a VPN, so there’s no open door."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Pick the tool for the job!",
+   "p": [
+    [
+     "Full Windows desktop",
+     "RDP"
+    ],
+    [
+     "Encrypted command line",
+     "SSH"
+    ],
+    [
+     "Desktop of a virtual machine",
+     "SPICE"
+    ],
+    [
+     "PowerShell on a far-away PC",
+     "WinRM"
+    ],
+    [
+     "Tunnel into the network",
+     "VPN"
+    ]
+   ],
+   "w": "Each tool has its own job."
+  },
+  {
+   "k": "swipe",
+   "q": "A VPN alone shows you the desktop of your office PC.",
+   "a": false,
+   "w": "It gets you onto the network. Then you use a tool like RDP."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Five ways in, ranked by safety",
+   "use": [
+    "rank"
+   ],
+   "hook": {
+    "x": "Five ways into an office from your couch. One of them is a terrible idea.",
+    "scene": {
+     "type": "hook",
+     "h": "Which one’s terrible?",
+     "items": [
+      {
+       "t": "VPN",
+       "icon": "@vpntunnel"
+      },
+      {
+       "t": "SSH",
+       "icon": "term"
+      },
+      {
+       "t": "RDP",
+       "icon": "@y-remote"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Tunnel first, then the tool. And never leave RDP open to the internet.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "VPN: the tunnel"
+      },
+      {
+       "t": "SSH: commands"
+      },
+      {
+       "t": "RDP: behind a VPN"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "What does it do?",
+     "p": [
+      [
+       "VPN",
+       "Tunnel into the network"
+      ],
+      [
+       "SSH",
+       "Encrypted command line"
+      ],
+      [
+       "RDP",
+       "Whole Windows desktop"
+      ],
+      [
+       "VNC",
+       "Screen of almost any system"
+      ]
+     ],
+     "w": "Four tools, four jobs."
+    },
+    {
+     "k": "swipe",
+     "q": "RDP is fine with its door open to the whole internet.",
+     "a": false,
+     "w": "Password guessers will knock all day. Use a VPN."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Tools for the pros",
+   "use": [
+    "pros",
+    "many"
+   ],
+   "hook": {
+    "x": "One login, hundreds of PCs. Great for you, and even better for a crook.",
+    "scene": {
+     "type": "hook",
+     "h": "One screen, 300 PCs",
+     "items": [
+      {
+       "t": "You",
+       "icon": "@er-tower"
+      },
+      {
+       "t": "A crook",
+       "icon": "@crook-grin"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Big tools need big locks: few admins, encryption, and MFA.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": "WinRM: PowerShell",
+       "icon": "@y-script"
+      },
+      {
+       "t": "SPICE: virtual machines",
+       "icon": "@vminside"
+      },
+      {
+       "t": "RMM: hundreds of PCs",
+       "icon": "@er-tower"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Which tool is it?",
+     "p": [
+      [
+       "PowerShell on far-away PCs",
+       "WinRM"
+      ],
+      [
+       "Desktop of a virtual machine",
+       "SPICE"
+      ],
+      [
+       "Watches PCs for many customers",
+       "RMM"
+      ]
+     ],
+     "w": "Names to know for the exam."
+    },
+    {
+     "k": "fill",
+     "q": "A crook with an RMM login gets every [PC]. So protect it with [MFA].",
+     "d": [
+      "sandwich",
+      "a sticky note"
+     ],
+     "w": "More power needs a better lock."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Before you share a screen",
+   "use": [
+    "apps"
+   ],
+   "hook": {
+    "x": "You share your screen, and everybody sees your shopping cart. Oops.",
+    "scene": {
+     "type": "hook",
+     "h": "Everyone can see it",
+     "items": [
+      {
+       "t": "Your tabs",
+       "icon": "@b-private"
+      },
+      {
+       "t": "You",
+       "icon": "@max-blush"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Ask first, close your tabs, and encrypt the files.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Ask first"
+      },
+      {
+       "t": "Close your tabs"
+      },
+      {
+       "t": "Encrypt files"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "What do you do first?",
+     "p": [
+      [
+       "You want to control their screen",
+       "Ask them"
+      ],
+      [
+       "You share your own screen",
+       "Close private tabs"
+      ],
+      [
+       "You send files to a far-away PC",
+       "Use encryption"
+      ]
+     ],
+     "w": "Three apps, three good habits."
+    },
+    {
+     "k": "swipe",
+     "q": "With screen sharing, you can only look. Nobody can ever control the PC.",
+     "a": false,
+     "w": "Many tools let you control it, too. So ask first."
+    }
+   ]
+  }
+ ]
+}

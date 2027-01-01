@@ -1,0 +1,538 @@
+{
+ "id": "core2-4.6-incident",
+ "exam": 2,
+ "s": "4.6",
+ "title": "Handling evidence",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "case",
+   "h": "The quiet PC case",
+   "items": [
+    {
+     "t": "A work PC",
+     "icon": "@laptop",
+     "d": "No sound. And something worse"
+    }
+   ]
+  },
+  "first": {
+   "type": "choose",
+   "h": "Something illegal. Now what?",
+   "a": 2,
+   "items": [
+    {
+     "t": "Delete it",
+     "icon": "@b-clean"
+    },
+    {
+     "t": "Show a coworker",
+     "icon": "@max-shock"
+    },
+    {
+     "t": "Stop and report it",
+     "icon": "@d-escalate"
+    }
+   ]
+  },
+  "report": {
+   "type": "case",
+   "h": "First moves",
+   "items": [
+    {
+     "t": "The PC",
+     "icon": "@laptop",
+     "d": "Leave it as it is"
+    },
+    {
+     "t": "Your manager",
+     "icon": "@pip-phone",
+     "d": "Or the security team"
+    },
+    {
+     "t": "The police",
+     "icon": "@guardman",
+     "d": "When needed, or by law"
+    }
+   ]
+  },
+  "melt": {
+   "type": "count",
+   "items": [
+    {
+     "n": "1",
+     "t": "Processor cache",
+     "icon": "@cores",
+     "d": "Changes every instant"
+    },
+    {
+     "n": "2",
+     "t": "Memory",
+     "icon": "@dimm",
+     "d": "Gone without power"
+    },
+    {
+     "n": "3",
+     "t": "The drive",
+     "icon": "@hdd35",
+     "d": "Keeps data without power"
+    },
+    {
+     "n": "4",
+     "t": "Backups and paper",
+     "icon": "@d-library",
+     "d": "Still there tomorrow"
+    }
+   ]
+  },
+  "copy": {
+   "type": "case",
+   "h": "The drive",
+   "items": [
+    {
+     "t": "The original",
+     "icon": "@y-evidence",
+     "d": "Sealed and locked away"
+    },
+    {
+     "t": "An exact copy",
+     "icon": "@raidswap",
+     "d": "Experts only work on this"
+    },
+    {
+     "t": "The fingerprint",
+     "icon": "@finger",
+     "d": "Shows that both are the same"
+    }
+   ]
+  },
+  "chain": {
+   "type": "case",
+   "h": "The paper trail",
+   "items": [
+    {
+     "t": "Chain of custody",
+     "icon": "@y-chain",
+     "d": "Who, when, where and why"
+    },
+    {
+     "t": "A gap",
+     "icon": "@vmescape",
+     "d": "Nobody knows who had it"
+    },
+    {
+     "t": "Incident report",
+     "icon": "@d-incident",
+     "d": "What you saw and did"
+    }
+   ]
+  },
+  "trap": {
+   "type": "guess",
+   "h": "One night on a desk",
+   "a": 1,
+   "w": "Nobody can prove it’s unchanged",
+   "items": [
+    {
+     "t": "Still fine",
+     "icon": "@pip-relax"
+    },
+    {
+     "t": "Chain broken",
+     "icon": "@y-evidence"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Stop and report"
+    },
+    {
+     "t": "Work on a copy"
+    },
+    {
+     "t": "Sign every handover"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Pip opens a work PC to fix the sound. In one folder, she finds something illegal."
+  },
+  {
+   "s": "first",
+   "x": "What should she do? Delete it, show a coworker, or stop and report it?",
+   "wait": 2.5
+  },
+  {
+   "s": "first",
+   "x": "Stop and report it. From now on, this PC isn’t a repair job. It’s evidence."
+  },
+  {
+   "s": "report",
+   "x": "Hands off. Don’t delete anything, don’t copy it, and don’t keep looking around."
+  },
+  {
+   "s": "report",
+   "x": "Tell your manager or the security team right away, the way your company’s policy says."
+  },
+  {
+   "s": "report",
+   "x": "They bring in the police if it’s needed. For some crimes, the law says you must."
+  },
+  {
+   "s": "melt",
+   "x": "Now the experts come. They save what disappears fastest. That’s the order of volatility.",
+   "show": 1
+  },
+  {
+   "s": "melt",
+   "x": "First, the processor’s cache. It changes every instant.",
+   "show": 1
+  },
+  {
+   "s": "melt",
+   "x": "Second, the memory. It’s empty once the power goes, so don’t just pull the plug.",
+   "show": 2
+  },
+  {
+   "s": "melt",
+   "x": "Third, the drive. It keeps its data, even without power.",
+   "show": 3
+  },
+  {
+   "s": "melt",
+   "x": "Last, backups and paper. They’ll still be there tomorrow.",
+   "show": 4
+  },
+  {
+   "s": "copy",
+   "x": "The original drive goes into a sealed bag, and gets locked away."
+  },
+  {
+   "s": "copy",
+   "x": "The experts make an exact copy, bit by bit. They only ever work on the copy."
+  },
+  {
+   "s": "copy",
+   "x": "A hash, a kind of digital fingerprint, shows that the copy and the original match."
+  },
+  {
+   "s": "chain",
+   "x": "Who had that drive? The chain of custody lists every person, with date, time and reason."
+  },
+  {
+   "s": "chain",
+   "x": "One gap in that list, and a court may not trust the evidence anymore."
+  },
+  {
+   "s": "chain",
+   "x": "And Pip writes an incident report. What she saw, what she did, and when. Only facts."
+  },
+  {
+   "s": "trap",
+   "x": "The drive spends a night on a desk. No lock, no note. Still fine, or chain broken?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Broken. Nobody can prove that it wasn’t changed that night."
+  },
+  {
+   "s": "end",
+   "x": "Stop, report, work on a copy, and sign every handover. Oh, and the sound? It was on mute."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Step",
+   "What it means"
+  ],
+  "r": [
+   [
+    "Stop and report",
+    "Leave the PC as it is. Tell management or security, and the police if needed"
+   ],
+   [
+    "Order of volatility",
+    "Save first what disappears first: cache, memory, drive, then backups and paper"
+   ],
+   [
+    "Copy of the drive",
+    "Exact copy, bit by bit. Work on the copy, and lock the original away"
+   ],
+   [
+    "Hash",
+    "A digital fingerprint that shows nothing changed"
+   ],
+   [
+    "Chain of custody",
+    "Who had the evidence, when, where and why, with no gaps"
+   ],
+   [
+    "Incident documentation",
+    "What you saw and did, and when. Only facts"
+   ]
+  ],
+  "t": [
+   "You aren’t the investigator. Your job is to stop, report and keep things as they are.",
+   "Powering off a PC erases its memory, so leave that choice to the experts."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You find something illegal on a customer’s PC. What’s the first thing to do?",
+   "o": [
+    "Delete it, so nobody sees it",
+    "Copy it to your own drive",
+    "Stop, and report it",
+    "Ask the customer about it in the chat"
+   ],
+   "a": 2,
+   "w": "Leave everything as it is, and tell your manager or security team."
+  },
+  {
+   "q": "The experts can only save one thing before the power dies. Which one?",
+   "o": [
+    "What’s in memory",
+    "Last month’s backup",
+    "A printed page",
+    "The files on the drive"
+   ],
+   "a": 0,
+   "w": "Memory is empty once the power goes. The others will still be there."
+  },
+  {
+   "q": "Why do experts work on a copy of the drive?",
+   "o": [
+    "The copy is faster",
+    "The copy is smaller",
+    "The original is always broken",
+    "So the original stays exactly as it was"
+   ],
+   "a": 3,
+   "w": "The original is sealed and locked away."
+  }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "The evidence is melting! What gets saved first?",
+   "i": [
+    "Processor cache",
+    "Memory",
+    "The drive",
+    "Backups and paper"
+   ],
+   "w": "That’s the order of volatility: fastest to disappear comes first."
+  },
+  {
+   "k": "fill",
+   "q": "The list of everyone who held the evidence is the chain of [custody]. A [hash] shows that the copy matches the original.",
+   "d": [
+    "command",
+    "password"
+   ],
+   "w": "Together, they prove that nothing was changed."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "You find something illegal on a PC",
+   "use": [
+    "first",
+    "report"
+   ],
+   "hook": {
+    "x": "You’re fixing a PC at work, and you find something illegal. What now?",
+    "scene": {
+     "type": "hook",
+     "h": "Don’t touch that",
+     "items": [
+      {
+       "t": "The PC",
+       "icon": "@laptop"
+      },
+      {
+       "t": "You",
+       "icon": "@pip-detect"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Stop, leave it alone, and report it. That’s your whole job.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Hands off"
+      },
+      {
+       "t": "Tell your manager"
+      },
+      {
+       "t": "Police, if needed"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "order",
+     "q": "What does a good technician do?",
+     "i": [
+      "Find something illegal, and stop",
+      "Leave the PC as it is",
+      "Tell your manager or security team"
+     ],
+     "w": "They bring in the police if it’s needed."
+    },
+    {
+     "k": "swipe",
+     "q": "You should look through more folders first, to be sure.",
+     "a": false,
+     "w": "Don’t keep looking around. Stop and report it."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Some evidence melts",
+   "use": [
+    "melt"
+   ],
+   "hook": {
+    "x": "The clues are disappearing while you watch. Which one do you save first?",
+    "scene": {
+     "type": "hook",
+     "h": "Hurry up!",
+     "items": [
+      {
+       "t": "Clues",
+       "icon": "@y-melt"
+      },
+      {
+       "t": "Time",
+       "icon": "@srvtime"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Cache, memory, drive, then backups and paper. Fastest to vanish goes first.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": "1. Cache",
+       "icon": "@y-melt"
+      },
+      {
+       "t": "2. Memory",
+       "icon": "@srvtime"
+      },
+      {
+       "t": "3. Drive, then backups",
+       "icon": "@y-melt"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "order",
+     "q": "Save the clues! Fastest to vanish first.",
+     "i": [
+      "Processor cache",
+      "Memory",
+      "The drive",
+      "Backups and paper"
+     ],
+     "w": "This list is called the order of volatility."
+    },
+    {
+     "k": "swipe",
+     "q": "Pulling the plug wipes what’s in memory.",
+     "a": true,
+     "w": "Memory is empty once the power goes."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "How evidence gets ruined",
+   "use": [
+    "copy",
+    "chain",
+    "trap"
+   ],
+   "hook": {
+    "x": "The drive proves everything. Then someone leaves it on a desk.",
+    "scene": {
+     "type": "hook",
+     "h": "Case lost?",
+     "items": [
+      {
+       "t": "The drive",
+       "icon": "@y-evidence"
+      },
+      {
+       "t": "The judge",
+       "icon": "@bored"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Lock up the original, work on a copy, and never leave a gap in the list.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Original: locked up"
+      },
+      {
+       "t": "Work on the copy"
+      },
+      {
+       "t": "No gaps in the chain"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the word to its job.",
+     "p": [
+      [
+       "Chain of custody",
+       "Lists who had the evidence"
+      ],
+      [
+       "Hash",
+       "Shows that the copy matches"
+      ],
+      [
+       "Incident report",
+       "Says what you saw and did"
+      ]
+     ],
+     "w": "Three ways to keep evidence strong."
+    },
+    {
+     "k": "swipe",
+     "q": "Experts search the original drive, and keep the copy as a spare.",
+     "a": false,
+     "w": "They only work on the copy. The original is locked away."
+    }
+   ]
+  }
+ ]
+}

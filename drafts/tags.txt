@@ -1,0 +1,63 @@
+core2-4.4-esd: ESD, ESD strap, ESD mat, Antistatic bag, Grounding
+core2-4.4-safety: Cable management, Class C extinguisher, Air filter mask, OSHA
+core2-4.5-disposal: SDS, Toner, Swollen battery, Humidity
+core2-4.5-power: Power surge, Brownout, Blackout, UPS, Surge suppressor
+core2-4.6-incident: Chain of custody, Order of volatility, Forensic copy, Hash
+core2-4.6-licenses: EULA, DRM, Open source, NDA, AUP
+core2-4.6-data: PII, PCI DSS, HIPAA, Data retention, Compliance
+core2-4.7-professional: Business casual, Jargon, Active listening, Discretion
+core2-4.7-difficult: De-escalation, Open-ended question, Discretion, Follow-up
+core2-4.8-types: Script, Batch file, PowerShell, Shell script, Python
+core2-4.8-uses: Script, Automation, Mapped drive, Loop, Malware
+core2-4.9-remote: VPN, SSH, RDP, VNC, RMM
+core2-4.10-ai: Hallucination, AI bias, Plagiarism, AI policy, PII
+
+ESD strap | A wrist strap that clips to a PC’s bare metal case, so you and the PC carry the same charge and no spark jumps.
+ESD mat | A mat for your desk that parts can rest on. Its wire goes to ground, so static drains away.
+Antistatic bag | The shiny bag that parts come in. It protects what’s inside from static, not what lies on top of it.
+Grounding | Giving stray electricity a safe path into the earth. It’s the job of the third prong on a plug.
+Cable management | Tying, routing and covering cables, so nobody trips and air can move.
+Class C extinguisher | The US fire extinguisher class for electrical fires. Never use water on those.
+Air filter mask | A mask that keeps dust and toner out of your lungs while you clean.
+OSHA | Occupational Safety and Health Administration. The US agency that makes and checks workplace safety rules.
+SDS | Safety data sheet, once called MSDS. Says how to store, clean up and get rid of a product, and what first aid to give.
+Humidity | How much water is in the air. Too dry makes static, too damp makes rust. Aim for around 50 percent.
+Power surge | Far too much power for a split second, often from lightning. It can destroy a PC.
+Brownout | Power that stays too low for a while. Lights dim, and PCs may restart.
+Blackout | No power at all. A UPS gives you a few minutes to save and shut down.
+UPS | Uninterruptible power supply. A battery that takes over at once when the power fails.
+Surge suppressor | Soaks up extra power before it reaches your gear. Rated in joules. A plain power strip isn’t one.
+Chain of custody | The list of everyone who held a piece of evidence, with when, where and why. It can’t have gaps.
+Order of volatility | Saving first the evidence that disappears first: cache, memory, drive, then backups and paper.
+Forensic copy | An exact copy of a drive, bit by bit. Experts work on the copy, and the original stays untouched.
+Hash | A short digital fingerprint of data. If even one bit changes, the fingerprint changes too.
+EULA | End-user license agreement. The terms you agree to before you install or use software.
+DRM | Digital rights management. Technology that stops people from copying things like e-books, music and software.
+Open source | Software whose code anyone may read and change, as long as they follow its license.
+NDA | Non-disclosure agreement. A promise to keep secrets. If both sides promise, it’s a mutual one, an MNDA.
+AUP | Acceptable use policy. Says what you may and may not do with work devices and the network.
+PCI DSS | The security rules for everyone who handles payment cards. They come from the card companies, not from a law.
+HIPAA | The US law that protects health data at doctors, hospitals, insurers and the companies that work for them.
+Data retention | How long records have to be kept. After that, they’re destroyed safely.
+Compliance | Following the laws and rules that apply to your work. Breaking them can mean fines.
+Business casual | Neat work clothes without a full suit, like a clean shirt and good trousers.
+Jargon | Expert words that customers don’t know. Use plain words instead.
+Active listening | Letting someone finish, paying attention, and saying it back to check you understood.
+Discretion | Keeping quiet about customers and the private things you see at work.
+De-escalation | Calming down an angry person: listen, don’t argue, and offer a way forward.
+Open-ended question | A question that can’t be answered with yes or no, like “What do you see?”
+Follow-up | Calling or writing later to check that the fix still works and the customer is happy.
+Script | A text file with commands that the computer runs from top to bottom.
+Batch file | A .bat file with commands for the Windows Command Prompt.
+PowerShell | The modern command line and script language for Windows. Its scripts end in .ps1.
+Shell script | A .sh file with commands for the shell on Linux or macOS.
+Python | An easy-to-read script language for Windows, macOS and Linux. Its files end in .py.
+Automation | Letting the computer do a repeated job by itself, the same way every time.
+Mapped drive | A shared network folder that shows up with a drive letter, like S:.
+Loop | Commands that repeat. Without an end, a loop can use up the memory and crash the PC.
+VNC | Virtual network computing. Shows and controls the screen of almost any system. Encryption differs per version.
+RMM | Remote monitoring and management. Lets IT companies watch and fix many PCs from one place.
+Hallucination | An AI answer that’s made up, but sounds true.
+AI bias | Unfair AI results, often because it learned from unfair data.
+Plagiarism | Passing off someone else’s work, or AI text, as your own.
+AI policy | Company rules about which AI tools you may use, and what you may put in them.

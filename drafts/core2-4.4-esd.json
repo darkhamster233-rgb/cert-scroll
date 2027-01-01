@@ -1,0 +1,524 @@
+{
+ "id": "core2-4.4-esd",
+ "exam": 2,
+ "s": "4.4",
+ "title": "Static electricity and parts",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "er"
+  },
+  "cause": {
+   "type": "er"
+  },
+  "felt": {
+   "type": "guess",
+   "h": "“I felt nothing”",
+   "a": 1,
+   "w": "Too small to feel",
+   "items": [
+    {
+     "t": "No harm done",
+     "icon": "@max-proud"
+    },
+    {
+     "t": "Maybe fried",
+     "icon": "@sodimm"
+    }
+   ]
+  },
+  "later": {
+   "type": "er"
+  },
+  "cure": {
+   "type": "er"
+  },
+  "hold": {
+   "type": "case",
+   "h": "How to hold it",
+   "items": [
+    {
+     "t": "By the edges",
+     "icon": "@dimm",
+     "d": "Like a photo"
+    },
+    {
+     "t": "Gold contacts",
+     "icon": "@ecc",
+     "d": "Don’t touch. Chips, too"
+    },
+    {
+     "t": "In its bag",
+     "icon": "@x-bag",
+     "d": "Until you need it"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Where does the spare go?",
+   "a": 1,
+   "items": [
+    {
+     "t": "On top of its bag",
+     "icon": "@dimm"
+    },
+    {
+     "t": "Inside its bag",
+     "icon": "@x-bag"
+    },
+    {
+     "t": "In a sandwich bag",
+     "icon": "box"
+    }
+   ]
+  },
+  "prong": {
+   "type": "guess",
+   "h": "The plug won’t fit",
+   "a": 1,
+   "w": "The third prong is the ground",
+   "items": [
+    {
+     "t": "Snap one off",
+     "icon": "cut"
+    },
+    {
+     "t": "Another outlet",
+     "icon": "@stripoff"
+    }
+   ]
+  },
+  "danger": {
+   "type": "er"
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Strap on"
+    },
+    {
+     "t": "Mat down"
+    },
+    {
+     "t": "Parts in the bag"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "A memory stick rolls into the ER. No cracks, no burns, no pulse. What killed it?",
+   "p": "sodimm",
+   "vit": "flat",
+   "num": "No pulse",
+   "t": "Cause unknown"
+  },
+  {
+   "s": "cause",
+   "x": "Max swapped it on the carpet, in wool socks, on a dry winter day. Zap!",
+   "p": "max-shock",
+   "vit": "bad",
+   "num": "Zap!",
+   "t": "Carpet and wool socks"
+  },
+  {
+   "s": "cause",
+   "x": "That’s ESD, electrostatic discharge. It’s the little spark you get from a doorknob.",
+   "p": "siren",
+   "vit": "bad",
+   "num": "ESD",
+   "t": "Electrostatic discharge",
+   "say": "That's E S D, electrostatic discharge. It's the little spark you get from a doorknob."
+  },
+  {
+   "s": "felt",
+   "x": "Max says he didn’t feel a thing. So is the memory fine, or maybe fried?",
+   "wait": 2
+  },
+  {
+   "s": "felt",
+   "x": "Maybe fried! You feel a spark at about 3,000 volts. A chip can die from under 100."
+  },
+  {
+   "s": "later",
+   "x": "Worse, a part can seem fine today and die weeks later. Good luck finding that one.",
+   "p": "er-sick",
+   "vit": "bad",
+   "num": "Later",
+   "t": "Hidden damage"
+  },
+  {
+   "s": "cure",
+   "x": "The cure? Unplug the PC, put on an ESD strap, and clip it to the bare metal case.",
+   "p": "x-strap",
+   "vit": "ok",
+   "num": "Strap",
+   "t": "ESD strap",
+   "d": "Clip it to bare metal",
+   "say": "The cure? Unplug the P C, put on an E S D strap, and clip it to the bare metal case."
+  },
+  {
+   "s": "cure",
+   "x": "Now you and the PC carry the same charge, so no spark jumps between you.",
+   "p": "pip-tech",
+   "vit": "ok",
+   "num": "No zap",
+   "t": "Same charge"
+  },
+  {
+   "s": "cure",
+   "x": "Next, the ESD mat. Parts rest on it, and its wire goes to ground.",
+   "p": "x-mat",
+   "vit": "ok",
+   "num": "Mat",
+   "t": "ESD mat",
+   "d": "Wired to ground",
+   "say": "Next, the E S D mat. Parts rest on it, and its wire goes to ground."
+  },
+  {
+   "s": "cure",
+   "x": "No strap today? Touch the bare metal case before each part. It’s the backup plan.",
+   "p": "drivelight",
+   "vit": "ok",
+   "num": "Plan B",
+   "t": "No strap?",
+   "d": "Touch the bare metal case"
+  },
+  {
+   "s": "hold",
+   "x": "Hold memory and cards by the edges, like a photo you don’t want to smudge."
+  },
+  {
+   "s": "hold",
+   "x": "Keep your fingers off the gold contacts, and off the chips."
+  },
+  {
+   "s": "hold",
+   "x": "And leave each part in its antistatic bag until the second you need it."
+  },
+  {
+   "s": "trap",
+   "x": "Quick check. The spare memory goes on its bag, inside its bag, or in a sandwich bag?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Inside! The outside won’t protect it, and plain plastic makes static of its own."
+  },
+  {
+   "s": "prong",
+   "x": "New problem. A plug with three prongs, and an outlet with two. Snap one off?",
+   "wait": 2
+  },
+  {
+   "s": "prong",
+   "x": "Never! The third prong is the ground. It carries stray power safely away from you."
+  },
+  {
+   "s": "danger",
+   "x": "One patient you never open: the power supply. It holds a charge, even unplugged.",
+   "p": "psu",
+   "vit": "flat",
+   "num": "Danger",
+   "t": "Keep it closed"
+  },
+  {
+   "s": "danger",
+   "x": "And near high voltage, the strap comes off. You don’t want to be the wire.",
+   "p": "x-strap",
+   "vit": "flat",
+   "num": "Strap off",
+   "t": "High voltage?",
+   "d": "Take the strap off"
+  },
+  {
+   "s": "end",
+   "x": "Strap on, mat down, parts in the bag. And Max? He works without the wool socks now."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Tool",
+   "What it does"
+  ],
+  "r": [
+   [
+    "ESD strap",
+    "Wrist to bare metal case. You and the PC share the same charge"
+   ],
+   [
+    "ESD mat",
+    "Parts rest on it. Its wire goes to ground"
+   ],
+   [
+    "Antistatic bag",
+    "Protects a part inside it, not on top of it"
+   ],
+   [
+    "Handling",
+    "By the edges. Never touch gold contacts or chips"
+   ],
+   [
+    "Storage",
+    "In the antistatic bag until you need the part"
+   ],
+   [
+    "Equipment grounding",
+    "The third prong on a plug. Never remove it"
+   ]
+  ],
+  "t": [
+   "On the exam, the strap is the best protection against ESD. Touching the case is what you do without one.",
+   "Don’t wear a strap when you work near high voltage, like inside a power supply. Better yet, replace the whole power supply."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You swap a memory stick and feel no spark at all. A month later, the PC starts crashing. What could explain it?",
+   "o": [
+    "The stick was too new",
+    "Static damaged it without you feeling it",
+    "The strap was too tight",
+    "Memory always dies after a month"
+   ],
+   "a": 1,
+   "w": "A chip can be hurt by far less than you can feel, and it may die weeks later."
+  },
+  {
+   "q": "Where does the clip of an ESD strap go?",
+   "o": [
+    "On your other wrist",
+    "On the gold contacts",
+    "On the bare metal of the PC’s case",
+    "On the carpet"
+   ],
+   "a": 2,
+   "w": "You and the PC then carry the same charge."
+  },
+  {
+   "q": "You’re near high voltage. What do you do with your ESD strap?",
+   "o": [
+    "Take it off",
+    "Wear two",
+    "Clip it to the power supply",
+    "Wet it first"
+   ],
+   "a": 0,
+   "w": "Near high voltage, a strap could make you the wire."
+  }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "The PC is off and unplugged. Swap the memory without a zap! Put the steps in order.",
+   "i": [
+    "Put the strap on your wrist",
+    "Clip it to the bare metal case",
+    "Take the new stick out of its bag",
+    "Hold it by the edges and put it in"
+   ],
+   "w": "First you get grounded, then the part comes out of its bag."
+  },
+  {
+   "k": "swipe",
+   "q": "The third prong on a plug is spare, so you can snap it off.",
+   "a": false,
+   "w": "It’s the ground. It carries stray power safely away from you."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "What killed this memory stick?",
+   "use": [
+    "cause",
+    "felt",
+    "later"
+   ],
+   "hook": {
+    "x": "This memory stick looks perfect. It’s dead.",
+    "scene": {
+     "type": "hook",
+     "h": "Who did it?",
+     "items": [
+      {
+       "t": "The victim",
+       "icon": "@sodimm"
+      },
+      {
+       "t": "The suspect",
+       "icon": "@max-shock"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Sparks you can’t feel still kill chips. Sometimes weeks later.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "ESD: a static spark"
+      },
+      {
+       "t": "You may not feel it"
+      },
+      {
+       "t": "Parts can die later"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "If you didn’t feel a spark, the part is safe.",
+     "a": false,
+     "w": "You feel about 3,000 volts. A chip can die from under 100."
+    },
+    {
+     "k": "fill",
+     "q": "ESD stands for electrostatic [discharge]. A damaged part can die [weeks] later.",
+     "d": [
+      "display",
+      "socks"
+     ],
+     "w": "That’s what makes it so hard to find."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Stop the spark: strap, mat or hand",
+   "use": [
+    "cure"
+   ],
+   "hook": {
+    "x": "One tiny spark can kill a computer part. Here’s how you stop it.",
+    "scene": {
+     "type": "hook",
+     "h": "No more zaps",
+     "items": [
+      {
+       "t": "Strap",
+       "icon": "@x-strap"
+      },
+      {
+       "t": "Mat",
+       "icon": "@x-mat"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Strap first, mat under the parts, and a hand on the case if you’ve got neither.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": "Strap: to bare metal",
+       "icon": "@x-strap"
+      },
+      {
+       "t": "Mat: to ground",
+       "icon": "@x-mat"
+      },
+      {
+       "t": "Neither? Touch the case",
+       "icon": "@x-strap"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the spark stopper to how it works.",
+     "p": [
+      [
+       "ESD strap",
+       "You wear it, clipped to the case"
+      ],
+      [
+       "ESD mat",
+       "Parts rest on it"
+      ],
+      [
+       "Bare metal case",
+       "Touch it when you have no strap"
+      ]
+     ],
+     "w": "Three ways to keep sparks away."
+    },
+    {
+     "k": "swipe",
+     "q": "A strap works because you and the PC carry the same charge.",
+     "a": true,
+     "w": "Same charge, so no spark jumps."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "You’re holding it wrong",
+   "use": [
+    "hold",
+    "trap"
+   ],
+   "hook": {
+    "x": "Put that memory stick down. No, not there!",
+    "scene": {
+     "type": "hook",
+     "h": "Careful!",
+     "items": [
+      {
+       "t": "Memory",
+       "icon": "@dimm"
+      },
+      {
+       "t": "Its bag",
+       "icon": "@x-bag"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "By the edges, off the gold, and back in the bag.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Hold the edges"
+      },
+      {
+       "t": "Don’t touch the gold"
+      },
+      {
+       "t": "Store inside the bag"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "You can lay a part on top of its antistatic bag. That’s just as safe.",
+     "a": false,
+     "w": "The bag only protects what’s inside it."
+    },
+    {
+     "k": "fill",
+     "q": "Hold a card by its [edges], and keep your fingers off the gold [contacts].",
+     "d": [
+      "chips",
+      "bag"
+     ],
+     "w": "Like a photo you don’t want to smudge."
+    }
+   ]
+  }
+ ]
+}

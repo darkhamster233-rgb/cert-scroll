@@ -1,0 +1,722 @@
+{
+ "id": "core2-4.4-safety",
+ "exam": 2,
+ "s": "4.4",
+ "title": "Keeping yourself safe",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "pov"
+  },
+  "cable": {
+   "type": "pov"
+  },
+  "unplug": {
+   "type": "count",
+   "items": [
+    {
+     "n": "1",
+     "t": "Shut it down",
+     "icon": "@drivelight",
+     "d": "Off isn’t enough"
+    },
+    {
+     "n": "2",
+     "t": "Pull the plug",
+     "icon": "@blankmon",
+     "d": "Before you open it"
+    },
+    {
+     "n": "3",
+     "t": "Hold the button",
+     "icon": "@powerhold",
+     "d": "Uses up what’s left"
+    }
+   ]
+  },
+  "lift": {
+   "type": "pov"
+  },
+  "heavy": {
+   "type": "choose",
+   "h": "A 90-pound printer",
+   "a": 2,
+   "hp": [
+    45,
+    75
+   ],
+   "items": [
+    {
+     "t": "Lift it fast",
+     "icon": "@x-lift"
+    },
+    {
+     "t": "Drag it by the cord",
+     "icon": "@psu"
+    },
+    {
+     "t": "Get help or a cart",
+     "icon": "@max-present"
+    }
+   ]
+  },
+  "dust": {
+   "type": "pov"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "The power strip’s on fire!",
+   "a": 1,
+   "hp": [
+    25,
+    70
+   ],
+   "items": [
+    {
+     "t": "Throw water on it",
+     "icon": "@ph-wet"
+    },
+    {
+     "t": "Class C extinguisher",
+     "icon": "@x-extinguish"
+    },
+    {
+     "t": "Blow on it",
+     "icon": "@fan"
+    }
+   ]
+  },
+  "rules": {
+   "type": "pov"
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Unplug before you open",
+     "icon": "@blankmon"
+    },
+    {
+     "t": "Lift with your legs",
+     "icon": "@x-lift"
+    },
+    {
+     "t": "Electrical fire: class C",
+     "icon": "@x-extinguish"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "My first day as a technician. I nearly get hurt twice. See if you can spot it coming.",
+   "shots": [
+    {
+     "bg": "bglobby",
+     "z": [
+      1,
+      1.2
+     ]
+    },
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "max-present",
+       "x": 700,
+       "y": 1330,
+       "h": 620,
+       "in": "r"
+      }
+     ],
+     "tag": "Day one"
+    }
+   ]
+  },
+  {
+   "s": "cable",
+   "x": "Nine o’clock. There’s a cable across the walkway, and… whoa! Near miss number one.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.1,
+      1.3
+     ],
+     "who": [
+      {
+       "p": "cablemess",
+       "x": 540,
+       "y": 1330,
+       "h": 560,
+       "in": "up"
+      }
+     ]
+    },
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "who": [
+      {
+       "p": "cablemess",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "up"
+      }
+     ],
+     "tag": "Near miss 1",
+     "shake": 26
+    }
+   ]
+  },
+  {
+   "s": "cable",
+   "x": "That’s why we do cable management. Tie cables together, and run them along the wall.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "tidyrack",
+       "x": 540,
+       "y": 1330,
+       "h": 600,
+       "in": "up"
+      }
+     ],
+     "tag": "Cable management"
+    }
+   ]
+  },
+  {
+   "s": "cable",
+   "x": "If one has to cross the floor, put a cable cover over it, so nobody trips.",
+   "shots": [
+    {
+     "bg": "bghall",
+     "z": [
+      1.1,
+      1.3
+     ],
+     "who": [
+      {
+       "p": "pip-point",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "r"
+      }
+     ],
+     "tag": "Cover it"
+    }
+   ]
+  },
+  {
+   "s": "unplug",
+   "x": "Ten o’clock. Max’s PC needs a new fan. Step one, I shut it down. But don’t stop there."
+  },
+  {
+   "s": "unplug",
+   "x": "Next, I pull the plug. A PC that’s off can still have power inside."
+  },
+  {
+   "s": "unplug",
+   "x": "Then I hold the power button for a few seconds. That drains what’s left."
+  },
+  {
+   "s": "lift",
+   "x": "Noon. I bend over, grab a heavy box, and… ouch! Near miss number two.",
+   "shots": [
+    {
+     "bg": "bgmailroom",
+     "z": [
+      1.1,
+      1.3
+     ],
+     "who": [
+      {
+       "p": "unbox",
+       "x": 540,
+       "y": 1330,
+       "h": 560,
+       "in": "up"
+      }
+     ]
+    },
+    {
+     "bg": "bgmailroom",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "who": [
+      {
+       "p": "unbox",
+       "x": 540,
+       "y": 1330,
+       "h": 600,
+       "in": "up"
+      }
+     ],
+     "tag": "Near miss 2",
+     "shake": 26
+    }
+   ]
+  },
+  {
+   "s": "lift",
+   "x": "Do it like this. Bend your knees, keep your back straight, and hold the box close.",
+   "shots": [
+    {
+     "bg": "bgmailroom",
+     "z": [
+      1.05,
+      1.15
+     ],
+     "who": [
+      {
+       "p": "x-lift",
+       "x": 540,
+       "y": 1330,
+       "h": 720,
+       "in": "up"
+      }
+     ],
+     "tag": "Lift with your legs"
+    }
+   ]
+  },
+  {
+   "s": "heavy",
+   "x": "Now a printer. It weighs 90 pounds. Lift it fast, drag it, or get help?",
+   "wait": 2.5
+  },
+  {
+   "s": "heavy",
+   "x": "Get a second person, or a cart. A new printer is cheaper than a new back."
+  },
+  {
+   "s": "dust",
+   "x": "Two o’clock. Nobody has opened this PC in ten years. Hello, dust monster.",
+   "shots": [
+    {
+     "bg": "bgden",
+     "z": [
+      1.1,
+      1.3
+     ],
+     "who": [
+      {
+       "p": "dustsink",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "up"
+      }
+     ],
+     "tag": "Ten years of dust"
+    }
+   ]
+  },
+  {
+   "s": "dust",
+   "x": "Safety goggles protect my eyes. An air filter mask keeps the dust out of my lungs.",
+   "shots": [
+    {
+     "bg": "bgden",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "x-goggles",
+       "x": 540,
+       "y": 1330,
+       "h": 680,
+       "in": "up"
+      }
+     ],
+     "tag": "Goggles and mask"
+    }
+   ]
+  },
+  {
+   "s": "trap",
+   "x": "Four o’clock. Smoke! A power strip is on fire. What do I grab?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "A class C extinguisher. That’s the one for electrical fires."
+  },
+  {
+   "s": "trap",
+   "x": "Never water, because it carries electricity. If the fire isn’t tiny, get out and call."
+  },
+  {
+   "s": "rules",
+   "x": "Five o’clock, paperwork. Workplace safety isn’t just nice to have. It’s the law.",
+   "shots": [
+    {
+     "bg": "bgfiles",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "d-library",
+       "x": 540,
+       "y": 1330,
+       "h": 640,
+       "in": "up"
+      }
+     ],
+     "tag": "Government regulations"
+    }
+   ]
+  },
+  {
+   "s": "rules",
+   "x": "In the US, the agency is called OSHA. Your state or city can have rules, too.",
+   "shots": [
+    {
+     "bg": "bgfiles",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "who": [
+      {
+       "p": "pip-sign",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "up"
+      }
+     ],
+     "tag": "OSHA, state and local"
+    }
+   ],
+   "say": "In the US, the agency is called oh shuh. Your state or city can have rules, too."
+  },
+  {
+   "s": "end",
+   "x": "Two near misses, zero injuries. Same time tomorrow? I’ll bring cable ties."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Danger",
+   "What keeps you safe"
+  ],
+  "r": [
+   [
+    "Loose cables",
+    "Cable management: tie them, run them along the wall, or cover them"
+   ],
+   [
+    "Electricity",
+    "Shut down, unplug, then hold the power button"
+   ],
+   [
+    "Heavy gear",
+    "Bend your knees, back straight, load close. Get help or a cart"
+   ],
+   [
+    "Dust",
+    "Safety goggles for your eyes, air filter mask for your lungs"
+   ],
+   [
+    "Electrical fire",
+    "Class C extinguisher (US label; other countries differ), never water"
+   ],
+   [
+    "The law",
+    "Follow government rules. In the US, OSHA plus state and local rules"
+   ]
+  ],
+  "t": [
+   "Disconnect the power before you repair a PC. That’s the first safety step the exam looks for.",
+   "Take off rings, watches and dangling badges before you reach into a PC."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You need to swap a fan, and the PC is already shut down. What’s next?",
+   "o": [
+    "Open the case",
+    "Put on goggles",
+    "Pull the plug",
+    "Press the fan to test it"
+   ],
+   "a": 2,
+   "w": "A PC that’s off can still have power inside."
+  },
+  {
+   "q": "Why don’t you throw water on a burning power strip?",
+   "o": [
+    "Water carries electricity",
+    "Water is too cold",
+    "It ruins the carpet",
+    "It makes the strip too heavy"
+   ],
+   "a": 0,
+   "w": "Use a class C extinguisher for electrical fires."
+  },
+  {
+   "q": "You’re cleaning a very dusty PC. What does the air filter mask protect?",
+   "o": [
+    "Your eyes",
+    "Your hands",
+    "The fan",
+    "Your lungs"
+   ],
+   "a": 3,
+   "w": "The mask is for your lungs, and the goggles are for your eyes."
+  }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "Max’s PC needs a new fan. What’s the safe order?",
+   "i": [
+    "Shut the PC down",
+    "Pull the plug",
+    "Hold the power button",
+    "Open the case"
+   ],
+   "w": "Off, unplugged, drained. Only then do you reach in."
+  },
+  {
+   "k": "match",
+   "q": "Spot the danger! Match it to what keeps you safe.",
+   "p": [
+    [
+     "Cable across the walkway",
+     "Tie it up or cover it"
+    ],
+    [
+     "90-pound printer",
+     "A second person or a cart"
+    ],
+    [
+     "Ten years of dust",
+     "Goggles and a mask"
+    ],
+    [
+     "Burning power strip",
+     "Class C extinguisher"
+    ]
+   ],
+   "w": "One technician, four ways to get home safe."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Is it safe to open your PC?",
+   "use": [
+    "unplug"
+   ],
+   "hook": {
+    "x": "Your PC is off. Is it safe to open? Not yet.",
+    "scene": {
+     "type": "hook",
+     "h": "Off isn’t off",
+     "items": [
+      {
+       "t": "Your PC",
+       "icon": "@drivelight"
+      },
+      {
+       "t": "The plug",
+       "icon": "@blankmon"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Shut it down, pull the plug, hold the button. Then open it.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "1. Shut down"
+      },
+      {
+       "t": "2. Unplug"
+      },
+      {
+       "t": "3. Hold the button"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "order",
+     "q": "Get ready to open a PC. What’s the order?",
+     "i": [
+      "Shut it down",
+      "Pull the plug",
+      "Hold the power button"
+     ],
+     "w": "The button drains what’s left."
+    },
+    {
+     "k": "swipe",
+     "q": "Once a PC is shut down, there’s no power inside.",
+     "a": false,
+     "w": "It can still have power until you pull the plug and drain it."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Two ways to lift, one hurts",
+   "use": [
+    "lift",
+    "heavy"
+   ],
+   "hook": {
+    "x": "This box is about to win a fight against my back.",
+    "scene": {
+     "type": "hook",
+     "h": "Box against back",
+     "items": [
+      {
+       "t": "The box",
+       "icon": "@unbox"
+      },
+      {
+       "t": "You",
+       "icon": "@x-lift"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Knees bent, back straight. And too heavy means get help.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": "Bend your knees",
+       "icon": "@unbox"
+      },
+      {
+       "t": "Back straight",
+       "icon": "@x-lift"
+      },
+      {
+       "t": "Heavy? Get help",
+       "icon": "@unbox"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "Bend your [knees], and keep your back [straight].",
+     "d": [
+      "elbows",
+      "curved"
+     ],
+     "w": "Hold the box close, too."
+    },
+    {
+     "k": "swipe",
+     "q": "A 90-pound printer is a one-person job if you’re quick.",
+     "a": false,
+     "w": "Get a second person, or a cart."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Dust monster, then fire",
+   "use": [
+    "dust",
+    "trap"
+   ],
+   "hook": {
+    "x": "First the dust attacks my lungs. Then a power strip catches fire. Great day.",
+    "show": 2,
+    "scene": {
+     "type": "case",
+     "h": "What do you grab?",
+     "items": [
+      {
+       "t": "Goggles",
+       "icon": "@x-goggles"
+      },
+      {
+       "t": "Extinguisher",
+       "icon": "@x-extinguish"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Goggles and a mask for dust. Class C for electrical fires.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Goggles: eyes"
+      },
+      {
+       "t": "Mask: lungs"
+      },
+      {
+       "t": "Class C: electrical fire"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the gear to the job.",
+     "p": [
+      [
+       "Safety goggles",
+       "Protect your eyes"
+      ],
+      [
+       "Air filter mask",
+       "Keeps dust out of your lungs"
+      ],
+      [
+       "Class C extinguisher",
+       "Electrical fires"
+      ]
+     ],
+     "w": "Right gear, right danger."
+    },
+    {
+     "k": "swipe",
+     "q": "Water is a fine way to put out a burning power strip.",
+     "a": false,
+     "w": "Water carries electricity. Use class C."
+    }
+   ]
+  }
+ ]
+}
