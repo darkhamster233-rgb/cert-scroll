@@ -5,22 +5,12 @@
  "title": "How to install Uptime",
  "scenes": {
   "hook": {
-   "type": "hook",
-   "h": "Get Uptime",
-   "items": [
-    {
-     "t": "iPhone",
-     "icon": "phone"
-    },
-    {
-     "t": "Android",
-     "icon": "phone"
-    },
-    {
-     "t": "Computer",
-     "icon": "screen"
-    }
-   ]
+   "type": "story"
+  },
+  "chat": {
+   "type": "chat",
+   "h": "Pip",
+   "sub": "online"
   },
   "a": {
    "type": "steps",
@@ -77,28 +67,42 @@
    ]
   },
   "trap": {
-   "type": "trap",
-   "h": "Can’t find it?",
+   "type": "choose",
+   "h": "You can’t find the button",
+   "a": 1,
+   "hp": [
+    50,
+    95
+   ],
    "items": [
     {
-     "t": "In a chat app",
-     "icon": "chat",
-     "d": "Open it in your browser"
+     "t": "Give up",
+     "icon": "@max-cry"
+    },
+    {
+     "t": "Open it in your browser",
+     "icon": "globe"
+    },
+    {
+     "t": "Restart the phone",
+     "icon": "phone"
     }
    ]
   },
   "end": {
-   "type": "end",
-   "h": "Then you’re in",
+   "type": "endlock",
    "items": [
     {
-     "t": "Tap the new icon"
+     "t": "Tap the new icon",
+     "icon": "phone"
     },
     {
-     "t": "Type your name"
+     "t": "Type your name",
+     "icon": "person"
     },
     {
-     "t": "Start day 1"
+     "t": "Start day 1",
+     "icon": "@pip-cheer"
     }
    ]
   }
@@ -106,7 +110,69 @@
  "lines": [
   {
    "s": "hook",
-   "x": "Here’s how to get Uptime on your phone. It’s free, and it takes a minute."
+   "x": "Max has an exam coming, and all he does is scroll. Perfect.",
+   "shots": [
+    {
+     "bg": "bgcafe",
+     "z": [
+      1.02,
+      1.12
+     ],
+     "who": [
+      {
+       "p": "max-game",
+       "x": 560,
+       "y": 1330,
+       "h": 760,
+       "in": "r"
+      }
+     ]
+    },
+    {
+     "bg": "bgcafe",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "who": [
+      {
+       "p": "pip-phone",
+       "x": 300,
+       "y": 1330,
+       "h": 620,
+       "in": "l"
+      },
+      {
+       "p": "max-game",
+       "x": 780,
+       "y": 1330,
+       "h": 700,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "chat",
+   "x": "Get Uptime. It’s short videos that teach you the A+ exam.",
+   "say": "Get Uptime. It’s short videos that teach you the A plus exam.",
+   "who": "them"
+  },
+  {
+   "s": "chat",
+   "x": "Is it free? And is it hard to install?",
+   "who": "me",
+   "v": "am_michael"
+  },
+  {
+   "s": "chat",
+   "x": "It’s free, and it takes a minute. Here’s how.",
+   "who": "them",
+   "card": {
+    "t": "Uptime",
+    "icon": "phone"
+   }
   },
   {
    "s": "a",
@@ -146,15 +212,16 @@
   },
   {
    "s": "trap",
-   "x": "Can’t find those buttons? You may still be inside a chat app."
+   "x": "Can’t find those buttons? You may still be inside a chat app.",
+   "wait": 1.2
   },
   {
    "s": "trap",
-   "x": "Open the link in Safari or Chrome instead."
+   "x": "Open the link in your browser instead, and they’ll be there."
   },
   {
    "s": "end",
-   "x": "Now tap the new icon, type your name, and start day one."
+   "x": "Tap the new icon, type your name, and start day one."
   }
  ]
 }

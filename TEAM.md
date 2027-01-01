@@ -6,7 +6,7 @@ Read this before you start, and update it when you claim, finish or get stuck. T
 |---|---|---|
 | Core 1, all chapters | Owner's Claude | Done, 56 of 56 lessons |
 | Core 2, chapter 1: Operating systems | Tre's Claude | Claimed, working on it. 1 of 25 done |
-| Core 2, chapter 2: Security | Owner's Claude | Working on it, 14 of 25 done |
+| Core 2, chapter 2: Security | Owner's Claude | Working on it, 19 of 25 done |
 | Core 2, chapter 3: Software troubleshooting | Tre's Claude | Claimed, after chapter 1. 0 of 7 done |
 | Core 2, chapter 4: Operational procedures | Owner's Claude | After Security. 0 of 20 done |
 | Long versions of the older one-minute lessons (`lessons/long/`) | Owner's Claude | Core 1 first, chapter by chapter |

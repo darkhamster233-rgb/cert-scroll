@@ -1,0 +1,363 @@
+{
+ "id": "core1-1.1-laptop-long",
+ "of": "core1-1.1-laptop",
+ "exam": 1,
+ "s": "1.1",
+ "title": "Swapping laptop parts",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "count",
+   "items": [
+    {
+     "n": "5",
+     "t": "easy laptop fixes",
+     "icon": "@laptop"
+    }
+   ]
+  },
+  "safe": {
+   "type": "steps",
+   "h": "Before you open it",
+   "items": [
+    {
+     "t": "Shut it down",
+     "d": "And unplug the charger"
+    },
+    {
+     "t": "Wear a strap",
+     "d": "Static kills parts quietly"
+    },
+    {
+     "t": "Sort the screws",
+     "d": "Lengths can differ"
+    },
+    {
+     "t": "Battery first",
+     "d": "It still feeds the board"
+    }
+   ]
+  },
+  "bat": {
+   "type": "choose",
+   "h": "The touchpad is lifting",
+   "a": 1,
+   "items": [
+    {
+     "t": "Press it flat",
+     "icon": "@trackpad"
+    },
+    {
+     "t": "Stop. The battery is swollen",
+     "icon": "@swollen"
+    },
+    {
+     "t": "Charge it overnight",
+     "icon": "@battery"
+    }
+   ]
+  },
+  "parts": {
+   "type": "count",
+   "items": [
+    {
+     "n": "5",
+     "t": "Keyboard",
+     "icon": "@keyboard",
+     "d": "Mind the ribbon cable"
+    },
+    {
+     "n": "4",
+     "t": "One loose key",
+     "icon": "@keyboard",
+     "d": "Often just a new cap"
+    },
+    {
+     "n": "3",
+     "t": "Wireless card",
+     "icon": "@wificard",
+     "d": "Two tiny antenna wires"
+    },
+    {
+     "n": "2",
+     "t": "RAM",
+     "icon": "@sodimm",
+     "d": "SODIMM, the short kind"
+    },
+    {
+     "n": "1",
+     "t": "Hard drive to SSD",
+     "icon": "@ssd",
+     "d": "The biggest speed boost"
+    }
+   ]
+  },
+  "ram": {
+   "type": "guess",
+   "h": "Which one is for laptops?",
+   "a": 1,
+   "w": "SODIMM: small outline, small stick",
+   "items": [
+    {
+     "t": "DIMM",
+     "icon": "@dimm"
+    },
+    {
+     "t": "SODIMM",
+     "icon": "@sodimm"
+    }
+   ]
+  },
+  "move": {
+   "type": "steps",
+   "h": "Moving to an SSD",
+   "items": [
+    {
+     "t": "Back up first",
+     "d": "Always"
+    },
+    {
+     "t": "Clone the old drive",
+     "d": "Everything moves over"
+    },
+    {
+     "t": "Or install fresh",
+     "d": "Copy files back, reinstall programs"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "You can’t find any RAM slot",
+   "a": 2,
+   "items": [
+    {
+     "t": "Pull harder",
+     "icon": "@sodimm2"
+    },
+    {
+     "t": "Use desktop RAM",
+     "icon": "@dimm"
+    },
+    {
+     "t": "It’s soldered. Leave it",
+     "icon": "@laptop"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Power off, battery first"
+    },
+    {
+     "t": "Then swap the part"
+    },
+    {
+     "t": "Swollen? Stop, get a tech"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Your old laptop isn’t finished. Here are five easy fixes. Number one makes it feel new."
+  },
+  {
+   "s": "safe",
+   "x": "First, shut it down and unplug the charger. Sleep mode isn’t enough."
+  },
+  {
+   "s": "safe",
+   "x": "Wear an ESD strap. Static can kill a part, and you’ll never see the spark."
+  },
+  {
+   "s": "safe",
+   "x": "Sort the screws as you go. A long one in the wrong hole can damage the board."
+  },
+  {
+   "s": "safe",
+   "x": "Then disconnect the battery, before you touch anything else."
+  },
+  {
+   "s": "bat",
+   "x": "Wait. The touchpad is lifting, and the case is bulging. What do you do?",
+   "wait": 2.5
+  },
+  {
+   "s": "bat",
+   "x": "Stop! The battery is swollen. Shut down, unplug, and don’t press, poke or charge it."
+  },
+  {
+   "s": "bat",
+   "x": "Have a trained tech replace it. It needs special battery disposal, never the trash."
+  },
+  {
+   "s": "parts",
+   "x": "Five. The keyboard. A thin ribbon cable joins it to the board, so lift it gently."
+  },
+  {
+   "s": "parts",
+   "x": "Four. Just one loose key? You can often replace only the cap."
+  },
+  {
+   "s": "parts",
+   "x": "Three. The wireless card. Note which antenna wire goes where before you unclip them."
+  },
+  {
+   "s": "parts",
+   "x": "Two. More RAM, so more programs can stay open at once."
+  },
+  {
+   "s": "parts",
+   "x": "And number one. Swap the hard drive for an SSD, and everything starts faster."
+  },
+  {
+   "s": "ram",
+   "x": "Quick check. Which memory fits a laptop? DIMM, or SODIMM?",
+   "wait": 2
+  },
+  {
+   "s": "ram",
+   "x": "SODIMM. It’s about half as long as the DIMM in a desktop."
+  },
+  {
+   "s": "move",
+   "x": "Moving to an SSD? Back up your files before you do anything."
+  },
+  {
+   "s": "move",
+   "x": "Then clone the old drive. That copies Windows, your programs, and your files."
+  },
+  {
+   "s": "move",
+   "x": "Or install Windows fresh. Then copy your files back and reinstall your programs."
+  },
+  {
+   "s": "trap",
+   "x": "You open a thin laptop, and there’s no RAM slot anywhere. Now what?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "The RAM is soldered to the board, so you can’t swap it. Check the guide before you buy."
+  },
+  {
+   "s": "end",
+   "x": "Power off, battery first, then swap the part. Swollen battery? Stop and get a tech."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Part",
+   "Good to know"
+  ],
+  "r": [
+   [
+    "Battery",
+    "Match the exact model. Recycle old ones. Swollen? Shut down, unplug, don’t charge it, and ask a hazardous waste site how to hand it in"
+   ],
+   [
+    "Keyboard",
+    "Often held by screws and clips. A ribbon cable joins it to the board"
+   ],
+   [
+    "Single keys",
+    "A loose key cap can often be replaced on its own"
+   ],
+   [
+    "RAM",
+    "SODIMM. Match the DDR type the laptop takes. Some thin laptops have it soldered, so it can’t be changed"
+   ],
+   [
+    "Hard drive",
+    "2.5 inch in most older laptops"
+   ],
+   [
+    "SSD",
+    "2.5 inch SATA, or a small M.2 stick"
+   ],
+   [
+    "Wireless card",
+    "Usually M.2. Note which antenna wire goes where"
+   ]
+  ],
+  "t": [
+   "Moving to an SSD? Back up first. Then clone the old drive, or do a clean install and copy your files back.",
+   "Wear an ESD strap. Static you can’t see or feel can still kill a part.",
+   "Check the maker’s service guide first. Every model opens differently."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You open a laptop to add RAM. It’s shut down and unplugged, and you’re wearing a strap. What comes next?",
+   "o": [
+    "Pull out the old RAM",
+    "Disconnect the battery",
+    "Clone the drive",
+    "Unclip the antenna wires"
+   ],
+   "a": 1,
+   "w": "The battery still feeds the board, even without the charger."
+  },
+  {
+   "q": "A thin laptop has no RAM slots at all. What does that tell you?",
+   "o": [
+    "The RAM is under the keyboard",
+    "It needs desktop RAM",
+    "The RAM is soldered and can’t be swapped",
+    "The laptop has no RAM"
+   ],
+   "a": 2,
+   "w": "Many thin laptops have RAM soldered to the board. Check the service guide before you buy."
+  },
+  {
+   "q": "A customer wants the new SSD to hold Windows, all programs and all files, just like the old drive. What do you do after the backup?",
+   "o": [
+    "Clone the old drive",
+    "Install Windows fresh",
+    "Replace the wireless card",
+    "Add more RAM"
+   ],
+   "a": 0,
+   "w": "Cloning copies everything over. A fresh install would leave the programs behind."
+  }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "You’re about to open a laptop. Put the steps in a safe order.",
+   "i": [
+    "Shut it down and unplug the charger",
+    "Disconnect the battery",
+    "Swap the part"
+   ],
+   "w": "All power goes first, and the battery is power too."
+  },
+  {
+   "k": "match",
+   "q": "Match the part to the tip.",
+   "p": [
+    [
+     "Keyboard",
+     "Mind the thin ribbon cable"
+    ],
+    [
+     "Wireless card",
+     "Note where each antenna wire goes"
+    ],
+    [
+     "RAM",
+     "Get SODIMM, not DIMM"
+    ],
+    [
+     "Swollen battery",
+     "Don’t press, poke or charge it"
+    ]
+   ],
+   "w": "Each part has one thing to watch for."
+  }
+ ]
+}
