@@ -179,7 +179,7 @@
     },
     {
      "t": "Keep clicking Next",
-     "icon": "tap"
+     "icon": "warn"
     }
    ]
   },

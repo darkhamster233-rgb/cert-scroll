@@ -1,0 +1,389 @@
+{
+ "id": "core1-2.4-dns-long",
+ "of": "core1-2.4-dns",
+ "exam": 1,
+ "s": "2.4",
+ "title": "DNS records",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "story"
+  },
+  "a": {
+   "type": "board",
+   "h": "Dot’s DNS records",
+   "items": [
+    {
+     "t": "A",
+     "d": "192.0.2.10"
+    },
+    {
+     "t": "AAAA",
+     "d": "2001:db8::10"
+    },
+    {
+     "t": "CNAME",
+     "d": "www to main name"
+    },
+    {
+     "t": "MX",
+     "d": "The mail server"
+    },
+    {
+     "t": "TXT",
+     "d": "Notes and proof"
+    }
+   ]
+  },
+  "wait": {
+   "type": "choose",
+   "h": "Still the old page?",
+   "a": 1,
+   "items": [
+    {
+     "t": "Change it back",
+     "icon": "@alias"
+    },
+    {
+     "t": "Wait a little",
+     "icon": "@calendar"
+    },
+    {
+     "t": "Buy a new name",
+     "icon": "@dnshouse"
+    }
+   ]
+  },
+  "look": {
+   "type": "chalk",
+   "h": "Ask DNS yourself",
+   "pic": "@dnshouse",
+   "items": [
+    {
+     "t": "nslookup example.com",
+     "size": 84,
+     "d": "Type the name"
+    },
+    {
+     "t": "192.0.2.10",
+     "size": 130,
+     "color": "#ffe08a",
+     "d": "The answer from DNS"
+    }
+   ]
+  },
+  "g": {
+   "type": "guess",
+   "h": "The blog’s other name",
+   "a": 1,
+   "w": "A name that points to a name",
+   "items": [
+    {
+     "t": "A record",
+     "icon": "@dnshouse"
+    },
+    {
+     "t": "CNAME",
+     "icon": "@alias"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "A new email company",
+   "a": 0,
+   "items": [
+    {
+     "t": "The MX record",
+     "icon": "@mailsign"
+    },
+    {
+     "t": "The A record",
+     "icon": "@dnshouse"
+    },
+    {
+     "t": "The CNAME",
+     "icon": "@alias"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "A: IPv4 AAAA: IPv6"
+    },
+    {
+     "t": "CNAME: a nickname"
+    },
+    {
+     "t": "MX: mail TXT: proof"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Dot’s bakery moved to a new web server. Customers keep visiting the empty old one.",
+   "shots": [
+    {
+     "bg": "bgwebshop",
+     "z": [
+      1.05,
+      1.2
+     ]
+    },
+    {
+     "bg": "bgwebshop",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "dot-confused",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "hook",
+   "x": "The address book is out of date. That book is DNS: it turns names into numbers.",
+   "shots": [
+    {
+     "bg": "bgstreet",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "dnsstreet",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "up"
+      }
+     ],
+     "tag": "DNS"
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "Line one is the A record. It turns a name into an IPv4 address.",
+   "show": 1,
+   "say": "Line one is the eigh record. It turns a name into an I P version 4 address."
+  },
+  {
+   "s": "a",
+   "x": "It still shows the old server’s number. So Dot types in the new one.",
+   "show": 1
+  },
+  {
+   "s": "a",
+   "x": "Four As do the same job for IPv6. Moved the server? Check both lines.",
+   "show": 2,
+   "say": "Four eighs do the same job for I P version 6. Moved the server? Check both lines."
+  },
+  {
+   "s": "a",
+   "x": "CNAME is a nickname. It points www to the main name, never to a number.",
+   "show": 3,
+   "say": "C name is a nickname. It points double-u double-u double-u to the main name, never to a number."
+  },
+  {
+   "s": "a",
+   "x": "The best part? When the main address changes, the nickname just follows.",
+   "show": 3
+  },
+  {
+   "s": "a",
+   "x": "MX names the mail server. That’s where Dot’s cake orders arrive by email.",
+   "show": 4,
+   "say": "M X names the mail server. That's where Dot's cake orders arrive by email."
+  },
+  {
+   "s": "a",
+   "x": "Two mail servers? The one with the lowest number gets tried first.",
+   "show": 4
+  },
+  {
+   "s": "a",
+   "x": "TXT holds plain text, like a code that proves Dot owns the name.",
+   "show": 5,
+   "say": "text holds plain text, like a code that proves Dot owns the name."
+  },
+  {
+   "s": "a",
+   "x": "The rules against fake email live there, too: SPF, DKIM, and DMARC.",
+   "show": 5,
+   "say": "The rules against fake email live there, too: S P F, dee kim, and dee mark."
+  },
+  {
+   "s": "wait",
+   "x": "The A record is fixed. But the neighbor still sees the old page. What now?",
+   "wait": 2.5,
+   "say": "The eigh record is fixed. But the neighbor still sees the old page. What now?"
+  },
+  {
+   "s": "wait",
+   "x": "Wait a little. Other DNS servers remember the old answer for a while."
+  },
+  {
+   "s": "wait",
+   "x": "How long? That’s set by the TTL, the time to live.",
+   "say": "How long? That's set by the T T L, the time to live."
+  },
+  {
+   "s": "look",
+   "x": "Want to check it yourself? Type nslookup, and then the name."
+  },
+  {
+   "s": "look",
+   "x": "Back comes the address your DNS server knows right now."
+  },
+  {
+   "s": "g",
+   "x": "Dot’s blog runs at another company, under their name. A record, or CNAME?",
+   "wait": 2.5,
+   "say": "Dot's blog runs at another company, under their name. eigh record, or C name?"
+  },
+  {
+   "s": "g",
+   "x": "CNAME! It points to a name. An A record only takes an IPv4 address.",
+   "say": "C name! It points to a name. An eigh record only takes an I P version 4 address."
+  },
+  {
+   "s": "trap",
+   "x": "Dot picks a new email company. Which record sends her incoming mail there?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "The MX record. The website doesn’t even notice, because its A record stays.",
+   "say": "The M X record. The website doesn't even notice, because its eigh record stays."
+  },
+  {
+   "s": "end",
+   "x": "A is a number, CNAME is a nickname, MX is mail, and TXT is proof. Now, cake.",
+   "say": "eigh is a number, C name is a nickname, M X is mail, and text is proof. Now, cake."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Record",
+   "What it does",
+   "Example"
+  ],
+  "r": [
+   [
+    "A",
+    "Name to IPv4 address",
+    "example.com to 192.0.2.10"
+   ],
+   [
+    "AAAA",
+    "Name to IPv6 address",
+    "example.com to 2001:db8::10"
+   ],
+   [
+    "CNAME",
+    "Name to another name",
+    "www.example.com to example.com"
+   ],
+   [
+    "MX",
+    "Mail servers for a domain",
+    "10 mail.example.com"
+   ],
+   [
+    "TXT",
+    "Text, often for proof or email safety",
+    "SPF, DKIM, DMARC, ownership codes"
+   ]
+  ],
+  "t": [
+   "An MX record has a number. The lowest number is tried first.",
+   "A changed record can take a while to show, because other servers remember the old answer. That time is the TTL.",
+   "Use nslookup to see which records a name has.",
+   "A CNAME points to a name, never to an IP address.",
+   "Moving a website? Change the A record and the AAAA record, or some visitors stay on the old server."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A site moved. Visitors on IPv4 see the new server, but visitors on IPv6 still land on the old one. What was forgotten?",
+   "o": [
+    "The MX record",
+    "The TXT record",
+    "The AAAA record",
+    "The TTL"
+   ],
+   "a": 2,
+   "w": "AAAA holds the IPv6 address. The A record only covers IPv4."
+  },
+  {
+   "q": "A newsletter service gives you a code to put in your DNS, to prove the domain is yours. Where does it go?",
+   "o": [
+    "A TXT record",
+    "An A record",
+    "An MX record",
+    "A CNAME record"
+   ],
+   "a": 0,
+   "w": "TXT holds plain text, and that’s a common way to prove you own a domain."
+  },
+  {
+   "q": "You changed an A record five minutes ago. Your phone shows the new site, and a friend still gets the old one. Why?",
+   "o": [
+    "Your friend needs an MX record",
+    "The change was typed in wrong",
+    "The CNAME is missing",
+    "A DNS server still remembers the old answer"
+   ],
+   "a": 3,
+   "w": "Old answers are kept until the TTL runs out. Then everyone gets the new one."
+  }
+ ],
+ "play": [
+  {
+   "k": "fill",
+   "q": "Two mail servers have the numbers 10 and 20. Email tries [10] first, because the [lowest] number wins.",
+   "d": [
+    "20",
+    "highest"
+   ],
+   "w": "In MX records, a low number means “try me first”."
+  },
+  {
+   "k": "match",
+   "q": "What do you find on the right side of each record?",
+   "p": [
+    [
+     "A",
+     "An IPv4 address"
+    ],
+    [
+     "AAAA",
+     "An IPv6 address"
+    ],
+    [
+     "CNAME",
+     "Another name"
+    ],
+    [
+     "MX",
+     "A mail server"
+    ]
+   ],
+   "w": "Numbers for A and AAAA, names for the other two."
+  }
+ ]
+}

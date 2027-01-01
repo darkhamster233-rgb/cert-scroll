@@ -1,0 +1,368 @@
+{
+ "id": "core1-2.4-spam-long",
+ "of": "core1-2.4-spam",
+ "exam": 1,
+ "s": "2.4",
+ "title": "Stopping fake email",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "case",
+   "h": "Who sent this bill?",
+   "items": [
+    {
+     "t": "A fake bill",
+     "icon": "@mail",
+     "d": "40 customers got one"
+    },
+    {
+     "t": "Detective Pip",
+     "icon": "@pip-detect",
+     "d": "On the case"
+    }
+   ]
+  },
+  "a": {
+   "type": "case",
+   "h": "The clues",
+   "items": [
+    {
+     "t": "From: Max",
+     "icon": "@mail",
+     "d": "Anyone can type that"
+    },
+    {
+     "t": "Spoofing",
+     "icon": "@crook-disguise",
+     "d": "A faked sender",
+     "stamp": "FAKE"
+    },
+    {
+     "t": "No guards",
+     "icon": "@w-open",
+     "d": "Nobody checked it"
+    },
+    {
+     "t": "Three TXT records",
+     "icon": "@txtnote",
+     "d": "They go in DNS"
+    }
+   ]
+  },
+  "b": {
+   "type": "case",
+   "h": "The three guards",
+   "items": [
+    {
+     "t": "SPF",
+     "icon": "@w-radius",
+     "d": "Who may send"
+    },
+    {
+     "t": "DKIM",
+     "icon": "@mailcode",
+     "d": "A signature, like a seal"
+    },
+    {
+     "t": "DMARC",
+     "icon": "@guard",
+     "d": "What to do with fakes"
+    }
+   ]
+  },
+  "g": {
+   "type": "guess",
+   "h": "Changed on the way",
+   "a": 1,
+   "w": "A broken seal gives it away",
+   "items": [
+    {
+     "t": "SPF",
+     "icon": "@w-radius"
+    },
+    {
+     "t": "DKIM",
+     "icon": "@mailcode"
+    }
+   ]
+  },
+  "rules": {
+   "type": "swipe",
+   "h": "What happens to fakes?",
+   "items": [
+    {
+     "t": "None",
+     "icon": "@w-open",
+     "d": "Let it in, and only report",
+     "tag": "Relaxed",
+     "stamp": "WATCH"
+    },
+    {
+     "t": "Quarantine",
+     "icon": "@spamgate",
+     "d": "Off to the spam folder",
+     "tag": "Careful",
+     "stamp": "SPAM"
+    },
+    {
+     "t": "Reject",
+     "icon": "@guard",
+     "d": "Never gets delivered",
+     "tag": "Strict",
+     "stamp": "BLOCKED"
+    }
+   ]
+  },
+  "news": {
+   "type": "choose",
+   "h": "Real mail, in spam",
+   "a": 1,
+   "items": [
+    {
+     "t": "Turn DMARC off",
+     "icon": "@w-open"
+    },
+    {
+     "t": "Add the service to SPF",
+     "icon": "@w-radius"
+    },
+    {
+     "t": "Just send it again",
+     "icon": "@mail"
+    }
+   ]
+  },
+  "trap": {
+   "type": "guess",
+   "h": "Which one is the crook?",
+   "a": 1,
+   "w": "An L instead of an I",
+   "items": [
+    {
+     "t": "maxbikes",
+     "icon": "@mail"
+    },
+    {
+     "t": "maxblkes",
+     "icon": "@crook-grin"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "SPF: who may send"
+    },
+    {
+     "t": "DKIM: the seal"
+    },
+    {
+     "t": "DMARC: the rules"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Forty customers got a bill from Max’s bike shop. Max never sent one.",
+   "show": 1
+  },
+  {
+   "s": "hook",
+   "x": "Detective Pip takes the case. So, who did it?",
+   "show": 2
+  },
+  {
+   "s": "a",
+   "x": "Clue one. The sender line shows Max’s real address. But anyone can type that."
+  },
+  {
+   "s": "a",
+   "x": "Faking the sender is called spoofing. This came from a crook’s own server."
+  },
+  {
+   "s": "a",
+   "x": "Clue three. Max’s domain had no guards, so nobody could spot the fake."
+  },
+  {
+   "s": "a",
+   "x": "Time to add three. They live in DNS, usually as TXT records.",
+   "say": "Time to add three. They live in D N S, usually as text records."
+  },
+  {
+   "s": "b",
+   "x": "Guard one is SPF. It lists the servers that may send mail for Max.",
+   "show": 1,
+   "say": "Guard one is S P F. It lists the servers that may send mail for Max."
+  },
+  {
+   "s": "b",
+   "x": "The crook’s server isn’t on that list. So the check fails.",
+   "show": 1
+  },
+  {
+   "s": "b",
+   "x": "Guard two is DKIM. Max’s mail server signs every email, like a wax seal.",
+   "show": 2,
+   "say": "Guard two is dee kim. Max's mail server signs every email, like a wax seal."
+  },
+  {
+   "s": "b",
+   "x": "Guard three is DMARC. It checks that SPF or DKIM really matches the sender you see.",
+   "show": 3,
+   "say": "Guard three is dee mark. It checks that S P F or dee kim really matches the sender you see."
+  },
+  {
+   "s": "b",
+   "x": "If neither one matches, DMARC says what to do with the email.",
+   "show": 3,
+   "say": "If neither one matches, dee mark says what to do with the email."
+  },
+  {
+   "s": "g",
+   "x": "Someone changes the amount on a real bill, on its way. SPF, or DKIM?",
+   "wait": 2.5,
+   "say": "Someone changes the amount on a real bill, on its way. S P F, or dee kim?"
+  },
+  {
+   "s": "g",
+   "x": "DKIM. The seal only fits the original, so a changed email fails the check.",
+   "say": "dee kim. The seal only fits the original, so a changed email fails the check."
+  },
+  {
+   "s": "rules",
+   "x": "DMARC has three settings. None lets the fake in, but Max can get a report.",
+   "say": "dee mark has three settings. None lets the fake in, but Max can get a report."
+  },
+  {
+   "s": "rules",
+   "x": "Quarantine sends it to the spam folder."
+  },
+  {
+   "s": "rules",
+   "x": "And reject turns it away at the door. That’s the one Max wants."
+  },
+  {
+   "s": "news",
+   "x": "Next week, Max’s own newsletter lands in spam. It comes from a new service.",
+   "wait": 2.5
+  },
+  {
+   "s": "news",
+   "x": "Add the service to SPF, and set up its DKIM signature. Now it’s on the list.",
+   "say": "Add the service to S P F, and set up its dee kim signature. Now it's on the list."
+  },
+  {
+   "s": "trap",
+   "x": "One last bill, and this one passes every check! Which address is the crook’s?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Look closely. That’s an L. The crook bought a lookalike name, with its own guards."
+  },
+  {
+   "s": "end",
+   "x": "Case closed. SPF lists, DKIM seals, DMARC decides, and you still read the address.",
+   "say": "Case closed. S P F lists, dee kim seals, dee mark decides, and you still read the address."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Name",
+   "What it does"
+  ],
+  "r": [
+   [
+    "SPF",
+    "Sender Policy Framework. Lists the servers allowed to send for a domain"
+   ],
+   [
+    "DKIM",
+    "DomainKeys Identified Mail. A digital signature that shows which domain signed, and that the email wasn’t changed"
+   ],
+   [
+    "DMARC",
+    "Says what to do with email that fails: none, quarantine or reject. Asks for reports"
+   ],
+   [
+    "Spoofing",
+    "Faking the sender’s address"
+   ],
+   [
+    "DMARC: none",
+    "Let it in, just watch and report"
+   ],
+   [
+    "DMARC: quarantine",
+    "Put it in the spam folder"
+   ],
+   [
+    "DMARC: reject",
+    "Don’t deliver it at all"
+   ]
+  ],
+  "t": [
+   "All three are published in DNS, usually as TXT records.",
+   "DMARC passes when SPF or DKIM passes and matches the domain in the From address.",
+   "If you start using a new email service, add it to SPF, or your real email may land in spam.",
+   "These checks don’t stop lookalike domains or hacked accounts.",
+   "Start DMARC with “none”, read the reports, then move up to quarantine and reject."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You want to see who sends mail in your name, but you don’t want to block anything yet. Which DMARC setting fits?",
+   "o": [
+    "None",
+    "Quarantine",
+    "Reject",
+    "Spoofing"
+   ],
+   "a": 0,
+   "w": "None lets everything in and still gives you reports."
+  },
+  {
+   "q": "A server in another country sends email in your name. How does SPF notice?",
+   "o": [
+    "It reads the message for bad spelling",
+    "It looks for a broken seal",
+    "The server isn’t on your list in DNS",
+    "It asks the customer"
+   ],
+   "a": 2,
+   "w": "SPF compares the sending server with the list of allowed ones."
+  },
+  {
+   "q": "An email arrives with its signature broken. What does DKIM tell you?",
+   "o": [
+    "The sender’s server is slow",
+    "The email was changed, or the signature isn’t real",
+    "The domain has no MX record",
+    "The email is too long"
+   ],
+   "a": 1,
+   "w": "The seal only fits the original email from the domain that signed it."
+  }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "Put the DMARC settings in order, from softest to strictest.",
+   "i": [
+    "None",
+    "Quarantine",
+    "Reject"
+   ],
+   "w": "Watch it, put it in spam, or don’t deliver it at all."
+  },
+  {
+   "k": "swipe",
+   "q": "The sender line shows your boss’s exact address. That proves your boss sent it.",
+   "a": false,
+   "w": "Anyone can type any sender. That’s called spoofing."
+  }
+ ]
+}

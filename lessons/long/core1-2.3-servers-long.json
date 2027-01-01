@@ -1,0 +1,344 @@
+{
+ "id": "core1-2.3-servers-long",
+ "of": "core1-2.3-servers",
+ "exam": 1,
+ "s": "2.3",
+ "title": "Mail, web, data and time",
+ "long": true,
+ "ticker": "Web servers send pages   •   Database servers keep records   •   NTP keeps the time",
+ "scenes": {
+  "hook": {
+   "type": "news"
+  },
+  "a": {
+   "type": "news",
+   "tag": "LIVE FROM THE SHOP"
+  },
+  "g": {
+   "type": "guess",
+   "h": "Every price is missing",
+   "a": 1,
+   "w": "Records live in the database",
+   "items": [
+    {
+     "t": "Web server",
+     "icon": "@srvweb"
+    },
+    {
+     "t": "Database",
+     "icon": "@srvdata"
+    }
+   ]
+  },
+  "b": {
+   "type": "news",
+   "tag": "ALSO TODAY"
+  },
+  "time": {
+   "type": "choose",
+   "h": "Nobody can sign in",
+   "a": 1,
+   "items": [
+    {
+     "t": "Reset every password",
+     "icon": "@k-onekey"
+    },
+    {
+     "t": "Fix the time server",
+     "icon": "@srvtime"
+    },
+    {
+     "t": "Buy new laptops",
+     "icon": "@laptop"
+    }
+   ]
+  },
+  "c": {
+   "type": "news",
+   "tag": "JUST IN"
+  },
+  "guards": {
+   "type": "swipe",
+   "h": "Hire a bodyguard",
+   "items": [
+    {
+     "t": "Spam gateway",
+     "icon": "@spamgate",
+     "d": "Stops junk before the mail server",
+     "tag": "Fussy",
+     "stamp": "HIRED"
+    },
+    {
+     "t": "UTM",
+     "icon": "@utm",
+     "d": "Many security tools in one box",
+     "tag": "All in one",
+     "stamp": "HIRED"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Where does it connect?",
+   "a": 2,
+   "items": [
+    {
+     "t": "Next to the payroll PCs",
+     "icon": "@smbshare"
+    },
+    {
+     "t": "Straight on the internet",
+     "icon": "@w-open"
+    },
+    {
+     "t": "On its own network",
+     "icon": "@vlanports"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Web shows, data stores",
+     "icon": "@srvweb"
+    },
+    {
+     "t": "NTP keeps the time",
+     "icon": "@srvtime"
+    },
+    {
+     "t": "IoT gets its own network",
+     "icon": "@iot"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Breaking news! A whole town woke up, and not one server is doing its job.",
+   "v": "bm_george",
+   "head": "A town without servers",
+   "icon": "@bored"
+  },
+  {
+   "s": "a",
+   "x": "Our first stop is the local shop. Its website won’t open at all, for anyone.",
+   "v": "bm_george",
+   "head": "Shop website won’t open",
+   "icon": "@offlinepc"
+  },
+  {
+   "s": "a",
+   "x": "The web server stopped. That’s the one that sends pages to your browser.",
+   "v": "bm_george",
+   "head": "Web server: sends web pages",
+   "icon": "@srvweb"
+  },
+  {
+   "s": "g",
+   "x": "Now the page opens, but every price is missing. Web server, or database?",
+   "wait": 2.5
+  },
+  {
+   "s": "g",
+   "x": "The database server. It stores the records: prices, orders, and customers."
+  },
+  {
+   "s": "b",
+   "x": "Over at the post office, email stopped moving, in and out.",
+   "v": "bm_george",
+   "head": "Email stands still",
+   "icon": "@mail"
+  },
+  {
+   "s": "b",
+   "x": "That’s the mail server. It sends, receives, and stores email.",
+   "v": "bm_george",
+   "head": "Mail server: email in and out",
+   "icon": "@srvmail"
+  },
+  {
+   "s": "b",
+   "x": "It uses SMTP to send. Your app picks the mail up with IMAP or POP3.",
+   "v": "bm_george",
+   "head": "SMTP sends, IMAP and POP3 fetch",
+   "icon": "@srvmail"
+  },
+  {
+   "s": "time",
+   "x": "At the office, passwords are right, but nobody can sign in. The clocks don’t match.",
+   "wait": 2.5
+  },
+  {
+   "s": "time",
+   "x": "Fix the time server. Sign-ins check the clock, and NTP keeps every clock in step.",
+   "say": "Fix the time server. Sign-ins check the clock, and N T P keeps every clock in step."
+  },
+  {
+   "s": "time",
+   "x": "Logs need it, too. With wrong clocks, nobody can tell what happened first."
+  },
+  {
+   "s": "c",
+   "x": "And this just in. A smart doorbell has been sending strange traffic all night.",
+   "v": "bm_george",
+   "head": "Doorbell acting strangely",
+   "icon": "@iot"
+  },
+  {
+   "s": "c",
+   "x": "It still had its factory password! IoT devices are little computers. Change it.",
+   "v": "bm_george",
+   "head": "Change the factory password",
+   "icon": "@iot"
+  },
+  {
+   "s": "c",
+   "x": "Update it, too. And when the updates stop coming, replace it.",
+   "v": "bm_george",
+   "head": "Update it, or replace it",
+   "icon": "@iot"
+  },
+  {
+   "s": "guards",
+   "x": "How do you protect a town? A spam gateway stops junk before the mail server.",
+   "show": 1
+  },
+  {
+   "s": "guards",
+   "x": "A UTM puts a firewall, antivirus, and web filter in one box.",
+   "show": 2,
+   "say": "A U T M puts a firewall, antivirus, and web filter in one box."
+  },
+  {
+   "s": "guards",
+   "x": "It’s easy to manage. But if that one box fails, every guard is gone at once.",
+   "show": 2
+  },
+  {
+   "s": "trap",
+   "x": "The doorbell goes back to the office wall. Where do you connect it?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "On its own network. If a crook gets in again, the other computers are out of reach."
+  },
+  {
+   "s": "end",
+   "x": "The town is back online! Web shows, database stores, mail moves, and NTP keeps the time.",
+   "say": "The town is back online! Web shows, database stores, mail moves, and N T P keeps the time."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Name",
+   "What it does"
+  ],
+  "r": [
+   [
+    "Mail server",
+    "Sends, receives and stores email. SMTP, IMAP and POP3"
+   ],
+   [
+    "Web server",
+    "Sends web pages to browsers. HTTP 80 and HTTPS 443"
+   ],
+   [
+    "Database server",
+    "Stores records for apps and websites"
+   ],
+   [
+    "NTP server",
+    "Keeps clocks in step. UDP port 123"
+   ],
+   [
+    "Spam gateway",
+    "Checks email for junk and threats before the mail server"
+   ],
+   [
+    "UTM",
+    "Unified threat management: firewall, antivirus, web filtering and more in one device"
+   ],
+   [
+    "IoT devices",
+    "Internet of Things: smart bulbs, cameras, thermostats and locks"
+   ]
+  ],
+  "t": [
+   "Wrong clocks break sign-ins, certificates and the order of events in logs.",
+   "A UTM is easy to manage, but if it fails, every protection in it fails too.",
+   "Update IoT devices. Replace ones that no longer get updates.",
+   "One computer can play several server roles at once.",
+   "A page that opens without its data points to the database server, not the web server."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Three devices logged the same break-in, but the times don’t line up, so nobody knows what came first. What should have kept them in step?",
+   "o": [
+    "The spam gateway",
+    "The web server",
+    "The database server",
+    "The NTP server"
+   ],
+   "a": 3,
+   "w": "NTP keeps every clock the same, so events in the logs line up."
+  },
+  {
+   "q": "An office loses its firewall, its antivirus and its web filter in the same second. What was it most likely using?",
+   "o": [
+    "Three separate servers",
+    "One UTM",
+    "A smart doorbell",
+    "A mail server"
+   ],
+   "a": 1,
+   "w": "A UTM holds many guards in one box. If the box fails, they all go."
+  },
+  {
+   "q": "The mail server is drowning in junk. You want the junk stopped before it gets there. What do you put in front?",
+   "o": [
+    "A spam gateway",
+    "A time server",
+    "A database server",
+    "A second web server"
+   ],
+   "a": 0,
+   "w": "A spam gateway checks email before the mail server ever sees it."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "You’re the reporter. Match the headline to the server.",
+   "p": [
+    [
+     "The website won’t open",
+     "Web server"
+    ],
+    [
+     "The page opens, but the orders are gone",
+     "Database server"
+    ],
+    [
+     "Nothing arrives in the inbox",
+     "Mail server"
+    ],
+    [
+     "Every clock is wrong",
+     "NTP server"
+    ]
+   ],
+   "w": "Each headline points to one server."
+  },
+  {
+   "k": "swipe",
+   "q": "A smart doorbell is on its own network, so it can keep its factory password.",
+   "a": false,
+   "w": "Do both. Give it its own network and a new password."
+  }
+ ]
+}

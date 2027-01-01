@@ -1,0 +1,397 @@
+{
+ "id": "core1-1.1-antenna-long",
+ "of": "core1-1.1-antenna",
+ "exam": 1,
+ "s": "1.1",
+ "title": "Antennas, cameras and sensors",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "case",
+   "h": "Who broke this laptop?",
+   "items": [
+    {
+     "t": "Back from repair",
+     "icon": "@laptop",
+     "d": "New screen, new trouble"
+    }
+   ]
+  },
+  "clues": {
+   "type": "case",
+   "h": "Four clues",
+   "items": [
+    {
+     "t": "Weak Wi-Fi",
+     "icon": "@wifiscan",
+     "d": "Fine only near the router"
+    },
+    {
+     "t": "Black picture",
+     "icon": "@webcam",
+     "d": "The camera shows nothing"
+    },
+    {
+     "t": "No voice",
+     "icon": "@mic",
+     "d": "Nobody hears Max"
+    },
+    {
+     "t": "Finger refused",
+     "icon": "@finger",
+     "d": "Sign-in fails"
+    }
+   ]
+  },
+  "wifi": {
+   "type": "choose",
+   "h": "Weak Wi-Fi after a new screen",
+   "a": 1,
+   "items": [
+    {
+     "t": "Add more RAM",
+     "icon": "@sodimm"
+    },
+    {
+     "t": "Check the antenna wires",
+     "icon": "@wificard"
+    },
+    {
+     "t": "Buy a new router",
+     "icon": "@routerbox"
+    }
+   ]
+  },
+  "wire": {
+   "type": "steps",
+   "h": "Follow the wires",
+   "items": [
+    {
+     "t": "Antennas",
+     "d": "In the lid, up high"
+    },
+    {
+     "t": "The hinge",
+     "d": "Wires can get pinched here"
+    },
+    {
+     "t": "Wireless card",
+     "d": "Tiny clips, press gently"
+    }
+   ]
+  },
+  "cam": {
+   "type": "choose",
+   "h": "The camera shows only black",
+   "a": 0,
+   "items": [
+    {
+     "t": "Open the privacy shutter",
+     "icon": "@webcam"
+    },
+    {
+     "t": "Replace the screen again",
+     "icon": "@lcd"
+    },
+    {
+     "t": "Erase the whole laptop",
+     "icon": "@corrupt"
+    }
+   ]
+  },
+  "mic": {
+   "type": "case",
+   "h": "The silent microphone",
+   "items": [
+    {
+     "t": "Muted?",
+     "icon": "@mic",
+     "d": "Check this first"
+    },
+    {
+     "t": "App not allowed?",
+     "icon": "@uac",
+     "d": "Check the permissions"
+    },
+    {
+     "t": "Loose cable?",
+     "icon": "@ph-cable",
+     "d": "Look inside last"
+    }
+   ]
+  },
+  "bio": {
+   "type": "swipe",
+   "h": "Prove it’s you",
+   "items": [
+    {
+     "t": "Fingerprint reader",
+     "icon": "@finger",
+     "d": "Near the keys, or on the power button",
+     "tag": "Touchy",
+     "stamp": "YOU"
+    },
+    {
+     "t": "Face camera",
+     "icon": "@facescan",
+     "d": "Sits beside the webcam",
+     "tag": "Stares",
+     "stamp": "YOU"
+    },
+    {
+     "t": "NFC scanner",
+     "icon": "@nfcbadge",
+     "d": "Reads a badge, often in the palm rest",
+     "tag": "Close talker",
+     "stamp": "TAP"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "New reader refuses your finger",
+   "a": 2,
+   "items": [
+    {
+     "t": "Return the reader",
+     "icon": "@unbox"
+    },
+    {
+     "t": "Press much harder",
+     "icon": "@powerhold"
+    },
+    {
+     "t": "Set the finger up again",
+     "icon": "@finger"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Weak Wi-Fi? Antenna wires"
+    },
+    {
+     "t": "Black? Open the shutter"
+    },
+    {
+     "t": "New sensor? Register again"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Max’s laptop came back with a new screen, and four new problems. Who did it?"
+  },
+  {
+   "s": "clues",
+   "x": "Clue one. The Wi-Fi only works when Max sits right next to the router."
+  },
+  {
+   "s": "clues",
+   "x": "Clue two. In every meeting, his camera shows a black picture."
+  },
+  {
+   "s": "clues",
+   "x": "Clue three. Nobody can hear him. Some people are quite happy about that."
+  },
+  {
+   "s": "clues",
+   "x": "Clue four. The laptop doesn’t know his finger anymore."
+  },
+  {
+   "s": "wifi",
+   "x": "Start with the weak Wi-Fi. The lid was just opened for a new screen. What do you check?",
+   "wait": 2.5
+  },
+  {
+   "s": "wifi",
+   "x": "The antenna wires! They run right around the part that was just opened."
+  },
+  {
+   "s": "wire",
+   "x": "The Wi-Fi antennas usually sit in the lid. Up high, they get a better signal."
+  },
+  {
+   "s": "wire",
+   "x": "Thin wires run down through the hinge. Close it badly, and one gets pinched."
+  },
+  {
+   "s": "wire",
+   "x": "They clip onto the wireless card. One popped off here, so press it back on gently."
+  },
+  {
+   "s": "cam",
+   "x": "Wi-Fi solved. Now the black picture. What’s the first thing to try?",
+   "wait": 2.5
+  },
+  {
+   "s": "cam",
+   "x": "The privacy shutter. It’s a tiny cover that slides over the lens. His was closed."
+  },
+  {
+   "s": "cam",
+   "x": "Still black? Check if the app may use the camera. Then check the cable."
+  },
+  {
+   "s": "mic",
+   "x": "The microphone often sits beside the webcam. First, is it simply muted?"
+  },
+  {
+   "s": "mic",
+   "x": "Next, is the app allowed to use it? Windows can say no for each app."
+  },
+  {
+   "s": "mic",
+   "x": "Only then open the laptop, and look for a loose cable."
+  },
+  {
+   "s": "bio",
+   "x": "Last clue, the finger. A fingerprint reader is biometrics: your body is the key."
+  },
+  {
+   "s": "bio",
+   "x": "A face camera is biometrics, too. It checks your face instead."
+  },
+  {
+   "s": "bio",
+   "x": "An NFC scanner is different. It reads a work badge, held very close."
+  },
+  {
+   "s": "trap",
+   "x": "The shop also put in a new fingerprint reader. It refuses Max. What now?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Set the finger up again. The new reader has never met him."
+  },
+  {
+   "s": "end",
+   "x": "Case closed. One loose wire, one closed shutter, one mute button, one new reader."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Part",
+   "Where it is",
+   "If it fails"
+  ],
+  "r": [
+   [
+    "Wi-Fi antenna",
+    "In the lid, around the screen",
+    "Weak or no wireless signal"
+   ],
+   [
+    "Antenna connector",
+    "Clips onto the wireless card",
+    "Press it back on gently. Each wire goes back to its own spot"
+   ],
+   [
+    "Webcam",
+    "Top edge of the screen",
+    "Check the privacy shutter, then app permissions, then the cable"
+   ],
+   [
+    "Microphone",
+    "Often beside the webcam",
+    "Check mute and app permissions first"
+   ],
+   [
+    "Fingerprint reader",
+    "Near the keys or on the power button",
+    "Clean it, then set the finger up again"
+   ],
+   [
+    "Face camera",
+    "Beside the webcam",
+    "Set the face up again"
+   ],
+   [
+    "NFC scanner",
+    "Often in the palm rest",
+    "Check that NFC is turned on"
+   ]
+  ],
+  "t": [
+   "Biometrics means using your body to prove who you are.",
+   "After you change a sensor, people usually have to register again.",
+   "A privacy shutter covers the camera. It’s the first thing to check when the picture is black.",
+   "Check the free things first: shutter, mute, permissions. Open the laptop last."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A user’s video calls show a black picture. The app is allowed to use the camera. What did the user most likely miss?",
+   "o": [
+    "The antenna wires",
+    "A closed privacy shutter",
+    "The NFC scanner",
+    "A pinched hinge"
+   ],
+   "a": 1,
+   "w": "A closed shutter covers the lens, so the picture stays black."
+  },
+  {
+   "q": "A technician replaces a laptop’s face camera. The part works, but the owner can’t sign in with their face. What’s next?",
+   "o": [
+    "Replace the camera again",
+    "Swap the wireless card",
+    "Mute the microphone",
+    "Set the face up again"
+   ],
+   "a": 3,
+   "w": "A new sensor doesn’t know the user yet, so they have to register again."
+  },
+  {
+   "q": "After a hinge repair, a laptop loses most of its Wi-Fi signal. Why would the hinge matter?",
+   "o": [
+    "The router is inside it",
+    "The antenna wires run through it",
+    "It powers the camera",
+    "It cools the wireless card"
+   ],
+   "a": 1,
+   "w": "The wires go from the lid to the wireless card, and a bad repair can pinch them."
+  }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "Nobody hears you in a call. Put the checks in a smart order.",
+   "i": [
+    "See if the microphone is muted",
+    "Check if the app may use the microphone",
+    "Open the laptop and check the cable"
+   ],
+   "w": "Start with what takes one second. Opening the laptop comes last."
+  },
+  {
+   "k": "match",
+   "q": "Match the clue to the cause.",
+   "p": [
+    [
+     "Weak Wi-Fi after a screen repair",
+     "Loose antenna wire"
+    ],
+    [
+     "Black camera picture",
+     "Closed privacy shutter"
+    ],
+    [
+     "New reader refuses a finger",
+     "Finger isn’t registered yet"
+    ],
+    [
+     "Nobody hears you",
+     "Muted microphone"
+    ]
+   ],
+   "w": "Four clues, four small causes."
+  }
+ ]
+}
