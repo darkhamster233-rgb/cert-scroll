@@ -1,5 +1,5 @@
 // The road map: a circuit board of sections, the steps inside each one, and the practice player.
-// Exports window.makePath(h) = {mount(root), openSection(c,n), close()}. Looks live in path.css.
+// Exports window.makePath(h) = {mount(root), openSection(c,n), next(c), close()}. Looks live in path.css.
 (function(){
 'use strict';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -291,6 +291,7 @@ window.makePath=h=>{
   return{
     // draw the map in root. Call it again whenever the page is shown, or after the exam changes
     mount(el){if(!el)return;if(root!==el||!map||map.parentNode!==el){drop();root=el;root.classList.add('path-root');map=document.createElement('div');map.className='rm-map';map.onclick=tapMap;root.replaceChildren(map)}if(!pan)render()},
+    next(c){const t=todo(c);return t&&{n:t.s.n,s:t.s.t,t:t.t}},
     openSection(c,n){if(root&&window.PLUS[c]&&find(c,n)){back=null;sheet(+c,n)}},
     // stop everything and take any panel away. The map stays
     close(){const had=!!pan;drop();if(had&&root.getClientRects().length)render()}}};
