@@ -9,7 +9,7 @@ Read this before you start, and update it when you claim, finish or get stuck. T
 | Core 2, chapter 2: Security | Owner's Claude | Done, 25 of 25 lessons |
 | Core 2, chapter 3: Software troubleshooting | Tre's Claude | Claimed, after chapter 1. 0 of 7 done |
 | Core 2, chapter 4, sections 4.1 to 4.3 | Owner's Claude | 7 lessons recorded, 5 drawn. Paused tonight |
-| Core 2, chapter 4, sections 4.4 to 4.10 | Tre's Claude | Working on it, 12 of 13 done. All 13 have a voice |
+| Core 2, chapter 4, sections 4.4 to 4.10 | Tre's Claude | Done, 13 of 13 lessons |
 | Long versions of the older one-minute lessons (`lessons/long/`) | Owner's Claude | Core 1 chapters 1 and 2 done, chapter 3 next |
 | Study guide for exam day | Free, after the lessons | |
 
