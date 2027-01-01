@@ -1,0 +1,352 @@
+{
+ "id": "core1-2.4-vlan-long",
+ "of": "core1-2.4-vlan",
+ "exam": 1,
+ "s": "2.4",
+ "title": "VLANs and VPNs",
+ "long": true,
+ "call": [
+  {
+   "n": "Max",
+   "p": "max-worry"
+  },
+  {
+   "n": "Pip, help desk",
+   "p": "pip-headset"
+  }
+ ],
+ "callname": "Help desk",
+ "scenes": {
+  "hook": {
+   "type": "call"
+  },
+  "a": {
+   "type": "call"
+  },
+  "in": {
+   "type": "inside",
+   "h": "Max’s switch",
+   "items": [
+    {
+     "t": "One switch",
+     "icon": "@switchbox",
+     "d": "Still one box"
+    },
+    {
+     "t": "Guests and office",
+     "icon": "person",
+     "split": 2
+    },
+    {
+     "t": "Router",
+     "icon": "@routerbox",
+     "d": "Decides who may cross"
+    }
+   ]
+  },
+  "g": {
+   "type": "guess",
+   "h": "Two VLANs want to talk",
+   "a": 0,
+   "w": "Or a layer 3 switch",
+   "items": [
+    {
+     "t": "Router",
+     "icon": "@routerbox"
+    },
+    {
+     "t": "Longer cable",
+     "icon": "@utp"
+    }
+   ]
+  },
+  "b": {
+   "type": "call"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Payroll’s own VLAN",
+   "a": 1,
+   "items": [
+    {
+     "t": "Now it’s encrypted",
+     "icon": "@lockpage"
+    },
+    {
+     "t": "It’s only separated",
+     "icon": "@vlanports"
+    },
+    {
+     "t": "Now it’s a VPN",
+     "icon": "@vpntunnel"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "VLAN: splits a network",
+     "icon": "@vlanports"
+    },
+    {
+     "t": "VPN: encrypted tunnel",
+     "icon": "@vpntunnel"
+    },
+    {
+     "t": "Between VLANs: a router",
+     "icon": "@routerbox"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Help! A hotel guest just printed forty pages of cat pictures on my office printer!",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-panic"
+  },
+  {
+   "s": "a",
+   "x": "Okay, Max. Are the guests and your office on the same switch?",
+   "who": "me"
+  },
+  {
+   "s": "a",
+   "x": "Of course! One switch, one big happy network.",
+   "who": "them",
+   "v": "am_michael",
+   "note": {
+    "t": "Everyone on one network",
+    "icon": "@switchbox"
+   }
+  },
+  {
+   "s": "a",
+   "x": "That’s the problem. Everyone can reach everyone. You need VLANs.",
+   "who": "me"
+  },
+  {
+   "s": "a",
+   "x": "A VLAN splits one switch into separate networks. Same box, same cables.",
+   "who": "me",
+   "note": {
+    "t": "VLAN: splits a network",
+    "icon": "@vlanports"
+   }
+  },
+  {
+   "s": "a",
+   "x": "So any old switch can do that?",
+   "who": "them",
+   "v": "am_michael"
+  },
+  {
+   "s": "a",
+   "x": "No, it has to be a managed switch. An unmanaged one has no settings at all.",
+   "who": "me",
+   "note": {
+    "t": "Needs a managed switch",
+    "icon": "@switchbox"
+   }
+  },
+  {
+   "s": "in",
+   "x": "Let’s look inside. From the outside, it’s still one box.",
+   "show": 1
+  },
+  {
+   "s": "in",
+   "x": "Some ports belong to the guests, and the others belong to the office.",
+   "show": 2
+  },
+  {
+   "s": "in",
+   "x": "To cross over, traffic has to pass a router. And the router can say no.",
+   "show": 3
+  },
+  {
+   "s": "g",
+   "x": "Two VLANs on the same switch need to talk. Router, or a longer cable?",
+   "wait": 2
+  },
+  {
+   "s": "g",
+   "x": "A router. A layer 3 switch works, too, because it can route by itself."
+  },
+  {
+   "s": "b",
+   "x": "No more cats! Now I’m at the airport, and I need a file from the office.",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-proud"
+  },
+  {
+   "s": "b",
+   "x": "Then use a VPN. It’s an encrypted tunnel through the internet, back to your office.",
+   "who": "me",
+   "note": {
+    "t": "VPN: encrypted tunnel",
+    "icon": "@vpntunnel"
+   }
+  },
+  {
+   "s": "b",
+   "x": "So nobody on the airport Wi-Fi can read my file?",
+   "who": "them",
+   "v": "am_michael"
+  },
+  {
+   "s": "b",
+   "x": "Right. They only see scrambled data.",
+   "who": "me"
+  },
+  {
+   "s": "b",
+   "x": "Do my movies go through the tunnel, too?",
+   "who": "them",
+   "v": "am_michael"
+  },
+  {
+   "s": "b",
+   "x": "In a full tunnel, yes. In a split tunnel, only your work traffic does.",
+   "who": "me",
+   "note": {
+    "t": "Split tunnel: work only",
+    "icon": "@vpntunnel"
+   }
+  },
+  {
+   "s": "b",
+   "x": "And my second hotel? Can both offices be connected?",
+   "who": "them",
+   "v": "am_michael"
+  },
+  {
+   "s": "b",
+   "x": "Sure. A VPN between the two routers links them all day.",
+   "who": "me",
+   "note": {
+    "t": "VPN: links two offices",
+    "icon": "@community"
+   }
+  },
+  {
+   "s": "trap",
+   "x": "Max puts payroll in its own VLAN. Is that data encrypted now?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "No. A VLAN only separates. Scrambling the data is what the VPN does."
+  },
+  {
+   "s": "end",
+   "x": "A VLAN splits a network. A VPN is a safe tunnel into one. And cats belong to guests."
+  }
+ ],
+ "notes": {
+  "c": [
+   "",
+   "VLAN",
+   "VPN"
+  ],
+  "r": [
+   [
+    "Stands for",
+    "Virtual LAN",
+    "Virtual private network"
+   ],
+   [
+    "Job",
+    "Splits one physical network into separate ones",
+    "Encrypted tunnel over a public network"
+   ],
+   [
+    "Set up on",
+    "Managed switch",
+    "VPN app, router or firewall"
+   ],
+   [
+    "Good for",
+    "Guests, phones, cameras, departments",
+    "Working from home, linking two offices"
+   ]
+  ],
+  "t": [
+   "VLANs need a managed switch. An unmanaged one can’t do it.",
+   "Devices on different VLANs need a router or a layer 3 switch to talk.",
+   "A VLAN separates traffic, but it doesn’t encrypt it.",
+   "A full tunnel sends all traffic through the VPN. A split tunnel sends only work traffic.",
+   "A VPN can link one person to the office, or two whole offices to each other."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A shop has one cheap switch without any settings. The owner wants the cameras on their own VLAN. What does the shop need first?",
+   "o": [
+    "A VPN app",
+    "A longer cable",
+    "A managed switch",
+    "A second printer"
+   ],
+   "a": 2,
+   "w": "VLANs are set up in the switch, and an unmanaged one has no settings."
+  },
+  {
+   "q": "Sam works from a library. The work files go through the VPN, but the music goes straight to the internet. What is this called?",
+   "o": [
+    "A split tunnel",
+    "A full tunnel",
+    "A managed switch",
+    "A layer 3 switch"
+   ],
+   "a": 0,
+   "w": "A split tunnel carries only the work traffic."
+  },
+  {
+   "q": "A company has offices in two cities. Staff should reach files in both, safely, over the internet. What do you set up?",
+   "o": [
+    "A VLAN in each office",
+    "A guest network",
+    "An unmanaged switch",
+    "A VPN between the two routers"
+   ],
+   "a": 3,
+   "w": "A VLAN splits one network. A VPN links places across the internet."
+  }
+ ],
+ "play": [
+  {
+   "k": "swipe",
+   "q": "Put a PC in its own VLAN, and all its data is encrypted.",
+   "a": false,
+   "w": "A VLAN separates traffic. It doesn’t scramble it."
+  },
+  {
+   "k": "match",
+   "q": "What does Max need?",
+   "p": [
+    [
+     "Guests and office kept apart",
+     "A VLAN"
+    ],
+    [
+     "A safe way in from the airport",
+     "A VPN"
+    ],
+    [
+     "Traffic between two VLANs",
+     "A router"
+    ],
+    [
+     "A box with settings for VLANs",
+     "A managed switch"
+    ]
+   ],
+   "w": "Separate with a VLAN, tunnel with a VPN, cross over with a router."
+  }
+ ]
+}

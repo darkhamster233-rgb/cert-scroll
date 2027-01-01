@@ -1,0 +1,601 @@
+{
+ "id": "core2-2.10-wireless",
+ "exam": 2,
+ "s": "2.10",
+ "title": "Who printed 300 cats?",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "case",
+   "h": "The cat picture case",
+   "items": [
+    {
+     "t": "300 cat pictures",
+     "icon": "@pr-queue",
+     "d": "Dot’s café, last night"
+    }
+   ]
+  },
+  "clue": {
+   "type": "case",
+   "h": "What went wrong?",
+   "items": [
+    {
+     "t": "Network name",
+     "icon": "@wifiscan",
+     "d": "Shows the router’s model",
+     "stamp": "CHATTY"
+    },
+    {
+     "t": "Encryption",
+     "icon": "@w-open",
+     "d": "None at all",
+     "stamp": "OPEN"
+    },
+    {
+     "t": "Guests",
+     "icon": "@wificrowd",
+     "d": "Same network as the printer",
+     "stamp": "MIXED"
+    }
+   ]
+  },
+  "hide": {
+   "type": "guess",
+   "h": "Hide the Wi-Fi name?",
+   "a": 1,
+   "w": "Scanners still see it",
+   "items": [
+    {
+     "t": "Safe now",
+     "icon": "@pip-cheer"
+    },
+    {
+     "t": "Still not safe",
+     "icon": "@r-hidden"
+    }
+   ]
+  },
+  "fix": {
+   "type": "case",
+   "h": "Three fixes",
+   "items": [
+    {
+     "t": "WPA3",
+     "icon": "@w-vault",
+     "d": "Or WPA2 with AES",
+     "stamp": "FIXED",
+     "good": true
+    },
+    {
+     "t": "A new name",
+     "icon": "@selfname",
+     "d": "Gives nothing away",
+     "stamp": "FIXED",
+     "good": true
+    },
+    {
+     "t": "Guest network",
+     "icon": "@r-guest",
+     "d": "Internet only",
+     "stamp": "FIXED",
+     "good": true
+    }
+   ]
+  },
+  "back": {
+   "type": "case",
+   "h": "Any other way in?",
+   "items": [
+    {
+     "t": "Unused jack",
+     "icon": "@walljack",
+     "d": "Anyone can plug in",
+     "stamp": "TURN OFF"
+    },
+    {
+     "t": "Unused ports",
+     "icon": "@er-wall",
+     "d": "Firewall: close them",
+     "stamp": "CLOSE"
+    },
+    {
+     "t": "Port forwarding",
+     "icon": "@poecam",
+     "d": "One port, one device",
+     "stamp": "CAREFUL"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Camera gone, rule still there",
+   "a": 0,
+   "items": [
+    {
+     "t": "Delete the rule",
+     "icon": "@b-clean"
+    },
+    {
+     "t": "Forward every port",
+     "icon": "@r-upnp"
+    },
+    {
+     "t": "Keep it, just in case",
+     "icon": "@pip-relax"
+    }
+   ]
+  },
+  "who": {
+   "type": "case",
+   "h": "Case closed",
+   "items": [
+    {
+     "t": "The neighbor",
+     "icon": "@w-neighbor",
+     "d": "He really likes cats",
+     "stamp": "FOUND"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Encrypt the Wi-Fi"
+    },
+    {
+     "t": "Guests: own network"
+    },
+    {
+     "t": "Close unused ports"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Last night, Dot’s printer made three hundred cat pictures. Who was on her Wi-Fi?"
+  },
+  {
+   "s": "clue",
+   "x": "Clue one: the network name, the SSID. It still shows the router’s model.",
+   "show": 1
+  },
+  {
+   "s": "clue",
+   "x": "That helps a crook. He can look up the weak spots of that exact model.",
+   "show": 1
+  },
+  {
+   "s": "clue",
+   "x": "Clue two: no encryption. Anyone nearby could join, or listen in.",
+   "show": 2
+  },
+  {
+   "s": "clue",
+   "x": "Clue three: customers use the same network as the printer. Uh-oh.",
+   "show": 3
+  },
+  {
+   "s": "hide",
+   "x": "Dot has an idea: stop broadcasting the name, so nobody sees it. Is she safe now?",
+   "wait": 2.5
+  },
+  {
+   "s": "hide",
+   "x": "No! Wi-Fi scanners still find a hidden network. Hiding the name isn’t a lock."
+  },
+  {
+   "s": "fix",
+   "x": "First fix: real encryption. WPA3, or WPA2 with AES, and a long password."
+  },
+  {
+   "s": "fix",
+   "x": "Second: a new network name. No model, no address, no family name."
+  },
+  {
+   "s": "fix",
+   "x": "Third: a guest network. Visitors get the internet, but can’t reach the printer."
+  },
+  {
+   "s": "back",
+   "x": "Is there another way in? This jack in the hallway is free, and it works. Turn it off.",
+   "show": 1
+  },
+  {
+   "s": "back",
+   "x": "The same goes for the firewall. Close every port that nobody uses.",
+   "show": 2
+  },
+  {
+   "s": "back",
+   "x": "Then there’s port forwarding. The router sends one port to one device inside.",
+   "show": 3
+  },
+  {
+   "s": "back",
+   "x": "Dot used it to see her camera from home. But strangers can knock there, too.",
+   "show": 3
+  },
+  {
+   "s": "trap",
+   "x": "The camera is long gone, but its forwarding rule is still there. What now?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Delete the rule. An open port that nobody needs is a door that nobody watches."
+  },
+  {
+   "s": "who",
+   "x": "And the cats? It was the neighbor. The Wi-Fi was open, so he made himself at home."
+  },
+  {
+   "s": "end",
+   "x": "Encrypt the Wi-Fi, give guests their own network, and close what you don’t use."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Setting",
+   "What to do"
+  ],
+  "r": [
+   [
+    "SSID",
+    "The network name. Change it, and don’t show the model or your address"
+   ],
+   [
+    "SSID broadcast",
+    "Turning it off hides the name from lists, but scanners still find it"
+   ],
+   [
+    "Encryption",
+    "WPA3, or WPA2 with AES, and a long password"
+   ],
+   [
+    "Guest access",
+    "A separate network with internet only"
+   ],
+   [
+    "Unused ports",
+    "Turn off free wall jacks and close firewall ports nobody uses"
+   ],
+   [
+    "Port forwarding",
+    "Also called port mapping. Sends one outside port to one device inside"
+   ]
+  ],
+  "t": [
+   "Port forwarding lets the whole internet knock on that device, so keep it updated. A VPN is often the safer way in.",
+   "On the exam, disabling the SSID broadcast is a small extra step. It never replaces encryption."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A hotel wants visitors online, but nowhere near the front desk PCs. What should it set up?",
+   "o": [
+    "A hidden network name",
+    "A guest network",
+    "Port forwarding",
+    "A shorter password"
+   ],
+   "a": 1,
+   "w": "Guests get the internet, and nothing inside."
+  },
+  {
+   "q": "Lou stops broadcasting his network’s name, and then removes the password. Who can get in?",
+   "o": [
+    "Anyone nearby who finds it with a scanner",
+    "Only Lou",
+    "Only people with the same router",
+    "Nobody"
+   ],
+   "a": 0,
+   "w": "Hidden networks still show up in scanners, and this one has no lock."
+  },
+  {
+   "q": "A company’s building system must be reached from the internet. Which router setting sends outside visitors to that one device?",
+   "o": [
+    "Guest access",
+    "Encryption",
+    "SSID broadcast",
+    "Port forwarding"
+   ],
+   "a": 3,
+   "w": "One port from outside goes to one device inside."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Solve the case! Match the problem to the fix.",
+   "p": [
+    [
+     "Customers can reach the printer",
+     "Guest network"
+    ],
+    [
+     "Anyone nearby can listen in",
+     "WPA3"
+    ],
+    [
+     "A free network jack in the hallway",
+     "Turn the port off"
+    ],
+    [
+     "The name shows the router’s model",
+     "Change the SSID"
+    ]
+   ],
+   "w": "Four weak spots, four fixes."
+  },
+  {
+   "k": "swipe",
+   "q": "A network that doesn’t show its name can’t be found by anyone.",
+   "a": false,
+   "w": "Wi-Fi scanners still find it."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Three hundred cats and three clues",
+   "use": [
+    "clue"
+   ],
+   "hook": {
+    "x": "Dot’s printer made three hundred cat pictures overnight. She has no cat.",
+    "scene": {
+     "type": "hook",
+     "h": "Who did it?",
+     "items": [
+      {
+       "t": "The pictures",
+       "icon": "@pr-queue"
+      },
+      {
+       "t": "Dot",
+       "icon": "@dot-confused"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "A chatty name, no encryption, and guests next to the printer. Three open doors.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Chatty name"
+      },
+      {
+       "t": "No encryption"
+      },
+      {
+       "t": "Mixed guests"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Why is it a problem?",
+     "p": [
+      [
+       "The name shows the router’s model",
+       "Crooks can look up its weak spots"
+      ],
+      [
+       "There’s no encryption",
+       "Anyone nearby can listen in"
+      ],
+      [
+       "Guests share the main network",
+       "They can reach the printer"
+      ]
+     ],
+     "w": "Three clues, three dangers."
+    },
+    {
+     "k": "fill",
+     "q": "The name of a Wi-Fi network is called the [SSID]. It shouldn’t show the router’s [model].",
+     "d": [
+      "printer",
+      "jack"
+     ],
+     "w": "A name that gives nothing away is best."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Does hiding your Wi-Fi help?",
+   "use": [
+    "hide"
+   ],
+   "hook": {
+    "x": "You can make your Wi-Fi name disappear. Crooks hate this trick. Or do they?",
+    "scene": {
+     "type": "hook",
+     "h": "Now you see it…",
+     "items": [
+      {
+       "t": "Hidden Wi-Fi",
+       "icon": "@r-hidden"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Hiding isn’t locking. Use real encryption.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Hidden isn’t locked"
+      },
+      {
+       "t": "Use encryption"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "Your network’s name is hidden, so you don’t need a password.",
+     "a": false,
+     "w": "Scanners still find it, and then nothing stops them."
+    },
+    {
+     "k": "fill",
+     "q": "Hidden networks still show up in Wi-Fi [scanners]. What really protects you is [encryption].",
+     "d": [
+      "printers",
+      "darkness"
+     ],
+     "w": "A hidden door without a lock is still open."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Three fixes for your Wi-Fi",
+   "use": [
+    "fix"
+   ],
+   "hook": {
+    "x": "Strangers used this café’s Wi-Fi to print cat pictures. Here’s how you stop them.",
+    "scene": {
+     "type": "hook",
+     "h": "Fix it!",
+     "items": [
+      {
+       "t": "Lock it",
+       "icon": "@w-vault"
+      },
+      {
+       "t": "Name it",
+       "icon": "@selfname"
+      },
+      {
+       "t": "Split it",
+       "icon": "@r-guest"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Encrypt it, rename it, and give guests their own network.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "WPA3"
+      },
+      {
+       "t": "New name"
+      },
+      {
+       "t": "Guest network"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the fix to the reason.",
+     "p": [
+      [
+       "WPA3",
+       "Locks the network with strong encryption"
+      ],
+      [
+       "New name",
+       "Gives no hints about you or your router"
+      ],
+      [
+       "Guest network",
+       "Keeps visitors away from your printer"
+      ]
+     ],
+     "w": "Lock it, name it, split it."
+    },
+    {
+     "k": "swipe",
+     "q": "“Smith family, 12 Oak Street” is a good name for your Wi-Fi.",
+     "a": false,
+     "w": "No address and no family name. Give nothing away."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Port forwarding, in plain words",
+   "use": [
+    "back",
+    "trap"
+   ],
+   "hook": {
+    "x": "Your Wi-Fi is locked. So how did the stranger get in?",
+    "scene": {
+     "type": "hook",
+     "h": "Another way in",
+     "items": [
+      {
+       "t": "Jack",
+       "icon": "@walljack"
+      },
+      {
+       "t": "Firewall",
+       "icon": "@er-wall"
+      },
+      {
+       "t": "Camera",
+       "icon": "@poecam"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Not using it? Turn it off, close it, or delete it.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Jacks: off"
+      },
+      {
+       "t": "Ports: closed"
+      },
+      {
+       "t": "Old rules: deleted"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "[Port forwarding] sends one port from the internet to one [device] inside.",
+     "d": [
+      "Encryption",
+      "password"
+     ],
+     "w": "Delete the rule when the device is gone."
+    },
+    {
+     "k": "swipe",
+     "q": "A free network jack in the lobby is harmless, because nobody uses it.",
+     "a": false,
+     "w": "Anyone can plug in there. Turn it off."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,618 @@
+{
+ "id": "core2-2.8-phones",
+ "exam": 2,
+ "s": "2.8",
+ "title": "Breaking news: a lost phone",
+ "long": true,
+ "ticker": "Bus driver finds phone, three umbrellas and a sandwich   •   Phone says it enjoyed the ride   •   Max asks everyone to stop calling it",
+ "scenes": {
+  "hook": {
+   "type": "news"
+  },
+  "a": {
+   "type": "news",
+   "tag": "AT THE BUS STOP"
+  },
+  "locks": {
+   "type": "swipe",
+   "h": "Pick a screen lock",
+   "items": [
+    {
+     "t": "Swipe",
+     "icon": "@w-open",
+     "d": "Opens for anyone with a finger",
+     "tag": "No lock",
+     "stamp": "NOPE"
+    },
+    {
+     "t": "Pattern",
+     "icon": "@p-pattern",
+     "d": "Easy to watch, and it leaves a trail",
+     "tag": "Smudgy",
+     "stamp": "MEH"
+    },
+    {
+     "t": "PIN",
+     "icon": "@smscode",
+     "d": "Long is good. Your birthday isn’t",
+     "tag": "Classic",
+     "stamp": "GOOD"
+    },
+    {
+     "t": "Fingerprint",
+     "icon": "@p-finger",
+     "d": "Quick, with a PIN behind it",
+     "tag": "Handy",
+     "stamp": "GOOD"
+    },
+    {
+     "t": "Face",
+     "icon": "@facescan",
+     "d": "Just look at it. Also needs a PIN",
+     "tag": "No hands",
+     "stamp": "GOOD"
+    }
+   ]
+  },
+  "b": {
+   "type": "news",
+   "tag": "LIVE MAP"
+  },
+  "find": {
+   "type": "choose",
+   "h": "It’s in a stranger’s house",
+   "a": 1,
+   "items": [
+    {
+     "t": "Go there and knock",
+     "icon": "@max-panic"
+    },
+    {
+     "t": "Wipe it from afar",
+     "icon": "@p-wipe"
+    },
+    {
+     "t": "Wait a week",
+     "icon": "@calendar"
+    }
+   ]
+  },
+  "c": {
+   "type": "news",
+   "tag": "HOW IT WORKS"
+  },
+  "own": {
+   "type": "swipe",
+   "h": "Whose phone is it?",
+   "items": [
+    {
+     "t": "Corporate-owned",
+     "icon": "@mdm",
+     "d": "The company buys it and controls it",
+     "tag": "Theirs",
+     "stamp": "WORK"
+    },
+    {
+     "t": "BYOD",
+     "icon": "@k-byod",
+     "d": "Your phone. They manage the work part",
+     "tag": "Yours",
+     "stamp": "SHARED"
+    }
+   ]
+  },
+  "leave": {
+   "type": "guess",
+   "h": "A coworker leaves",
+   "a": 1,
+   "w": "The phone is theirs",
+   "items": [
+    {
+     "t": "Wipe it all",
+     "icon": "@p-wipe"
+    },
+    {
+     "t": "Wipe work data",
+     "icon": "@mail"
+    }
+   ]
+  },
+  "d": {
+   "type": "news",
+   "tag": "PHONE HEALTH"
+  },
+  "trap": {
+   "type": "guess",
+   "h": "Where are the contacts?",
+   "a": 1,
+   "w": "Saved somewhere else",
+   "items": [
+    {
+     "t": "Lost phone",
+     "icon": "@p-lost"
+    },
+    {
+     "t": "Backup",
+     "icon": "@cloudfiles"
+    }
+   ]
+  },
+  "end": {
+   "type": "news",
+   "tag": "GOOD NIGHT"
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Breaking news! Max’s company phone took the bus, without Max. Is the data safe?",
+   "head": "Company phone lost on a bus",
+   "icon": "@p-lost",
+   "v": "bm_george"
+  },
+  {
+   "s": "a",
+   "x": "It’s full of customer names, but it’s encrypted. While it’s locked, they’re nonsense.",
+   "head": "Encrypted: files are nonsense",
+   "icon": "@p-encrypt",
+   "v": "bm_george"
+  },
+  {
+   "s": "a",
+   "x": "And after too many wrong tries, a phone can lock itself, or even erase everything.",
+   "head": "Too many wrong tries? Locked",
+   "icon": "@k-lockout",
+   "v": "bm_george"
+  },
+  {
+   "s": "locks",
+   "x": "So, which screen lock? A plain swipe is no lock at all. Anyone can swipe.",
+   "v": "bm_george"
+  },
+  {
+   "s": "locks",
+   "x": "A pattern is better. But people can watch it, and your finger leaves a trail.",
+   "v": "bm_george"
+  },
+  {
+   "s": "locks",
+   "x": "A PIN is strong if it’s long. Six digits beat four. And please, not your birthday.",
+   "v": "bm_george"
+  },
+  {
+   "s": "locks",
+   "x": "A fingerprint is quick. If it doesn’t work, the phone asks for your PIN.",
+   "v": "bm_george"
+  },
+  {
+   "s": "locks",
+   "x": "Facial recognition is quick, too. You look at your phone all day, anyway.",
+   "v": "bm_george"
+  },
+  {
+   "s": "b",
+   "x": "Back to the bus. A locator app shows the phone on a map. And it’s moving!",
+   "head": "Locator app finds the phone",
+   "icon": "@gps",
+   "v": "bm_george"
+  },
+  {
+   "s": "find",
+   "x": "Now the map shows the lost phone in a stranger’s house. What should the company do?",
+   "wait": 2.5,
+   "v": "bm_george"
+  },
+  {
+   "s": "find",
+   "x": "Wipe it from afar! That’s a remote wipe. Don’t go knocking on strange doors.",
+   "v": "bm_george"
+  },
+  {
+   "s": "find",
+   "x": "If the phone is offline, the wipe waits until it’s online again.",
+   "v": "bm_george"
+  },
+  {
+   "s": "c",
+   "x": "How does a company do that? With MDM: mobile device management.",
+   "head": "MDM: one desk, every phone",
+   "icon": "@mdm",
+   "v": "bm_george"
+  },
+  {
+   "s": "c",
+   "x": "It sends out configuration profiles. Wi-Fi, email and rules, all set up at once.",
+   "head": "One profile sets it all up",
+   "icon": "@k-switches",
+   "v": "bm_george"
+  },
+  {
+   "s": "c",
+   "x": "A profile can have security requirements. No screen lock? Then no work email.",
+   "head": "No lock? No work email",
+   "icon": "@guard",
+   "v": "bm_george"
+  },
+  {
+   "s": "own",
+   "x": "Some phones are corporate-owned. The company buys them, and makes all the rules.",
+   "v": "bm_george"
+  },
+  {
+   "s": "own",
+   "x": "Or it’s BYOD: bring your own device. It’s yours, and they manage the work part.",
+   "v": "bm_george"
+  },
+  {
+   "s": "leave",
+   "x": "A coworker with a BYOD phone is leaving. Wipe it all, or just the work data?",
+   "wait": 2.5,
+   "v": "bm_george"
+  },
+  {
+   "s": "leave",
+   "x": "Just the work data. The phone is theirs, and so are the four hundred cat photos.",
+   "v": "bm_george"
+  },
+  {
+   "s": "d",
+   "x": "Now, phone health. Update the system and the apps. Updates close known holes.",
+   "head": "Update the system and the apps",
+   "icon": "@p-update",
+   "v": "bm_george"
+  },
+  {
+   "s": "d",
+   "x": "Antivirus and anti-malware look for bad apps, on phones as well as PCs.",
+   "head": "Scan for bad apps",
+   "icon": "@defender",
+   "v": "bm_george"
+  },
+  {
+   "s": "d",
+   "x": "And content filtering blocks dangerous websites before they open.",
+   "head": "Filter out bad websites",
+   "icon": "@r-filter",
+   "v": "bm_george"
+  },
+  {
+   "s": "trap",
+   "x": "The lost phone is wiped, and Max needs his contacts. Where are they now?",
+   "wait": 2,
+   "v": "bm_george"
+  },
+  {
+   "s": "trap",
+   "x": "In the backup! His phone saved a copy online every night. The new one gets it all.",
+   "v": "bm_george"
+  },
+  {
+   "s": "end",
+   "x": "Lock it, encrypt it, back it up. And Max? He’s taking a taxi. Good night!",
+   "head": "Lock it, encrypt it, back it up",
+   "icon": "@pip-relax",
+   "v": "bm_george"
+  }
+ ],
+ "notes": {
+  "c": [
+   "Tool",
+   "What it does"
+  ],
+  "r": [
+   [
+    "Device encryption",
+    "Files are nonsense until someone unlocks the phone"
+   ],
+   [
+    "Screen locks",
+    "Face, fingerprint, PIN, pattern. A plain swipe protects nothing"
+   ],
+   [
+    "Failed attempts",
+    "Too many wrong tries lock the phone or erase it"
+   ],
+   [
+    "Locator app",
+    "Shows the lost phone on a map"
+   ],
+   [
+    "Remote wipe",
+    "Erases it from afar, once it’s online"
+   ],
+   [
+    "Remote backup",
+    "Keeps a copy online, ready for a new phone"
+   ],
+   [
+    "MDM",
+    "Mobile device management. Sets rules on many phones"
+   ],
+   [
+    "Configuration profile",
+    "A bundle of settings: Wi-Fi, email, rules"
+   ],
+   [
+    "Corporate-owned or BYOD",
+    "The company’s phone, or your own used for work"
+   ],
+   [
+    "OS and app updates",
+    "Close known security holes"
+   ],
+   [
+    "Endpoint security",
+    "Antivirus, anti-malware and content filtering"
+   ]
+  ],
+  "t": [
+   "If a lost phone might still turn up nearby, lock it and make it ring first. Wipe it when it isn’t coming back.",
+   "Face and fingerprint always have a PIN or password behind them, so that one must be strong, too."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A nurse leaves a work tablet in a taxi. The map shows it in another city. What keeps the patient files out of a stranger’s hands?",
+   "o": [
+    "Updating the apps",
+    "A remote wipe",
+    "Content filtering",
+    "A pattern instead of a PIN"
+   ],
+   "a": 1,
+   "w": "The company can erase it from afar, as soon as it’s online."
+  },
+  {
+   "q": "A company hands out fifty new phones. All of them need the same Wi-Fi, email and rules. What’s the easy way?",
+   "o": [
+    "A locator app",
+    "A nightly backup",
+    "Antivirus on every phone",
+    "A configuration profile, sent by MDM"
+   ],
+   "a": 3,
+   "w": "One profile sets up every phone with the same settings."
+  },
+  {
+   "q": "Anyone who picks up Ana’s phone can swipe and get in. What should she set up?",
+   "o": [
+    "A six-digit PIN",
+    "A locator app",
+    "A remote backup",
+    "An app update"
+   ],
+   "a": 0,
+   "w": "A swipe isn’t a lock. A long PIN is."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the tool to what it does.",
+   "p": [
+    [
+     "Encryption",
+     "Turns files into nonsense until you unlock the phone"
+    ],
+    [
+     "Locator app",
+     "Shows the phone on a map"
+    ],
+    [
+     "Content filtering",
+     "Blocks dangerous websites"
+    ],
+    [
+     "Remote backup",
+     "Brings your contacts back"
+    ]
+   ],
+   "w": "Four tools, four different jobs."
+  },
+  {
+   "k": "swipe",
+   "q": "When a worker with a BYOD phone leaves, the company should erase the whole phone.",
+   "a": false,
+   "w": "The phone belongs to the worker. Only the work data goes."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Screen locks: which one?",
+   "use": [
+    "locks"
+   ],
+   "hook": {
+    "x": "Five ways to lock a phone. One of them isn’t a lock at all.",
+    "scene": {
+     "type": "hook",
+     "h": "Which lock?",
+     "items": [
+      {
+       "t": "Swipe",
+       "icon": "@w-open"
+      },
+      {
+       "t": "Pattern",
+       "icon": "@p-pattern"
+      },
+      {
+       "t": "Finger",
+       "icon": "@p-finger"
+      }
+     ]
+    },
+    "v": "bm_george"
+   },
+   "end": {
+    "x": "Skip the swipe. Use your face or finger, with a long PIN behind it.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Swipe: no lock"
+      },
+      {
+       "t": "Long PIN"
+      },
+      {
+       "t": "Face or finger"
+      }
+     ]
+    },
+    "v": "bm_george"
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "What’s the catch?",
+     "p": [
+      [
+       "Swipe",
+       "Anyone can open it"
+      ],
+      [
+       "Pattern",
+       "Your finger leaves a trail"
+      ],
+      [
+       "Fingerprint",
+       "Needs a PIN for when it doesn’t work"
+      ]
+     ],
+     "w": "Every lock has a catch. The swipe has the biggest one."
+    },
+    {
+     "k": "swipe",
+     "q": "A six-digit PIN is stronger than a four-digit one.",
+     "a": true,
+     "w": "Longer is harder to guess. Just don’t use your birthday."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Lost phone! Now what?",
+   "use": [
+    "find",
+    "trap"
+   ],
+   "hook": {
+    "x": "Max’s phone took the bus without him. It’s full of customer names.",
+    "scene": {
+     "type": "hook",
+     "h": "Gone!",
+     "items": [
+      {
+       "t": "The phone",
+       "icon": "@p-lost"
+      },
+      {
+       "t": "Its owner",
+       "icon": "@max-panic"
+      }
+     ]
+    },
+    "v": "bm_george"
+   },
+   "end": {
+    "x": "Wipe the lost one, and restore the backup on a new one.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Remote wipe"
+      },
+      {
+       "t": "Then restore"
+      },
+      {
+       "t": "Backups save you"
+      }
+     ]
+    },
+    "v": "bm_george"
+   },
+   "play": [
+    {
+     "k": "order",
+     "q": "A work phone is gone for good. What’s the order?",
+     "i": [
+      "Find it on the map",
+      "Wipe it remotely",
+      "Put the backup on a new phone"
+     ],
+     "w": "Find it, wipe it, and start fresh from the backup."
+    },
+    {
+     "k": "swipe",
+     "q": "A lost phone is offline. The remote wipe happens once it’s online again.",
+     "a": true,
+     "w": "The order to wipe waits for the phone."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Your phone or theirs?",
+   "use": [
+    "own",
+    "leave"
+   ],
+   "hook": {
+    "x": "You read work email on a phone. But whose phone is it, really?",
+    "scene": {
+     "type": "hook",
+     "h": "Whose is it?",
+     "items": [
+      {
+       "t": "Company",
+       "icon": "@mdm"
+      },
+      {
+       "t": "Mine",
+       "icon": "@k-byod"
+      }
+     ]
+    },
+    "v": "bm_george"
+   },
+   "end": {
+    "x": "Corporate-owned: their phone, their rules. BYOD: your phone, their work data.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Corporate: theirs"
+      },
+      {
+       "t": "BYOD: yours"
+      },
+      {
+       "t": "Leaving? Work data goes"
+      }
+     ]
+    },
+    "v": "bm_george"
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "The company bought it: [corporate-owned]. You bought it, and use it for work: [BYOD].",
+     "d": [
+      "encrypted",
+      "offline"
+     ],
+     "w": "BYOD stands for bring your own device."
+    },
+    {
+     "k": "swipe",
+     "q": "Kim quits. Her own phone had work email on it. Her family photos should stay.",
+     "a": true,
+     "w": "Only the work data gets wiped from a BYOD phone."
+    }
+   ]
+  }
+ ]
+}

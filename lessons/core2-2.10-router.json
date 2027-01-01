@@ -1,0 +1,608 @@
+{
+ "id": "core2-2.10-router",
+ "exam": 2,
+ "s": "2.10",
+ "title": "New router? Change these eight",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "count",
+   "items": [
+    {
+     "n": "8",
+     "t": "settings to change",
+     "icon": "@routerbox"
+    }
+   ]
+  },
+  "a": {
+   "type": "count",
+   "items": [
+    {
+     "n": "8",
+     "t": "Filter the websites",
+     "icon": "@r-filter",
+     "d": "Content filtering"
+    },
+    {
+     "n": "7",
+     "t": "Pick who gets through",
+     "icon": "@r-allow",
+     "d": "IP filtering"
+    },
+    {
+     "n": "6",
+     "t": "Lock it away",
+     "icon": "@r-cabinet",
+     "d": "Physical placement"
+    }
+   ]
+  },
+  "b": {
+   "type": "count",
+   "items": [
+    {
+     "n": "5",
+     "t": "Self-opening doors",
+     "icon": "@r-upnp",
+     "d": "Universal Plug and Play"
+    }
+   ]
+  },
+  "upnp": {
+   "type": "guess",
+   "h": "Let devices open doors?",
+   "a": 1,
+   "w": "Malware can ask, too",
+   "items": [
+    {
+     "t": "Leave it on",
+     "icon": "@r-upnp"
+    },
+    {
+     "t": "Turn it off",
+     "icon": "@k-switches"
+    }
+   ]
+  },
+  "c": {
+   "type": "count",
+   "items": [
+    {
+     "n": "4",
+     "t": "A zone for servers",
+     "icon": "@vlanports",
+     "d": "Screened subnet"
+    },
+    {
+     "n": "3",
+     "t": "Safer settings page",
+     "icon": "@b-lock",
+     "d": "Secure management"
+    }
+   ]
+  },
+  "far": {
+   "type": "choose",
+   "h": "Your login page is online",
+   "a": 0,
+   "items": [
+    {
+     "t": "Turn remote access off",
+     "icon": "@k-switches"
+    },
+    {
+     "t": "Pick a nicer name",
+     "icon": "@selfname"
+    },
+    {
+     "t": "Leave it, it’s handy",
+     "icon": "@pip-relax"
+    }
+   ]
+  },
+  "d": {
+   "type": "count",
+   "items": [
+    {
+     "n": "2",
+     "t": "Update the firmware",
+     "icon": "@r-update",
+     "d": "Turn on auto-updates"
+    },
+    {
+     "n": "1",
+     "t": "The default password",
+     "icon": "@r-password",
+     "d": "Change it first"
+    }
+   ]
+  },
+  "trap": {
+   "type": "guess",
+   "h": "Wi-Fi password changed!",
+   "a": 1,
+   "w": "Two different passwords",
+   "items": [
+    {
+     "t": "All done",
+     "icon": "@pip-cheer"
+    },
+    {
+     "t": "Not yet",
+     "icon": "@r-password"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "New admin password",
+     "icon": "@r-password"
+    },
+    {
+     "t": "Fresh firmware",
+     "icon": "@r-update"
+    },
+    {
+     "t": "UPnP off",
+     "icon": "@r-upnp"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Crooks may already know your new router’s password. Change these eight things."
+  },
+  {
+   "s": "a",
+   "x": "Eight. Content filtering. The router blocks bad websites for everyone at home.",
+   "show": 1
+  },
+  {
+   "s": "a",
+   "x": "Seven. IP filtering. You decide which addresses get through, and which don’t.",
+   "show": 2
+  },
+  {
+   "s": "a",
+   "x": "Six. Placement. Anyone who can touch the router can press its reset button.",
+   "show": 3
+  },
+  {
+   "s": "a",
+   "x": "So at work, lock it away. Just not in a metal box, because that weakens the Wi-Fi.",
+   "show": 3
+  },
+  {
+   "s": "b",
+   "x": "Five. UPnP. It lets your devices open doors in the router, without asking you."
+  },
+  {
+   "s": "upnp",
+   "x": "Your game console loves it. So, leave UPnP on, or turn it off?",
+   "wait": 2
+  },
+  {
+   "s": "upnp",
+   "x": "Off! Malware on any device at home can use it to open a door, too."
+  },
+  {
+   "s": "c",
+   "x": "Four. Do you run a server? Put it in a screened subnet, a separate zone.",
+   "show": 1
+  },
+  {
+   "s": "c",
+   "x": "The internet can reach that zone. Your own PCs stay behind another wall.",
+   "show": 1
+  },
+  {
+   "s": "c",
+   "x": "Three. Secure management. Open the settings page over HTTPS, so nobody can listen in.",
+   "show": 2
+  },
+  {
+   "s": "far",
+   "x": "Your router’s login page is open to the whole internet. What do you do?",
+   "wait": 2.5
+  },
+  {
+   "s": "far",
+   "x": "Turn remote access off. Change the settings from inside your own network."
+  },
+  {
+   "s": "d",
+   "x": "Two. Firmware. That’s the software inside the router, and updates close its holes.",
+   "show": 1
+  },
+  {
+   "s": "d",
+   "x": "Can it update by itself? Turn that on, and forget about it.",
+   "show": 1
+  },
+  {
+   "s": "d",
+   "x": "And number one: the default password. Everyone can look it up. Change it first.",
+   "show": 2
+  },
+  {
+   "s": "trap",
+   "x": "You picked a new Wi-Fi password. Is the router safe now?",
+   "wait": 2
+  },
+  {
+   "s": "trap",
+   "x": "Not yet! The admin password is a different one. It opens the router’s settings."
+  },
+  {
+   "s": "end",
+   "x": "New admin password, fresh firmware, UPnP off. Now it’s really your router."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Setting",
+   "What to do"
+  ],
+  "r": [
+   [
+    "Default password",
+    "Change the admin password first. Lists of them are online"
+   ],
+   [
+    "Firmware",
+    "The router’s own software. Update it, by itself if possible"
+   ],
+   [
+    "Secure management",
+    "Settings over HTTPS, remote access off"
+   ],
+   [
+    "Screened subnet",
+    "A separate zone for servers that the internet can reach"
+   ],
+   [
+    "UPnP",
+    "Universal Plug and Play. Devices open ports by themselves. Turn it off"
+   ],
+   [
+    "Physical placement",
+    "A locked room or cabinet, so nobody can press reset"
+   ],
+   [
+    "IP filtering",
+    "Allows or blocks traffic by address"
+   ],
+   [
+    "Content filtering",
+    "Blocks bad or unwanted websites"
+   ]
+  ],
+  "t": [
+   "SOHO means small office, home office.",
+   "A screened subnet is also called a DMZ.",
+   "The Wi-Fi password lets people join. The admin password lets people change the settings."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Ray’s neighbor joins his Wi-Fi, types admin twice, and sees all the router settings. What did Ray forget?",
+   "o": [
+    "To turn on UPnP",
+    "To buy a bigger router",
+    "To change the default admin password",
+    "To change his PC’s name"
+   ],
+   "a": 2,
+   "w": "The default password is the first thing to change."
+  },
+  {
+   "q": "A small shop wants its own web server, and customers should reach it from the internet. Where does the server belong?",
+   "o": [
+    "Next to the office PCs, in the same network",
+    "In a locked drawer, unplugged",
+    "Anywhere, if UPnP is on",
+    "In a screened subnet"
+   ],
+   "a": 3,
+   "w": "The server gets its own zone, and the office PCs stay behind another wall."
+  },
+  {
+   "q": "A visitor holds down a tiny button on the office router, and all its settings are gone. What would have stopped that?",
+   "o": [
+    "A locked cabinet",
+    "Content filtering",
+    "IP filtering",
+    "Newer firmware"
+   ],
+   "a": 0,
+   "w": "If nobody can touch the router, nobody can reset it."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the setting to what it does.",
+   "p": [
+    [
+     "IP filtering",
+     "Decides which addresses get through"
+    ],
+    [
+     "Content filtering",
+     "Blocks bad websites"
+    ],
+    [
+     "Firmware update",
+     "Closes holes in the router’s software"
+    ],
+    [
+     "Screened subnet",
+     "Gives servers a separate zone"
+    ]
+   ],
+   "w": "Four settings, four jobs."
+  },
+  {
+   "k": "swipe",
+   "q": "With UPnP on, a device in your home can open a door (a port) in the router without asking you.",
+   "a": true,
+   "w": "That’s handy for games, and for malware. Turn it off."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Who gets through your router?",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "You have a new router, and eight settings to change. Here are the first three.",
+    "scene": {
+     "type": "hook",
+     "h": "Start here",
+     "items": [
+      {
+       "t": "Websites",
+       "icon": "@r-filter"
+      },
+      {
+       "t": "Addresses",
+       "icon": "@r-allow"
+      },
+      {
+       "t": "The box",
+       "icon": "@r-cabinet"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Filter the websites, filter the addresses, and lock the box away.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Content filtering"
+      },
+      {
+       "t": "IP filtering"
+      },
+      {
+       "t": "Locked away"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the problem to the setting.",
+     "p": [
+      [
+       "Someone opens a bad website",
+       "Content filtering"
+      ],
+      [
+       "A strange address tries to get in",
+       "IP filtering"
+      ],
+      [
+       "Someone presses the reset button",
+       "A locked room"
+      ]
+     ],
+     "w": "Websites, addresses, fingers."
+    },
+    {
+     "k": "swipe",
+     "q": "A metal box is the best place for a router, because Wi-Fi goes right through metal.",
+     "a": false,
+     "w": "Metal weakens the Wi-Fi. A locked room works better."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Your router opens doors by itself",
+   "use": [
+    "b",
+    "upnp"
+   ],
+   "hook": {
+    "x": "Your router has a robot butler. He opens the door for anyone who asks.",
+    "scene": {
+     "type": "hook",
+     "h": "Come on in!",
+     "items": [
+      {
+       "t": "UPnP",
+       "icon": "@r-upnp"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "UPnP is handy for games, and for malware. Turn it off.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "UPnP: turn it off"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "The setting that lets devices open doors in the router is called [UPnP]. The safe choice is [off].",
+     "d": [
+      "HTTPS",
+      "on"
+     ],
+     "w": "Malware can ask for an open door, too."
+    },
+    {
+     "k": "swipe",
+     "q": "UPnP asks you for permission before it opens a door in the router.",
+     "a": false,
+     "w": "It opens doors without asking you. That’s the trouble."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Is your router’s login online?",
+   "use": [
+    "c",
+    "far"
+   ],
+   "hook": {
+    "x": "Anyone in the world can try to open your router’s settings. Is that OK?",
+    "scene": {
+     "type": "hook",
+     "h": "Who’s knocking?",
+     "items": [
+      {
+       "t": "The world",
+       "icon": "@pubcloud"
+      },
+      {
+       "t": "Your router",
+       "icon": "@routerbox"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Servers get their own zone, and settings stay inside.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Servers: own zone"
+      },
+      {
+       "t": "Settings: HTTPS"
+      },
+      {
+       "t": "Remote access: off"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the idea to the reason.",
+     "p": [
+      [
+       "Screened subnet",
+       "Visitors reach the server, not your PCs"
+      ],
+      [
+       "HTTPS",
+       "Nobody listens in on the settings page"
+      ],
+      [
+       "Remote access off",
+       "Strangers can’t open the login page from outside"
+      ]
+     ],
+     "w": "Three ways to keep strangers out."
+    },
+    {
+     "k": "swipe",
+     "q": "A server that the whole internet can reach should sit right beside your own PCs.",
+     "a": false,
+     "w": "Give it a separate zone: a screened subnet."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Two passwords, one router",
+   "use": [
+    "d",
+    "trap"
+   ],
+   "hook": {
+    "x": "You changed your Wi-Fi password. The crook says thanks, and opens your settings.",
+    "scene": {
+     "type": "hook",
+     "h": "You forgot one",
+     "items": [
+      {
+       "t": "Admin",
+       "icon": "@r-password"
+      },
+      {
+       "t": "The crook",
+       "icon": "@crook-grin"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Change both passwords, and keep the firmware fresh.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Admin password"
+      },
+      {
+       "t": "Wi-Fi password"
+      },
+      {
+       "t": "Firmware"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "If you change the Wi-Fi password, the admin password changes, too.",
+     "a": false,
+     "w": "They’re two different passwords. Change both."
+    },
+    {
+     "k": "fill",
+     "q": "The software inside a router is called [firmware]. Its settings open with the [admin] password.",
+     "d": [
+      "browser",
+      "Wi-Fi"
+     ],
+     "w": "Update the first, and change the second."
+    }
+   ]
+  }
+ ]
+}

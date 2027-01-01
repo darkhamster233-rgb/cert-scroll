@@ -107,12 +107,12 @@
 2.6-removal | Removing malware in order | verify; quarantine; System Restore off; remediate; update anti-malware; scan and remove; reimage; schedule scans and updates; restore on and new restore point; teach the user
 2.7-passwords | The password race | encryption at rest; length, characters, uniqueness, complexity, expiration; BIOS passwords; screen locks; log off; protect hardware and PII; password managers
 2.7-accounts | The account help desk | permissions; login times; guest; lockout; timeout; expiry; default admin; AutoRun; unused services
-2.8-phones | Securing a phone | encryption; screen locks: face, PIN, fingerprint, pattern, swipe; configuration profiles; OS and app updates; antivirus and anti-malware; content filtering; locator; remote wipe; backup; failed attempts; MDM; BYOD or corporate-owned; profile security requirements
-2.9-disposal | Destroying data for good | drilling; shredding; degaussing; incineration; recycling and repurposing: wiping; low-level and standard format; vendors; certificates; rules
-2.10-router | Locking down a home router | default passwords; IP filtering; firmware; content filtering; placement; UPnP; screened subnet; secure management
-2.10-wireless | Safer Wi-Fi and firewall | SSID name and broadcast; encryption; guest access; unused ports; port forwarding
-2.11-browser | A safer browser | trusted and untrusted downloads; hashing; patching; trusted and untrusted extensions and plug-ins; password managers; valid certificates
-2.11-settings | Browser settings that matter | pop-ups; clearing data and cache; private mode; sync; ad blockers; proxy; secure DNS; turning features off
+2.8-phones | Breaking news: a lost phone | encryption; screen locks: face, PIN, fingerprint, pattern, swipe; configuration profiles; OS and app updates; antivirus and anti-malware; content filtering; locator; remote wipe; backup; failed attempts; MDM; BYOD or corporate-owned; profile security requirements
+2.9-disposal | Can anyone still read this drive? | drilling; shredding; degaussing; incineration; recycling and repurposing: wiping; low-level and standard format; vendors; certificates; rules
+2.10-router | New router? Change these eight | default passwords; IP filtering; firmware; content filtering; placement; UPnP; screened subnet; secure management
+2.10-wireless | Who printed 300 cats? | SSID name and broadcast; encryption; guest access; unused ports; port forwarding
+2.11-browser | Real or fake? Browser edition | trusted and untrusted downloads; hashing; patching; trusted and untrusted extensions and plug-ins; password managers; valid certificates
+2.11-settings | The browser help desk | pop-ups; clearing data and cache; private mode; sync; ad blockers; proxy; secure DNS; turning features off
 == 2.3 | Software troubleshooting | 23
 3.1-startup | Windows won't start right | blue screen; boot issues; no OS found; frequent shutdowns; services not starting
 3.1-slow | Windows is slow or shaky | degraded performance; apps crashing; low memory; USB resources; instability; slow profile; time drift
