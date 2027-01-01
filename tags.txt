@@ -74,6 +74,10 @@ core2-1.6-power: Hibernate, Sleep, Fast Startup, USB selective suspend
 core2-1.6-settings: Settings app, Personalization, Accessibility
 core2-1.7-sharing: Workgroup, Domain, Mapped drive, File server
 core2-1.7-connect: Static IP, Metered connection, Proxy, WWAN
+core2-1.8-apps: Disk image, PKG file, Applications folder
+core2-1.8-features: Finder, Spotlight, Keychain, Mission Control, Continuity
+core2-1.8-care: Time Machine, FileVault, Disk Utility, Force Quit, RSR
+core2-1.9-files: chmod, chown, grep, rm, man
 core2-2.4-malware: Trojan, Ransomware, Rootkit, Keylogger, Fileless malware
 core2-2.4-villains: Ransomware, Cryptominer, Rootkit, Boot sector virus, PUP
 core2-2.4-defenses: EDR, MDR, XDR, Email gateway, Recovery environment
@@ -501,3 +505,21 @@ File server | A computer that keeps files for everyone on the network.
 Static IP | A network address you type in yourself. It stays the same.
 Metered connection | Tells Windows that data is limited, so it uses less in the background.
 WWAN | Wireless wide area network. Mobile data in a laptop, like on a phone.
+Disk image | A file that opens like a disk. On a Mac it ends in .dmg, and you drag the app out of it.
+PKG file | A Mac installer. It takes you through steps and puts the files in the right places.
+Applications folder | The folder on a Mac with the apps that everyone can use.
+Finder | The Mac app for looking through files and folders.
+Spotlight | Search on a Mac. Press Command and Space, then type.
+Keychain | Where a Mac saves passwords and fills them in for you.
+Mission Control | Shows every open window and desktop on a Mac.
+Continuity | Apple devices working together, like copying on a phone and pasting on a Mac.
+Time Machine | The backup tool on a Mac. It saves older versions to an external drive.
+FileVault | Encrypts the whole drive of a Mac. Keep the recovery key somewhere safe.
+Disk Utility | The Mac tool for drives. First Aid checks and repairs them.
+Force Quit | Closes a frozen app on a Mac. Press Command, Option and Escape.
+RSR | Rapid Security Response. A small, fast security fix from Apple between big updates.
+chmod | A Linux command that changes who may read, write or run a file.
+chown | A Linux command that changes who owns a file.
+grep | A Linux command that finds words inside files.
+rm | A Linux command that removes files. There’s no trash can.
+man | A Linux command that opens the manual for another command.

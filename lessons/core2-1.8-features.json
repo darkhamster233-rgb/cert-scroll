@@ -1,0 +1,443 @@
+{
+ "id": "core2-1.8-features",
+ "exam": 2,
+ "s": "1.8",
+ "title": "Mac features",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "count",
+   "items": [
+    {
+     "n": "10",
+     "t": "Mac tricks",
+     "icon": "@laptop"
+    }
+   ]
+  },
+  "a": {
+   "type": "count",
+   "items": [
+    {
+     "n": "10",
+     "t": "Finder",
+     "icon": "folder",
+     "d": "Find and open files"
+    },
+    {
+     "n": "9",
+     "t": "Dock",
+     "icon": "@laptop",
+     "d": "Your favorite apps"
+    },
+    {
+     "n": "8",
+     "t": "Gestures",
+     "icon": "@trackpad",
+     "d": "Fingers on the trackpad"
+    }
+   ]
+  },
+  "b": {
+   "type": "count",
+   "items": [
+    {
+     "n": "7",
+     "t": "Mission Control",
+     "icon": "@pixels",
+     "d": "Every window, and desktops"
+    },
+    {
+     "n": "6",
+     "t": "Spotlight",
+     "icon": "@pip-detect",
+     "d": "Search for everything"
+    },
+    {
+     "n": "5",
+     "t": "Keychain",
+     "icon": "key",
+     "d": "Keeps your passwords"
+    }
+   ]
+  },
+  "c": {
+   "type": "count",
+   "items": [
+    {
+     "n": "4",
+     "t": "iCloud",
+     "icon": "@cloudfiles",
+     "d": "Files on all your devices"
+    },
+    {
+     "n": "3",
+     "t": "iMessage",
+     "icon": "chat",
+     "d": "Blue bubbles"
+    },
+    {
+     "n": "2",
+     "t": "FaceTime",
+     "icon": "@webcam",
+     "d": "Video calls"
+    },
+    {
+     "n": "1",
+     "t": "Continuity",
+     "icon": "@hotspot",
+     "d": "Start here, finish there"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Saved a password. Where is it?",
+   "a": 2,
+   "items": [
+    {
+     "t": "In the Dock",
+     "icon": "@laptop"
+    },
+    {
+     "t": "In Mission Control",
+     "icon": "@pixels"
+    },
+    {
+     "t": "In Keychain",
+     "icon": "key"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Find it: Spotlight",
+     "icon": "@pip-detect"
+    },
+    {
+     "t": "See it all: Mission Control",
+     "icon": "@pixels"
+    },
+    {
+     "t": "Passwords: Keychain",
+     "icon": "key"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Ten Mac tricks. Number five remembers what you always forget."
+  },
+  {
+   "s": "a",
+   "x": "Ten. Finder. It’s how you look through your files. It’s always running."
+  },
+  {
+   "s": "a",
+   "x": "Nine. The Dock. The row of apps on the screen. Drag in the ones you use most."
+  },
+  {
+   "s": "a",
+   "x": "Eight. Gestures. Scroll with two fingers. Swipe sideways to change full-screen apps."
+  },
+  {
+   "s": "b",
+   "x": "Seven. Mission Control shows every open window. You can add more desktops there."
+  },
+  {
+   "s": "b",
+   "x": "Six. Spotlight. Press Command and Space, and type. It finds apps, files and more."
+  },
+  {
+   "s": "b",
+   "x": "Five. Keychain. It saves passwords, and fills them in for you."
+  },
+  {
+   "s": "c",
+   "x": "Four. iCloud. Its Drive keeps your files in step on the Mac, the phone and the tablet.",
+   "say": "Four. eye cloud. Its Drive keeps your files in step on the Mac, the phone and the tablet."
+  },
+  {
+   "s": "c",
+   "x": "Three. iMessage. Text other Apple users right from the Mac.",
+   "say": "Three. eye message. Text other Apple users right from the Mac."
+  },
+  {
+   "s": "c",
+   "x": "Two. FaceTime. Video calls, with the camera on your Mac or iPhone.",
+   "say": "Two. Face Time. Video calls, with the camera on your Mac or iPhone."
+  },
+  {
+   "s": "c",
+   "x": "One. Continuity. Copy on your phone, and paste on your Mac. It feels like magic."
+  },
+  {
+   "s": "trap",
+   "x": "A Mac knows your Wi-Fi password. You don’t. Where do you look?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "In Keychain. After you sign in, it can show you the passwords it saved."
+  },
+  {
+   "s": "end",
+   "x": "Ten tricks later, the Mac isn’t strange anymore."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Feature",
+   "What it does"
+  ],
+  "r": [
+   [
+    "Finder",
+    "Look through files and folders"
+   ],
+   [
+    "Dock",
+    "Row of apps you use most"
+   ],
+   [
+    "Gestures",
+    "Trackpad moves, like scrolling with two fingers"
+   ],
+   [
+    "Mission Control",
+    "Shows all windows and desktops"
+   ],
+   [
+    "Desktops",
+    "Extra screens for your windows, called Spaces"
+   ],
+   [
+    "Spotlight",
+    "Search. Command and Space"
+   ],
+   [
+    "Keychain",
+    "Saves passwords"
+   ],
+   [
+    "iCloud and iCloud Drive",
+    "Keeps photos, settings and files in step"
+   ],
+   [
+    "iMessage",
+    "Messages between Apple users"
+   ],
+   [
+    "FaceTime",
+    "Video and audio calls"
+   ],
+   [
+    "Continuity",
+    "Apple devices work together"
+   ]
+  ],
+  "t": [
+   "Newer Macs show saved passwords, Wi-Fi ones too, in the Passwords app.",
+   "To copy and paste between devices: same Apple Account, Bluetooth, Wi-Fi and Handoff on, and close together.",
+   "Swiping between full-screen apps takes three or four fingers. Check System Settings, Trackpad."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Someone has 20 windows open and can’t find one. What shows all of them?",
+   "o": [
+    "Keychain",
+    "Mission Control",
+    "iMessage",
+    "The Trash"
+   ],
+   "a": 1,
+   "w": "It spreads out every open window."
+  },
+  {
+   "q": "What do you press to search with Spotlight?",
+   "o": [
+    "Command and Space",
+    "Control and S",
+    "Option and F4",
+    "Shift and Tab"
+   ],
+   "a": 0,
+   "w": "Then just start typing."
+  },
+  {
+   "q": "You copy text on an iPhone and paste it on a Mac. Which feature is that?",
+   "o": [
+    "Finder",
+    "FaceTime",
+    "The Dock",
+    "Continuity"
+   ],
+   "a": 3,
+   "w": "It lets Apple devices work together."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the feature to its job.",
+   "p": [
+    [
+     "Finder",
+     "Look through files"
+    ],
+    [
+     "Spotlight",
+     "Search for everything"
+    ],
+    [
+     "Keychain",
+     "Save passwords"
+    ],
+    [
+     "Mission Control",
+     "See every window"
+    ]
+   ],
+   "w": "Know these, and any Mac feels familiar."
+  },
+  {
+   "k": "swipe",
+   "q": "iCloud Drive only works on one device.",
+   "a": false,
+   "w": "It keeps files in step on all your Apple devices."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Lost window, lost password",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "Too many windows, and a password you forgot. Your Mac can find both.",
+    "scene": {
+     "type": "hook",
+     "h": "Lost again?",
+     "items": [
+      {
+       "t": "A window",
+       "icon": "@pixels"
+      },
+      {
+       "t": "A password",
+       "icon": "key"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "See it all, search it all, remember it all.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Windows: Mission Control"
+      },
+      {
+       "t": "Search: Spotlight"
+      },
+      {
+       "t": "Passwords: Keychain"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the feature to its job.",
+     "p": [
+      [
+       "Mission Control",
+       "See every window"
+      ],
+      [
+       "Spotlight",
+       "Search by typing"
+      ],
+      [
+       "Keychain",
+       "Save passwords"
+      ]
+     ],
+     "w": "Three ways to find what’s lost."
+    },
+    {
+     "k": "swipe",
+     "q": "You open Spotlight with Command and Space.",
+     "a": true,
+     "w": "Then type what you’re looking for."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Your phone and your Mac are friends",
+   "use": [
+    "c"
+   ],
+   "hook": {
+    "x": "Copy on your phone, paste on your Mac. Here’s how they work together.",
+    "scene": {
+     "type": "hook",
+     "h": "Better together",
+     "items": [
+      {
+       "t": "iPhone",
+       "icon": "phone"
+      },
+      {
+       "t": "Mac",
+       "icon": "@laptop"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Files, messages, calls and copies. They follow you around.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Files: iCloud Drive"
+      },
+      {
+       "t": "Calls: FaceTime"
+      },
+      {
+       "t": "Copy, paste: Continuity"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "[iCloud] Drive keeps files in step, and [Continuity] lets you copy on one device and paste on another.",
+     "d": [
+      "the Dock",
+      "the Trash"
+     ],
+     "w": "Your Apple devices share the work."
+    },
+    {
+     "k": "swipe",
+     "q": "You can send an iMessage from a Mac.",
+     "a": true,
+     "w": "It works with other Apple users."
+    }
+   ]
+  }
+ ]
+}

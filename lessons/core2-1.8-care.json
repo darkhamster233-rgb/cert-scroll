@@ -1,0 +1,468 @@
+{
+ "id": "core2-1.8-care",
+ "exam": 2,
+ "s": "1.8",
+ "title": "Looking after a Mac",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "ticket",
+   "h": "Mac help desk",
+   "waiting": 10,
+   "items": [
+    {
+     "t": "“My Mac is sick!”",
+     "icon": "@max-worry",
+     "d": "Ten tickets today"
+    }
+   ]
+  },
+  "a": {
+   "type": "ticket",
+   "h": "Stay safe",
+   "waiting": 9,
+   "items": [
+    {
+     "t": "No backup at all",
+     "icon": "@cloudfiles",
+     "d": "Time Machine"
+    },
+    {
+     "t": "An update is waiting",
+     "icon": "@p-update",
+     "d": "Install it, RSRs too"
+    },
+    {
+     "t": "“Macs get no viruses”",
+     "icon": "@mal-virus",
+     "d": "They do. Stay careful"
+    },
+    {
+     "t": "The Mac may get stolen",
+     "icon": "@p-encrypt",
+     "d": "FileVault"
+    }
+   ]
+  },
+  "b": {
+   "type": "ticket",
+   "h": "Settings",
+   "waiting": 5,
+   "items": [
+    {
+     "t": "The second screen is blank",
+     "icon": "@blankmon",
+     "d": "Displays"
+    },
+    {
+     "t": "Can’t print or scan",
+     "icon": "print",
+     "d": "Printers and Scanners"
+    },
+    {
+     "t": "Zoom can’t see the camera",
+     "icon": "@webcam",
+     "d": "Privacy"
+    },
+    {
+     "t": "“I can’t read this!”",
+     "icon": "eye",
+     "d": "Accessibility"
+    }
+   ]
+  },
+  "c": {
+   "type": "ticket",
+   "h": "Repairs",
+   "waiting": 1,
+   "items": [
+    {
+     "t": "The drive acts strange",
+     "icon": "@hdd25",
+     "d": "Disk Utility: First Aid"
+    },
+    {
+     "t": "An app is frozen",
+     "icon": "@c-freeze",
+     "d": "Force Quit"
+    }
+   ]
+  },
+  "term": {
+   "type": "guess",
+   "h": "The typing way",
+   "a": 0,
+   "w": "Terminal: the command line",
+   "items": [
+    {
+     "t": "Terminal",
+     "icon": "term"
+    },
+    {
+     "t": "Typewriter",
+     "icon": "@dotmatrix"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "FileVault asks: save the key?",
+   "a": 1,
+   "items": [
+    {
+     "t": "Skip it",
+     "icon": "@max-toss"
+    },
+    {
+     "t": "Keep it somewhere safe",
+     "icon": "@w-vault"
+    },
+    {
+     "t": "Email it to a friend",
+     "icon": "mail"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Backup: Time Machine"
+    },
+    {
+     "t": "Stolen? FileVault"
+    },
+    {
+     "t": "Frozen? Force Quit"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Ten tickets from Mac users today. Let’s clear the queue."
+  },
+  {
+   "s": "a",
+   "x": "No backup? Plug in an external drive, and turn on Time Machine. It does the rest."
+  },
+  {
+   "s": "a",
+   "x": "Install updates. An RSR is a small, fast security fix between the big ones.",
+   "say": "Install updates. An R S R is a small, fast security fix between the big ones."
+  },
+  {
+   "s": "a",
+   "x": "Macs do get malware. Macs have basic protection, and companies often add antivirus."
+  },
+  {
+   "s": "a",
+   "x": "A laptop could get stolen. FileVault encrypts the whole drive.",
+   "say": "A laptop could get stolen. File Vault encrypts the whole drive."
+  },
+  {
+   "s": "b",
+   "x": "The second screen stays blank? Check the cable, then open Displays."
+  },
+  {
+   "s": "b",
+   "x": "Can’t print or scan? Check Network, then add it again in Printers and Scanners."
+  },
+  {
+   "s": "b",
+   "x": "A video app can’t see the camera? Allow it under Privacy."
+  },
+  {
+   "s": "b",
+   "x": "Hard to read? Accessibility makes things bigger, or reads them aloud."
+  },
+  {
+   "s": "c",
+   "x": "The drive acts strange? Disk Utility has First Aid. It checks and repairs it."
+  },
+  {
+   "s": "c",
+   "x": "Frozen app? Press Command, Option and Escape. That opens Force Quit."
+  },
+  {
+   "s": "term",
+   "x": "Prefer typing? Which one is the Mac’s command line?",
+   "wait": 1.5
+  },
+  {
+   "s": "term",
+   "x": "Terminal! Many Linux commands work there, too."
+  },
+  {
+   "s": "trap",
+   "x": "You turn on FileVault, and it shows a recovery key. What do you do with it?",
+   "wait": 2.5,
+   "say": "You turn on File Vault, and it shows a recovery key. What do you do with it?"
+  },
+  {
+   "s": "trap",
+   "x": "Keep it somewhere safe. Without the password or the key, the files are gone."
+  },
+  {
+   "s": "end",
+   "x": "Queue empty. And every Mac has a backup now. Right?"
+  }
+ ],
+ "notes": {
+  "c": [
+   "Problem",
+   "Where to go"
+  ],
+  "r": [
+   [
+    "No backup",
+    "Time Machine, with an external drive"
+   ],
+   [
+    "Updates",
+    "System Settings, General, Software Update"
+   ],
+   [
+    "RSR",
+    "Rapid Security Response. A small, fast security fix. Newer Macs call them Background Security Improvements"
+   ],
+   [
+    "Malware",
+    "Built-in protection, plus antivirus at many companies"
+   ],
+   [
+    "Stolen Mac",
+    "FileVault encrypts the drive"
+   ],
+   [
+    "Second screen",
+    "System Settings, Displays"
+   ],
+   [
+    "Internet",
+    "System Settings, Network or Wi-Fi"
+   ],
+   [
+    "Printing, scanning",
+    "System Settings, Printers and Scanners"
+   ],
+   [
+    "Camera or microphone",
+    "System Settings, Privacy and Security"
+   ],
+   [
+    "Hard to read",
+    "System Settings, Accessibility"
+   ],
+   [
+    "Drive errors",
+    "Disk Utility, First Aid"
+   ],
+   [
+    "Frozen app",
+    "Command, Option and Escape"
+   ],
+   [
+    "Typing commands",
+    "Terminal"
+   ]
+  ],
+  "t": [
+   "Force Quit loses unsaved work in that app.",
+   "Time Machine saves older versions, so you can go back in time.",
+   "Keep the FileVault recovery key away from the Mac itself."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "An app on a Mac is frozen. What do you press?",
+   "o": [
+    "Control, Alt and Delete",
+    "Command and Space",
+    "Windows and R",
+    "Command, Option and Escape"
+   ],
+   "a": 3,
+   "w": "It opens Force Quit."
+  },
+  {
+   "q": "Which tool checks and repairs a drive on a Mac?",
+   "o": [
+    "Disk Utility",
+    "FaceTime",
+    "Time Machine",
+    "FileVault"
+   ],
+   "a": 0,
+   "w": "Its First Aid button does the work."
+  },
+  {
+   "q": "What protects the files if a MacBook is stolen?",
+   "o": [
+    "Mission Control",
+    "FileVault",
+    "The Dock",
+    "Printers and Scanners"
+   ],
+   "a": 1,
+   "w": "It encrypts the whole drive."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the tool to the job.",
+   "p": [
+    [
+     "Time Machine",
+     "Backups"
+    ],
+    [
+     "FileVault",
+     "Encrypts the drive"
+    ],
+    [
+     "Disk Utility",
+     "Repairs the drive"
+    ],
+    [
+     "Force Quit",
+     "Closes a frozen app"
+    ]
+   ],
+   "w": "Four tools that save the day."
+  },
+  {
+   "k": "swipe",
+   "q": "Macs can’t get malware.",
+   "a": false,
+   "w": "They can. So update, and be careful what you open."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Is your Mac ready for trouble?",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "Lost, stolen or infected. Is your Mac ready for that?",
+    "scene": {
+     "type": "hook",
+     "h": "Ready or not?",
+     "items": [
+      {
+       "t": "Backup",
+       "icon": "@cloudfiles"
+      },
+      {
+       "t": "Lock",
+       "icon": "lock"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Back up, update, stay careful, encrypt. Four habits, one safe Mac.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Time Machine"
+      },
+      {
+       "t": "Updates"
+      },
+      {
+       "t": "FileVault"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the habit to the tool.",
+     "p": [
+      [
+       "Back up",
+       "Time Machine"
+      ],
+      [
+       "Encrypt the drive",
+       "FileVault"
+      ],
+      [
+       "A small, fast security fix",
+       "RSR"
+      ]
+     ],
+     "w": "Three habits for a safe Mac."
+    },
+    {
+     "k": "swipe",
+     "q": "Macs can get malware.",
+     "a": true,
+     "w": "The idea that they can’t is old, and wrong."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Frozen app or sick drive?",
+   "use": [
+    "c"
+   ],
+   "hook": {
+    "x": "One Mac is stuck, and the other one acts strange. Two quick fixes.",
+    "scene": {
+     "type": "hook",
+     "h": "Two sick Macs",
+     "items": [
+      {
+       "t": "Frozen",
+       "icon": "@c-freeze"
+      },
+      {
+       "t": "Strange",
+       "icon": "@er-stuck"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Stuck app: Force Quit. Strange drive: First Aid.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Frozen: Force Quit"
+      },
+      {
+       "t": "Drive: First Aid"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "[Force Quit] closes a frozen app. [First Aid] repairs the drive.",
+     "d": [
+      "the Dock",
+      "FaceTime"
+     ],
+     "w": "One for apps, one for drives."
+    },
+    {
+     "k": "swipe",
+     "q": "First Aid is part of Disk Utility.",
+     "a": true,
+     "w": "It checks the drive and repairs errors."
+    }
+   ]
+  }
+ ]
+}

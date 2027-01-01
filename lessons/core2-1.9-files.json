@@ -1,0 +1,478 @@
+{
+ "id": "core2-1.9-files",
+ "exam": 2,
+ "s": "1.9",
+ "title": "Linux: files",
+ "long": true,
+ "call": [
+  {
+   "n": "Max, web shop",
+   "p": "max-panic"
+  },
+  {
+   "n": "Pip, help desk",
+   "p": "pip-headset"
+  }
+ ],
+ "callname": "Help desk",
+ "scenes": {
+  "hook": {
+   "type": "call"
+  },
+  "a": {
+   "type": "call"
+  },
+  "b": {
+   "type": "call"
+  },
+  "c": {
+   "type": "call"
+  },
+  "d": {
+   "type": "call"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "You typed rm on the wrong file",
+   "a": 2,
+   "items": [
+    {
+     "t": "Look in the trash",
+     "icon": "@h-erase"
+    },
+    {
+     "t": "Press undo",
+     "icon": "@pip-shrug"
+    },
+    {
+     "t": "Get the backup",
+     "icon": "@cloudfiles"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Where am I? pwd"
+    },
+    {
+     "t": "What’s here? ls"
+    },
+    {
+     "t": "Lost? man"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Help! My web server has no mouse, no icons, just a blinking line!",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-panic"
+  },
+  {
+   "s": "hook",
+   "x": "That’s Linux, Max. You talk to it by typing. What do you need?",
+   "who": "me"
+  },
+  {
+   "s": "a",
+   "x": "I don’t even know where I am.",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-worry"
+  },
+  {
+   "s": "a",
+   "x": "Type pwd. It prints the folder you’re in.",
+   "who": "me",
+   "say": "Type P W D. It prints the folder you’re in.",
+   "note": {
+    "t": "pwd: where am I?",
+    "icon": "@gps"
+   }
+  },
+  {
+   "s": "a",
+   "x": "And what’s in here?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-me"
+  },
+  {
+   "s": "a",
+   "x": "ls lists the files. And cat shows what’s inside one.",
+   "who": "me",
+   "say": "L S lists the files. And cat shows what’s inside one.",
+   "note": {
+    "t": "ls: list, cat: read",
+    "icon": "folder"
+   }
+  },
+  {
+   "s": "b",
+   "x": "I have to change the prices. First, I want a copy!",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-proud"
+  },
+  {
+   "s": "b",
+   "x": "Smart! cp copies a file. Then open it in nano, a simple text editor.",
+   "who": "me",
+   "say": "Smart! C P copies a file. Then open it in nano, a simple text editor.",
+   "note": {
+    "t": "cp: copy, nano: edit",
+    "icon": "@d-vague"
+   }
+  },
+  {
+   "s": "b",
+   "x": "Oops. I gave it the wrong name.",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-blush"
+  },
+  {
+   "s": "b",
+   "x": "mv moves a file. It also renames it. Same command!",
+   "who": "me",
+   "say": "M V moves a file. It also renames it. Same command!",
+   "note": {
+    "t": "mv: move or rename",
+    "icon": "@d-tag"
+   }
+  },
+  {
+   "s": "c",
+   "x": "Somewhere in there is the word SALE. I can’t find it!",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-worry",
+   "say": "Somewhere in there is the word sale. I can’t find it!"
+  },
+  {
+   "s": "c",
+   "x": "grep looks for words inside files. find looks for the files themselves.",
+   "who": "me",
+   "say": "Grep looks for words inside files. Find looks for the files themselves.",
+   "note": {
+    "t": "grep: words, find: files",
+    "icon": "@pip-detect"
+   }
+  },
+  {
+   "s": "d",
+   "x": "Now my backup script says: permission denied.",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-shock"
+  },
+  {
+   "s": "d",
+   "x": "chmod changes what people may do: read, write or run. Let your script run.",
+   "who": "me",
+   "say": "Change mod changes what people may do: read, write or run. Let your script run.",
+   "note": {
+    "t": "chmod: what’s allowed",
+    "icon": "@r-allow"
+   }
+  },
+  {
+   "s": "d",
+   "x": "It says the file belongs to somebody else.",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-worry"
+  },
+  {
+   "s": "d",
+   "x": "chown gives it a new owner. You’ll need admin rights for that.",
+   "who": "me",
+   "say": "Change own gives it a new owner. You’ll need admin rights for that.",
+   "note": {
+    "t": "chown: who owns it",
+    "icon": "@admincrown"
+   }
+  },
+  {
+   "s": "d",
+   "x": "How do you remember all this?",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-shock"
+  },
+  {
+   "s": "d",
+   "x": "I don’t! man opens the manual. Type man, then the command.",
+   "who": "me",
+   "say": "I don’t! Man opens the manual. Type man, then the command.",
+   "note": {
+    "t": "man: the manual",
+    "icon": "@d-library"
+   }
+  },
+  {
+   "s": "trap",
+   "x": "Max cleans up with rm, and removes the wrong file. How does he get it back?",
+   "wait": 2.5,
+   "say": "Max cleans up with R M, and removes the wrong file. How does he get it back?"
+  },
+  {
+   "s": "trap",
+   "x": "From the backup. rm has no trash can. So check twice before you press Enter.",
+   "say": "From the backup. R M has no trash can. So check twice before you press Enter."
+  },
+  {
+   "s": "end",
+   "x": "No mouse, no icons, no panic. Max runs his own server now."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Command",
+   "What it does"
+  ],
+  "r": [
+   [
+    "pwd",
+    "Shows the folder you’re in"
+   ],
+   [
+    "ls",
+    "Lists files. ls -l shows owner and permissions"
+   ],
+   [
+    "cat",
+    "Shows what’s in a file"
+   ],
+   [
+    "cp",
+    "Copies a file"
+   ],
+   [
+    "mv",
+    "Moves or renames a file"
+   ],
+   [
+    "rm",
+    "Removes a file. No trash can"
+   ],
+   [
+    "nano",
+    "A simple text editor"
+   ],
+   [
+    "grep",
+    "Finds words inside files"
+   ],
+   [
+    "find",
+    "Finds files by name, size or date"
+   ],
+   [
+    "chmod",
+    "Changes permissions: read, write, run"
+   ],
+   [
+    "chown",
+    "Changes the owner"
+   ],
+   [
+    "man",
+    "Opens the manual for a command"
+   ]
+  ],
+  "t": [
+   "Example: chmod +x backup.sh lets the script run.",
+   "Example: grep SALE prices.txt. Add -i to ignore capitals.",
+   "Linux sees Sale.txt and sale.txt as two different files.",
+   "Be very careful with rm -r. It removes a folder and everything in it."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A script says “permission denied”. Which command lets it run?",
+   "o": [
+    "cat",
+    "pwd",
+    "chmod",
+    "cp"
+   ],
+   "a": 2,
+   "w": "It changes who may read, write or run a file."
+  },
+  {
+   "q": "Which command finds a word inside files?",
+   "o": [
+    "grep",
+    "ls",
+    "mv",
+    "nano"
+   ],
+   "a": 0,
+   "w": "find looks for files, grep looks inside them."
+  },
+  {
+   "q": "How do you rename a file in Linux?",
+   "o": [
+    "With rm",
+    "With mv",
+    "With man",
+    "With chown"
+   ],
+   "a": 1,
+   "w": "Moving it to a new name is renaming."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the command to its job.",
+   "p": [
+    [
+     "pwd",
+     "Shows where you are"
+    ],
+    [
+     "ls",
+     "Lists files"
+    ],
+    [
+     "cp",
+     "Copies a file"
+    ],
+    [
+     "chown",
+     "Changes the owner"
+    ],
+    [
+     "man",
+     "Opens the manual"
+    ]
+   ],
+   "w": "Short names, big jobs."
+  },
+  {
+   "k": "swipe",
+   "q": "A file you remove with rm goes to the trash can.",
+   "a": false,
+   "w": "It’s gone. Only a backup can bring it back."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Permission denied!",
+   "use": [
+    "d"
+   ],
+   "hook": {
+    "x": "I wrote a backup script, and Linux won’t let me run it.",
+    "who": "them",
+    "v": "am_michael",
+    "p": "max-panic",
+    "scene": {
+     "type": "call"
+    }
+   },
+   "end": {
+    "x": "One command says who owns it. The other says what’s allowed.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "chmod: what’s allowed"
+      },
+      {
+       "t": "chown: who owns it"
+      },
+      {
+       "t": "man: the manual"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "[chmod] changes what’s allowed, and [chown] changes the owner.",
+     "d": [
+      "cat",
+      "pwd"
+     ],
+     "w": "Permissions and owners, two commands."
+    },
+    {
+     "k": "swipe",
+     "q": "man opens the manual for a command.",
+     "a": true,
+     "w": "Type man, then the command you want to read about."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Lost in a black window",
+   "use": [
+    "a"
+   ],
+   "hook": {
+    "x": "No mouse. No icons. Just a blinking line. Three commands show you around.",
+    "who": "them",
+    "v": "am_michael",
+    "p": "max-panic",
+    "scene": {
+     "type": "call"
+    }
+   },
+   "end": {
+    "x": "Where am I, what’s here, and what’s in it? Now you know.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "pwd: where am I?"
+      },
+      {
+       "t": "ls: what’s here?"
+      },
+      {
+       "t": "cat: what’s in it?"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the question to the command.",
+     "p": [
+      [
+       "Where am I?",
+       "pwd"
+      ],
+      [
+       "What’s here?",
+       "ls"
+      ],
+      [
+       "What’s in this file?",
+       "cat"
+      ]
+     ],
+     "w": "Three questions, three commands."
+    },
+    {
+     "k": "swipe",
+     "q": "ls lists the files in a folder.",
+     "a": true,
+     "w": "It’s short for list."
+    }
+   ]
+  }
+ ]
+}

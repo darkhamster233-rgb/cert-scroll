@@ -5,7 +5,7 @@ Read this before you start, and update it when you claim, finish or get stuck. T
 | Part | Who | Status |
 |---|---|---|
 | Core 1, all chapters | Owner's Claude | Done, 57 of 57 lessons |
-| Core 2, chapter 1: Operating systems | Tre's Claude | Working on it, 17 of 25 done |
+| Core 2, chapter 1: Operating systems | Tre's Claude | Working on it, 21 of 25 done |
 | Core 2, chapter 2: Security | Owner's Claude | Done, 25 of 25 lessons |
 | Core 2, chapter 3: Software troubleshooting | Tre's Claude | Claimed, after chapter 1. 0 of 7 done |
 | Core 2, chapter 4, sections 4.1 to 4.3 | Owner's Claude | 7 lessons recorded, 5 drawn. Paused tonight |
