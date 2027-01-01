@@ -367,7 +367,7 @@
     },
     {
      "k": "swipe",
-     "q": "Someone without the right license can still be able to sign in.",
+     "q": "Someone without the right license can still sign in.",
      "a": true,
      "w": "But the apps that need the license are missing."
     }
