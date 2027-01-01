@@ -1,0 +1,515 @@
+{
+ "id": "core2-1.10-apps",
+ "exam": 2,
+ "s": "1.10",
+ "title": "Will this app run?",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Will they run?",
+   "items": [
+    {
+     "t": "New apps",
+     "icon": "@unbox"
+    },
+    {
+     "t": "Old PCs",
+     "icon": "@oldpc"
+    }
+   ]
+  },
+  "a": {
+   "type": "choose",
+   "h": "64-bit app, 32-bit Windows",
+   "a": 1,
+   "items": [
+    {
+     "t": "It runs",
+     "icon": "@er-healthy"
+    },
+    {
+     "t": "It won’t start",
+     "icon": "@er-stuck"
+    },
+    {
+     "t": "It runs slower",
+     "icon": "@driveslow"
+    }
+   ]
+  },
+  "b": {
+   "type": "choose",
+   "h": "3D design on a basic laptop",
+   "a": 0,
+   "items": [
+    {
+     "t": "Dedicated graphics",
+     "icon": "@gpu"
+    },
+    {
+     "t": "A bigger mouse",
+     "icon": "@trackpoint"
+    },
+    {
+     "t": "More Wi-Fi",
+     "icon": "wifi"
+    }
+   ]
+  },
+  "c": {
+   "type": "choose",
+   "h": "The box says 16 GB RAM",
+   "a": 2,
+   "items": [
+    {
+     "t": "8 is close enough",
+     "icon": "@max-me"
+    },
+    {
+     "t": "Buy a new screen",
+     "icon": "@blankmon"
+    },
+    {
+     "t": "Add RAM first",
+     "icon": "@dimm"
+    }
+   ]
+  },
+  "d": {
+   "type": "choose",
+   "h": "“Please insert your token”",
+   "a": 1,
+   "items": [
+    {
+     "t": "Type any code",
+     "icon": "@max-toss"
+    },
+    {
+     "t": "Plug in the key",
+     "icon": "@hwtoken"
+    },
+    {
+     "t": "Restart",
+     "icon": "power"
+    }
+   ]
+  },
+  "e": {
+   "type": "choose",
+   "h": "50 new PCs, all the same",
+   "a": 2,
+   "items": [
+    {
+     "t": "A DVD, 50 times",
+     "icon": "@optical"
+    },
+    {
+     "t": "An ISO, by hand",
+     "icon": "@layers"
+    },
+    {
+     "t": "One ready image",
+     "icon": "@crossplat"
+    }
+   ]
+  },
+  "f": {
+   "type": "case",
+   "h": "Before you click Install",
+   "items": [
+    {
+     "t": "The device",
+     "icon": "@laptop",
+     "d": "Will it slow down?"
+    },
+    {
+     "t": "The network",
+     "icon": "@nettap",
+     "d": "50 big downloads at once"
+    },
+    {
+     "t": "The work",
+     "icon": "@d-library",
+     "d": "Who needs training?"
+    },
+    {
+     "t": "The business",
+     "icon": "@receipt",
+     "d": "Cost, licenses, risk"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "A Mac app, for a Windows PC",
+   "a": 1,
+   "items": [
+    {
+     "t": "Rename the file",
+     "icon": "@d-tag"
+    },
+    {
+     "t": "Get the Windows version",
+     "icon": "@crossplat"
+    },
+    {
+     "t": "Turn off antivirus",
+     "icon": "@defender"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Check the bits: 32 or 64",
+     "icon": "@cores"
+    },
+    {
+     "t": "Check RAM, graphics, space",
+     "icon": "@dimm"
+    },
+    {
+     "t": "Check who it affects",
+     "icon": "person"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Max bought new apps for the whole office. Will they even run? Let’s find out."
+  },
+  {
+   "s": "a",
+   "x": "This app is 64-bit. The old PC runs 32-bit Windows. Will it start?",
+   "wait": 2
+  },
+  {
+   "s": "a",
+   "x": "It won’t. 64-bit apps need 64-bit Windows. Most 32-bit apps run fine on both."
+  },
+  {
+   "s": "b",
+   "x": "A 3D design app stutters on a basic laptop. What’s missing?",
+   "wait": 2
+  },
+  {
+   "s": "b",
+   "x": "Dedicated graphics, with its own memory, VRAM. Integrated graphics borrow your RAM.",
+   "say": "Dedicated graphics, with its own memory, V RAM. Integrated graphics borrow your RAM."
+  },
+  {
+   "s": "c",
+   "x": "The app needs 16 gigabytes of RAM. This PC has 8. What now?",
+   "wait": 2
+  },
+  {
+   "s": "c",
+   "x": "Add RAM first. Check the processor and the free storage, too."
+  },
+  {
+   "s": "d",
+   "x": "An expensive app asks for a hardware token. What’s that?",
+   "wait": 2
+  },
+  {
+   "s": "d",
+   "x": "A small USB key that proves you paid. No key, no app. So don’t lose it!"
+  },
+  {
+   "s": "e",
+   "x": "50 new PCs, all the same. What’s the fastest way to set them up?",
+   "wait": 2
+  },
+  {
+   "s": "e",
+   "x": "One ready image, with Windows and the app inside. For one PC, use a download or an ISO.",
+   "say": "One ready image, with Windows and the app inside. For one P C, use a download or an eye so."
+  },
+  {
+   "s": "f",
+   "x": "Before you click Install, think bigger. Will it slow down the device?"
+  },
+  {
+   "s": "f",
+   "x": "Will 50 big downloads choke the network?"
+  },
+  {
+   "s": "f",
+   "x": "Who has to learn it, and who helps them when they’re stuck?"
+  },
+  {
+   "s": "f",
+   "x": "And the business: what does it cost, is it licensed, and is it safe?"
+  },
+  {
+   "s": "trap",
+   "x": "Someone sends Max a Mac app for his Windows PC. What does he do?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "He gets the Windows version. An app has to be made for your system."
+  },
+  {
+   "s": "end",
+   "x": "Check first, buy second. Max wrote that on a sticky note. Finally."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Check",
+   "Why"
+  ],
+  "r": [
+   [
+    "32 or 64 bit",
+    "64-bit apps need 64-bit Windows"
+   ],
+   [
+    "Graphics",
+    "Dedicated has its own memory, VRAM. Integrated shares your RAM"
+   ],
+   [
+    "RAM",
+    "Meet at least the minimum"
+   ],
+   [
+    "CPU",
+    "Fast enough, and the right kind"
+   ],
+   [
+    "Storage",
+    "Room to install, and to work"
+   ],
+   [
+    "Hardware token",
+    "A USB key some apps need. Other tokens prove who you are when you sign in"
+   ],
+   [
+    "Operating system",
+    "The app has to be made for it"
+   ],
+   [
+    "Physical media",
+    "A DVD or USB stick"
+   ],
+   [
+    "Download",
+    "From the maker’s website"
+   ],
+   [
+    "ISO",
+    "A whole disc in one file. Windows can open it"
+   ],
+   [
+    "Image",
+    "A ready copy of a whole system, for many PCs. It replaces what’s on the drive"
+   ]
+  ],
+  "t": [
+   "The impact has four parts: device, network, operation and business.",
+   "Minimum means it starts. Recommended means it works well.",
+   "32-bit Windows can only use about 4 GB of RAM."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A 64-bit app won’t start on an old PC. What’s the likely reason?",
+   "o": [
+    "Windows is 32-bit",
+    "The screen is too small",
+    "The mouse is wireless",
+    "The app is too new for the desk"
+   ],
+   "a": 0,
+   "w": "64-bit apps need 64-bit Windows."
+  },
+  {
+   "q": "Which graphics have their own memory?",
+   "o": [
+    "Integrated",
+    "Borrowed",
+    "Dedicated",
+    "Shared"
+   ],
+   "a": 2,
+   "w": "That memory is called VRAM."
+  },
+  {
+   "q": "Fifty office PCs need the same app at the same time. What do you think about first?",
+   "o": [
+    "The color of the icon",
+    "The load on the network",
+    "The keyboard layout",
+    "The desktop background"
+   ],
+   "a": 1,
+   "w": "Fifty big downloads at once can slow everyone down."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the word to what it means.",
+   "p": [
+    [
+     "VRAM",
+     "Memory for graphics"
+    ],
+    [
+     "ISO",
+     "A whole disc in one file"
+    ],
+    [
+     "Hardware token",
+     "A USB key for an app"
+    ],
+    [
+     "Image",
+     "A ready copy for many PCs"
+    ]
+   ],
+   "w": "Know the words, read the box."
+  },
+  {
+   "k": "swipe",
+   "q": "Most 32-bit apps run fine on 64-bit Windows.",
+   "a": true,
+   "w": "The other way around doesn’t work."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Why won’t it start?",
+   "use": [
+    "a",
+    "c"
+   ],
+   "hook": {
+    "x": "New app, old PC. Two checks tell you if they’ll get along.",
+    "scene": {
+     "type": "hook",
+     "h": "A bad match?",
+     "items": [
+      {
+       "t": "New app",
+       "icon": "@er-box"
+      },
+      {
+       "t": "Old PC",
+       "icon": "@oldpc"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Check the bits, then the RAM. Before you pay.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "64-bit needs 64-bit"
+      },
+      {
+       "t": "Enough RAM?"
+      },
+      {
+       "t": "Enough space?"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "A 64-bit app runs on 32-bit Windows.",
+     "a": false,
+     "w": "It needs 64-bit Windows."
+    },
+    {
+     "k": "fill",
+     "q": "Before you buy, check if Windows is 32 or [64] bit, and how much [RAM] the PC has.",
+     "d": [
+      "perfume",
+      "paper"
+     ],
+     "w": "Two quick checks, no surprises."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Install it on 50 PCs?",
+   "use": [
+    "e",
+    "f"
+   ],
+   "hook": {
+    "x": "The boss wants one app on 50 new computers, by Friday.",
+    "scene": {
+     "type": "hook",
+     "h": "50 PCs",
+     "items": [
+      {
+       "t": "One app",
+       "icon": "@unbox"
+      },
+      {
+       "t": "One week",
+       "icon": "@calendar"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "The installing is easy. Thinking first is the real job.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "One image, many PCs"
+      },
+      {
+       "t": "Network and training"
+      },
+      {
+       "t": "Cost and licenses"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "Fifty big downloads at once can slow the network for everyone.",
+     "a": true,
+     "w": "So plan when, and how."
+    },
+    {
+     "k": "match",
+     "q": "Match the question to what it’s about.",
+     "p": [
+      [
+       "Will the PC slow down?",
+       "The device"
+      ],
+      [
+       "Is it licensed?",
+       "The business"
+      ],
+      [
+       "Too many downloads?",
+       "The network"
+      ]
+     ],
+     "w": "Four parts, and here are three."
+    }
+   ]
+  }
+ ]
+}

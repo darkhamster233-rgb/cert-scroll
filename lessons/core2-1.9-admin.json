@@ -1,0 +1,615 @@
+{
+ "id": "core2-1.9-admin",
+ "exam": 2,
+ "s": "1.9",
+ "title": "Linux: admin and packages",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "story"
+  },
+  "a": {
+   "type": "story"
+  },
+  "b": {
+   "type": "story"
+  },
+  "c": {
+   "type": "story"
+  },
+  "d": {
+   "type": "story"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Root all day, every day?",
+   "a": 1,
+   "items": [
+    {
+     "t": "Sure, it’s easier",
+     "icon": "@max-me"
+    },
+    {
+     "t": "No, use sudo",
+     "icon": "@admincrown"
+    },
+    {
+     "t": "Share the password",
+     "icon": "@txtnote"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "One admin job: sudo"
+    },
+    {
+     "t": "Disk full? df, then du"
+    },
+    {
+     "t": "Busy? top"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Three in the morning. Max’s web shop is down, and Pip gets the call.",
+   "shots": [
+    {
+     "bg": "bgcallroom",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "pip-phone",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "3:00 a.m."
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "She signs in. Some commands only work for root, the account that may do anything.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "admincrown",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "root: may do anything"
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "She doesn’t become root. She types sudo first, and runs one command as admin.",
+   "say": "She doesn’t become root. She types sue doo first, and runs one command as admin.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "pip-tech",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "sudo: one command"
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "su is different. It switches to another user, and you stay that user until you exit.",
+   "say": "S U is different. It switches to another user, and you stay that user until you exit.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "d-handshake",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "su: switch user"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "First clue. df shows how full each disk is. This one’s at 100%!",
+   "say": "First clue. D F shows how full each disk is. This one’s at one hundred percent!",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "drivegauge",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "df: how full?"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "But what’s eating it? du shows how big each folder is. Old logs! She clears them out.",
+   "say": "But what’s eating it? D U shows how big each folder is. Old logs! She clears them out.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "pip-detect",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "du: how big?"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "Is anything else wrong? top shows the busiest programs, live.",
+   "say": "Is anything else wrong? Top shows the busiest programs, live.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "cores",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "top: live"
+    }
+   ]
+  },
+  {
+   "s": "b",
+   "x": "ps takes a snapshot. It lists what’s running, each with its own number.",
+   "say": "P S takes a snapshot. It lists what’s running, each with its own number.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "srvweb",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "ps: a snapshot"
+    }
+   ]
+  },
+  {
+   "s": "c",
+   "x": "A new drive goes in. mount connects it to a folder, so Linux can use it.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "hdd35",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "mount: connect a drive"
+    }
+   ]
+  },
+  {
+   "s": "c",
+   "x": "The old drive acts strange. fsck checks and repairs it, but unmount it first.",
+   "say": "The old drive acts strange. F S check checks and repairs it, but unmount it first.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "hdd25",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "fsck: check and repair"
+    }
+   ]
+  },
+  {
+   "s": "d",
+   "x": "Last, the updates. On Ubuntu or Debian, apt installs and updates software.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "cloudfiles",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "apt: Ubuntu, Debian"
+    }
+   ]
+  },
+  {
+   "s": "d",
+   "x": "On Fedora or Red Hat, it’s dnf. Same idea, different name.",
+   "say": "On Fedora or Red Hat, it’s D N F. Same idea, different name.",
+   "shots": [
+    {
+     "bg": "bgcloset",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "unbox",
+       "x": 540,
+       "y": 1330,
+       "h": 620,
+       "in": "pop"
+      }
+     ],
+     "tag": "dnf: Fedora, Red Hat"
+    }
+   ]
+  },
+  {
+   "s": "trap",
+   "x": "Max wants to work as root all day. It saves typing! Good idea?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "No. As root, one typo can wreck the whole server. Use sudo, one command at a time.",
+   "say": "No. As root, one typo can wreck the whole server. Use sue doo, one command at a time."
+  },
+  {
+   "s": "end",
+   "x": "Four in the morning. The shop is open again, and Pip goes back to bed."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Command",
+   "What it does"
+  ],
+  "r": [
+   [
+    "sudo",
+    "Runs one command as admin"
+   ],
+   [
+    "su",
+    "Switches to another user. With no name, it switches to root"
+   ],
+   [
+    "root",
+    "The account that may do anything"
+   ],
+   [
+    "apt",
+    "Installs and updates software on Debian and Ubuntu"
+   ],
+   [
+    "dnf",
+    "The same on Fedora and Red Hat"
+   ],
+   [
+    "df -h",
+    "Shows how full each disk is"
+   ],
+   [
+    "du -sh",
+    "Shows how big a folder is"
+   ],
+   [
+    "top",
+    "Shows the busiest programs, live"
+   ],
+   [
+    "ps aux",
+    "Lists everything that’s running. Plain ps shows only your own, in this terminal"
+   ],
+   [
+    "mount",
+    "Connects a drive to a folder"
+   ],
+   [
+    "fsck",
+    "Checks and repairs a file system"
+   ]
+  ],
+  "t": [
+   "Example: sudo apt update, then sudo apt upgrade.",
+   "Never run fsck on a drive that’s in use. Unmount it first with umount.",
+   "df is for disks, du is for folders."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A Linux server says its disk is full. What shows how full each disk is?",
+   "o": [
+    "df",
+    "ps",
+    "su",
+    "apt"
+   ],
+   "a": 0,
+   "w": "Then du finds the folder that’s eating the space."
+  },
+  {
+   "q": "Which command installs software on Ubuntu?",
+   "o": [
+    "dnf",
+    "top",
+    "apt",
+    "fsck"
+   ],
+   "a": 2,
+   "w": "Fedora and Red Hat use dnf."
+  },
+  {
+   "q": "What should you do before you run fsck on a drive?",
+   "o": [
+    "Fill it up",
+    "Unmount it",
+    "Rename it",
+    "Install updates"
+   ],
+   "a": 1,
+   "w": "Repairing a drive that’s in use can damage it."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the command to its job.",
+   "p": [
+    [
+     "df",
+     "How full is the disk?"
+    ],
+    [
+     "du",
+     "How big is this folder?"
+    ],
+    [
+     "top",
+     "What’s busy right now?"
+    ],
+    [
+     "mount",
+     "Connect a drive"
+    ]
+   ],
+   "w": "Small commands for a big server."
+  },
+  {
+   "k": "swipe",
+   "q": "sudo runs one command as admin.",
+   "a": true,
+   "w": "After that, you’re a normal user again."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "The disk is full, but why?",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "The server is down, and its disk is full. Four commands find out why.",
+    "shots": [
+     {
+      "bg": "bgcloset",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "who": [
+       {
+        "p": "siren",
+        "x": 540,
+        "y": 1330,
+        "h": 620,
+        "in": "pop"
+       }
+      ],
+      "tag": "Server down!"
+     }
+    ],
+    "scene": {
+     "type": "story"
+    }
+   },
+   "end": {
+    "x": "How full, how big, what’s busy, and what’s running.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "df: disks"
+      },
+      {
+       "t": "du: folders"
+      },
+      {
+       "t": "top and ps: programs"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "[df] shows how full a disk is, and [du] shows how big a folder is.",
+     "d": [
+      "mouse",
+      "apt"
+     ],
+     "w": "First the disk, then the folder."
+    },
+    {
+     "k": "swipe",
+     "q": "top shows the busiest programs, live.",
+     "a": true,
+     "w": "ps takes a snapshot instead."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Don’t be root",
+   "use": [
+    "a",
+    "trap"
+   ],
+   "hook": {
+    "x": "There’s one account on Linux that may do anything. That’s the problem.",
+    "shots": [
+     {
+      "bg": "bgcloset",
+      "z": [
+       1.05,
+       1.2
+      ],
+      "who": [
+       {
+        "p": "admincrown",
+        "x": 540,
+        "y": 1330,
+        "h": 620,
+        "in": "pop"
+       }
+      ],
+      "tag": "root"
+     }
+    ],
+    "scene": {
+     "type": "story"
+    }
+   },
+   "end": {
+    "x": "Be a normal user. Borrow the power when you need it.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "root: may do anything"
+      },
+      {
+       "t": "sudo: one command"
+      },
+      {
+       "t": "su: switch user"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "It’s safest to work as root all day.",
+     "a": false,
+     "w": "One typo can wreck the whole system."
+    },
+    {
+     "k": "fill",
+     "q": "[sudo] runs one command as admin, and [su] switches to another user.",
+     "d": [
+      "df",
+      "man"
+     ],
+     "w": "One borrows the power, the other changes who you are."
+    }
+   ]
+  }
+ ]
+}
