@@ -1,5 +1,6 @@
 # The hashtags on each video and what they mean. First the lessons, then the words.
 # A lesson has 3 to 5 tags. A tag must have a definition of 160 characters or less.
+core1-1.1-cloning: Migration, Clone, Drive image, Backup, SSD
 core1-1.1-laptop: SODIMM, SSD, Hard drive, Swollen battery, ESD
 core1-1.1-antenna: Biometrics, NFC, Antenna, Privacy shutter
 core1-1.2-connectors: USB-C, USB-A, MicroUSB, MiniUSB, Lightning
@@ -459,3 +460,6 @@ Cache | Saved pieces of websites that make pages load faster. Clear it when one 
 Private browsing | A window the PC doesn’t remember. Your employer and provider can still see your traffic.
 Secure DNS | Encrypts your lookups of website names, so others can’t read them on the way.
 Pop-up blocker | Stops websites from opening new windows by themselves.
+Migration | Moving everything to a new drive or a new device.
+Clone | An exact copy of a drive on another drive, ready to start from.
+Drive image | A whole drive saved as one file. You can put it back on a drive later.
