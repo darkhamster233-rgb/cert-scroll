@@ -99,7 +99,7 @@ const reach=()=>{const at=studied(),done=SN.filter(s=>at[s]),now=[...done].sort(
 // the last videos this device showed, kept through a refresh, so a refresh always starts on something else
 const LASTV='uptime-feed',lastV=()=>{try{const a=JSON.parse(localStorage.getItem(LASTV));return Array.isArray(a)?a.filter(x=>typeof x==='string'):[]}catch{return[]}},sawV=id=>{try{localStorage.setItem(LASTV,JSON.stringify([...lastV().filter(x=>x!==id),id].slice(-40)))}catch{}};
 // without internet, only what this phone has kept: videos already watched, and cartoons whose voice is saved
-let KEPT=null;const kept0=async()=>{try{KEPT=new Set((await(await caches.open('cs-video-1')).keys()).map(r=>new URL(r.url).pathname))}catch{KEPT=null}},has=l=>KEPT.has(new URL(l.toon?`voice/${l.exam}-${l.s}.mp3`:l.mp4,location.href).pathname);addEventListener('offline',kept0);
+let KEPT=null;const kept0=async()=>{try{KEPT=new Set((await(await caches.open('cs-video-2')).keys()).map(r=>new URL(r.url).pathname))}catch{KEPT=null}},has=l=>KEPT.has(new URL(l.toon?`voice/${l.exam}-${l.s}.mp3`:l.mp4,location.href).pathname);addEventListener('offline',kept0);
 function pickVid(){const all=FLS[X],F=navigator.onLine===false&&KEPT&&all.some(has)?all.filter(has):all,{at,now,nx,open}=reach(),was=[...new Set([...lastV(),...vSeen])],pv=F.find(l=>l.id===vSeen.at(-1)),pr=!!vRel;vRel=false;
   if(pv&&at[pv.s]&&!pr&&Math.random()<.3){const L=F.filter(l=>!open.has(l.s)&&kin(l.s,pv.s)&&!was.includes(l.id));if(L.length){vRel=true;return{l:pick(L),rel:pv.s}}}
   const P=F===all?F.filter(l=>open.has(l.s)):F,hold=new Set(was.filter(id=>P.some(l=>l.id===id)).slice(-Math.min(12,Math.ceil(P.length*.6)))),L=P.filter(l=>!hold.has(l.id));if(!L.length)return{l:pick(P.length?P:F)};

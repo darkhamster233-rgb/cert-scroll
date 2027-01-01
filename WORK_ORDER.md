@@ -72,6 +72,7 @@ For each batch of about four:
 - Progress lives in each person's browser under the key `core1-scroll`. Never rename that key, a card `id` or a lesson `id`, or people lose their progress.
 - Friend links carry question ids. Removing a question breaks old links.
 - Add new app files to the list in `sw.js`, or they won't work offline. Add them to `dist.sh` too.
+- Phones keep every video they have played. If you replace a video that was already live, raise `cs-video-N` in both `sw.js` and `game.js` (same number), or friends keep seeing the old one. Do it once per push.
 
 ## Working rules
 - One finished example before a set.
