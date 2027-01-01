@@ -1,0 +1,554 @@
+{
+ "id": "core2-2.11-browser",
+ "exam": 2,
+ "s": "2.11",
+ "title": "Real or fake? Browser edition",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Real or fake?",
+   "items": [
+    {
+     "t": "A browser",
+     "icon": "@srvweb"
+    },
+    {
+     "t": "A surprise",
+     "icon": "@mal-trojan"
+    }
+   ]
+  },
+  "src": {
+   "type": "guess",
+   "h": "Where do you get it?",
+   "a": 0,
+   "w": "A trusted source",
+   "items": [
+    {
+     "t": "The maker’s site",
+     "icon": "@srvweb"
+    },
+    {
+     "t": "A “free” site",
+     "icon": "@mal-adware"
+    }
+   ]
+  },
+  "hash": {
+   "type": "case",
+   "h": "Check the fingerprint",
+   "items": [
+    {
+     "t": "Maker’s hash",
+     "icon": "@finger",
+     "d": "Ends in 7C"
+    },
+    {
+     "t": "Your file’s hash",
+     "icon": "@pip-detect",
+     "d": "Ends in 9F"
+    }
+   ]
+  },
+  "hashq": {
+   "type": "guess",
+   "h": "7C or 9F? No match",
+   "a": 1,
+   "w": "It’s not the same file",
+   "items": [
+    {
+     "t": "Install it",
+     "icon": "@unbox"
+    },
+    {
+     "t": "Delete it",
+     "icon": "@b-clean"
+    }
+   ]
+  },
+  "patch": {
+   "type": "guess",
+   "h": "Update the browser?",
+   "a": 0,
+   "w": "Patches close holes",
+   "items": [
+    {
+     "t": "Today",
+     "icon": "@defender"
+    },
+    {
+     "t": "Next month",
+     "icon": "@k-holes"
+    }
+   ]
+  },
+  "ext": {
+   "type": "guess",
+   "h": "A pop-up or the store?",
+   "a": 1,
+   "w": "And still check them",
+   "items": [
+    {
+     "t": "A pop-up",
+     "icon": "@b-plugin"
+    },
+    {
+     "t": "The browser’s store",
+     "icon": "@uac"
+    }
+   ]
+  },
+  "perm": {
+   "type": "swipe",
+   "h": "Keep it or remove it?",
+   "items": [
+    {
+     "t": "Coupon finder",
+     "icon": "@b-plugin",
+     "d": "Wants to read every page you open",
+     "tag": "Nosy",
+     "stamp": "REMOVE"
+    },
+    {
+     "t": "Old plug-in",
+     "icon": "@k-grandpa",
+     "d": "Hardly any website needs one now",
+     "tag": "Retired",
+     "stamp": "REMOVE"
+    },
+    {
+     "t": "Password manager",
+     "icon": "@k-vaultbot",
+     "d": "Won’t fill in on a fake address",
+     "tag": "Loyal",
+     "stamp": "KEEP"
+    }
+   ]
+  },
+  "cert": {
+   "type": "guess",
+   "h": "Certificate warning!",
+   "a": 1,
+   "w": "Something’s wrong here",
+   "items": [
+    {
+     "t": "Click past it",
+     "icon": "@siren"
+    },
+    {
+     "t": "Leave the site",
+     "icon": "@max-run"
+    }
+   ]
+  },
+  "trap": {
+   "type": "guess",
+   "h": "Is this shop honest?",
+   "a": 1,
+   "w": "It only proves the address",
+   "items": [
+    {
+     "t": "Yes, always",
+     "icon": "@b-lock"
+    },
+    {
+     "t": "Not always",
+     "icon": "@crook-grin"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Get it from the maker",
+     "icon": "@srvweb"
+    },
+    {
+     "t": "Check the hash",
+     "icon": "@finger"
+    },
+    {
+     "t": "Warning? Leave",
+     "icon": "@siren"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "You search for a browser, click the top result, and get a virus. What went wrong?"
+  },
+  {
+   "s": "src",
+   "x": "Two websites offer the same browser. The maker’s own site, or a “free downloads” site?",
+   "wait": 2
+  },
+  {
+   "s": "src",
+   "x": "The maker’s site, or an official app store. Other sites may hide malware in the file."
+  },
+  {
+   "s": "hash",
+   "x": "Want to be sure? Many makers publish a hash. It’s like a fingerprint of the file."
+  },
+  {
+   "s": "hash",
+   "x": "Your PC can make the hash of your download. Now compare the two."
+  },
+  {
+   "s": "hashq",
+   "x": "The maker’s hash ends in 7C. Yours ends in 9F. Install the file, or delete it?",
+   "wait": 2.5
+  },
+  {
+   "s": "hashq",
+   "x": "Delete it! It isn’t the file the maker published. Get a new one from the maker."
+  },
+  {
+   "s": "patch",
+   "x": "Your browser wants to restart for an update. Today, or next month?",
+   "wait": 2
+  },
+  {
+   "s": "patch",
+   "x": "Today. Your browser meets strange websites all day, and patches close its holes."
+  },
+  {
+   "s": "ext",
+   "x": "Extensions give your browser new tricks. Get them from a pop-up, or from its store?",
+   "wait": 2
+  },
+  {
+   "s": "ext",
+   "x": "From the browser’s own store. But bad ones slip in there, too, so look closely."
+  },
+  {
+   "s": "perm",
+   "x": "This coupon finder wants to read every page you open. Even your bank. Remove it!"
+  },
+  {
+   "s": "perm",
+   "x": "Plug-ins are an older kind of add-on. Hardly any site needs one now, so out they go."
+  },
+  {
+   "s": "perm",
+   "x": "A good password manager stays. It won’t fill in your password on a fake address."
+  },
+  {
+   "s": "cert",
+   "x": "Your bank’s website shows a certificate warning. Click past it, or leave?",
+   "wait": 2
+  },
+  {
+   "s": "cert",
+   "x": "Leave! Without a valid certificate, you can’t be sure it’s really your bank."
+  },
+  {
+   "s": "trap",
+   "x": "This shop has a valid certificate, and shoes for one dollar. So it’s honest, right?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Not always! It means a private line to that address. A crook can own the address."
+  },
+  {
+   "s": "end",
+   "x": "Trusted source, matching hash, fresh updates. And no one-dollar shoes."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Check",
+   "Why"
+  ],
+  "r": [
+   [
+    "Trusted source",
+    "The maker’s site or an official app store"
+   ],
+   [
+    "Untrusted source",
+    "Pop-ups, ads and “free download” sites can add malware"
+   ],
+   [
+    "Hash",
+    "A fingerprint of a file. If yours differs from the maker’s, delete the file"
+   ],
+   [
+    "Patching",
+    "Keep the browser updated. Patches close holes"
+   ],
+   [
+    "Extensions",
+    "Get them from the browser’s own store, and check what they may read"
+   ],
+   [
+    "Plug-ins",
+    "Older add-ons. Remove the ones you don’t need"
+   ],
+   [
+    "Password manager",
+    "Keeps your passwords and won’t fill them in on a fake address"
+   ],
+   [
+    "Valid certificate",
+    "Shows that you reached the right address, over a private line"
+   ]
+  ],
+  "t": [
+   "In Windows PowerShell, Get-FileHash shows the hash of a file.",
+   "A certificate warning can also come from a wrong clock on your PC. Check the date before you blame the website."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You download a program twice. The first file’s hash is different from the maker’s. The second one matches. Which file do you install?",
+   "o": [
+    "The first",
+    "The second",
+    "Both",
+    "Either one, they’re the same"
+   ],
+   "a": 1,
+   "w": "A matching hash means it’s the file the maker published."
+  },
+  {
+   "q": "Jo’s password manager always fills in her email password. Today, on a page that looks the same, it does nothing. What’s the best guess?",
+   "o": [
+    "Her password is too long",
+    "The browser has too many updates",
+    "The page may be a fake",
+    "Her keyboard is broken"
+   ],
+   "a": 2,
+   "w": "It won’t fill in your password on a fake address. Look at the address bar."
+  },
+  {
+   "q": "A friend sends you a link to an extension on a site called “free browser goodies”. What’s the safer way to get it?",
+   "o": [
+    "Look for it in the browser’s own store",
+    "Turn off updates first",
+    "Use the link, but quickly",
+    "Install it twice"
+   ],
+   "a": 0,
+   "w": "Get extensions from the browser’s store, and check what they may read."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the check to what it tells you.",
+   "p": [
+    [
+     "Hash",
+     "Whether it’s the file the maker published"
+    ],
+    [
+     "Valid certificate",
+     "Whether you reached the right address"
+    ],
+    [
+     "Extension permissions",
+     "What an add-on may read"
+    ]
+   ],
+   "w": "Three checks before you trust something."
+  },
+  {
+   "k": "swipe",
+   "q": "A website with a valid certificate can still belong to a crook.",
+   "a": true,
+   "w": "The line is private, but the person at the other end may not be honest."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Is this download real?",
+   "use": [
+    "src",
+    "hash",
+    "hashq"
+   ],
+   "hook": {
+    "x": "Two downloads, the same name. One of them has a surprise inside.",
+    "scene": {
+     "type": "hook",
+     "h": "Real or fake?",
+     "items": [
+      {
+       "t": "A browser",
+       "icon": "@srvweb"
+      },
+      {
+       "t": "A surprise",
+       "icon": "@mal-trojan"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Get it from the maker, and compare the hash. No match, no install.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "The maker’s site"
+      },
+      {
+       "t": "Compare the hash"
+      },
+      {
+       "t": "No match? Delete"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "order",
+     "q": "You want to be sure a download is real. What’s the order?",
+     "i": [
+      "Get the file from the maker’s site",
+      "Make the hash of your file",
+      "Compare it with the maker’s hash",
+      "Install the file"
+     ],
+     "w": "Download, hash, compare. Install it only if they match."
+    },
+    {
+     "k": "swipe",
+     "q": "Two hashes are almost the same. Only the last two characters differ. That’s close enough.",
+     "a": false,
+     "w": "If they don’t match, it isn’t the same file. Delete it."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Your extensions are watching",
+   "use": [
+    "ext",
+    "perm"
+   ],
+   "hook": {
+    "x": "That free coupon finder in your browser? It can read your bank page.",
+    "scene": {
+     "type": "hook",
+     "h": "Who let you in?",
+     "items": [
+      {
+       "t": "Extension",
+       "icon": "@b-plugin"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Use the browser’s own store, and remove what you don’t need.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Browser’s store"
+      },
+      {
+       "t": "Nosy? Remove it"
+      },
+      {
+       "t": "Old? Remove it"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Keep it or remove it? Match the reason.",
+     "p": [
+      [
+       "Coupon finder",
+       "Remove: it wants to read every page"
+      ],
+      [
+       "Old plug-in",
+       "Remove: hardly any site needs it"
+      ],
+      [
+       "Password manager",
+       "Keep: it won’t fill in on a fake address"
+      ]
+     ],
+     "w": "One friend, two freeloaders."
+    },
+    {
+     "k": "swipe",
+     "q": "Every extension in the browser’s own store is safe.",
+     "a": false,
+     "w": "Bad ones slip in there, too, so look closely."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "One-dollar shoes. Is the site safe?",
+   "use": [
+    "cert",
+    "trap"
+   ],
+   "hook": {
+    "x": "This website has a valid certificate, and it might still rob you.",
+    "scene": {
+     "type": "hook",
+     "h": "Trust it?",
+     "items": [
+      {
+       "t": "Certificate",
+       "icon": "@b-lock"
+      },
+      {
+       "t": "Who’s there?",
+       "icon": "@crook-grin"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "A warning means leave. No warning doesn’t mean honest.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Warning? Leave"
+      },
+      {
+       "t": "Valid isn’t honest"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "A certificate warning on your bank’s site is normal. Just click past it.",
+     "a": false,
+     "w": "Leave. You can’t be sure it’s really your bank."
+    },
+    {
+     "k": "fill",
+     "q": "A valid certificate means a [private] line to that address. It doesn’t mean the owner is [honest].",
+     "d": [
+      "slow",
+      "awake"
+     ],
+     "w": "A crook can own the address, too."
+    }
+   ]
+  }
+ ]
+}
