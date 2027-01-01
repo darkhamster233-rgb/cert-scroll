@@ -1,0 +1,605 @@
+{
+ "id": "core2-4.7-difficult",
+ "exam": 2,
+ "s": "4.7",
+ "title": "Difficult customers",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "story"
+  },
+  "storm": {
+   "type": "ticket",
+   "h": "Max is furious",
+   "waiting": 9,
+   "items": [
+    {
+     "t": "“You broke it!”",
+     "icon": "@max-ears",
+     "d": "Don’t argue, don’t get defensive"
+    },
+    {
+     "t": "“The second time!”",
+     "icon": "@max-panic",
+     "d": "Take it seriously"
+    },
+    {
+     "t": "“I spilled soup…”",
+     "icon": "@max-blush",
+     "d": "No judging"
+    }
+   ]
+  },
+  "calm": {
+   "type": "story"
+  },
+  "ask": {
+   "type": "guess",
+   "h": "Which question helps?",
+   "a": 1,
+   "w": "An open question",
+   "items": [
+    {
+     "t": "“Is it broken?”",
+     "icon": "@er-stuck"
+    },
+    {
+     "t": "“What do you see?”",
+     "icon": "@pip-headset"
+    }
+   ]
+  },
+  "plan": {
+   "type": "ticket",
+   "h": "Make a plan",
+   "waiting": 6,
+   "items": [
+    {
+     "t": "“It goes black!”",
+     "icon": "@bluescreen",
+     "d": "Say it back in your own words"
+    },
+    {
+     "t": "“Fix it or buy new?”",
+     "icon": "@er-box",
+     "d": "Offer options, with prices"
+    },
+    {
+     "t": "“When is it ready?”",
+     "icon": "@c-calendar",
+     "d": "Promise a time you can keep"
+    },
+    {
+     "t": "The new fan is late",
+     "icon": "@fan",
+     "d": "Call before he asks"
+    }
+   ]
+  },
+  "after": {
+   "type": "ticket",
+   "h": "After the fix",
+   "waiting": 2,
+   "items": [
+    {
+     "t": "“What did you do?”",
+     "icon": "@receipt",
+     "d": "Write it down, give him a copy"
+    },
+    {
+     "t": "One week later",
+     "icon": "@pip-phone",
+     "d": "Follow up: is he happy?"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "What a story! Share it?",
+   "a": 2,
+   "items": [
+    {
+     "t": "Post it, no name",
+     "icon": "@p-wipe"
+    },
+    {
+     "t": "Tell the next customer",
+     "icon": "@max-present"
+    },
+    {
+     "t": "Keep it at work",
+     "icon": "@y-nda"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Stay calm, don’t argue"
+    },
+    {
+     "t": "Ask, then say it back"
+    },
+    {
+     "t": "Keep your word, follow up"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Max’s shop laptop died, again. He storms in, and he blames Pip.",
+   "shots": [
+    {
+     "bg": "bgstreet",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "max-run",
+       "x": 560,
+       "y": 1330,
+       "h": 700,
+       "in": "l",
+       "run": true
+      }
+     ]
+    },
+    {
+     "bg": "bgcallroom",
+     "z": [
+      1.05,
+      1.12
+     ],
+     "who": [
+      {
+       "p": "max-ears",
+       "x": 320,
+       "y": 1330,
+       "h": 620,
+       "in": "l"
+      },
+      {
+       "p": "pip-shrug",
+       "x": 760,
+       "y": 1330,
+       "h": 600,
+       "in": "r"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "storm",
+   "x": "“You broke it!” he shouts. Pip doesn’t argue, and she doesn’t defend herself.",
+   "show": 1
+  },
+  {
+   "s": "storm",
+   "x": "You can’t win a fight with a customer. Even if you’re right, you lose the customer.",
+   "show": 1
+  },
+  {
+   "s": "storm",
+   "x": "“It’s the second time!” She doesn’t say “it’s nothing.” To Max, it’s a big deal.",
+   "show": 2
+  },
+  {
+   "s": "storm",
+   "x": "She says: “Twice in one week? That’s annoying. Let’s find out why.”",
+   "show": 2
+  },
+  {
+   "s": "storm",
+   "x": "“I may have spilled some soup in it…” No eye roll, no lecture. She doesn’t judge.",
+   "show": 3
+  },
+  {
+   "s": "calm",
+   "x": "Max breathes out. He isn’t really mad at Pip. He’s scared he’ll lose a day of sales.",
+   "shots": [
+    {
+     "bg": "bgwebshop",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "max-worry",
+       "x": 540,
+       "y": 1330,
+       "h": 720,
+       "in": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "calm",
+   "x": "So let angry people finish first. They want to be heard, and then they want a fix.",
+   "shots": [
+    {
+     "bg": "bgcallroom",
+     "z": [
+      1.2,
+      1.05
+     ],
+     "tag": "Listen first",
+     "who": [
+      {
+       "p": "pip-headset",
+       "x": 540,
+       "y": 1330,
+       "h": 700,
+       "in": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "ask",
+   "x": "“It doesn’t work!” Should she ask “is it broken?” or “what do you see?”",
+   "wait": 2.5
+  },
+  {
+   "s": "ask",
+   "x": "“What do you see?” It’s an open question. Yes or no won’t do, so Max has to explain."
+  },
+  {
+   "s": "plan",
+   "x": "“It goes black after five minutes!” Pip says it back: so it starts, and then shuts off?",
+   "show": 1
+  },
+  {
+   "s": "plan",
+   "x": "Max nods. Now they’re both talking about the same problem. Soup in the fan!",
+   "show": 1
+  },
+  {
+   "s": "plan",
+   "x": "Repair, or replace? She gives him both options, with both prices. Max picks the repair.",
+   "show": 2
+  },
+  {
+   "s": "plan",
+   "x": "“When is it ready?” She doesn’t say “soon.” She says Friday at noon, and means it.",
+   "show": 3
+  },
+  {
+   "s": "plan",
+   "x": "On Thursday, the new fan is late. She calls Max right away, before he has to ask.",
+   "show": 4
+  },
+  {
+   "s": "after",
+   "x": "Fixed! She writes down what she did and what it cost. Max gets a copy.",
+   "show": 1
+  },
+  {
+   "s": "after",
+   "x": "A week later, she calls again. Is it still working? Is he happy? That’s a follow-up.",
+   "show": 2
+  },
+  {
+   "s": "trap",
+   "x": "Soup in a laptop! Do you post it, tell the next customer, or keep it at work?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Keep it at work. Even without a name, people may guess who it was. That’s discretion."
+  },
+  {
+   "s": "end",
+   "x": "Max came back, with cookies. Stay calm, ask, keep your word, and follow up. No soup!"
+  }
+ ],
+ "notes": {
+  "c": [
+   "The customer",
+   "What you do"
+  ],
+  "r": [
+   [
+    "Blames you",
+    "Don’t argue, and don’t get defensive"
+   ],
+   [
+    "Is upset",
+    "Don’t dismiss it. It’s a big deal to them"
+   ],
+   [
+    "Made a mistake",
+    "Don’t judge"
+   ],
+   [
+    "Is vague",
+    "Ask open questions, and say the answer back to check it"
+   ],
+   [
+    "Wants a choice",
+    "Offer repair or replacement, with prices"
+   ],
+   [
+    "Asks when",
+    "Set a time you can keep, and call if it changes"
+   ],
+   [
+    "Gets the PC back",
+    "Give written details of the work. Follow up later"
+   ]
+  ],
+  "t": [
+   "An open question can’t be answered with yes or no. “What happens when you turn it on?” is a good one.",
+   "Discretion: don’t talk about customers online or with other customers."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "“This printer has hated me since Tuesday!” What’s the best thing to ask?",
+   "o": [
+    "“Is it on?”",
+    "“What happens when you print?”",
+    "“Did you break it?”",
+    "“Is that a joke?”"
+   ],
+   "a": 1,
+   "w": "It’s an open question, so the customer has to explain."
+  },
+  {
+   "q": "The repair was due at noon, but a part is late. What do you do?",
+   "o": [
+    "Wait until the customer calls",
+    "Say “soon”",
+    "Hide in the back room",
+    "Call the customer before they have to ask"
+   ],
+   "a": 3,
+   "w": "Keep people up to date, before they have to ask."
+  },
+  {
+   "q": "A customer shouts that you broke the PC. You didn’t. What now?",
+   "o": [
+    "Stay calm, and don’t argue",
+    "Prove them wrong",
+    "Shout back, politely",
+    "Say it’s nothing"
+   ],
+   "a": 0,
+   "w": "Even if you’re right, arguing loses the customer."
+  }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "Put Pip’s good work in order.",
+   "i": [
+    "Let Max finish",
+    "Ask what he sees",
+    "Say it back to him",
+    "Offer a repair or a replacement",
+    "Follow up a week later"
+   ],
+   "w": "First listen, then understand, then fix. And check again later."
+  },
+  {
+   "k": "swipe",
+   "q": "You can post a funny customer story online, as long as you leave out the name.",
+   "a": false,
+   "w": "People may still guess who it was. Keep it at work."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Max is furious",
+   "use": [
+    "storm",
+    "calm"
+   ],
+   "hook": {
+    "x": "An angry customer is walking in. Three sentences can make it much worse.",
+    "scene": {
+     "type": "hook",
+     "h": "Here he comes",
+     "items": [
+      {
+       "t": "Max",
+       "icon": "@max-ears"
+      },
+      {
+       "t": "Pip",
+       "icon": "@pip-stand"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Don’t argue, don’t wave it away, and don’t judge. Let them finish.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Don’t argue"
+      },
+      {
+       "t": "Don’t dismiss"
+      },
+      {
+       "t": "Don’t judge"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Max says it. What does Pip do?",
+     "p": [
+      [
+       "“You broke it!”",
+       "She doesn’t argue"
+      ],
+      [
+       "“It’s the second time!”",
+       "She takes it seriously"
+      ],
+      [
+       "“I spilled soup in it…”",
+       "She doesn’t judge"
+      ]
+     ],
+     "w": "Three hard moments, three calm answers."
+    },
+    {
+     "k": "swipe",
+     "q": "Angry people want to be heard before they want a fix.",
+     "a": true,
+     "w": "So let them finish first."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "“It doesn’t work!”",
+   "use": [
+    "ask",
+    "plan"
+   ],
+   "hook": {
+    "x": "“It doesn’t work” is all you get. Here’s how to find out the rest.",
+    "scene": {
+     "type": "hook",
+     "h": "That’s all he said",
+     "items": [
+      {
+       "t": "Broken",
+       "icon": "@bluescreen"
+      },
+      {
+       "t": "Why?",
+       "icon": "@dot-confused"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Ask an open question, say it back, and promise only what you can do.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": "Ask open questions",
+       "icon": "chat"
+      },
+      {
+       "t": "Say it back",
+       "icon": "@pip-headset"
+      },
+      {
+       "t": "Keep your promise",
+       "icon": "@calendar"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "“What do you see?” is an [open] question. “Is it broken?” only gets you [yes or no].",
+     "d": [
+      "angry",
+      "a long story"
+     ],
+     "w": "Open questions make people explain."
+    },
+    {
+     "k": "swipe",
+     "q": "When a customer asks “when is it ready?”, “soon” is a good answer.",
+     "a": false,
+     "w": "Give a real time, and one you can keep."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "The job isn’t over yet",
+   "use": [
+    "after",
+    "trap"
+   ],
+   "hook": {
+    "x": "The laptop is fixed, so Pip’s done. Right? Not quite.",
+    "scene": {
+     "type": "hook",
+     "h": "All done?",
+     "items": [
+      {
+       "t": "Fixed",
+       "icon": "@er-healthy"
+      },
+      {
+       "t": "And now?",
+       "icon": "@pip-shrug"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Write it down, call again later, and keep the soup story at work.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Written details"
+      },
+      {
+       "t": "Follow up"
+      },
+      {
+       "t": "Keep it at work"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "What comes after the fix?",
+     "p": [
+      [
+       "Right away",
+       "Give a copy of the work done"
+      ],
+      [
+       "A week later",
+       "Call to see if they’re happy"
+      ],
+      [
+       "The funny story",
+       "Keep it at work"
+      ]
+     ],
+     "w": "Papers, follow-up and discretion."
+    },
+    {
+     "k": "fill",
+     "q": "Calling a week later is a [follow-up]. Not gossiping about customers is [discretion].",
+     "d": [
+      "refund",
+      "bad luck"
+     ],
+     "w": "Both make people come back."
+    }
+   ]
+  }
+ ]
+}
