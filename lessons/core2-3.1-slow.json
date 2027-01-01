@@ -1,0 +1,398 @@
+{
+ "id": "core2-3.1-slow",
+ "exam": 2,
+ "s": "3.1",
+ "title": "Windows is slow or shaky",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "er"
+  },
+  "a": {
+   "type": "er"
+  },
+  "b": {
+   "type": "er"
+  },
+  "c": {
+   "type": "er"
+  },
+  "d": {
+   "type": "er"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "The clock is wrong every morning",
+   "a": 0,
+   "items": [
+    {
+     "t": "The small battery",
+     "icon": "@coincell"
+    },
+    {
+     "t": "The time zone",
+     "icon": "globe"
+    },
+    {
+     "t": "The mouse",
+     "icon": "@trackpoint"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Slow? Task Manager"
+    },
+    {
+     "t": "Shaky? sfc, then memory test"
+    },
+    {
+     "t": "Wrong clock? Battery"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "PC emergency room, good evening! Seven slow and shaky PCs are waiting tonight.",
+   "p": "er-tower",
+   "vit": "bad",
+   "num": "7 waiting",
+   "t": "Busy night"
+  },
+  {
+   "s": "a",
+   "x": "Patient one is slow. Open Task Manager first. What’s at 100%?",
+   "say": "Patient one is slow. Open Task Manager first. What’s at one hundred percent?",
+   "p": "driveslow",
+   "vit": "bad",
+   "num": "100%",
+   "t": "Slow",
+   "d": "Task Manager tells you"
+  },
+  {
+   "s": "a",
+   "x": "Here, it’s memory. Windows says it’s low. Close some tabs, or add more RAM.",
+   "p": "dimm",
+   "vit": "ok",
+   "num": "Low memory",
+   "t": "Low memory",
+   "d": "Close apps, or add RAM"
+  },
+  {
+   "s": "b",
+   "x": "Patient two: one app keeps crashing. Update it, repair it, or install it again.",
+   "p": "appcrack",
+   "vit": "ok",
+   "num": "Crash",
+   "t": "Crashing app",
+   "d": "Update, repair, reinstall"
+  },
+  {
+   "s": "b",
+   "x": "Patient three: everything crashes. Run sfc to repair Windows, then test the memory.",
+   "say": "Patient three: everything crashes. Run S F C to repair Windows, then test the memory.",
+   "p": "er-sick",
+   "vit": "ok",
+   "num": "Shaky",
+   "t": "Unstable PC",
+   "d": "sfc, then a memory test"
+  },
+  {
+   "s": "c",
+   "x": "Patient four says: not enough USB controller resources. Too many devices on one side.",
+   "p": "er-usb",
+   "vit": "bad",
+   "num": "USB full",
+   "t": "USB resources",
+   "d": "One controller, too much"
+  },
+  {
+   "s": "c",
+   "x": "Move some to other ports. A USB 2 port often helps. Another hub doesn’t.",
+   "say": "Move some to other ports. A U S B two port often helps. Another hub doesn’t.",
+   "p": "usba",
+   "vit": "ok",
+   "num": "Moved",
+   "t": "Spread them out",
+   "d": "Use other ports"
+  },
+  {
+   "s": "d",
+   "x": "Patient five needs ten minutes to sign in. Its profile is huge, and comes from a server.",
+   "p": "er-stuck",
+   "vit": "bad",
+   "num": "10 min",
+   "t": "Slow profile",
+   "d": "Loads over the network"
+  },
+  {
+   "s": "d",
+   "x": "So clean it up. Keep big files out of the profile, like the ones on the desktop.",
+   "p": "cloudfiles",
+   "vit": "ok",
+   "num": "20 sec",
+   "t": "Smaller profile",
+   "d": "Faster sign-in"
+  },
+  {
+   "s": "d",
+   "x": "Patient six just has too many apps that start with Windows. Turn some off.",
+   "p": "offlinepc",
+   "vit": "ok",
+   "num": "Startup apps",
+   "t": "Slow start",
+   "d": "Turn off startup apps"
+  },
+  {
+   "s": "d",
+   "x": "Patient seven’s clock runs slow. That’s time drift. Sync it with a time server.",
+   "p": "srvtime",
+   "vit": "ok",
+   "num": "Synced",
+   "t": "Time drift",
+   "d": "Sync the clock"
+  },
+  {
+   "s": "trap",
+   "x": "But the next morning, the clock is wrong again. What’s the cause?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "The small battery on the motherboard. It keeps the clock running when the PC is off."
+  },
+  {
+   "s": "end",
+   "x": "Seven patients, seven cures. And the waiting room is empty. For now."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Problem",
+   "What to do"
+  ],
+  "r": [
+   [
+    "Slow PC",
+    "Task Manager: processor, memory, disk"
+   ],
+   [
+    "Low memory",
+    "Close apps, add RAM"
+   ],
+   [
+    "App crashes",
+    "Update, repair, reinstall"
+   ],
+   [
+    "Everything crashes",
+    "sfc /scannow, memory test, System Restore"
+   ],
+   [
+    "USB controller resources",
+    "Move devices to other ports"
+   ],
+   [
+    "Slow profile",
+    "Make it smaller"
+   ],
+   [
+    "Slow start",
+    "Turn off startup apps"
+   ],
+   [
+    "Time drift",
+    "Sync, and check the small battery"
+   ]
+  ],
+  "t": [
+   "On a company network, a clock that’s more than 5 minutes off can stop sign-ins.",
+   "Windows Memory Diagnostic tests the memory after a restart.",
+   "A nearly full drive makes a PC slow, too."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A PC is slow. Where do you look first?",
+   "o": [
+    "In Task Manager",
+    "Under the desk",
+    "In the printer settings",
+    "In the recycle bin"
+   ],
+   "a": 0,
+   "w": "It shows what uses the processor, the memory and the disk."
+  },
+  {
+   "q": "Windows says: not enough USB controller resources. What helps?",
+   "o": [
+    "More RAM",
+    "Another USB hub",
+    "A new monitor",
+    "Moving devices to other ports"
+   ],
+   "a": 3,
+   "w": "A hub on the same port doesn’t add any resources."
+  },
+  {
+   "q": "A PC’s clock is wrong every morning. What’s the likely cause?",
+   "o": [
+    "A slow profile",
+    "The small battery on the motherboard",
+    "Too many startup apps",
+    "Low memory"
+   ],
+   "a": 1,
+   "w": "It keeps the clock running while the PC is off."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the patient to the cure.",
+   "p": [
+    [
+     "Low memory",
+     "Close apps or add RAM"
+    ],
+    [
+     "One app crashes",
+     "Repair or reinstall it"
+    ],
+    [
+     "Slow profile",
+     "Keep big files out of it"
+    ],
+    [
+     "Everything crashes",
+     "Run sfc"
+    ]
+   ],
+   "w": "Four patients, four cures."
+  },
+  {
+   "k": "swipe",
+   "q": "A huge profile on a server can make signing in slow.",
+   "a": true,
+   "w": "It has to load over the network."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Is it one app, or the whole PC?",
+   "use": [
+    "b"
+   ],
+   "hook": {
+    "x": "Two PCs crash all day. One is easy to fix. The other one isn’t.",
+    "p": "er-sick",
+    "vit": "bad",
+    "num": "Crash!",
+    "t": "Two patients",
+    "scene": {
+     "type": "er"
+    }
+   },
+   "end": {
+    "x": "One app? Fix the app. Everything? Fix Windows, then test the memory.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "One app: repair it"
+      },
+      {
+       "t": "Everything: sfc"
+      },
+      {
+       "t": "Still bad: test memory"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "If only one app crashes, start with that app.",
+     "a": true,
+     "w": "Update it, repair it, or install it again."
+    },
+    {
+     "k": "fill",
+     "q": "When everything crashes, run [sfc] to repair Windows, then test the [memory].",
+     "d": [
+      "mouse",
+      "wallpaper"
+     ],
+     "w": "Software first, then the hardware."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Ten minutes to sign in?",
+   "use": [
+    "d"
+   ],
+   "hook": {
+    "x": "Ten minutes to sign in, too many apps, and a slow clock. Three PCs, three causes.",
+    "p": "er-stuck",
+    "vit": "bad",
+    "num": "10 min",
+    "t": "Slow sign-in",
+    "scene": {
+     "type": "er"
+    }
+   },
+   "end": {
+    "x": "Smaller profile, fewer startup apps, and a clock that’s right.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Profile: make it small"
+      },
+      {
+       "t": "Startup apps: fewer"
+      },
+      {
+       "t": "Clock: sync it"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the problem to the fix.",
+     "p": [
+      [
+       "Huge profile",
+       "Keep big files out"
+      ],
+      [
+       "Too many startup apps",
+       "Turn some off"
+      ],
+      [
+       "Time drift",
+       "Sync the clock"
+      ]
+     ],
+     "w": "Three patients from tonight."
+    },
+    {
+     "k": "swipe",
+     "q": "Time drift means the PC’s clock runs wrong.",
+     "a": true,
+     "w": "Sync it with a time server."
+    }
+   ]
+  }
+ ]
+}

@@ -107,6 +107,10 @@ core2-2.10-router: UPnP, Screened subnet, Firmware, IP filtering, Content filter
 core2-2.10-wireless: SSID, Guest network, Port forwarding, WPA3
 core2-2.11-browser: Hash, Extension, Valid certificate, Password manager
 core2-2.11-settings: Cache, Private browsing, Secure DNS, Proxy, Pop-up blocker
+core2-3.1-startup: Stop code, Safe mode, Startup Repair, Boot order
+core2-3.1-slow: Time drift, Slow profile, sfc, USB controller
+core2-3.2-apps: Force stop, App cache, App store account
+core2-3.2-phone: Rotation lock, Battery health, Network reset, Airplane mode
 
 SODIMM | The short kind of memory stick, made for laptops and other small computers.
 SSD | Solid-state drive. Storage with no moving parts, so it is much faster than a hard drive.
@@ -545,3 +549,12 @@ Cloud suite | Email, files, documents, chat and calls in one package, like Micro
 Storage sync | Keeps the same files on the PC and in the cloud. It isn’t a backup.
 Identity sync | Copies office accounts to the cloud, so one sign-in works for both.
 License | Permission to use an app or service. In a cloud suite, each person needs one.
+Startup Repair | A recovery tool that tries to fix a Windows that won’t start.
+Time drift | A computer clock that slowly runs wrong. Sync it, and check the small battery.
+Slow profile | A user profile that takes long to load, often because it’s big and comes from a server.
+USB controller | The chip that runs the USB ports. Too many devices can use it up.
+Force stop | Closes a stuck Android app completely.
+App cache | Saved bits that help an app load faster. Clearing it doesn’t delete your data.
+App store account | The account a phone uses to get and update apps.
+Rotation lock | A switch that stops the screen from turning.
+Network reset | Clears saved Wi-Fi networks, and often Bluetooth devices. Photos and apps stay.
