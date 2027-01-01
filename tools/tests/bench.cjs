@@ -4,7 +4,7 @@
 const{chromium}=require('playwright'),fs=require('fs');
 const PLAY={'Upgrade the memory':[['tap','cord'],['tap','power'],['tap','panel'],['drag','strap','case',.5,.985],['drag','ddr5b','ram-B2'],['says',/Tap the slot to open/],['tap','ram-B2'],['drag','ddr5b','ram-B2'],['tap','ram-B2'],['says',/Click/],['tap','panel'],['tap','cord'],['tap','power'],['says',/16 GB, dual/]]};
 (async()=>{const b=await chromium.launch({channel:process.env.BROWSER_CHANNEL||(process.platform==='win32'?'msedge':'chrome'),args:['--mute-audio']}),bad=[],err=[];if(process.env.SHOTS)fs.mkdirSync('.build/bench',{recursive:true});
-await Promise.all([[390,664,1],[360,640,1],[430,932,1],[1280,720,0]].map(async([w,h,touch])=>{const c=await b.newContext({viewport:{width:w,height:h},hasTouch:!!touch,isMobile:!!touch}),p=await c.newPage(),cdp=await c.newCDPSession(p);p.setDefaultTimeout(15000);p.on('pageerror',e=>err.push(e.message));
+const go=async L=>{for(const z of L)await play(z)},play=async([w,h,touch])=>{const c=await b.newContext({viewport:{width:w,height:h},hasTouch:!!touch,isMobile:!!touch}),p=await c.newPage(),cdp=await c.newCDPSession(p);p.setDefaultTimeout(15000);p.on('pageerror',e=>err.push(e.message));
 await p.goto('http://127.0.0.1:8123/');await p.locator('#hello input').fill('Test');await p.locator('#hello button.dark').click();await p.waitForTimeout(500);await p.locator('#nav button',{hasText:'SIM'}).click();
 for(const[name,steps]of Object.entries(PLAY)){let n=0;const at=()=>`${w}x${h} ${name}, step ${n}`;await p.getByText(name).first().click();await p.waitForTimeout(300);
 // where to touch, and what is wrong with it
@@ -18,5 +18,5 @@ if(await p.locator('#log').evaluate(e=>{const s=e.closest('.play');return s.scro
 await p.waitForTimeout(1300);if(!await p.getByText('No slips, 0 hints').isVisible())bad.push(at()+': no three stars at the end');if(!await p.locator('#nav').isVisible())bad.push(at()+': the menu did not come back');
 // leaving half way brings the menu back too
 await p.locator('.play .x').click();await p.waitForTimeout(200);await p.getByText(name).first().click();await p.waitForTimeout(200);await p.locator('.play .x').click();if(!await p.locator('#nav').isVisible())bad.push(at()+': the menu is gone after leaving')}
-await c.close()}));
+await c.close()};const Z=[[390,664,1],[360,640,1],[430,932,1],[844,390,1],[768,1024,1],[1280,720,0]];await Promise.all([go(Z.filter((_,i)=>i%2)),go(Z.filter((_,i)=>!(i%2)))]);
 console.log(bad.length?'problems\n'+[...new Set(bad)].join('\n'):'ALL GOOD','errors',JSON.stringify(err));await b.close();process.exit(bad.length||err.length?1:0)})().catch(e=>{console.log(e.message);process.exit(1)});
