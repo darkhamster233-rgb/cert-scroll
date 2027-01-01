@@ -65,7 +65,11 @@ core2-1.2-partitions: Partition, GPT, MBR, Feature update, Backup
 core2-1.3-editions: Workgroup, Domain, RDP, BitLocker, Group Policy
 core2-1.3-win11: TPM, UEFI, Secure Boot, In-place upgrade, Clean install
 core2-1.4-taskmgr: Task Manager, Process, Service, Startup apps
+core2-1.4-consoles: MMC, Event Viewer, Device Manager, Disk Management, Task Scheduler
+core2-1.4-tools: msinfo32, resmon, msconfig, Registry, Defragment
 core2-1.5-commands: ipconfig, ping, sfc, chkdsk, gpupdate
+core2-1.5-files: robocopy, net use, netstat, whoami
+core2-1.6-panel: Control Panel, File extension, Hidden file, Internet Options
 core2-2.4-malware: Trojan, Ransomware, Rootkit, Keylogger, Fileless malware
 core2-2.4-villains: Ransomware, Cryptominer, Rootkit, Boot sector virus, PUP
 core2-2.4-defenses: EDR, MDR, XDR, Email gateway, Recovery environment
@@ -463,3 +467,21 @@ Pop-up blocker | Stops websites from opening new windows by themselves.
 Migration | Moving everything to a new drive or a new device.
 Clone | An exact copy of a drive on another drive, ready to start from.
 Drive image | A whole drive saved as one file. You can put it back on a drive later.
+MMC | Microsoft Management Console. An empty window you fill with the admin consoles you use most.
+Event Viewer | Shows the errors and warnings Windows wrote down, and when. Type eventvwr.msc.
+Device Manager | Lists every part of the PC and its driver. Update, roll back or disable drivers here.
+Disk Management | Sets up drives, partitions and drive letters. Type diskmgmt.msc.
+Task Scheduler | Starts programs by itself at the time you choose. Type taskschd.msc.
+msinfo32 | System Information. Hardware, drivers and BIOS version in one place.
+resmon | Resource Monitor. Shows which program uses the CPU, memory, disk and network.
+msconfig | System Configuration. Starts Windows with only the basics, to find a troublemaker.
+Registry | The huge list where Windows and apps keep their settings. Back up before you change it.
+Defragment | Putting the pieces of files back together on a hard drive. An SSD doesn’t need it.
+robocopy | A Windows command that copies lots of files, and tries again after an error.
+net use | A Windows command that connects a shared folder to a drive letter.
+netstat | A command that shows the PC’s network connections.
+whoami | A command that shows which account you’re using.
+Control Panel | The older place for Windows settings. Many are moving to the Settings app.
+File extension | The letters at the end of a file name, like .pdf or .exe. They show the file type.
+Hidden file | A file that File Explorer doesn’t show until you turn that on in the View tab.
+Internet Options | The Control Panel page for the proxy, security zones and browsing history.
