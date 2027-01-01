@@ -1,0 +1,579 @@
+{
+ "id": "core2-4.7-professional",
+ "exam": 2,
+ "s": "4.7",
+ "title": "Acting like a professional",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "The banana shirt",
+   "items": [
+    {
+     "t": "Nice shirt?",
+     "icon": "@max-me"
+    },
+    {
+     "t": "On time?",
+     "icon": "@srvtime"
+    },
+    {
+     "t": "Phone away?",
+     "icon": "phone"
+    }
+   ]
+  },
+  "dress": {
+   "type": "chat",
+   "h": "Nia, first day",
+   "sub": "online"
+  },
+  "late": {
+   "type": "chat",
+   "h": "Nia, first day",
+   "sub": "online"
+  },
+  "words": {
+   "type": "guess",
+   "h": "Pick her words",
+   "a": 1,
+   "w": "No jargon, no slang",
+   "items": [
+    {
+     "t": "“DNS is hosed”",
+     "icon": "@k-snake"
+    },
+    {
+     "t": "“It can’t find sites”",
+     "icon": "@pip-wave"
+    }
+   ]
+  },
+  "people": {
+   "type": "swipe",
+   "h": "Manners!",
+   "items": [
+    {
+     "t": "Listen",
+     "icon": "@pip-headset",
+     "d": "Let them finish the whole story",
+     "tag": "All ears",
+     "stamp": "LISTEN"
+    },
+    {
+     "t": "Titles",
+     "icon": "@badge",
+     "d": "Doctor, Judge, Professor",
+     "tag": "Respect",
+     "stamp": "ASK"
+    },
+    {
+     "t": "Culture",
+     "icon": "globe",
+     "d": "People do things differently",
+     "tag": "Open mind",
+     "stamp": "NOTICE"
+    },
+    {
+     "t": "Attitude",
+     "icon": "@pip-cheer",
+     "d": "Positive, and sure of yourself",
+     "tag": "Good mood",
+     "stamp": "SMILE"
+    }
+   ]
+  },
+  "priv": {
+   "type": "chat",
+   "h": "Nia, first day",
+   "sub": "online"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "A pay list in the printer",
+   "a": 2,
+   "items": [
+    {
+     "t": "Read it quickly",
+     "icon": "@pip-detect"
+    },
+    {
+     "t": "Take a photo",
+     "icon": "@webcam"
+    },
+    {
+     "t": "Hand it over, unread",
+     "icon": "@lockpage"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Match the place",
+     "icon": "@max-me"
+    },
+    {
+     "t": "Late? Call first",
+     "icon": "@pip-phone"
+    },
+    {
+     "t": "Private stays private",
+     "icon": "@lockpage"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Nia fixes computers. Her first job is at a law firm, and she’s wearing a banana shirt."
+  },
+  {
+   "s": "dress",
+   "x": "Is my banana shirt OK for the law firm?",
+   "who": "them"
+  },
+  {
+   "s": "dress",
+   "x": "No! Match the place you visit. A law firm is formal, so wear a suit.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Formal",
+    "icon": "@max-me"
+   }
+  },
+  {
+   "s": "dress",
+   "x": "Most offices are business casual. Think neat shirt, no tie, and no bananas.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Business casual",
+    "icon": "person"
+   }
+  },
+  {
+   "s": "late",
+   "x": "Oh no, I’m stuck in traffic! I’ll be ten minutes late.",
+   "who": "them"
+  },
+  {
+   "s": "late",
+   "x": "Call the customer now, before you’re late. Then give them your new time.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Call first",
+    "icon": "@pip-phone"
+   }
+  },
+  {
+   "s": "late",
+   "x": "I’m here! Can I finish a text to my sister first?",
+   "who": "them"
+  },
+  {
+   "s": "late",
+   "x": "Later. No personal calls, texts or social media while you’re with a customer.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Phone away",
+    "icon": "phone"
+   }
+  },
+  {
+   "s": "late",
+   "x": "And if a friend walks up to chat, keep it short. The customer comes first.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Customer first",
+    "icon": "@pip-point"
+   }
+  },
+  {
+   "s": "words",
+   "x": "Now she has to explain the problem. “DNS is hosed,” or “it can’t find websites”?",
+   "wait": 2.5
+  },
+  {
+   "s": "words",
+   "x": "Plain words! Skip the jargon, the short names and the slang. Nobody likes a riddle."
+  },
+  {
+   "s": "people",
+   "x": "Let the customer finish the whole story. Don’t interrupt, even if you know the answer."
+  },
+  {
+   "s": "people",
+   "x": "Use the title people use, like Doctor, Judge or Professor. Not sure? Ask."
+  },
+  {
+   "s": "people",
+   "x": "Customs differ, too. Some people don’t shake hands. Some want shoes off at the door."
+  },
+  {
+   "s": "people",
+   "x": "Stay positive, and sound sure of yourself. “I can help with that” beats a big sigh."
+  },
+  {
+   "s": "priv",
+   "x": "There’s a folder called Divorce on this PC. One tiny look?",
+   "who": "them"
+  },
+  {
+   "s": "priv",
+   "x": "No! Open only what the job needs. What you see there stays private.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Hands off",
+    "icon": "@k-pii"
+   }
+  },
+  {
+   "s": "priv",
+   "x": "There’s also a contract on the desk, right where I need to work.",
+   "who": "them"
+  },
+  {
+   "s": "priv",
+   "x": "Don’t read it. Ask the customer to put it away for you.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Ask them to move it",
+    "icon": "@lockpage"
+   }
+  },
+  {
+   "s": "trap",
+   "x": "She prints a test page, and somebody’s pay list is lying in the printer. What now?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Hand it over, unread. Private papers stay private, even in a printer."
+  },
+  {
+   "s": "end",
+   "x": "The judge asked for Nia again. Look the part, listen well, and keep secrets secret."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Situation",
+   "What a professional does"
+  ],
+  "r": [
+   [
+    "Clothes",
+    "Match the place: formal (suit) or business casual (neat shirt, no tie needed)"
+   ],
+   [
+    "Running late",
+    "Call the customer before you’re late, and give a new time"
+   ],
+   [
+    "Phone",
+    "No personal calls, texts or social media at a job"
+   ],
+   [
+    "A friend shows up",
+    "Keep personal interruptions short"
+   ],
+   [
+    "Language",
+    "Plain words. No jargon, acronyms or slang"
+   ],
+   [
+    "Listening",
+    "Let the customer finish. Don’t interrupt"
+   ],
+   [
+    "Names and customs",
+    "Use people’s titles, and respect their customs"
+   ],
+   [
+    "Private material",
+    "Don’t read it, on a screen, a desk or a printer"
+   ]
+  ],
+  "t": [
+   "On the exam, the polite answer that also protects private data usually wins.",
+   "Attitude counts, too: stay positive and project confidence."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "You’re fixing a PC at a bank where everyone wears a suit. What do you put on?",
+   "o": [
+    "Whatever is clean",
+    "A suit",
+    "Your lucky hoodie",
+    "A banana shirt"
+   ],
+   "a": 1,
+   "w": "Match the place you visit. A formal place means formal clothes."
+  },
+  {
+   "q": "Your bus breaks down, and you’ll miss your 2:00 visit. What’s the best move?",
+   "o": [
+    "Show up and say nothing",
+    "Call the next day",
+    "Call the customer now with a new time",
+    "Blame the bus when you get there"
+   ],
+   "a": 2,
+   "w": "Call before you’re late, and give them your new time."
+  },
+  {
+   "q": "The customer says: “Hello, I’m Professor Lind.” What do you call them?",
+   "o": [
+    "Professor Lind",
+    "Buddy",
+    "Just Lind",
+    "Teach"
+   ],
+   "a": 0,
+   "w": "Use the title people use for themselves."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "It’s Nia’s second day! What does she do?",
+   "p": [
+    [
+     "A friend walks up to chat",
+     "Keep it short"
+    ],
+    [
+     "A contract is lying on the desk",
+     "Ask the customer to move it"
+    ],
+    [
+     "A pay list is in the printer",
+     "Hand it over, unread"
+    ],
+    [
+     "Her phone buzzes with a text",
+     "Read it later"
+    ]
+   ],
+   "w": "The customer comes first, and private things stay private."
+  },
+  {
+   "k": "swipe",
+   "q": "You already know what’s wrong, so it’s fine to cut the customer off.",
+   "a": false,
+   "w": "Let people finish the whole story, even if you know the answer."
+  }
+ ],
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "The banana shirt at the law firm",
+   "use": [
+    "dress",
+    "late"
+   ],
+   "hook": {
+    "x": "She has ten minutes, one banana shirt, and a judge waiting. Help!",
+    "scene": {
+     "type": "hook",
+     "h": "First day on the job",
+     "items": [
+      {
+       "t": "The shirt",
+       "icon": "@max-shock"
+      },
+      {
+       "t": "The clock",
+       "icon": "@srvtime"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Match the place, call if you’re late, and put the phone away.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Match the place"
+      },
+      {
+       "t": "Late? Call first"
+      },
+      {
+       "t": "Phone away"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Help her out!",
+     "p": [
+      [
+       "A formal law firm",
+       "A suit"
+      ],
+      [
+       "A business casual office",
+       "Neat shirt, no tie"
+      ],
+      [
+       "Stuck in traffic",
+       "Call the customer"
+      ]
+     ],
+     "w": "Match the place, and call before you’re late."
+    },
+    {
+     "k": "swipe",
+     "q": "It’s OK to text your sister while you’re with a customer, if you’re quick.",
+     "a": false,
+     "w": "No personal calls, texts or social media while you’re with a customer."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Say this, not that",
+   "use": [
+    "words",
+    "people"
+   ],
+   "hook": {
+    "x": "He said the DNS was hosed. The customer heard: you need a plumber.",
+    "scene": {
+     "type": "hook",
+     "h": "Say what?",
+     "items": [
+      {
+       "t": "Tech talk",
+       "icon": "@k-snake"
+      },
+      {
+       "t": "Customer",
+       "icon": "@dot-confused"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Plain words, open ears, the right title, and a good mood.",
+    "scene": {
+     "type": "endlock",
+     "items": [
+      {
+       "t": "Plain words",
+       "icon": "chat"
+      },
+      {
+       "t": "Let them finish",
+       "icon": "@pip-headset"
+      },
+      {
+       "t": "Use their title",
+       "icon": "@badge"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "Skip the [jargon], and never [interrupt] the customer.",
+     "d": [
+      "smile",
+      "help"
+     ],
+     "w": "Plain words, and open ears."
+    },
+    {
+     "k": "swipe",
+     "q": "Not sure which title someone uses? It’s OK to ask.",
+     "a": true,
+     "w": "Asking is polite. Guessing wrong isn’t."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Don’t peek!",
+   "use": [
+    "priv",
+    "trap"
+   ],
+   "hook": {
+    "x": "You’re fixing a PC, and a folder is called Divorce. Do you look?",
+    "scene": {
+     "type": "hook",
+     "h": "Just one tiny look?",
+     "items": [
+      {
+       "t": "The folder",
+       "icon": "@k-pii"
+      },
+      {
+       "t": "The printer",
+       "icon": "@laser"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "On the screen, on the desk, in the printer. If it’s private, don’t read it.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Screen: don’t open it"
+      },
+      {
+       "t": "Desk: ask them to move it"
+      },
+      {
+       "t": "Printer: hand it over"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Private stuff everywhere! What do you do?",
+     "p": [
+      [
+       "A private folder on the PC",
+       "Don’t open it"
+      ],
+      [
+       "A contract on the desk",
+       "Ask the customer to move it"
+      ],
+      [
+       "A pay list in the printer",
+       "Hand it over, unread"
+      ]
+     ],
+     "w": "Open only what the job needs."
+    },
+    {
+     "k": "swipe",
+     "q": "You can read a customer’s private folder, as long as you tell nobody.",
+     "a": false,
+     "w": "Open only what the job needs."
+    }
+   ]
+  }
+ ]
+}
