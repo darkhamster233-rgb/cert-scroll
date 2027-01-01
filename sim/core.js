@@ -40,7 +40,7 @@ K.after=(f,ms)=>{const t=tok,i=setTimeout(()=>{if(t==tok)f()},ms);timers.push(i)
 const wipe=()=>{tok++;timers.forEach(i=>{clearTimeout(i);clearInterval(i)});timers=[];K.key=null};
 // ---- player
 const inlab=v=>document.documentElement.classList.toggle('inlab',!!v);
-K.open=html=>{inlab(0);play.hidden=false;hub.inert=true;play.innerHTML=html;play.scrollTop=0};
+K.open=html=>{inlab(0);play.classList.remove('fit','one');play.hidden=false;hub.inert=true;play.innerHTML=html;play.scrollTop=0};
 function start(id,o){window.Usage?.add('p|'+id+'|s');wipe();cur={id,o:o||{}};play.className='play '+({tk:'tk',port:'pt',lab:'lb'})[slot(id)];play.style.setProperty('--k',tint(id));isT(id)?K.ticket(id):isP(id)?K.startPort(id):K.startLab(id)}
 K.again=()=>start(cur.id,cur.o);K.restart=K.again;
 function shut(){wipe();inlab(0);const id=cur?.id;cur=null;if(!play)return;play.hidden=true;play.innerHTML='';hub.inert=false;page();const b=id&&hub.querySelector(`[data-id="${id}"]`);b&&b.focus({preventScroll:true})}
@@ -55,7 +55,9 @@ K.startLab=id=>{const L=find(id);let miss=0,hints=0,over=false;
  const api={say(t,k=''){const l=$('#log');if(l){l.textContent=t;l.className='log '+k;if(k){void l.offsetWidth;l.classList.add('pop')}}},miss(t){miss++;K.beep(0);api.say(t,'bad')},ok(t){K.tap();api.say(t,'ok')},
   goals(st){const g=$('#goals');if(g)g.innerHTML=L.goals.map((x,i)=>{const d=x[1](st);return `<li class="${d?'d':''}"><i aria-hidden="true">${d?'<svg viewBox="0 0 24 24"><path d="M5 12.500l5 5L19.500 7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>':i+1}</i><span>${esc(x[0])}${d?'<span class="vh"> (done)</span>':''}</span></li>`}).join('');api.st=st;if(!over&&L.goals.every(x=>x[1](st))){over=true;K.after(win,900)}}};
  const win=()=>{const n=Math.max(1,3-Math.floor((miss+hints)/2)-(miss+hints==1?1:0));K.win({n,title:'Fixed it',line:`${miss?miss+(miss>1?' slips':' slip'):'No slips'}, ${hints} ${hints==1?'hint':'hints'}.`,pts:20+n*10,why:`<p>${esc(L.why)}</p>`})};
- $('#hint').onclick=()=>{hints++;K.tap();const g=L.goals.find(x=>!x[1](api.st));api.say(g?g[2]:'You\'re done.','tipc')};$('#again').onclick=K.again;L.mount($('#stage'),api)};
+ $('#hint').onclick=()=>{hints++;K.tap();const g=L.goals.find(x=>!x[1](api.st));api.say(g?g[2]:'You\'re done.','tipc')};$('#again').onclick=K.again;L.mount($('#stage'),api);
+ // a Windows PC, a terminal or a router page fills one phone screen, like the builds do
+ if($('#stage :is(.pc,.term,.router)')){const h=$('#log .how');if(h)h.insertAdjacentHTML('beforebegin',`<span class="story">${esc(L.say)}</span> `);play.classList.add('fit','one');inlab(1)}};
 // ---- hub
 const card=(id,t,sub,x,note)=>`<button class="job" data-id="${id}" style="--k:${tint(id)}"><span class="tile">${picOf(id)}</span><span class="tx"><b>${esc(t)}</b><span>${esc(sub)}</span>${x?`<span class="q">${esc(x)}</span>`:''}</span><span class="st">${K.stars(got(id))}<span class="note">${esc(note||when(id))}</span></span></button>`;
 const cores=()=>+(H.exam?.()||H.S().set?.exam||1)==2?[2,1]:[1,2],coreName=c=>c==1?'Core 1':'Core 2';
