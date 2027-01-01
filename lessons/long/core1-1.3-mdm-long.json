@@ -1,0 +1,336 @@
+{
+ "id": "core1-1.3-mdm-long",
+ "of": "core1-1.3-mdm",
+ "exam": 1,
+ "s": "1.3",
+ "title": "Work phones and syncing",
+ "long": true,
+ "ticker": "BYOD means bring your own device   •   MDM sets the rules   •   Big syncs wait for Wi-Fi",
+ "scenes": {
+  "hook": {
+   "type": "news"
+  },
+  "who": {
+   "type": "news",
+   "tag": "WHOSE PHONE?"
+  },
+  "own": {
+   "type": "guess",
+   "h": "The company bought it",
+   "a": 1,
+   "w": "Who owns it? That’s the difference",
+   "items": [
+    {
+     "t": "BYOD",
+     "icon": "@k-byod"
+    },
+    {
+     "t": "Corporate",
+     "icon": "@mdm"
+    }
+   ]
+  },
+  "mdm": {
+   "type": "news",
+   "tag": "HOW MDM WORKS"
+  },
+  "wipe": {
+   "type": "choose",
+   "h": "Sam’s own phone is lost. IT should",
+   "a": 0,
+   "items": [
+    {
+     "t": "Wipe the work data",
+     "icon": "@lockpage"
+    },
+    {
+     "t": "Wait until Monday",
+     "icon": "@calendar"
+    },
+    {
+     "t": "Erase Sam’s photos, too",
+     "icon": "@corrupt"
+    }
+   ]
+  },
+  "sync": {
+   "type": "steps",
+   "h": "Sam’s new phone",
+   "items": [
+    {
+     "t": "Mail",
+     "d": "Address, password, second step"
+    },
+    {
+     "t": "Calendar and contacts",
+     "d": "Often come with the account"
+    },
+    {
+     "t": "Cloud files",
+     "d": "Same on every device"
+    }
+   ]
+  },
+  "data": {
+   "type": "news",
+   "tag": "MONEY NEWS"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Mail works, but the calendar is empty",
+   "a": 2,
+   "items": [
+    {
+     "t": "Wipe the phone",
+     "icon": "@corrupt"
+    },
+    {
+     "t": "Get a new SIM",
+     "icon": "@sim"
+    },
+    {
+     "t": "Turn on calendar sync",
+     "icon": "@calendar"
+    }
+   ]
+  },
+  "end": {
+   "type": "news",
+   "tag": "GOOD NIGHT"
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Breaking news! A phone full of company mail is riding through town in a taxi. Alone.",
+   "v": "bm_george",
+   "head": "Phone full of mail lost in taxi",
+   "icon": "@siren"
+  },
+  {
+   "s": "who",
+   "x": "It belongs to Sam from sales. It’s Sam’s own phone, and Sam also uses it for work.",
+   "v": "bm_george",
+   "head": "It’s Sam’s own phone",
+   "icon": "@k-byod"
+  },
+  {
+   "s": "who",
+   "x": "That’s called BYOD, bring your own device. The company manages just the work part.",
+   "v": "bm_george",
+   "head": "BYOD: bring your own device",
+   "icon": "@k-byod"
+  },
+  {
+   "s": "who",
+   "x": "Other workers carry a corporate device. The company owns it, and controls much more.",
+   "v": "bm_george",
+   "head": "Corporate: the company owns it",
+   "icon": "@mdm"
+  },
+  {
+   "s": "own",
+   "x": "Quick check. The company buys a phone, and hands it to a driver. Which kind is it?",
+   "wait": 2.5
+  },
+  {
+   "s": "own",
+   "x": "Corporate. It doesn’t matter who carries it. It matters who owns it."
+  },
+  {
+   "s": "mdm",
+   "x": "Can anyone stop that taxi? No. But MDM can help: mobile device management.",
+   "v": "bm_george",
+   "head": "MDM: many phones, one place",
+   "icon": "@mdm"
+  },
+  {
+   "s": "mdm",
+   "x": "It enforces policies. Every phone needs a PIN, for example, and encryption.",
+   "v": "bm_george",
+   "head": "Policy: PIN and encryption",
+   "icon": "@lockpage"
+  },
+  {
+   "s": "mdm",
+   "x": "Break a rule, and the phone can lose company mail until it’s fixed.",
+   "v": "bm_george",
+   "head": "Break a rule, lose the mail",
+   "icon": "@mailcode"
+  },
+  {
+   "s": "mdm",
+   "x": "It also installs the company’s apps, and it can take them away again.",
+   "v": "bm_george",
+   "head": "Work apps come and go",
+   "icon": "@saas"
+  },
+  {
+   "s": "wipe",
+   "x": "Back to the taxi. Sam’s own phone is gone. What should IT do?",
+   "wait": 2.5
+  },
+  {
+   "s": "wipe",
+   "x": "Wipe the work data, and do it now. Sam’s holiday photos can usually stay."
+  },
+  {
+   "s": "wipe",
+   "x": "If the company owned that phone, IT could simply erase all of it."
+  },
+  {
+   "s": "sync",
+   "x": "Sam gets a new phone. First, mail: address, password, and often a second step."
+  },
+  {
+   "s": "sync",
+   "x": "Calendar and contacts usually come along with the same account."
+  },
+  {
+   "s": "sync",
+   "x": "Cloud storage brings the files back. They’re the same on every device."
+  },
+  {
+   "s": "data",
+   "x": "And now, money. Sam synced four thousand photos on the bus home.",
+   "v": "bm_george",
+   "head": "Bus ride eats the whole plan",
+   "icon": "@max-bill"
+  },
+  {
+   "s": "data",
+   "x": "Many plans have a data cap. Go past it, and you pay more, or everything gets slow.",
+   "v": "bm_george",
+   "head": "Data cap: the monthly limit",
+   "icon": "@meter"
+  },
+  {
+   "s": "data",
+   "x": "So let big syncs wait for Wi-Fi. Many apps have a switch for exactly that.",
+   "v": "bm_george",
+   "head": "Big syncs wait for Wi-Fi",
+   "icon": "@cafe"
+  },
+  {
+   "s": "trap",
+   "x": "One last problem. Sam’s new mail works, but the calendar is empty. What do you check?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "The sync switches. Mail, calendar and contacts can be turned on one by one."
+  },
+  {
+   "s": "end",
+   "x": "MDM sets the rules, and your data plan sets the limit. Good night, and check your taxi!",
+   "v": "bm_george",
+   "head": "MDM sets the rules",
+   "icon": "@mdm"
+  }
+ ],
+ "notes": {
+  "c": [
+   "Term",
+   "Meaning"
+  ],
+  "r": [
+   [
+    "MDM",
+    "Mobile device management. One place to manage many phones"
+   ],
+   [
+    "Corporate device",
+    "Owned by the company, which can control much more of it"
+   ],
+   [
+    "BYOD",
+    "Bring your own device. The company usually manages only the work part"
+   ],
+   [
+    "Policy enforcement",
+    "Rules the phone must follow, like a PIN or encryption"
+   ],
+   [
+    "Corporate apps",
+    "Apps the company installs and can remove"
+   ],
+   [
+    "Mail",
+    "Set up with an address, a password and often a second sign-in step"
+   ],
+   [
+    "Calendar and contacts",
+    "Usually sync with the mail account"
+   ],
+   [
+    "Cloud storage",
+    "Keeps the same files on every device"
+   ],
+   [
+    "Data cap",
+    "The most data a plan includes before extra cost or slow speed"
+   ]
+  ],
+  "t": [
+   "A phone that breaks a rule can be blocked from company mail until it’s fixed.",
+   "Calendar missing but mail works? Check which items are switched on for that account.",
+   "Many apps have a “Wi-Fi only” setting for sync. Use it when data is limited.",
+   "Some MDM setups can erase the whole phone, so ask before you enroll your own.",
+   "On a corporate phone, the company can usually erase everything.",
+   "MDM only helps if the phone was signed up before it got lost."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A worker’s own phone no longer gets company mail. Yesterday the worker turned off the PIN. What happened?",
+   "o": [
+    "The data cap was reached",
+    "The phone broke a policy, so it was blocked",
+    "The SIM is broken",
+    "The calendar is switched off"
+   ],
+   "a": 1,
+   "w": "MDM can block company mail until the phone follows the rules again."
+  },
+  {
+   "q": "A manager loses a phone that the company bought. What can IT do that it usually wouldn’t do to a private phone?",
+   "o": [
+    "Sync the calendar",
+    "Ask for a second sign-in step",
+    "Add a data cap",
+    "Erase the whole phone"
+   ],
+   "a": 3,
+   "w": "The company owns it, so it can wipe everything, not just the work data."
+  },
+  {
+   "q": "A user’s mobile internet gets very slow near the end of every month. What is the likely reason?",
+   "o": [
+    "The phone is BYOD",
+    "The contacts are missing",
+    "The data cap was reached",
+    "The work apps were removed"
+   ],
+   "a": 2,
+   "w": "After the cap, many plans slow down or cost extra."
+  }
+ ],
+ "play": [
+  {
+   "k": "fill",
+   "q": "A phone you own and use for work is [BYOD]. A phone the company owns is a [corporate] device. [MDM] sets the rules on both.",
+   "d": [
+    "GPS",
+    "hotspot",
+    "Bluetooth"
+   ],
+   "w": "Who owns it decides how much the company may control."
+  },
+  {
+   "k": "swipe",
+   "q": "Mail works on a new phone, but the contacts are missing. You should erase the phone and start again.",
+   "a": false,
+   "w": "Check the sync switches first. Contacts can be off while mail is on."
+  }
+ ]
+}

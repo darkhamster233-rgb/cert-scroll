@@ -1,4 +1,4 @@
-const{chromium}=require('playwright');const ids=(process.argv[2]||'').split(',');
+const{chromium}=require('playwright');const ids=process.argv.slice(2).join(',').split(',');
 (async()=>{const b=await chromium.launch({channel:process.env.BROWSER_CHANNEL||(process.platform==='win32'?'msedge':'chrome'),args:['--autoplay-policy=no-user-gesture-required','--mute-audio']});
 await Promise.all([['phone',390,844],['desktop',1366,820]].map(async([n,w,h])=>{const c=await b.newContext({viewport:{width:w,height:h},hasTouch:n==='phone',isMobile:n==='phone'}),p=await c.newPage(),err=[];p.setDefaultTimeout(6000);p.on('pageerror',e=>err.push(e.message));p.on('console',m=>m.type()==='error'&&err.push(m.text()));
 await p.addInitScript(()=>document.addEventListener('error',e=>{if(e.target.tagName==='VIDEO')console.log('VIDEO ERROR '+e.target.error?.message+' at '+e.target.currentTime+' controlled '+!!navigator.serviceWorker.controller)},true));p.on('console',m=>m.text().startsWith('VIDEO ERROR')&&console.log(n+' '+m.text()));await p.goto('http://127.0.0.1:8123/');if(await p.locator('#hello').isVisible()){await p.fill('#hName','Test');await p.press('#hName','Enter')}

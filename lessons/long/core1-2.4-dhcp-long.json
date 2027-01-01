@@ -1,0 +1,368 @@
+{
+ "id": "core1-2.4-dhcp-long",
+ "of": "core1-2.4-dhcp",
+ "exam": 1,
+ "s": "2.4",
+ "title": "How a device gets its address",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "A very short chat",
+   "items": [
+    {
+     "t": "New laptop",
+     "icon": "@laptop"
+    },
+    {
+     "t": "DHCP server",
+     "icon": "@routerbox"
+    }
+   ]
+  },
+  "a": {
+   "type": "chat",
+   "h": "DHCP server",
+   "sub": "hands out addresses"
+  },
+  "g": {
+   "type": "guess",
+   "h": "Third letter of DORA?",
+   "a": 0,
+   "w": "D, O, R, A",
+   "items": [
+    {
+     "t": "Request",
+     "icon": "@laptop"
+    },
+    {
+     "t": "Acknowledge",
+     "icon": "@routerbox"
+    }
+   ]
+  },
+  "b": {
+   "type": "chat",
+   "h": "DHCP server",
+   "sub": "hands out addresses"
+  },
+  "cafe": {
+   "type": "choose",
+   "h": "No addresses left",
+   "a": 1,
+   "items": [
+    {
+     "t": "Make leases longer",
+     "icon": "@calendar"
+    },
+    {
+     "t": "Make leases shorter",
+     "icon": "@srvtime"
+    },
+    {
+     "t": "Buy a new laptop",
+     "icon": "@laptop"
+    }
+   ]
+  },
+  "c": {
+   "type": "board",
+   "h": "The server’s rules",
+   "items": [
+    {
+     "t": "Scope",
+     "d": "What I may hand out"
+    },
+    {
+     "t": "Exclusion",
+     "d": "What I must skip"
+    },
+    {
+     "t": "Reserve",
+     "d": "Always the same one"
+    },
+    {
+     "t": "Lease",
+     "d": "How long you keep it"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "It says 169.254",
+   "a": 2,
+   "items": [
+    {
+     "t": "It’s my reservation",
+     "icon": "@nic"
+    },
+    {
+     "t": "The website is down",
+     "icon": "@srvweb"
+    },
+    {
+     "t": "No DHCP server answered",
+     "icon": "@offlinepc"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "DORA"
+    },
+    {
+     "t": "A lease ends"
+    },
+    {
+     "t": "169.254: no answer"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Your laptop joins a network and texts a stranger. Seconds later, it has an address."
+  },
+  {
+   "s": "a",
+   "x": "Hello? Is there a DHCP server here? I have no address!",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "1. Discover",
+    "icon": "@laptop"
+   }
+  },
+  {
+   "s": "a",
+   "x": "Hi! I’m a DHCP server. How about 192.168.1.120?",
+   "who": "them",
+   "card": {
+    "t": "2. Offer",
+    "icon": "@routerbox"
+   },
+   "say": "Hi! I'm a D H C P server. How about one ninety-two dot one sixty-eight dot one dot one twenty?"
+  },
+  {
+   "s": "a",
+   "x": "Yes, please! I’d like that one.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "3. Request",
+    "icon": "@laptop"
+   }
+  },
+  {
+   "s": "a",
+   "x": "It’s yours. And here’s your subnet mask, your gateway, and your DNS server.",
+   "who": "them",
+   "card": {
+    "t": "4. Acknowledge",
+    "icon": "@routerbox"
+   }
+  },
+  {
+   "s": "g",
+   "x": "Discover, offer, and then two more. It spells DORA. Which one comes third?",
+   "wait": 2,
+   "say": "Discover, offer, and then two more. It spells Dora. Which one comes third?"
+  },
+  {
+   "s": "g",
+   "x": "Request. Then the server acknowledges it. Discover, offer, request, acknowledge."
+  },
+  {
+   "s": "b",
+   "x": "So this address is mine forever?",
+   "who": "me",
+   "v": "am_michael"
+  },
+  {
+   "s": "b",
+   "x": "No, you’re only borrowing it. That’s a lease, and it runs out.",
+   "who": "them",
+   "card": {
+    "t": "Lease",
+    "icon": "@calendar"
+   }
+  },
+  {
+   "s": "b",
+   "x": "What if I’m still here?",
+   "who": "me",
+   "v": "am_michael"
+  },
+  {
+   "s": "b",
+   "x": "Ask me again around halfway. I usually just say yes.",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "The printer always gets the same address. Why not me?",
+   "who": "me",
+   "v": "am_michael"
+  },
+  {
+   "s": "b",
+   "x": "It has a reservation. I know its MAC address, so I keep one address for it.",
+   "who": "them",
+   "card": {
+    "t": "Reservation",
+    "icon": "@trays"
+   },
+   "say": "It has a reservation. I know its mack address, so I keep one address for it."
+  },
+  {
+   "s": "cafe",
+   "x": "A café has fifty addresses, and hundreds of guests a day. Nobody new gets online.",
+   "wait": 2.5
+  },
+  {
+   "s": "cafe",
+   "x": "Shorter leases. When guests leave, their addresses come back sooner."
+  },
+  {
+   "s": "c",
+   "x": "Every DHCP server has rules. The scope is the range it may hand out."
+  },
+  {
+   "s": "c",
+   "x": "An exclusion is an address in that range it must skip. A server may already use it."
+  },
+  {
+   "s": "c",
+   "x": "A reservation keeps one address for one device."
+  },
+  {
+   "s": "c",
+   "x": "And the lease is how long you may keep yours."
+  },
+  {
+   "s": "trap",
+   "x": "One morning, your address starts with 169.254. What happened?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "No DHCP server answered, so Windows made up its own address. That’s called APIPA.",
+   "say": "No D H C P server answered, so Windows made up its own address. That's called eh pippa."
+  },
+  {
+   "s": "trap",
+   "x": "It won’t get you online. Check the cable or Wi-Fi first, then the DHCP server."
+  },
+  {
+   "s": "end",
+   "x": "Discover, offer, request, acknowledge. And remember, you’re only borrowing it."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Step",
+   "Who speaks",
+   "What happens"
+  ],
+  "r": [
+   [
+    "Discover",
+    "Laptop",
+    "Looks for a DHCP server"
+   ],
+   [
+    "Offer",
+    "Server",
+    "Suggests an address"
+   ],
+   [
+    "Request",
+    "Laptop",
+    "Accepts that address"
+   ],
+   [
+    "Acknowledge",
+    "Server",
+    "Confirms, and the lease starts"
+   ]
+  ],
+  "t": [
+   "Scope: the range of addresses the server may hand out.",
+   "Reservation: the same address for the same device, matched by its MAC address.",
+   "Exclusion: addresses in the range the server must not hand out.",
+   "A 169.254 address (APIPA) only works on the local network. No internet.",
+   "Running out of addresses? Use a shorter lease, or a bigger scope.",
+   "A device asks to renew its lease at about half time.",
+   "Besides the address, DHCP also gives the subnet mask, the gateway and the DNS server."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A camera was set by hand to 192.168.1.130. That address is inside the DHCP scope. What stops the server from giving it to somebody else?",
+   "o": [
+    "A longer lease",
+    "An exclusion",
+    "A second laptop",
+    "An offer"
+   ],
+   "a": 1,
+   "w": "An exclusion tells the server to skip that address."
+  },
+  {
+   "q": "Every noon, a hotel lobby runs out of addresses, even though the morning guests are long gone. What helps?",
+   "o": [
+    "A reservation for every guest",
+    "A longer lease",
+    "More printers",
+    "A shorter lease"
+   ],
+   "a": 3,
+   "w": "With a short lease, the addresses of guests who left come back sooner."
+  },
+  {
+   "q": "You want DHCP to always give the office printer the same address. What does the server use to recognize the printer?",
+   "o": [
+    "Its MAC address",
+    "Its color",
+    "Its lease time",
+    "Its gateway"
+   ],
+   "a": 0,
+   "w": "A reservation ties one address to one MAC address."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the word to the rule.",
+   "p": [
+    [
+     "Scope",
+     "The range the server may hand out"
+    ],
+    [
+     "Exclusion",
+     "An address it must skip"
+    ],
+    [
+     "Reservation",
+     "One address kept for one device"
+    ],
+    [
+     "Lease",
+     "How long you may keep an address"
+    ]
+   ],
+   "w": "Four words, four rules for the DHCP server."
+  },
+  {
+   "k": "swipe",
+   "q": "Once DHCP gives you an address, it’s yours for good.",
+   "a": false,
+   "w": "It’s a lease. You have to renew it."
+  }
+ ]
+}

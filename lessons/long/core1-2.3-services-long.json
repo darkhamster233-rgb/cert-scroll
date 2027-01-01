@@ -1,0 +1,447 @@
+{
+ "id": "core1-2.3-services-long",
+ "of": "core1-2.3-services",
+ "exam": 1,
+ "s": "2.3",
+ "title": "Who does what on a network",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "er"
+  },
+  "a": {
+   "type": "er"
+  },
+  "addr": {
+   "type": "choose",
+   "h": "The new laptop has no IP address",
+   "a": 1,
+   "items": [
+    {
+     "t": "The print server",
+     "icon": "@printserver"
+    },
+    {
+     "t": "The DHCP server",
+     "icon": "@routerbox"
+    },
+    {
+     "t": "The file server",
+     "icon": "@smbshare"
+    }
+   ]
+  },
+  "b": {
+   "type": "er"
+  },
+  "log": {
+   "type": "guess",
+   "h": "What happened at 3 am?",
+   "a": 0,
+   "w": "All the logs in one place",
+   "items": [
+    {
+     "t": "Syslog",
+     "icon": "@txtnote"
+    },
+    {
+     "t": "Proxy",
+     "icon": "@pip-parcel"
+    }
+   ]
+  },
+  "c": {
+   "type": "er"
+  },
+  "old": {
+   "type": "er"
+  },
+  "plant": {
+   "type": "story"
+  },
+  "trap": {
+   "type": "choose",
+   "h": "This old system can’t be updated",
+   "a": 2,
+   "items": [
+    {
+     "t": "Join the office Wi-Fi",
+     "icon": "@w-open"
+    },
+    {
+     "t": "Put it on the internet",
+     "icon": "@dnsstreet"
+    },
+    {
+     "t": "Give it its own network",
+     "icon": "@offlinepc"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "DNS: names, DHCP: addresses",
+     "icon": "@dnshouse"
+    },
+    {
+     "t": "AAA: who, what, and a record",
+     "icon": "@nfcbadge"
+    },
+    {
+     "t": "Old systems: keep them apart",
+     "icon": "@oldpc"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Eight in the morning. A whole office network rolls into the emergency room.",
+   "p": "er-sick",
+   "vit": "bad",
+   "num": "Help!",
+   "t": "Nothing works",
+   "d": "Find the sick server"
+  },
+  {
+   "s": "a",
+   "x": "It opens websites by number, but not by name. That’s DNS. It turns names into addresses.",
+   "p": "dnshouse",
+   "vit": "bad",
+   "num": "Names",
+   "t": "Can’t find names",
+   "d": "Heal the DNS server"
+  },
+  {
+   "s": "a",
+   "x": "No address for new devices? DHCP is out. It hands an IP address to each one.",
+   "p": "routerbox",
+   "vit": "bad",
+   "num": "Address",
+   "t": "No IP address",
+   "d": "Restart DHCP"
+  },
+  {
+   "s": "a",
+   "x": "The shared folders are gone. Those live on the file server.",
+   "p": "smbshare",
+   "vit": "bad",
+   "num": "Files",
+   "t": "No shared folders",
+   "d": "Check the file server"
+  },
+  {
+   "s": "a",
+   "x": "Every printer is silent. The print server runs the queue for all of them.",
+   "p": "printserver",
+   "vit": "bad",
+   "num": "Print",
+   "t": "Nothing prints",
+   "d": "Restart the print server"
+  },
+  {
+   "s": "addr",
+   "x": "A new worker opens a brand new laptop. No IP address. Which server do you check?",
+   "wait": 2.5
+  },
+  {
+   "s": "addr",
+   "x": "DHCP. Without it, new devices don’t get an address."
+  },
+  {
+   "s": "b",
+   "x": "Now nobody can sign in. That’s the AAA server. It stands for three words.",
+   "p": "nfcbadge",
+   "vit": "flat",
+   "num": "Sign-in",
+   "t": "Nobody gets in",
+   "d": "Check the AAA server",
+   "say": "Now nobody can sign in. That’s the triple A server. It stands for three words."
+  },
+  {
+   "s": "b",
+   "x": "Authentication: who are you? Authorization: what may you do?",
+   "p": "nfcbadge",
+   "vit": "ok",
+   "num": "AAA",
+   "t": "Who, and what",
+   "d": "Two of the three As"
+  },
+  {
+   "s": "b",
+   "x": "Accounting: what did you do? It keeps a record.",
+   "p": "nfcbadge",
+   "vit": "ok",
+   "num": "AAA",
+   "t": "And then?",
+   "d": "It writes it down"
+  },
+  {
+   "s": "b",
+   "x": "Every device also keeps a diary, called a log. Syslog collects them in one place.",
+   "p": "txtnote",
+   "vit": "ok",
+   "num": "Logs",
+   "t": "Syslog",
+   "d": "All logs together"
+  },
+  {
+   "s": "log",
+   "x": "Something crashed at three in the morning. Where do you look? Syslog, or the proxy?",
+   "wait": 2.5
+  },
+  {
+   "s": "log",
+   "x": "Syslog. One place to search, instead of fifty devices."
+  },
+  {
+   "s": "c",
+   "x": "A proxy gets web pages for you. So it can block bad sites, or keep copies.",
+   "p": "pip-parcel",
+   "vit": "ok",
+   "num": "Web",
+   "t": "Proxy",
+   "d": "Fetches pages for you"
+  },
+  {
+   "s": "c",
+   "x": "This web server has far too many visitors. It’s fainting!",
+   "p": "srvweb",
+   "vit": "flat",
+   "num": "Too many",
+   "t": "Overloaded",
+   "d": "It needs help"
+  },
+  {
+   "s": "c",
+   "x": "A load balancer spreads the visitors over several servers. Much better.",
+   "p": "elastic",
+   "vit": "ok",
+   "num": "Shared",
+   "t": "Load balancer",
+   "d": "Shares out the work"
+  },
+  {
+   "s": "old",
+   "x": "This patient is very old, but still needed. That’s a legacy system.",
+   "p": "oldpc",
+   "vit": "bad",
+   "num": "Old",
+   "t": "Legacy",
+   "d": "Old, but still needed"
+  },
+  {
+   "s": "old",
+   "x": "And this is an embedded system: a computer inside something else, like an elevator.",
+   "p": "armchip",
+   "vit": "ok",
+   "num": "Inside",
+   "t": "Embedded",
+   "d": "Built into a machine"
+  },
+  {
+   "s": "plant",
+   "x": "Next door is the power plant. SCADA watches and controls big machines like these.",
+   "shots": [
+    {
+     "bg": "bgmeter",
+     "z": [
+      1.05,
+      1.25
+     ],
+     "tag": "SCADA",
+     "who": [
+      {
+       "p": "pip-point",
+       "x": 380,
+       "y": 1330,
+       "h": 640,
+       "in": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "plant",
+   "x": "If it stops, the power can go out. So nobody updates it in a hurry.",
+   "shots": [
+    {
+     "bg": "bgmeter",
+     "z": [
+      1.25,
+      1.1
+     ],
+     "tag": "Factories, water, power"
+    }
+   ]
+  },
+  {
+   "s": "trap",
+   "x": "An old factory system can’t be updated, but it has to keep running. What do you do?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Give it its own network. Trouble in the office then can’t easily reach it."
+  },
+  {
+   "s": "end",
+   "x": "DNS finds, DHCP gives, AAA checks, and syslog remembers. The patient can go home.",
+   "say": "DNS finds, DHCP gives, triple A checks, and syslog remembers. The patient can go home."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Service",
+   "Job"
+  ],
+  "r": [
+   [
+    "DNS",
+    "Turns names into IP addresses"
+   ],
+   [
+    "DHCP",
+    "Gives each device an IP address"
+   ],
+   [
+    "File server",
+    "Stores shared folders"
+   ],
+   [
+    "Print server",
+    "Queues and shares printers"
+   ],
+   [
+    "Mail server",
+    "Sends and stores email"
+   ],
+   [
+    "Web server",
+    "Serves web pages"
+   ],
+   [
+    "AAA",
+    "Authentication, authorization, accounting"
+   ],
+   [
+    "Syslog",
+    "Collects logs in one place"
+   ],
+   [
+    "NTP server",
+    "Keeps every clock in sync"
+   ],
+   [
+    "Database server",
+    "Stores structured data for apps"
+   ],
+   [
+    "Proxy",
+    "Makes requests on a user’s behalf"
+   ],
+   [
+    "Load balancer",
+    "Spreads traffic across servers"
+   ],
+   [
+    "Spam gateway",
+    "Filters mail before it arrives"
+   ],
+   [
+    "UTM",
+    "Several security tools in one box"
+   ],
+   [
+    "SCADA",
+    "Controls industrial equipment"
+   ],
+   [
+    "Legacy system",
+    "Old, but still needed. Often gets no more updates"
+   ],
+   [
+    "Embedded system",
+    "A computer built into something else, like an elevator"
+   ]
+  ],
+  "t": [
+   "Can open sites by IP address but not by name? Suspect DNS.",
+   "Old and industrial devices often can’t be patched, so put them on their own network segment.",
+   "AAA in three questions: who are you, what may you do, what did you do?"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A user signs in fine but isn’t allowed to open the payroll folder. Which part of AAA said no?",
+   "o": [
+    "Authentication",
+    "Accounting",
+    "Authorization",
+    "Addressing"
+   ],
+   "a": 2,
+   "w": "Authentication worked: the system knows who it is. Authorization decides what they may do."
+  },
+  {
+   "q": "A school wants all web traffic to pass through one server that can block bad sites. What does it need?",
+   "o": [
+    "A proxy",
+    "A DHCP server",
+    "A print server",
+    "A SCADA system"
+   ],
+   "a": 0,
+   "w": "A proxy fetches web pages for everyone, so it can also say no."
+  },
+  {
+   "q": "A ticket machine has a small computer built into it that does only one job. What is that called?",
+   "o": [
+    "A load balancer",
+    "A file server",
+    "A syslog server",
+    "An embedded system"
+   ],
+   "a": 3,
+   "w": "An embedded system is a computer built into something else."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Who treats which patient?",
+   "p": [
+    [
+     "Nobody can find the shared folders",
+     "File server"
+    ],
+    [
+     "One web server has too many visitors",
+     "Load balancer"
+    ],
+    [
+     "Fifty devices, and logs on each one",
+     "Syslog"
+    ],
+    [
+     "Nobody can sign in",
+     "AAA server"
+    ]
+   ],
+   "w": "Know the symptom, and you know the server."
+  },
+  {
+   "k": "fill",
+   "q": "AAA stands for [authentication], [authorization] and [accounting].",
+   "d": [
+    "addressing",
+    "advertising"
+   ],
+   "w": "Who are you, what may you do, and what did you do?"
+  }
+ ]
+}

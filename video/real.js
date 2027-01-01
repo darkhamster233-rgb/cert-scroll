@@ -7,7 +7,7 @@ bgpic=(n,z=1.05,x=0)=>`<g transform="translate(${540+x} 960) scale(${z}) transla
 Object.assign(X,{
 // call: sc.call [{n,p}] the caller and the helper; lines have who:'them'|'me' and may leave a note {t,icon}
 call(sc,t,st,shown,D){const{i,l,k,talk}=now(D,t),C2=D.call,me=l.who==='me';let o=full('#16233f')+`<circle cx="${me?800:280}" cy="470" r="520" fill="${me?'#24507a':'#5a3a6e'}" opacity=".6"/>`;
- const s=Math.floor(t)+3;o+=mid(540,190,D.callname||'Help desk',50,800,'#b9c7e6')+mid(540,248,`0:${String(s%60).padStart(2,'0')}`,46,700,'#7fe0a8');
+ const s=Math.floor(t)+3;o+=mid(540,190,D.callname||'Help desk',50,800,'#b9c7e6')+mid(540,248,`${s/60|0}:${String(s%60).padStart(2,'0')}`,46,700,'#7fe0a8');
  C2.forEach((c,j)=>{const on=(j===1)===me,x=j?790:290,z=(on?1.08:.88)+(on&&talk?Math.sin(t*16)*.012:0);if(on)for(const r of[0,.5]){const q=(t*.9+r)%1;o+=`<circle cx="${x}" cy="470" r="${190+q*80}" fill="none" stroke="#fff" stroke-width="7" opacity="${(1-q)*.5}"/>`}
   o+=`<g transform="translate(${x} 470) scale(${z})" opacity="${on?1:.6}"><circle r="190" fill="${j?'#ffc93c':'#c3a6ff'}" stroke="${I}" stroke-width="12"/><clipPath id="cc${j}"><circle r="184"/></clipPath><g clip-path="url(#cc${j})"><image href="pics/${(on&&l.p)||c.p}.webp" x="-270" y="-170" width="540" height="540" preserveAspectRatio="xMidYMin meet"/></g></g>`+mid(x,735,c.n,50,900,on?'#fff':'#8fa0c4')});
  for(let b=0;b<27;b++){const h=talk?14+Math.abs(Math.sin(t*9+b*1.7)*Math.sin(t*5.3+b*.6))*78:8;o+=`<rect x="${135+b*30}" y="${810-h/2}" width="16" height="${h}" rx="8" fill="${me?'#ffc93c':'#c3a6ff'}"/>`}

@@ -1,0 +1,426 @@
+{
+ "id": "core1-2.2-standards-long",
+ "of": "core1-2.2-standards",
+ "exam": 1,
+ "s": "2.2",
+ "title": "Wi-Fi generations and channels",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Which router?",
+   "items": [
+    {
+     "t": "Old",
+     "icon": "@wifiold"
+    },
+    {
+     "t": "New",
+     "icon": "@wifinew"
+    },
+    {
+     "t": "Help!",
+     "icon": "@max-worry"
+    }
+   ]
+  },
+  "tiers": {
+   "type": "tier",
+   "h": "Wi-Fi, ranked",
+   "items": [
+    {
+     "t": "802.11b",
+     "icon": "@driveslow",
+     "tier": "D"
+    },
+    {
+     "t": "a and g",
+     "icon": "@wifiold",
+     "tier": "D"
+    },
+    {
+     "t": "n: Wi-Fi 4",
+     "icon": "@routerbox",
+     "d": "Both bands",
+     "tier": "C"
+    },
+    {
+     "t": "ac: Wi-Fi 5",
+     "icon": "@fast",
+     "d": "5 GHz only",
+     "tier": "B"
+    },
+    {
+     "t": "ax: Wi-Fi 6",
+     "icon": "@wificrowd",
+     "d": "Good in crowds",
+     "tier": "A"
+    },
+    {
+     "t": "be: Wi-Fi 7",
+     "icon": "@wifinew",
+     "d": "The fastest",
+     "tier": "S"
+    }
+   ]
+  },
+  "old": {
+   "type": "choose",
+   "h": "Old 802.11g scanner, no Wi-Fi",
+   "a": 0,
+   "items": [
+    {
+     "t": "Turn on 2.4 gigahertz",
+     "icon": "@wifiold"
+    },
+    {
+     "t": "Turn on 6 gigahertz",
+     "icon": "@wifinew"
+    },
+    {
+     "t": "Use a wider channel",
+     "icon": "@wide"
+    }
+   ]
+  },
+  "width": {
+   "type": "race",
+   "h": "Channel width",
+   "items": [
+    {
+     "t": "20 MHz",
+     "d": "One lane",
+     "w": 0.02
+    },
+    {
+     "t": "40 MHz",
+     "d": "Two",
+     "w": 0.1
+    },
+    {
+     "t": "80 MHz",
+     "d": "Four",
+     "w": 0.25
+    },
+    {
+     "t": "160 MHz",
+     "d": "Eight",
+     "w": 0.5
+    },
+    {
+     "t": "320 MHz",
+     "d": "Wi-Fi 7",
+     "w": 1
+    }
+   ]
+  },
+  "flats": {
+   "type": "choose",
+   "h": "Forty networks in one building",
+   "a": 1,
+   "items": [
+    {
+     "t": "A wider channel",
+     "icon": "@wide"
+    },
+    {
+     "t": "A narrower channel",
+     "icon": "@narrow"
+    },
+    {
+     "t": "Go back to 802.11b",
+     "icon": "@driveslow"
+    }
+   ]
+  },
+  "rules": {
+   "type": "chalk",
+   "h": "Picking a channel",
+   "items": [
+    {
+     "t": "2.4 GHz: 1, 6 or 11",
+     "size": 90,
+     "color": "#ffe08a"
+    },
+    {
+     "t": "5 and 6 GHz: more room",
+     "size": 84
+    },
+    {
+     "t": "Set the right country",
+     "size": 84
+    },
+    {
+     "t": "Radar goes first",
+     "size": 84
+    }
+   ]
+  },
+  "trap": {
+   "type": "guess",
+   "h": "The box said 9.6 gigabits",
+   "a": 1,
+   "w": "Paper speed isn’t real speed",
+   "items": [
+    {
+     "t": "It’s broken",
+     "icon": "@ph-cable"
+    },
+    {
+     "t": "That’s normal",
+     "icon": "@wifinew"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "ac: only 5 GHz"
+    },
+    {
+     "t": "6 GHz: 6E and 7"
+    },
+    {
+     "t": "2.4 GHz: 1, 6 or 11"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Max wants a router. The names look like a cat walked over the keyboard. Let’s rank them."
+  },
+  {
+   "s": "tiers",
+   "x": "802.11b is from 1999. Eleven megabits, on a good day. Bottom shelf.",
+   "show": 1,
+   "say": "Eight oh two dot eleven B is from nineteen ninety nine. Eleven megabits, on a good day. Bottom shelf."
+  },
+  {
+   "s": "tiers",
+   "x": "A and G reach 54. A uses 5 gigahertz, and G uses 2.4.",
+   "show": 2,
+   "say": "eigh and G reach 54. eigh uses 5 gigahertz, and G uses 2 point 4."
+  },
+  {
+   "s": "tiers",
+   "x": "N is also called Wi-Fi 4. It was the first to use both bands.",
+   "show": 3
+  },
+  {
+   "s": "tiers",
+   "x": "AC is Wi-Fi 5. It’s a big jump in speed, but it only uses 5 gigahertz.",
+   "show": 4,
+   "say": "eigh C is Wi-Fi 5. It’s a big jump in speed, but it only uses 5 gigahertz."
+  },
+  {
+   "s": "tiers",
+   "x": "AX is Wi-Fi 6. It’s made for crowded places, and uses 2.4 and 5.",
+   "show": 5,
+   "say": "eigh X is Wi-Fi 6. It’s made for crowded places, and uses 2 point 4 and 5."
+  },
+  {
+   "s": "tiers",
+   "x": "Wi-Fi 6E is AX as well, with the 6 gigahertz band added.",
+   "show": 5,
+   "say": "Wi-Fi 6E is eigh X as well, with the 6 gigahertz band added."
+  },
+  {
+   "s": "tiers",
+   "x": "And BE is Wi-Fi 7. It’s the fastest, and can use all three bands. Top tier.",
+   "show": 6,
+   "say": "And B E is Wi-Fi 7. It’s the fastest, and can use all three bands. Top tier."
+  },
+  {
+   "s": "old",
+   "x": "Max’s old scanner only knows 802.11g. It can’t see his 5 gigahertz network. Fix it!",
+   "wait": 2.5,
+   "say": "Max’s old scanner only knows eight oh two dot eleven G. It can’t see his 5 gigahertz network. Fix it!"
+  },
+  {
+   "s": "old",
+   "x": "Turn on 2.4. G lives there, and nowhere else. New routers still offer it."
+  },
+  {
+   "s": "width",
+   "x": "Now, channels. Think of a road. The basic lane is 20 megahertz wide.",
+   "show": 1
+  },
+  {
+   "s": "width",
+   "x": "Join lanes, and you get 40, 80, or 160. More data fits side by side.",
+   "show": 4
+  },
+  {
+   "s": "width",
+   "x": "Wi-Fi 7 goes up to 320, but only on the 6 gigahertz band.",
+   "show": 5
+  },
+  {
+   "s": "flats",
+   "x": "Max lives in a big building. Forty networks, all shouting. Wider, or narrower?",
+   "wait": 2.5
+  },
+  {
+   "s": "flats",
+   "x": "Narrower. The top speed drops, but you bump into fewer neighbors."
+  },
+  {
+   "s": "rules",
+   "x": "On 2.4 gigahertz, use 1, 6 or 11. The ones in between overlap."
+  },
+  {
+   "s": "rules",
+   "x": "The 5 and 6 gigahertz bands have many more channels, so there’s more room."
+  },
+  {
+   "s": "rules",
+   "x": "Each country decides what’s allowed. So set the right country in the router."
+  },
+  {
+   "s": "rules",
+   "x": "Some 5 gigahertz channels belong to radar first. Your router has to move away."
+  },
+  {
+   "s": "trap",
+   "x": "The box said 9.6 gigabits. Max’s phone gets far less. Broken, or normal?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Normal. That number only exists on paper. Distance, walls and sharing slow it down."
+  },
+  {
+   "s": "end",
+   "x": "Pick the newest you can afford, keep 2.4 for old gear, and choose the channel well."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Standard",
+   "Also called",
+   "Bands (GHz)",
+   "Top speed on paper"
+  ],
+  "r": [
+   [
+    "802.11b",
+    "",
+    "2.4",
+    "11 Mbps"
+   ],
+   [
+    "802.11a",
+    "",
+    "5",
+    "54 Mbps"
+   ],
+   [
+    "802.11g",
+    "",
+    "2.4",
+    "54 Mbps"
+   ],
+   [
+    "802.11n",
+    "Wi-Fi 4",
+    "2.4 and 5",
+    "600 Mbps"
+   ],
+   [
+    "802.11ac",
+    "Wi-Fi 5",
+    "5",
+    "6.9 Gbps"
+   ],
+   [
+    "802.11ax",
+    "Wi-Fi 6 and 6E",
+    "2.4 and 5. 6E adds 6",
+    "9.6 Gbps"
+   ],
+   [
+    "802.11be",
+    "Wi-Fi 7",
+    "2.4, 5 and 6",
+    "46 Gbps"
+   ]
+  ],
+  "t": [
+   "Real speeds are far lower than the numbers on paper.",
+   "Channel widths: 20, 40, 80 and 160 MHz. Wi-Fi 7 adds 320 MHz on the 6 GHz band.",
+   "On 2.4 GHz, stay with 20 MHz. Channels 1, 6 and 11 don’t overlap.",
+   "Each country decides which channels and power levels are allowed. Set the right country on the router.",
+   "Some 5 GHz channels are shared with radar, so the router may have to change channel.",
+   "Wider isn’t always better. In a crowded building, a narrower channel is often steadier."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A company still has handheld scanners that only support 802.11b and g. What must the new Wi-Fi offer?",
+   "o": [
+    "The 6 GHz band",
+    "A 320 MHz channel",
+    "The 2.4 GHz band",
+    "802.11ac only"
+   ],
+   "a": 2,
+   "w": "B and G work only on 2.4 GHz, so that band has to stay on."
+  },
+  {
+   "q": "A label says 802.11ax. The product page says it can use the 6 GHz band. What’s the short name for it?",
+   "o": [
+    "Wi-Fi 4",
+    "Wi-Fi 5",
+    "Wi-Fi 6",
+    "Wi-Fi 6E"
+   ],
+   "a": 3,
+   "w": "Wi-Fi 6E is AX with the 6 GHz band added. Plain Wi-Fi 6 doesn’t have it."
+  },
+  {
+   "q": "You bring a router home from another country. What should you check in its settings before using it?",
+   "o": [
+    "The country setting",
+    "The color of the lights",
+    "That radar is turned on",
+    "That the channel is 3"
+   ],
+   "a": 0,
+   "w": "Each country has its own rules for channels and power."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the standard to its clue.",
+   "p": [
+    [
+     "802.11ac",
+     "Only 5 GHz"
+    ],
+    [
+     "802.11g",
+     "Only 2.4 GHz, up to 54 megabits"
+    ],
+    [
+     "802.11n",
+     "The first to use both bands"
+    ],
+    [
+     "802.11be",
+     "Fastest, all three bands"
+    ]
+   ],
+   "w": "Wi-Fi 5, the old G, Wi-Fi 4 and Wi-Fi 7."
+  },
+  {
+   "k": "swipe",
+   "q": "In a building full of Wi-Fi, a narrower channel can work better than a wide one.",
+   "a": true,
+   "w": "It gives up some top speed, but it clashes with fewer neighbors."
+  }
+ ]
+}

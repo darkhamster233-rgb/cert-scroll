@@ -1,0 +1,432 @@
+{
+ "id": "core1-1.3-connect-long",
+ "of": "core1-1.3-connect",
+ "exam": 1,
+ "s": "1.3",
+ "title": "Getting a phone online",
+ "long": true,
+ "call": [
+  {
+   "n": "Max",
+   "p": "max-panic"
+  },
+  {
+   "n": "Pip, help desk",
+   "p": "pip-headset"
+  }
+ ],
+ "callname": "Help desk",
+ "scenes": {
+  "hook": {
+   "type": "call"
+  },
+  "plane": {
+   "type": "choose",
+   "h": "No calls, no Wi-Fi, no Bluetooth",
+   "a": 1,
+   "items": [
+    {
+     "t": "Buy a new phone",
+     "icon": "@ph-fix"
+    },
+    {
+     "t": "Check airplane mode",
+     "icon": "@airplane"
+    },
+    {
+     "t": "Replace the battery",
+     "icon": "@battery"
+    }
+   ]
+  },
+  "sim": {
+   "type": "call"
+  },
+  "gen": {
+   "type": "race",
+   "h": "Newer is usually faster",
+   "items": [
+    {
+     "t": "3G",
+     "d": "Mostly shut down",
+     "w": 0.05
+    },
+    {
+     "t": "4G",
+     "d": "Fine for video",
+     "w": 0.4
+    },
+    {
+     "t": "5G",
+     "d": "The fastest",
+     "w": 1
+    }
+   ]
+  },
+  "net": {
+   "type": "call"
+  },
+  "pair": {
+   "type": "steps",
+   "h": "Pair a headset",
+   "items": [
+    {
+     "t": "Bluetooth on",
+     "d": "On the phone"
+    },
+    {
+     "t": "Pairing mode",
+     "d": "On the headset"
+    },
+    {
+     "t": "Find it and tap",
+     "d": "In the phone’s list"
+    },
+    {
+     "t": "Enter the PIN",
+     "d": "If it asks"
+    },
+    {
+     "t": "Test it",
+     "d": "Play a song"
+    }
+   ]
+  },
+  "lost": {
+   "type": "choose",
+   "h": "The headset isn’t in the list",
+   "a": 0,
+   "items": [
+    {
+     "t": "Start pairing mode",
+     "icon": "@headset"
+    },
+    {
+     "t": "Swap the SIM",
+     "icon": "@sim"
+    },
+    {
+     "t": "Turn GPS off",
+     "icon": "@gps"
+    }
+   ]
+  },
+  "map": {
+   "type": "call"
+  },
+  "trap": {
+   "type": "guess",
+   "h": "Calls work, internet doesn’t",
+   "a": 0,
+   "w": "Calls work, so the SIM is fine",
+   "items": [
+    {
+     "t": "Data is off",
+     "icon": "@celltower"
+    },
+    {
+     "t": "Broken SIM",
+     "icon": "@sim"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Dead radios? Airplane mode",
+     "icon": "@airplane"
+    },
+    {
+     "t": "SIM or eSIM: who you are",
+     "icon": "@sim"
+    },
+    {
+     "t": "Pair, PIN, test",
+     "icon": "@headset"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Pip! I borrowed this phone. My new one has no calls, no Wi-Fi, nothing!",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-panic"
+  },
+  {
+   "s": "plane",
+   "x": "Everything stopped at once, right after a flight. What would you check first?",
+   "wait": 2.5
+  },
+  {
+   "s": "plane",
+   "x": "Airplane mode. One tap usually turns off all the radios together."
+  },
+  {
+   "s": "sim",
+   "x": "Oh. There was a little plane. Now I have Wi-Fi, but still no calls.",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-blush"
+  },
+  {
+   "s": "sim",
+   "x": "Wi-Fi comes from a router nearby. Calls need your carrier, and that needs a SIM.",
+   "who": "me",
+   "note": {
+    "t": "SIM: who you are",
+    "icon": "@sim"
+   }
+  },
+  {
+   "s": "sim",
+   "x": "It’s a tiny card that tells the network who you are.",
+   "who": "me"
+  },
+  {
+   "s": "sim",
+   "x": "But this phone has no slot for a card!",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-worry"
+  },
+  {
+   "s": "sim",
+   "x": "Then it has an eSIM, built in. Load your plan with a code or the carrier’s app.",
+   "who": "me",
+   "note": {
+    "t": "eSIM: built in, no card",
+    "icon": "@esim"
+   }
+  },
+  {
+   "s": "gen",
+   "x": "The phone will show which network it found. 3G is old, and many carriers shut it down."
+  },
+  {
+   "s": "gen",
+   "x": "4G is everywhere, and it’s quick enough for video."
+  },
+  {
+   "s": "gen",
+   "x": "5G is the newest, and usually the fastest. Its quickest signals don’t reach far."
+  },
+  {
+   "s": "net",
+   "x": "I see 5G! But now my laptop wants internet, too.",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-proud"
+  },
+  {
+   "s": "net",
+   "x": "Turn on the phone’s hotspot. It shares your cellular data over Wi-Fi.",
+   "who": "me",
+   "note": {
+    "t": "Hotspot: shares your data",
+    "icon": "@hotspot"
+   }
+  },
+  {
+   "s": "net",
+   "x": "Wi-Fi, cellular data and hotspot each have their own switch in the settings.",
+   "who": "me"
+  },
+  {
+   "s": "pair",
+   "x": "Next, his new headset. Step one, turn on Bluetooth on the phone."
+  },
+  {
+   "s": "pair",
+   "x": "Two, put the headset in pairing mode, so others can see it."
+  },
+  {
+   "s": "pair",
+   "x": "Three, find it in the phone’s list, and tap it."
+  },
+  {
+   "s": "pair",
+   "x": "Four, enter the PIN, if the phone asks for one."
+  },
+  {
+   "s": "pair",
+   "x": "And five, test it. Play a song before you say it works."
+  },
+  {
+   "s": "lost",
+   "x": "Max looks at the list. No headset there. What did he forget?",
+   "wait": 2.5
+  },
+  {
+   "s": "lost",
+   "x": "Pairing mode. Until that’s on, the headset keeps quiet, and the phone can’t find it."
+  },
+  {
+   "s": "map",
+   "x": "One more thing. The map thinks I’m in the sea!",
+   "who": "them",
+   "v": "am_michael",
+   "p": "max-shock"
+  },
+  {
+   "s": "map",
+   "x": "You’re indoors. GPS listens to satellites, so it likes open sky.",
+   "who": "me",
+   "note": {
+    "t": "GPS: satellites, exact",
+    "icon": "@gps"
+   }
+  },
+  {
+   "s": "map",
+   "x": "Inside, the phone can use cell towers. That’s quick, but less exact.",
+   "who": "me",
+   "note": {
+    "t": "Towers: quick, less exact",
+    "icon": "@celltower"
+   }
+  },
+  {
+   "s": "trap",
+   "x": "In the taxi, Max can call, but no page loads. Is data off, or is the SIM broken?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Cellular data is off. The calls prove that the SIM works."
+  },
+  {
+   "s": "end",
+   "x": "Check airplane mode, then the SIM, then the switches. And always test the headset."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Setting",
+   "What it does"
+  ],
+  "r": [
+   [
+    "Cellular data",
+    "Internet from the carrier. Can be turned on or off"
+   ],
+   [
+    "Wi-Fi",
+    "Internet from a nearby access point. Can be turned on or off"
+   ],
+   [
+    "Hotspot",
+    "Shares the phone’s cellular data over Wi-Fi"
+   ],
+   [
+    "SIM",
+    "A small card that identifies you to the carrier"
+   ],
+   [
+    "eSIM",
+    "A SIM built into the phone, set up with a code or an app"
+   ],
+   [
+    "3G",
+    "Old, and shut down by many carriers"
+   ],
+   [
+    "4G",
+    "Common and fast enough for video"
+   ],
+   [
+    "5G",
+    "Newest and fastest, with shorter reach on its fastest bands"
+   ],
+   [
+    "GPS",
+    "Location from satellites. Works best outdoors"
+   ],
+   [
+    "Cellular location",
+    "Location from nearby towers. Less exact"
+   ]
+  ],
+  "t": [
+   "Bluetooth pairing in order: turn it on, enable pairing, find the device, enter the PIN, test.",
+   "A device won’t show up in the list? It may still be connected to another phone.",
+   "No data after swapping a SIM? Restart the phone, then check that cellular data is on.",
+   "Calls work but pages don’t load away from Wi-Fi? Check the cellular data switch."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Two people stand in a basement. The map is off by several streets. Why?",
+   "o": [
+    "The SIM has expired",
+    "Airplane mode makes maps wrong",
+    "GPS can’t hear the satellites well, so towers give a rough spot",
+    "The headset isn’t paired"
+   ],
+   "a": 2,
+   "w": "GPS likes open sky. Without it, the phone uses cell towers, which are less exact."
+  },
+  {
+   "q": "You have paired a new speaker with a phone and entered the PIN. What’s the last step?",
+   "o": [
+    "Play something to test it",
+    "Turn on airplane mode",
+    "Replace the SIM",
+    "Turn the speaker’s pairing mode on again"
+   ],
+   "a": 0,
+   "w": "Pairing isn’t finished until you know it works."
+  },
+  {
+   "q": "A user wants mobile internet on a tablet that has no card slot at all. What can the carrier set up?",
+   "o": [
+    "A GPS plan",
+    "A Bluetooth PIN",
+    "3G only",
+    "An eSIM"
+   ],
+   "a": 3,
+   "w": "An eSIM is built in and gets loaded with a code or an app."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the setting to what it does.",
+   "p": [
+    [
+     "Airplane mode",
+     "Turns the radios off together"
+    ],
+    [
+     "Hotspot",
+     "Shares cellular data over Wi-Fi"
+    ],
+    [
+     "GPS",
+     "Finds you with satellites"
+    ],
+    [
+     "SIM",
+     "Tells the network who you are"
+    ]
+   ],
+   "w": "Four settings, four jobs."
+  },
+  {
+   "k": "order",
+   "q": "A speaker should play music from a phone. Start with the phone, and put the steps in order.",
+   "i": [
+    "Turn on Bluetooth on the phone",
+    "Put the speaker in pairing mode",
+    "Pick the speaker in the list",
+    "Enter the PIN, if it asks",
+    "Play a song"
+   ],
+   "w": "Both sides have to be ready before the speaker shows up in the list."
+  }
+ ]
+}

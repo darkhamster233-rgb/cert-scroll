@@ -1,0 +1,529 @@
+{
+ "id": "core1-2.2-wireless-long",
+ "of": "core1-2.2-wireless",
+ "exam": 1,
+ "s": "2.2",
+ "title": "Wi-Fi bands and short-range wireless",
+ "long": true,
+ "scenes": {
+  "hook": {
+   "type": "pov"
+  },
+  "walk": {
+   "type": "pov"
+  },
+  "back": {
+   "type": "choose",
+   "h": "Which band reaches the back?",
+   "a": 0,
+   "items": [
+    {
+     "t": "2.4 gigahertz",
+     "icon": "@tower"
+    },
+    {
+     "t": "5 gigahertz",
+     "icon": "@fast"
+    },
+    {
+     "t": "6 gigahertz",
+     "icon": "@wifinew"
+    }
+   ]
+  },
+  "air": {
+   "type": "pov"
+  },
+  "far": {
+   "type": "race",
+   "h": "How far it reaches",
+   "items": [
+    {
+     "t": "2.4 GHz",
+     "d": "Farthest",
+     "w": 1
+    },
+    {
+     "t": "5 GHz",
+     "d": "Medium",
+     "w": 0.5
+    },
+    {
+     "t": "6 GHz",
+     "d": "Shortest",
+     "w": 0.2
+    }
+   ]
+  },
+  "near": {
+   "type": "pov"
+  },
+  "cart": {
+   "type": "guess",
+   "h": "Count a cart full of books",
+   "a": 1,
+   "w": "Many tags, no touching",
+   "items": [
+    {
+     "t": "NFC",
+     "icon": "@tappay"
+    },
+    {
+     "t": "RFID",
+     "icon": "@keyfob"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "The laptop has plain Wi-Fi 6",
+   "a": 1,
+   "items": [
+    {
+     "t": "It can use 6 gigahertz",
+     "icon": "@wifinew"
+    },
+    {
+     "t": "It can’t. That takes 6E or 7",
+     "icon": "@laptop"
+    },
+    {
+     "t": "It needs Bluetooth",
+     "icon": "@headset"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "2.4 for reach, 5 for speed",
+     "icon": "@routerbox"
+    },
+    {
+     "t": "6 GHz: Wi-Fi 6E or 7",
+     "icon": "@wifinew"
+    },
+    {
+     "t": "NFC taps, RFID reads tags",
+     "icon": "@tappay"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Dot’s library has Wi-Fi, but it dies behind the last shelf. Grab a light, we’re going in.",
+   "shots": [
+    {
+     "bg": "bgstreet",
+     "z": [
+      1.05,
+      1.2
+     ]
+    },
+    {
+     "bg": "bgfiles",
+     "z": [
+      1.2,
+      1.35
+     ],
+     "who": [
+      {
+       "p": "pip-light",
+       "x": 420,
+       "y": 1330,
+       "h": 640,
+       "in": "l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "walk",
+   "x": "We start at the router. On 5 gigahertz, everything is fast.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "routerbox",
+       "x": 540,
+       "y": 1330,
+       "h": 580,
+       "in": "up"
+      }
+     ],
+     "tag": "5 GHz: fast"
+    }
+   ]
+  },
+  {
+   "s": "walk",
+   "x": "Now we walk past ten shelves of books. Every wall and shelf weakens the signal.",
+   "shots": [
+    {
+     "bg": "bgfiles",
+     "z": [
+      1.1,
+      1.4
+     ],
+     "who": [
+      {
+       "p": "wifiscan",
+       "x": 540,
+       "y": 1330,
+       "h": 580,
+       "in": "up"
+      }
+     ],
+     "tag": "Walls weaken it"
+    }
+   ]
+  },
+  {
+   "s": "back",
+   "x": "Back here, 5 gigahertz is gone. Which band still reaches us?",
+   "wait": 2.5
+  },
+  {
+   "s": "back",
+   "x": "2.4! It’s slower, but it reaches farther, and gets through walls better."
+  },
+  {
+   "s": "air",
+   "x": "It’s crowded, though. Neighbors, microwaves and Bluetooth all use 2.4.",
+   "shots": [
+    {
+     "bg": "bgflats",
+     "z": [
+      1.05,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "wificrowd",
+       "x": 540,
+       "y": 1330,
+       "h": 580,
+       "in": "up"
+      }
+     ],
+     "tag": "2.4 GHz: crowded"
+    }
+   ]
+  },
+  {
+   "s": "air",
+   "x": "In the US, pick channel 1, 6 or 11. Those three don’t overlap.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1.2,
+      1.05
+     ],
+     "who": [
+      {
+       "p": "wifiold",
+       "x": 540,
+       "y": 1330,
+       "h": 580,
+       "in": "up"
+      }
+     ],
+     "tag": "Channel 1, 6 or 11"
+    }
+   ]
+  },
+  {
+   "s": "air",
+   "x": "A new laptop near the router can use 6 gigahertz. It’s fast, and not crowded.",
+   "shots": [
+    {
+     "bg": "bglobby",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "wifinew",
+       "x": 540,
+       "y": 1330,
+       "h": 580,
+       "in": "up"
+      }
+     ],
+     "tag": "6 GHz: clean and fast"
+    }
+   ]
+  },
+  {
+   "s": "air",
+   "x": "Still no signal at the back? Put another access point there.",
+   "shots": [
+    {
+     "bg": "bgceiling",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "apbox",
+       "x": 540,
+       "y": 1330,
+       "h": 580,
+       "in": "up"
+      }
+     ],
+     "tag": "Add an access point"
+    }
+   ]
+  },
+  {
+   "s": "far",
+   "x": "So, three bands, one race. 2.4 gigahertz gets the farthest."
+  },
+  {
+   "s": "far",
+   "x": "5 is in the middle, with plenty of channels."
+  },
+  {
+   "s": "far",
+   "x": "And 6 has the shortest reach. Walls are really not its friend."
+  },
+  {
+   "s": "near",
+   "x": "Not everything here is Wi-Fi. This reader’s headset uses Bluetooth, for about a room.",
+   "shots": [
+    {
+     "bg": "bgfiles",
+     "z": [
+      1.1,
+      1.25
+     ],
+     "who": [
+      {
+       "p": "headset",
+       "x": 540,
+       "y": 1330,
+       "h": 580,
+       "in": "up"
+      }
+     ],
+     "tag": "Bluetooth: about 10 m"
+    }
+   ]
+  },
+  {
+   "s": "near",
+   "x": "Someone pays a late fee with a phone. Nearly touching? That’s NFC.",
+   "shots": [
+    {
+     "bg": "bglobby",
+     "z": [
+      1.05,
+      1.2
+     ],
+     "who": [
+      {
+       "p": "tappay",
+       "x": 540,
+       "y": 1330,
+       "h": 580,
+       "in": "up"
+      }
+     ],
+     "tag": "NFC: 4 cm or less"
+    }
+   ]
+  },
+  {
+   "s": "near",
+   "x": "And each book has a little tag inside. The gate at the door reads it, with RFID.",
+   "shots": [
+    {
+     "bg": "bglobby",
+     "z": [
+      1.2,
+      1.35
+     ],
+     "who": [
+      {
+       "p": "metalgate",
+       "x": 540,
+       "y": 1330,
+       "h": 580,
+       "in": "up"
+      }
+     ],
+     "tag": "RFID: reads tags"
+    }
+   ]
+  },
+  {
+   "s": "near",
+   "x": "Most of those tags have no battery. The reader’s radio waves power them.",
+   "shots": [
+    {
+     "bg": "bgfiles",
+     "z": [
+      1.25,
+      1.1
+     ],
+     "who": [
+      {
+       "p": "keyfob",
+       "x": 540,
+       "y": 1330,
+       "h": 580,
+       "in": "up"
+      }
+     ],
+     "tag": "No battery needed"
+    }
+   ]
+  },
+  {
+   "s": "cart",
+   "x": "Dot wants to count a whole cart of books without touching each one. NFC, or RFID?",
+   "wait": 2.5
+  },
+  {
+   "s": "cart",
+   "x": "RFID. It can read many tags from a distance. NFC is its close-up cousin."
+  },
+  {
+   "s": "trap",
+   "x": "Last stop. This laptop has plain Wi-Fi 6. Can it use the 6 gigahertz band?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "No! The name fools everyone. For 6 gigahertz, you need Wi-Fi 6E or Wi-Fi 7."
+  },
+  {
+   "s": "end",
+   "x": "2.4 for reach, 5 for speed, 6 for the newest gear. And please return your books."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Type",
+   "Reach",
+   "Good to know"
+  ],
+  "r": [
+   [
+    "2.4 GHz",
+    "Longest",
+    "Channels 1, 6 and 11 don’t overlap"
+   ],
+   [
+    "5 GHz",
+    "Medium",
+    "Many channels, weaker through walls"
+   ],
+   [
+    "6 GHz",
+    "Shortest",
+    "Wi-Fi 6E and Wi-Fi 7 only"
+   ],
+   [
+    "Bluetooth",
+    "About 10 m",
+    "Headsets, keyboards, mice"
+   ],
+   [
+    "NFC",
+    "4 cm or less",
+    "Tap to pay, tap to pair"
+   ],
+   [
+    "RFID",
+    "Varies by tag",
+    "Badges, stock tracking"
+   ]
+  ],
+  "t": [
+   "802.11 names: b and g use 2.4 GHz, a and ac use 5 GHz, n and ax use both. Wi-Fi 6E is ax on 6 GHz.",
+   "Slow Wi-Fi near the access point? Look for crowded channels first.",
+   "NFC is a close-up kind of RFID. Most RFID tags have no battery: the reader powers them.",
+   "No band reaches far enough? Add an access point closer to the users."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A store wants a door alarm that notices tagged jackets, even inside a bag. Which technology fits?",
+   "o": [
+    "NFC",
+    "RFID",
+    "Bluetooth",
+    "5 GHz Wi-Fi"
+   ],
+   "a": 1,
+   "w": "RFID reads tags from a distance, without touching. NFC needs to be nearly touching."
+  },
+  {
+   "q": "On 2.4 GHz, a microwave oven keeps disturbing a laptop that sits right next to the router. What’s a good change?",
+   "o": [
+    "Move the laptop to 5 GHz",
+    "Turn on NFC",
+    "Put the router behind a shelf",
+    "Pick channel 3"
+   ],
+   "a": 0,
+   "w": "The laptop is close, so reach doesn’t matter. 5 GHz is faster and away from the microwave."
+  },
+  {
+   "q": "A new tablet with Wi-Fi 6E is three rooms away from the router. On 6 GHz, the signal is weak. Why?",
+   "o": [
+    "6 GHz only works with RFID tags",
+    "Wi-Fi 6E can’t use 6 GHz",
+    "6 GHz has the shortest reach of the three bands",
+    "The tablet needs a battery-free tag"
+   ],
+   "a": 2,
+   "w": "The tablet can use the band, but 6 GHz is weakened quickly by walls and distance."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Who uses what in the library?",
+   "p": [
+    [
+     "A headset across the room",
+     "Bluetooth"
+    ],
+    [
+     "A phone that pays a late fee",
+     "NFC"
+    ],
+    [
+     "A gate that checks book tags",
+     "RFID"
+    ],
+    [
+     "A laptop behind the last shelf",
+     "2.4 GHz Wi-Fi"
+    ]
+   ],
+   "w": "Room, touch, tag and reach."
+  },
+  {
+   "k": "swipe",
+   "q": "Most RFID tags need a new battery every year.",
+   "a": false,
+   "w": "Most have no battery at all. The reader’s radio waves power them."
+  }
+ ]
+}
