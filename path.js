@@ -11,24 +11,30 @@ const plural=(n,w)=>n+' '+w+(n===1?'':'s');
 const NL=s=>Math.max(2,Math.min(5,Math.ceil(s.cards.length/6)));
 const hash=s=>{let n=5381;for(const c of s)n=(n*33^c.charCodeAt(0))>>>0;return n.toString(36)};
 function tag(q,c,n){q.c=c;q.n=n;q.id=c+'|'+n+'|'+hash(q.k+(q.p||'')+(q.steps?q.steps[0]:'')+(q.pairs?q.pairs[0]:''));return q}
+// two words too close to tell apart are never offered side by side
+const near2=(a,b)=>(a[3]||[]).includes(b[0])||(b[3]||[]).includes(a[0]);
 function defQ(c,s,d,rev){
-  let pool=s.cards.filter(x=>x!==d);
+  let pool=s.cards.filter(x=>x!==d&&!near2(x,d));
   if(pool.length<5)pool=pool.concat(shuf(DATA(c).filter(x=>x!==s&&x.n[0]===s.n[0]).flatMap(x=>x.cards)).slice(0,8));
   const o=shuf(pool.filter(x=>x[0]!==d[0]&&x[2]!==d[2])).slice(0,3);
   return tag(rev?{k:'mc',p:'What is '+d[0]+(d[1]?' ('+d[1]+')':'')+'?',o:[d,...o].map(x=>x[2]),w:''}
     :{k:'mc',p:d[2],h:'Which term fits?',o:[d,...o].map(x=>x[0]),w:d[1]?d[0]+' stands for '+d[1]+'.':''},c,s.n)}
-const typeQ=(c,s,d)=>{const m=d[0].replace(/\s*\(.*\)/,'');return tag({k:'fill',h:'Type the term',p:d[2]+' ____',a:[[m,d[1],...m.split(' / ')].filter(Boolean)],w:d[1]?d[0]+' stands for '+d[1]+'.':''},c,s.n)};
-const matchQ=(c,s,ds)=>tag({k:'match',p:'Match each term to its meaning',pairs:ds.map(d=>[d[0],d[2]])},c,s.n);
+const typeQ=(c,s,d)=>{const m=d[0].replace(/\s*\(.*\)/,'');return tag({k:'fill',h:'Drag the right term',p:d[2]+' ____',a:[[m,d[1],...m.split(' / ')].filter(Boolean)],x:s.cards.filter(x=>near2(x,d)).map(x=>x[0]),w:d[1]?d[0]+' stands for '+d[1]+'.':''},c,s.n)};
+const matchQ=(c,s,ds)=>tag({k:'match',p:'Match each term to its meaning',pairs:ds.filter((d,i)=>!ds.slice(0,i).some(e=>near2(d,e))).map(d=>[d[0],d[2]])},c,s.n);
 const written=(c,s)=>s.q.map(q=>tag({...q},c,s.n));
+// a question is only asked once the round that teaches it has come: q.at names the words, ideas (i0, i1) or cartoon (story) it needs
+function deal(c,s){const n=NL(s),per=Math.ceil(s.cards.length/n),R=[],Q=written(c,s).map(q=>({q,r:Math.min(n-1,Math.max(0,...(q.at||[]).map(a=>a==='story'?0:/^i\d$/.test(a)?a.slice(1)%n:Math.floor(s.cards.findIndex(d=>d[0]===a)/per))))}));
+  for(let i=0;i<n;i++){const can=Q.filter(x=>x.r<=i&&!x.in).sort((a,b)=>b.r-a.r),t=Math.min(i===n-1?8:6,Math.max(Math.ceil(Q.filter(x=>!x.in).length/(n-i)),can.length-6));R.push(can.slice(0,t).map(x=>{x.in=1;return x.q}))}
+  return R}
 function round(c,s,i){
   const n=NL(s),per=Math.ceil(s.cards.length/n),cut=s.cards.slice(i*per,(i+1)*per),cs=cut.length?cut:shuf(s.cards).slice(0,4),
-    w=written(c,s).filter((q,j)=>j%n===i).slice(0,6),out=[{k:'words',cards:cs}];
+    w=deal(c,s)[i]||[],out=[{k:'words',cards:cs}];
   if(cs.length>2)out.push(matchQ(c,s,cs.slice(0,5)));
   const qs=[...cs.slice(0,3).map(d=>defQ(c,s,d)),...w],ty=cs.filter(d=>d[0].length<14&&!/[ (]/.test(d[0]));
   if(ty.length)qs.push(typeQ(c,s,ty[Math.random()*ty.length|0]));
   for(const x of cs)if(out.length+qs.length<7)qs.push(defQ(c,s,x,1));
-  // a small last round also looks back at the section's other words
-  for(const x of shuf(s.cards.filter(x=>!cs.includes(x))))if(out.length+qs.length<7)qs.push(defQ(c,s,x));
+  // a small round also looks back at words from earlier rounds, never at words still to come
+  for(const x of shuf(s.cards.slice(0,i*per).filter(x=>!cs.includes(x))))if(out.length+qs.length<7)qs.push(defQ(c,s,x));
   return[...out,...qs]}
 function mixed(c,s,n){
   const w=shuf(written(c,s)),d=shuf(s.cards).map((x,i)=>defQ(c,s,x,i%3===2)),a=[];
@@ -223,15 +229,14 @@ window.makePath=h=>{
     clip(q,b){b.innerHTML=`<p class="rm-kick"><b class="rm-tag">Big idea</b><span>${esc(q.t)}</span></p><div class="rm-hold"></div>`;tv(q.id,b.lastChild,()=>{const g=$('[data-a=go]');if(g){g.textContent='Continue';g.classList.add('rm-pop')}})},
     words(q,b){b.innerHTML=kick(q,'New words')+ask('Read these once. You’ll use them next.')+`<dl class="rm-words">${q.cards.map(c=>`<div><dt>${esc(c[0])}${c[1]?` <small>${esc(c[1])}</small>`:''}</dt><dd>${esc(c[2])}</dd></div>`).join('')}</dl>`},
     mc(q,b){q.sh=q.fix?[...q.o].sort():shuf(q.o);b.innerHTML=kick(q,q.h||'Pick one')+ask(q.p)+`<div class="rm-ops ${q.sh.every(o=>o.length<13)?'rm-two':''}">${q.sh.map((o,i)=>`<button class="rm-op" data-pick="${i}"><kbd>${i+1}</kbd><span>${esc(o)}</span></button>`).join('')}</div>`},
-    fill(q,b){const p=esc(q.p).split('____'),m=q.a.length>1;b.innerHTML=kick(q,q.h||'Fill in the blank')+ask(q.p,q.h?p[0]:p.map((t,i)=>i?`<span class="rm-bl">${m?i:''}<span class="rm-sr">blank</span></span>`+t:t).join(''))+`<div class="rm-ins">${q.a.map((_,i)=>`<input class="rm-in" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-label="Answer${m?' '+(i+1):''}" placeholder="${m?'Blank '+(i+1):'Type your answer'}">`).join('')}</div>`;
-      b.oninput=()=>{const v=$$('.rm-in').map(x=>x.value.trim());ready(v.every(Boolean)?v:null)}},
+    fill(q,b){b.innerHTML=kick(q,q.h||'Drag the missing words')+ask(q.p);const s=find(q.c,q.n),parts=q.p.split('____'),pool=[...(q.h?[]:s.q.filter(x=>x.k==='fill').flatMap(x=>x.a.map(a=>a[0]))),...s.cards.filter(d=>!(q.x||[]).includes(d[0])).map(d=>d[0].replace(/\s*\(.*\)/,''))];G.drop=window.Drop.make({q:$('.rm-q'),host:b,parts,ans:q.a,words:window.Drop.bank(q.a,q.d,pool),tap:h.sfx.tap,change:ready})},
     order(q,b){q.pool=shuf(q.steps.map((_,i)=>i));if(q.pool.every((x,i)=>x===i))q.pool.reverse();G.seq=[];b.innerHTML=kick(q,'Put the steps in order')+ask(q.p)+'<ol class="rm-slots"></ol><div class="rm-pool"></div>';drawOrder(q)},
     match(q,b){const L=shuf(q.pairs.map((_,i)=>i)),R=shuf(q.pairs.map((_,i)=>i));G.m={sel:null,done:0,bad:0};b.innerHTML=kick(q,'Tap one on each side')+ask(q.p)+`<div class="rm-pairs">${L.map((l,i)=>`<button data-s="0" data-i="${l}" aria-pressed="false">${esc(q.pairs[l][0])}</button><button data-s="1" data-i="${R[i]}" aria-pressed="false">${esc(q.pairs[R[i]][1])}</button>`).join('')}</div>`}};
   const ready=v=>{G.ans=v;$('[data-a=go]').disabled=v==null};
   function drawOrder(q){
     $('.rm-slots').innerHTML=q.steps.map((_,i)=>G.seq[i]!=null?`<li><button data-un="${i}" aria-label="${i+1}. ${esc(q.steps[G.seq[i]])}. Tap to take it out"><i>${i+1}</i><span>${esc(q.steps[G.seq[i]])}</span></button></li>`:`<li class="rm-gap"><i>${i+1}</i></li>`).join('');
     $('.rm-pool').innerHTML=q.pool.filter(i=>!G.seq.includes(i)).map(i=>`<button data-step="${i}">${esc(q.steps[i])}</button>`).join('');ready(G.seq.length===q.steps.length?G.seq:null)}
-  function judge(q){if(q.k==='mc')return G.ans===q.o[0];if(q.k==='fill')return q.a.every((a,i)=>hit(G.ans[i],a));if(q.k==='order')return G.seq.every((x,i)=>q.steps[x]===q.steps[i]);return G.m.bad<2}
+  function judge(q){if(q.k==='mc')return G.ans===q.o[0];if(q.k==='fill')return window.Drop.judge(q.p.split('____'),q.a,G.ans).every(Boolean);if(q.k==='order')return G.seq.every((x,i)=>q.steps[x]===q.steps[i]);return G.m.bad<2}
   function check(){
     const q=G.qs[G.i],ok=judge(q),redo=q.again,M=MISS();G.checked=true;
     if(ok){G.row++;G.xp+=10;h.addXp(10);if(redo)G.fixed++;else G.right++;if(redo||G.mode==='weak')delete M[q.id];h.sfx.good(G.row)}
@@ -240,8 +245,8 @@ window.makePath=h=>{
     if(q.k==='mc')$$('.rm-op').forEach(b=>{const t=q.sh[b.dataset.pick];b.disabled=true;b.classList.add(t===q.o[0]?'rm-ok':t===G.ans?'rm-no':'rm-gone')});
     // a wrong order is replaced by the right one, with your own pick under each wrong row
     if(q.k==='order')$$('.rm-slots li').forEach((l,i)=>{const mine=q.steps[G.seq[i]],y=mine===q.steps[i];l.className=y?'rm-ok':'rm-no';l.innerHTML=`<i>${i+1}</i><span>${esc(q.steps[i])}${y?'':`<small>You had: ${esc(mine)}</small>`}</span>`});
-    if(q.k==='fill')$$('.rm-in').forEach((x,i)=>{x.disabled=true;x.classList.add(hit(x.value,q.a[i])?'rm-ok':'rm-no')});
-    const over=G.mode==='quiz'&&G.lives<1,a=ok?'':q.k==='order'?'<p>The list now shows the right order.</p>':q.k==='fill'?`<p>Answer: ${esc(answer(q))}</p>`:q.k==='match'?'<p>You found them all, with a few wrong tries.</p>':q.w?'':`<p>Answer: ${esc(answer(q))}</p>`,
+    if(q.k==='fill')G.drop.show(G.ans);
+    const over=G.mode==='quiz'&&G.lives<1,a=ok?'':q.k==='order'?'<p>The list now shows the right order.</p>':q.k==='fill'?'<p>The right words are in the sentence now.</p>':q.k==='match'?'<p>You found them all, with a few wrong tries.</p>':q.w?'':`<p>Answer: ${esc(answer(q))}</p>`,
       back=!ok&&!redo&&G.mode!=='quiz'?'<p class="rm-nx">This one comes back at the end.</p>':'';
     $('.rm-fb').innerHTML=`<div class="rm-why"><i class="${ok?'rm-ok':'rm-no'}">${ok?ICON.check:ICON.x}</i><div><b>${ok?['Correct','Nice work','That’s it'][Math.random()*3|0]:'Not quite'}</b>${a}${q.w?`<p>${esc(q.w)}</p>`:''}${back}</div></div>`;
     const g=$('[data-a=go]');g.hidden=false;g.disabled=false;g.textContent=over?'See the result':'Continue';g.focus({preventScroll:true});
@@ -277,7 +282,7 @@ window.makePath=h=>{
     if(e.key===' '&&clip&&clip.rmToggle&&t.tagName!=='BUTTON'){e.preventDefault();return clip.rmToggle()}
     if(e.key==='Enter'&&t.tagName!=='BUTTON'){e.preventDefault();e.stopPropagation();const g=$('[data-a=go],[data-a=main],[data-a=next]');if(!e.repeat&&g&&!g.disabled&&!g.hidden)g.click();return}
     if(e.key==='Enter'&&e.repeat)return e.preventDefault();
-    if(/^[1-9]$/.test(e.key)&&!typing){e.stopPropagation();if(G&&!G.checked){const b=$$('.rm-op,.rm-pool button')[e.key-1];b&&b.click()}}}
+    if(/^[1-9]$/.test(e.key)&&!typing){e.stopPropagation();if(G&&!G.checked){const b=$$('.rm-op,.rm-pool button,.dpool .dchip')[e.key-1];b&&b.click()}}}
   document.addEventListener('keydown',keys,true);
   document.addEventListener('visibilitychange',()=>{if(document.hidden&&clip)try{clip.pause()}catch(e){}});
   addEventListener('pagehide',()=>{if(clip)try{clip.pause()}catch(e){}});

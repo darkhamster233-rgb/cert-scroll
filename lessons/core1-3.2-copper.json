@@ -423,5 +423,40 @@
    "a": 1,
    "w": "Shielding blocks the electrical noise from motors."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the cable or plug to where it belongs.",
+   "p": [
+    [
+     "Shielded cable",
+     "Past a big motor"
+    ],
+    [
+     "Plenum cable",
+     "In ceiling air spaces"
+    ],
+    [
+     "Direct burial cable",
+     "Straight in the ground"
+    ],
+    [
+     "RJ11",
+     "In a phone socket"
+    ],
+    [
+     "F-type",
+     "On coaxial cable for TV"
+    ]
+   ],
+   "w": "The jacket has to suit the place, and the plug has to suit the job."
+  },
+  {
+   "k": "swipe",
+   "q": "Max wires one end as T568A and the other as T568B. That’s the right way to wire an office.",
+   "a": false,
+   "w": "Pick one wire order, and use it at both ends. Sorry, Max."
+  }
  ]
 }

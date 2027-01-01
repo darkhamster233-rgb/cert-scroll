@@ -67,6 +67,11 @@ button:disabled{cursor:default;opacity:1}button.gone{opacity:.3}
 .od{display:grid;gap:6px}.od.wide{grid-template-columns:1fr 1fr}.od button{display:flex;gap:10px;align-items:center;min-height:46px}.od i{color:var(--ink)!important;font:800 16px Gabarito,sans-serif;width:27px;height:27px;border-radius:50%;background:var(--k3);display:grid;place-items:center;flex:none;color:var(--ink)}
 .shake{animation:sh .32s}@keyframes sh{25%{transform:translateX(-8px)}50%{transform:translateX(7px)}75%{transform:translateX(-4px)}}
 .bl{display:inline-block;background:var(--surf);border-radius:10px;padding:0 9px;min-width:2.6em;text-align:center;color:transparent}.bl.on{color:var(--fg);background:var(--l);box-shadow:inset 0 0 0 3px var(--fg)}
+/* drag the words */
+.dgap{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:3.2em;min-height:1.5em;margin:3px 2px;padding:2px;border-radius:15px;vertical-align:middle;background:#1b142326;box-shadow:inset 0 0 0 3px #1b142340;transition:background .15s}.dgap.dover{background:var(--surf);box-shadow:inset 0 0 0 4px var(--fg)}.dgap:has(.dchip){background:none;box-shadow:none;padding:0}
+.dpool{display:flex;flex-wrap:wrap;gap:10px;min-height:56px;margin-top:6px}.dchip{touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab;min-height:50px;padding:8px 17px;border-radius:16px;font:700 19px/1.15 Gabarito,sans-serif;background:var(--surf);color:var(--fg);box-shadow:0 5px 0 #1b142326;position:relative;transition:transform .16s}.dgap .dchip{min-height:44px;padding:5px 13px}.dchip.dheld{transition:none;z-index:9;cursor:grabbing;box-shadow:0 12px 22px #1b142345}.dfix{background:var(--ok);color:#fff;border-radius:13px;padding:5px 11px;font-size:19px;line-height:1.15}.dgap .dchip.no{text-decoration:line-through}
+:root[data-look=dark] .dgap{background:#ffffff1f;box-shadow:inset 0 0 0 3px #ffffff40}:root[data-look=dark] .dgap:has(.dchip){background:none;box-shadow:none}
+#feed,#feed .card,#feed .card>*:not(.sw){touch-action:pan-y}html,body,#feed,#feed .card{overscroll-behavior-x:none}
 /* where you stand */
 .now{display:grid;margin-top:10px}.now>div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-top:2px solid var(--line)}.now b{display:block;font:800 19px/1.2 Gabarito,sans-serif}.now button{flex:none}
 /* episodes */
@@ -172,6 +177,7 @@ input::placeholder{color:var(--sub);opacity:1}button.gone{opacity:.72}
 @media(max-width:899px){.lmain .tbox{width:min(100% - 36px,440px,(100vh - 214px)*.5625)}}@media(max-height:500px) and (min-width:640px) and (max-width:899px){.lmain .tbox{width:auto;margin:0 18px;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:18px}.lmain .tbox video,.lmain .tbox .toon{width:calc((100vh - 150px)*.5625)}}
 #fight .in:not(:has(.pic))>.row+*{margin-top:auto}#fight .in:not(:has(.pic))>.ops{margin-bottom:auto}.held{display:grid;gap:8px;justify-items:start;background:var(--k3);color:var(--ink)}.held b{font:800 21px/1.1 Gabarito,sans-serif}.held .dark{background:var(--ink);color:#fff}
 [data-look=dark] :is(#hello,#rig){--c:#2a2140}.duel>b{flex:none;white-space:nowrap}
+.tags .rel{background:var(--ink);color:#fff;border-radius:99px;padding:8px 14px;font-weight:700}
 </style>
 </head>
 <body>
@@ -196,6 +202,7 @@ input::placeholder{color:var(--sub);opacity:1}button.gone{opacity:.72}
 <script src="cards.js"></script>
 <script src="lessons.js"></script>
 <script src="plus.js"></script>
+<script src="story-q.js"></script>
 <script src="plus-cards.js"></script>
 <script src="art.js"></script>
 <script src="toons.js"></script>
@@ -207,6 +214,7 @@ input::placeholder{color:var(--sub);opacity:1}button.gone{opacity:.72}
 <script src="sim/net.js"></script>
 <script src="sim/tickets.js"></script>
 <script src="sim/ports.js"></script>
+<script src="drop.js"></script>
 <script src="path.js"></script>
 <script src="friends.js"></script>
 <script src="game.js"></script>

@@ -231,5 +231,36 @@
    "a": 2,
    "w": "A retina scan reads the vessel pattern at the back of the eye."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the key to its description.",
+   "p": [
+    [
+     "Smart card",
+     "Has a chip that proves who you are"
+    ],
+    [
+     "Key fob",
+     "You hold it near the reader"
+    ],
+    [
+     "Digital key",
+     "Lives in your phone"
+    ],
+    [
+     "Retina scan",
+     "Reads the back of your eye"
+    ]
+   ],
+   "w": "The first three are things you have. Your retina is something you are."
+  },
+  {
+   "k": "swipe",
+   "q": "A copied fingerprint is a bigger problem than a lost badge.",
+   "a": true,
+   "w": "A badge can be turned off and replaced. Nobody hands out new fingers."
+  }
  ]
 }

@@ -207,5 +207,32 @@
    "a": 0,
    "w": "Thermal paper only reacts on its coated side."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Printer spa day! Match each printer to the care it needs.",
+   "p": [
+    [
+     "Inkjet",
+     "Clean the printhead"
+    ],
+    [
+     "Thermal",
+     "Clean the heating element"
+    ],
+    [
+     "Impact",
+     "Replace the ribbon"
+    ]
+   ],
+   "w": "Inkjets spray, thermal printers heat, and impact printers hit a ribbon."
+  },
+  {
+   "k": "swipe",
+   "q": "A store’s receipt printer needs a new ink cartridge now and then.",
+   "a": false,
+   "w": "It’s a thermal printer, so it uses no ink at all. Heat turns the special paper dark."
+  }
  ]
 }

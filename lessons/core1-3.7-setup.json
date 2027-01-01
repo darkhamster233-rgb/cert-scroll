@@ -420,5 +420,43 @@
    "a": 3,
    "w": "PostScript keeps the layout the same on printers that support it."
   }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "A new printer has landed. Put the setup steps in order.",
+   "i": [
+    "Find a flat, dry, airy spot",
+    "Pull off the tape and foam",
+    "Connect it by USB or network",
+    "Install the right driver",
+    "Set up the paper trays",
+    "Print a test page"
+   ],
+   "w": "Place it, unpack it, connect it, then driver and trays. The test page shows if it all worked."
+  },
+  {
+   "k": "match",
+   "q": "Match the printer word to its meaning.",
+   "p": [
+    [
+     "PCL",
+     "Quick, for everyday office pages"
+    ],
+    [
+     "PostScript",
+     "Exact layout, for design work"
+    ],
+    [
+     "Duplex",
+     "Prints on both sides"
+    ],
+    [
+     "Landscape",
+     "The page is wide"
+    ]
+   ],
+   "w": "PCL and PostScript are driver types. Duplex and landscape are settings you choose."
+  }
  ]
 }

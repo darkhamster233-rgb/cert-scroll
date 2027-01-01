@@ -229,5 +229,40 @@
    "a": 3,
    "w": "Cut the power first. Look for the burnt part after that."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the PC’s complaint to what you do about it.",
+   "p": [
+    [
+     "Sluggish",
+     "Open Task Manager"
+    ],
+    [
+     "Apps keep crashing",
+     "Update them, then test memory"
+    ],
+    [
+     "Rattles or buzzes",
+     "Look for a cable touching a fan"
+    ],
+    [
+     "Too hot",
+     "Blow out the dust"
+    ],
+    [
+     "Swollen capacitors",
+     "Replace the board"
+    ]
+   ],
+   "w": "Slow, noisy, hot or swollen: each sign points to its own first check."
+  },
+  {
+   "k": "swipe",
+   "q": "The power supply is dead and unplugged, so it’s safe to open it and fix it yourself.",
+   "a": false,
+   "w": "It can hold a dangerous charge even when unplugged. Swap the whole unit."
+  }
  ]
 }

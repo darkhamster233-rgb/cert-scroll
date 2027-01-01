@@ -220,5 +220,40 @@
    "a": 0,
    "w": "iPhones used Lightning up to the iPhone 14."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the plug to its description.",
+   "p": [
+    [
+     "USB-C",
+     "Fits both ways, can charge a laptop"
+    ],
+    [
+     "Lightning",
+     "Apple’s plug on older iPhones"
+    ],
+    [
+     "USB-A",
+     "The big flat one, seen everywhere"
+    ],
+    [
+     "MicroUSB",
+     "Older phones, fits one way"
+    ],
+    [
+     "MiniUSB",
+     "Older and thicker, for old cameras"
+    ]
+   ],
+   "w": "USB-C and Lightning fit either way up. The other three only go in one way."
+  },
+  {
+   "k": "swipe",
+   "q": "Two USB-C cables look exactly the same, so they must be equally fast.",
+   "a": false,
+   "w": "USB-C is only the shape of the plug. One cable can be much slower than its twin."
+  }
  ]
 }

@@ -117,15 +117,15 @@
    "w": "RAID 6 keeps two sets of parity. RAID 10 can lose two drives as well, but not if both are in the same mirrored pair."
   },
   {
-   "q": "Four 2 TB drives run in RAID 5. How much space can you use?",
+   "q": "Two 4 TB drives run in RAID 1. How much space can you use?",
    "o": [
     "8 TB",
     "6 TB",
     "4 TB",
     "2 TB"
    ],
-   "a": 1,
-   "w": "One drive’s worth goes to parity. Three drives times 2 TB leaves 6 TB."
+   "a": 2,
+   "w": "RAID 1 keeps two full copies, so you can use only half of the total space."
   },
   {
    "q": "A client has RAID 1 and deletes a folder by mistake. What gets it back?",
@@ -137,6 +137,44 @@
    ],
    "a": 2,
    "w": "The mirror copies the delete at once. Only a separate backup still has the folder."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the RAID level to how it works.",
+   "p": [
+    [
+     "RAID 0",
+     "Stripes, with no safety at all"
+    ],
+    [
+     "RAID 1",
+     "Mirrors, with two full copies"
+    ],
+    [
+     "RAID 5",
+     "Parity, survives losing one drive"
+    ],
+    [
+     "RAID 6",
+     "Double parity, survives any two"
+    ],
+    [
+     "RAID 10",
+     "Stripes across mirrored pairs"
+    ]
+   ],
+   "w": "0 is only fast, 1 is a mirror, 5 and 6 use parity, and 10 mixes mirrors with stripes."
+  },
+  {
+   "k": "fill",
+   "q": "RAID 5 needs at least [three] drives. RAID 6 needs at least [four].",
+   "d": [
+    "one",
+    "two"
+   ],
+   "w": "RAID 6 keeps double the parity, so it needs one more drive."
   }
  ]
 }

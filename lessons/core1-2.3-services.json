@@ -247,5 +247,40 @@
    "a": 2,
    "w": "Devices send their logs to the syslog server, so you search one place."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Who stopped the office? Match the service to its job.",
+   "p": [
+    [
+     "DNS",
+     "Finds websites by name"
+    ],
+    [
+     "DHCP",
+     "Gives laptops an address"
+    ],
+    [
+     "AAA",
+     "Checks who you are when you sign in"
+    ],
+    [
+     "Syslog",
+     "Collects logs from every device"
+    ],
+    [
+     "Proxy",
+     "Makes web requests for you"
+    ]
+   ],
+   "w": "DNS finds, DHCP gives, AAA checks, and syslog remembers."
+  },
+  {
+   "k": "swipe",
+   "q": "The SCADA system that runs a factory should share the office network. The more, the merrier!",
+   "a": false,
+   "w": "SCADA is often old and runs critical machines, so keep it off the office network."
+  }
  ]
 }

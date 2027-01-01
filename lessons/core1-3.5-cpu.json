@@ -237,5 +237,32 @@
    "a": 2,
    "w": "Intel VT-x or AMD-V often has to be turned on first."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the processor type to its description.",
+   "p": [
+    [
+     "x86",
+     "The old 32-bit kind"
+    ],
+    [
+     "x64",
+     "64-bit, in most PCs today"
+    ],
+    [
+     "ARM",
+     "Uses little power, in phones"
+    ]
+   ],
+   "w": "Software has to match the type. x64 rules most PCs, and ARM saves power in small devices."
+  },
+  {
+   "k": "swipe",
+   "q": "An AMD chip will fit an Intel socket if you turn it the right way.",
+   "a": false,
+   "w": "They never swap. AMD chips need an AMD socket, and Intel chips need an Intel one."
+  }
  ]
 }

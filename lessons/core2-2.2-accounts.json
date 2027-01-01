@@ -276,5 +276,36 @@
    "a": 3,
    "w": "A Microsoft account syncs settings between devices. A local account stays on one PC."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the Windows account to its profile.",
+   "p": [
+    [
+     "Guest",
+     "Almost no rights, leave it off"
+    ],
+    [
+     "Power user",
+     "Leftover for very old programs"
+    ],
+    [
+     "Administrator",
+     "Can change everything"
+    ],
+    [
+     "Standard user",
+     "Good for daily work"
+    ]
+   ],
+   "w": "Live as a standard user, and visit admin only when you must."
+  },
+  {
+   "k": "swipe",
+   "q": "A Windows PIN works only on the PC where you set it up.",
+   "a": true,
+   "w": "The PIN belongs to that one PC. A Microsoft account is what travels between PCs."
+  }
  ]
 }

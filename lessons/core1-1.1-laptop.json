@@ -214,5 +214,24 @@
    "a": 0,
    "w": "A battery that swells pushes the case apart. Shut it down, unplug it and have it replaced."
   }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "You’re about to fix a laptop. Put the steps in a safe order.",
+   "i": [
+    "Shut it down",
+    "Unplug the charger",
+    "Disconnect the battery",
+    "Swap the part"
+   ],
+   "w": "All power goes first. The battery still feeds the board after the charger is out."
+  },
+  {
+   "k": "swipe",
+   "q": "A laptop battery is all puffed up. Poke a tiny hole to let the air out.",
+   "a": false,
+   "w": "Please don’t! Never press or puncture a swollen battery. Have a trained tech replace it."
+  }
  ]
 }

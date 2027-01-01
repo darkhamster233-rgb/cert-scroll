@@ -213,5 +213,40 @@
    "a": 0,
    "w": "POST uses beeps to report a hardware fault. The motherboard’s manual explains each pattern."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Dot’s PC won’t behave. Match the clue to your move.",
+   "p": [
+    [
+     "No lights, no fans",
+     "Check the outlet and the strip"
+    ],
+    [
+     "Beeps at startup",
+     "Look up the pattern"
+    ],
+    [
+     "Crash screen",
+     "Write down the stop code"
+    ],
+    [
+     "The clock says 2009",
+     "Swap the coin battery"
+    ],
+    [
+     "Fans spin, screen is black",
+     "Check the monitor and its cable"
+    ]
+   ],
+   "w": "No power, beeps, crash screen, wrong clock. Each one is a clue."
+  },
+  {
+   "k": "swipe",
+   "q": "A PC beeps and won’t start. Pushing the RAM back into place can fix it.",
+   "a": true,
+   "w": "Beeps often point to the memory. Unplug the PC first, then take the RAM out and push it back in."
+  }
  ]
 }

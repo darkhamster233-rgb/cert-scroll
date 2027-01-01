@@ -210,5 +210,23 @@
    "a": 2,
    "w": "NFC works at 4 centimeters or less, which is why you have to tap."
   }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "Put the Wi-Fi bands in order, from longest reach to shortest.",
+   "i": [
+    "2.4 GHz",
+    "5 GHz",
+    "6 GHz"
+   ],
+   "w": "2.4 GHz reaches the farthest. 6 GHz is clean and fast, but has the shortest reach."
+  },
+  {
+   "k": "swipe",
+   "q": "Your new laptop has plain Wi-Fi 6, so it can use the 6 GHz band.",
+   "a": false,
+   "w": "A sneaky name! For 6 GHz you need Wi-Fi 6E or Wi-Fi 7."
+  }
  ]
 }

@@ -260,5 +260,40 @@
    "a": 3,
    "w": "Zero Trust checks every request, wherever it comes from."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Work the access desk. Match the tool to its job.",
+   "p": [
+    [
+     "ACL",
+     "Lists who may open a folder"
+    ],
+    [
+     "SSO",
+     "One login opens many apps"
+    ],
+    [
+     "PAM",
+     "Guards the powerful admin accounts"
+    ],
+    [
+     "DLP",
+     "Stops the client list from leaving"
+    ],
+    [
+     "MDM",
+     "Sets rules on work phones"
+    ]
+   ],
+   "w": "Each short name guards one thing: folders, logins, admins, data or phones."
+  },
+  {
+   "k": "swipe",
+   "q": "Max moves to another team. Let him keep his old access, just in case.",
+   "a": false,
+   "w": "Remove it. Old access piles up, and thieves love that."
+  }
  ]
 }

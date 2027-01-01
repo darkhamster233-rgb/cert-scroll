@@ -201,5 +201,39 @@
    "a": 3,
    "w": "A setting below native resolution is stretched to fit, which looks soft."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the monitor spec to what it tells you.",
+   "p": [
+    [
+     "Resolution",
+     "How many pixels it has"
+    ],
+    [
+     "Pixel density",
+     "How tightly the pixels are packed"
+    ],
+    [
+     "Refresh rate",
+     "How often the picture updates"
+    ],
+    [
+     "Color gamut",
+     "The range of colors it can show"
+    ]
+   ],
+   "w": "Density is for sharpness, refresh is for smoothness, and gamut is for color."
+  },
+  {
+   "k": "fill",
+   "q": "Refresh rate is measured in [hertz]. Pixel density is measured in [pixels per inch].",
+   "d": [
+    "watts",
+    "gigabytes"
+   ],
+   "w": "Hertz means times per second. Pixels per inch shows how tightly they’re packed."
+  }
  ]
 }

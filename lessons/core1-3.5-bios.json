@@ -216,15 +216,50 @@
    "w": "Secure Boot checks that startup software is signed and trusted."
   },
   {
-   "q": "A large company wants a separate, dedicated device to store encryption keys for many servers. What fits best?",
+   "q": "An office wants PCs to start without asking for a password, but staff must not change the BIOS settings. What do you set?",
    "o": [
-    "A TPM",
-    "An HSM",
-    "A flash drive",
-    "A BIOS password"
+    "A boot password",
+    "A new boot order",
+    "A BIOS password",
+    "A faster fan speed"
    ],
-   "a": 1,
-   "w": "A TPM belongs to one computer. An HSM is a dedicated device for keys."
+   "a": 2,
+   "w": "The BIOS password locks the settings, while a boot password is asked at every startup."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the BIOS feature to its job.",
+   "p": [
+    [
+     "Boot order",
+     "Picks what starts first"
+    ],
+    [
+     "Secure Boot",
+     "Lets only trusted software load"
+    ],
+    [
+     "TPM",
+     "Keeps encryption keys safe"
+    ],
+    [
+     "BIOS password",
+     "Locks the settings"
+    ],
+    [
+     "Boot password",
+     "Is asked at every startup"
+    ]
+   ],
+   "w": "Watch the two passwords. One guards the settings, and the other guards the startup."
+  },
+  {
+   "k": "swipe",
+   "q": "You can turn off a PC’s USB ports in the BIOS, so nobody can plug in a USB stick.",
+   "a": true,
+   "w": "The BIOS can switch the ports off. Add a BIOS password so nobody turns them back on."
   }
  ]
 }

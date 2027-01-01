@@ -527,7 +527,42 @@
     "Multitenancy"
    ],
    "a": 3,
-   "w": "Many tenants share one system and are kept apart, like flats in a building."
+   "w": "Many tenants share one system and are kept apart, like apartments in a building."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the cloud word to its meaning.",
+   "p": [
+    [
+     "Elasticity",
+     "It grows and shrinks by itself"
+    ],
+    [
+     "Ingress",
+     "Data going into the cloud"
+    ],
+    [
+     "Egress",
+     "Data coming out of the cloud"
+    ],
+    [
+     "Availability",
+     "It stays up when a machine breaks"
+    ],
+    [
+     "Multitenancy",
+     "Shops share it, but are kept apart"
+    ]
+   ],
+   "w": "Data in is often free, and data out often costs. Ask Max, he got the bill."
+  },
+  {
+   "k": "swipe",
+   "q": "Max turns his cloud server off for the weekend, so he pays nothing at all.",
+   "a": false,
+   "w": "Its storage is still there, and still metered. Delete what you don’t need."
   }
  ]
 }

@@ -11,6 +11,8 @@ A study app for CompTIA exams, starting with A+ Core 1 (220-1201) and Core 2 (22
 | `lib/` | The finished videos, one per lesson |
 | `plus.js`, `plus-cards.js` | Terms, big ideas, questions and tickets for all 63 sections of both exams, and how they turn into feed cards |
 | `toon.js`, `toons.js`, `voice/` | The cartoon stories: drawn live in the browser, timed to the voices. No video files |
+| `drop.js` | Dragging words into a sentence, for the feed and the road map |
+| `story-q.js` | Three questions for every cartoon |
 | `path.js`, `path.css` | The road map in Lessons, with practice rounds and section quizzes |
 | `sim/` | The SIM tab: 35 labs, 16 help desk tickets and the port games |
 | `video/` | The shared look, voice and captions. Every video comes from here |
@@ -25,7 +27,7 @@ A study app for CompTIA exams, starting with A+ Core 1 (220-1201) and Core 2 (22
 **Progress:** everything saved or loaded goes through `tidy()` in `game.js`, which drops damaged pieces and keeps the rest. A new kind of saved data needs a line there, or it’s dropped. `tools/tests/break.cjs` tries to break the app.
 **Run it:** `npx http-server .` and open the address it prints.
 
-House format: 30 to 60 seconds, opens with a hook, has one trap, ends with "Remember", three questions. `crew/lessons.mjs` refuses anything else. How we work is in `STUDIO.md`.
+House format: up to a minute, or up to 3:30 with `"long": true` and `"shorts"` for the feed, opens with a hook, has one trap, ends with "Remember", three pick-one questions and two playable ones. `crew/lessons.mjs` refuses anything else. How we work is in `STUDIO.md`.
 
 The voice is Kokoro (Apache 2.0). Not affiliated with CompTIA.
 

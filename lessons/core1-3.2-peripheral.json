@@ -204,15 +204,15 @@
    "w": "A USB 2.0 port limits a fast drive to 480 Mbps."
   },
   {
-   "q": "You add a SATA SSD to a desktop. Which two connections does it need?",
+   "q": "A laptop has two ports shaped like USB-C. How can you spot the one that supports Thunderbolt?",
    "o": [
-    "SATA data and SATA power",
-    "eSATA and Molex",
-    "USB and SATA data",
-    "Only SATA data"
+    "It has a small lightning bolt next to it",
+    "It is blue on the inside",
+    "It has nine pins",
+    "It is wider than the other one"
    ],
    "a": 0,
-   "w": "One cable carries data to the motherboard and one brings power from the power supply."
+   "w": "Thunderbolt 3 and 4 share the USB-C shape, so look for the lightning bolt."
   },
   {
    "q": "Which connector carries only power?",
@@ -224,6 +224,41 @@
    ],
    "a": 3,
    "w": "Molex is a four-pin power plug for older drives and fans."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Name that cable! Match each one to its clue.",
+   "p": [
+    [
+     "USB 3.0",
+     "Often blue on the inside"
+    ],
+    [
+     "Molex",
+     "Four pins, power only"
+    ],
+    [
+     "DB9 serial",
+     "Nine pins, sets up old switches"
+    ],
+    [
+     "eSATA",
+     "For drives outside the case"
+    ],
+    [
+     "Thunderbolt",
+     "Look for the lightning bolt"
+    ]
+   ],
+   "w": "Color, pins and symbols help you name a plug in seconds."
+  },
+  {
+   "k": "swipe",
+   "q": "A Thunderbolt 4 plug has the same shape as a USB-C plug.",
+   "a": true,
+   "w": "Same shape, so look for the small lightning bolt, and use a Thunderbolt cable."
   }
  ]
 }

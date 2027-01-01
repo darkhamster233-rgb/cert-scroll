@@ -381,5 +381,44 @@
    "a": 0,
    "w": "The optical network terminal is where the provider’s fiber ends."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Build the café’s network. Match the box to its job.",
+   "p": [
+    [
+     "Router",
+     "Joins your network to the internet"
+    ],
+    [
+     "Firewall",
+     "Allows or blocks traffic by rules"
+    ],
+    [
+     "Switch",
+     "Connects devices by cable"
+    ],
+    [
+     "Access point",
+     "Gives everyone Wi-Fi"
+    ],
+    [
+     "ONT",
+     "Brings in the fiber line"
+    ]
+   ],
+   "w": "Switch inside, router between networks, access point for Wi-Fi."
+  },
+  {
+   "k": "fill",
+   "q": "There’s no outlet on the ceiling! [PoE] sends power through the network cable.",
+   "d": [
+    "DSL",
+    "A VLAN",
+    "An ONT"
+   ],
+   "w": "PoE stands for Power over Ethernet: one cable for power and data."
+  }
  ]
 }

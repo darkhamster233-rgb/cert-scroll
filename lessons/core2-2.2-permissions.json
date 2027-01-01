@@ -1,0 +1,237 @@
+{
+ "id": "core2-2.2-permissions",
+ "exam": 2,
+ "s": "2.2",
+ "title": "NTFS and share permissions",
+ "scenes": {
+  "hook": {
+   "type": "case",
+   "h": "Who locked Dot out?",
+   "items": [
+    {
+     "t": "Access denied!",
+     "icon": "@dot-confused",
+     "d": "The recipe folder"
+    }
+   ]
+  },
+  "a": {
+   "type": "case",
+   "h": "Two guards",
+   "items": [
+    {
+     "t": "Share permission",
+     "icon": "@smbshare",
+     "d": "Over the network only"
+    },
+    {
+     "t": "NTFS permission",
+     "icon": "@racklock",
+     "d": "Network and at the PC"
+    },
+    {
+     "t": "Both apply",
+     "icon": "@guard",
+     "d": "The stricter one wins"
+    }
+   ]
+  },
+  "b": {
+   "type": "case",
+   "h": "More clues",
+   "items": [
+    {
+     "t": "Inheritance",
+     "icon": "@cloudfiles",
+     "d": "Folders pass rules down"
+    },
+    {
+     "t": "Deny",
+     "icon": "@siren",
+     "d": "Usually beats allow"
+    },
+    {
+     "t": "Attributes",
+     "icon": "@txtnote",
+     "d": "Read-only, hidden"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Share: Full. NTFS: Read. Dot gets?",
+   "a": 1,
+   "hp": [
+    45,
+    90
+   ],
+   "items": [
+    {
+     "t": "Full control",
+     "icon": "@admincrown"
+    },
+    {
+     "t": "Read",
+     "icon": "@txtnote"
+    },
+    {
+     "t": "Nothing",
+     "icon": "@lockpage"
+    }
+   ]
+  },
+  "end": {
+   "type": "endlock",
+   "items": [
+    {
+     "t": "Share: network only",
+     "icon": "@smbshare"
+    },
+    {
+     "t": "NTFS: everywhere",
+     "icon": "@racklock"
+    },
+    {
+     "t": "Both? Stricter wins",
+     "icon": "@guard"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Dot can’t save her recipe in the shared folder. Who locked her out?"
+  },
+  {
+   "s": "a",
+   "x": "Suspect one, the share permission. It only works over the network."
+  },
+  {
+   "s": "a",
+   "x": "Suspect two, NTFS. It guards the files over the network and at the PC itself."
+  },
+  {
+   "s": "a",
+   "x": "Come in over the network, and you face both. The stricter one wins."
+  },
+  {
+   "s": "b",
+   "x": "Where did the rule come from? Folders pass permissions down. That’s inheritance."
+  },
+  {
+   "s": "b",
+   "x": "Check for a deny, too. It usually beats an allow."
+  },
+  {
+   "s": "b",
+   "x": "Check the file’s attributes, too. A read-only file can’t be changed until you clear it."
+  },
+  {
+   "s": "trap",
+   "x": "The share says full control. NTFS says read. What does Dot get?",
+   "wait": 2
+  },
+  {
+   "s": "trap",
+   "x": "Read. NTFS is stricter, so it wins. Give her Modify there, and she can save."
+  },
+  {
+   "s": "end",
+   "x": "Case closed. Two guards, and the stricter one always wins."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Item",
+   "What to know"
+  ],
+  "r": [
+   [
+    "Share permissions",
+    "Full Control, Change, Read. Apply only over the network"
+   ],
+   [
+    "NTFS permissions",
+    "Full Control, Modify, Read and execute, List folder contents, Read, Write. Apply over the network and locally"
+   ],
+   [
+    "Both together",
+    "The most restrictive result applies"
+   ],
+   [
+    "Inheritance",
+    "A folder’s permissions pass to the files and folders inside"
+   ],
+   [
+    "Explicit permission",
+    "Set directly on an item. It beats an inherited one"
+   ],
+   [
+    "Deny",
+    "Beats allow at the same level. An explicit allow beats an inherited deny"
+   ],
+   [
+    "Attributes",
+    "Read-only, hidden, system, archive"
+   ]
+  ],
+  "t": [
+   "Someone who sits at the PC skips the share permissions. Only NTFS counts.",
+   "Give permissions to groups, not to one person at a time.",
+   "A copied file takes the permissions of its new folder. A move within the same volume keeps the ones set on the file itself."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A share gives a user Full Control, and NTFS gives Read. What can the user do over the network?",
+   "o": [
+    "Read only",
+    "Change files",
+    "Everything",
+    "Nothing"
+   ],
+   "a": 0,
+   "w": "When both apply, the most restrictive one wins."
+  },
+  {
+   "q": "A user signs in at the PC that holds a shared folder and opens it from the local drive. Which permissions apply?",
+   "o": [
+    "Share only",
+    "Both",
+    "NTFS only",
+    "Neither"
+   ],
+   "a": 2,
+   "w": "Share permissions count only when you connect over the network."
+  },
+  {
+   "q": "A new file gets the same permissions as its folder. What is this called?",
+   "o": [
+    "Encryption",
+    "Inheritance",
+    "Indexing",
+    "Redirection"
+   ],
+   "a": 1,
+   "w": "Permissions flow down from a folder to what’s inside it."
+  }
+ ],
+ "play": [
+  {
+   "k": "fill",
+   "q": "[Share] permissions work only over the network. [NTFS] permissions also guard the files at the PC itself.",
+   "d": [
+    "Printer",
+    "Bluetooth"
+   ],
+   "w": "Come in over the network and you face both guards. The stricter one wins."
+  },
+  {
+   "k": "swipe",
+   "q": "One rule allows Dot in and another denies her. The deny usually wins.",
+   "a": true,
+   "w": "A deny usually beats an allow, so look for one when someone is locked out."
+  }
+ ]
+}

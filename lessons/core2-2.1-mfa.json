@@ -206,5 +206,23 @@
    "a": 0,
    "w": "Real companies don’t ask for the code. The caller is trying to get past your second lock."
   }
+ ],
+ "play": [
+  {
+   "k": "fill",
+   "q": "MFA mixes different kinds of proof: something you know, something you have, or something you [are].",
+   "d": [
+    "like",
+    "guess",
+    "draw"
+   ],
+   "w": "A face or fingerprint is something you are. A phone or a token is something you have."
+  },
+  {
+   "k": "swipe",
+   "q": "A code by text message is the strongest second lock you can choose.",
+   "a": false,
+   "w": "It’s easy, but it’s the weakest choice. An authenticator app or a hardware token is better."
+  }
  ]
 }

@@ -220,5 +220,24 @@
    "a": 0,
    "w": "NVMe uses PCIe lanes, so it isn’t held back by SATA’s limit."
   }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "It’s a drive race! Put them in order, from fastest to slowest.",
+   "i": [
+    "NVMe SSD",
+    "SAS SSD",
+    "SATA SSD",
+    "Hard drive"
+   ],
+   "w": "NVMe uses PCIe lanes and wins easily. The hard drive has spinning parts and comes last."
+  },
+  {
+   "k": "swipe",
+   "q": "An M.2 drive can fit the slot perfectly, and the PC still can’t see it.",
+   "a": true,
+   "w": "M.2 is only a shape. The slot may take only NVMe or only SATA, so check the manual."
+  }
  ]
 }

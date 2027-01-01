@@ -99,6 +99,7 @@
 2.2-directory | Active Directory basics | joining; login script; OUs; home folders; Group Policy; security groups; folder redirection
 2.3-wifi | Wi-Fi security | WPA2; WPA3; TKIP; AES; RADIUS; TACACS+; Kerberos; multifactor
 2.4-malware | Name that malware | Trojan; rootkit; virus; spyware; ransomware; keylogger; boot sector; cryptominer; stalkerware; fileless; adware; PUP
+2.4-villains | Malware villains: name all twelve | a second, longer look at 2.4-malware: all twelve types by their signs, and the first move against ransomware
 2.4-defenses | Tools that fight malware | recovery console; EDR; MDR; XDR; antivirus; anti-malware; email gateway; software firewall; user training and antiphishing; reinstall
 2.5-social | They hack people, not PCs | phishing; vishing; smishing; QR; spear; whaling; shoulder surfing; tailgating; impersonation; dumpster diving
 2.5-attacks | Attacks on systems | DoS; DDoS; evil twin; zero-day; spoofing; on-path; brute force; dictionary; insider; SQL injection; XSS; BEC; supply chain

@@ -198,5 +198,27 @@
    "a": 2,
    "w": "The order is Discover, Offer, Request, Acknowledge."
   }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "A laptop wants an address. Put the four messages in order.",
+   "i": [
+    "Discover",
+    "Offer",
+    "Request",
+    "Acknowledge"
+   ],
+   "w": "Think of DORA. The laptop asks, the server offers, the laptop accepts, the server confirms."
+  },
+  {
+   "k": "fill",
+   "q": "A [lease] is borrowed for a set time. A [reservation] gives a device the same address every time.",
+   "d": [
+    "password",
+    "firewall"
+   ],
+   "w": "Most devices are fine with a lease. A reservation suits printers, which should stay put."
+  }
  ]
 }

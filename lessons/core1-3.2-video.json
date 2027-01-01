@@ -226,5 +226,43 @@
    "a": 1,
    "w": "USB-C is only the shape. Video has to be supported by the port."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the video cable to its description.",
+   "p": [
+    [
+     "DisplayPort",
+     "Great for fast monitors"
+    ],
+    [
+     "HDMI",
+     "On almost every TV"
+    ],
+    [
+     "USB-C",
+     "Video, data and charging in one"
+    ],
+    [
+     "DVI",
+     "Older, sharp, usually no sound"
+    ],
+    [
+     "VGA",
+     "Old, blue and analog"
+    ]
+   ],
+   "w": "DisplayPort and HDMI carry picture and sound. USB-C depends on the port."
+  },
+  {
+   "k": "fill",
+   "q": "HDMI to DVI is easy, because both are [digital]. VGA needs an active converter, because it’s [analog].",
+   "d": [
+    "wireless",
+    "waterproof"
+   ],
+   "w": "A simple adapter only changes the plug. Digital to analog needs real converting."
+  }
  ]
 }

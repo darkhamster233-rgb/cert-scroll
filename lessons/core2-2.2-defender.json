@@ -286,15 +286,37 @@
    "w": "Make the smallest change that works. The rest stays protected."
   },
   {
-   "q": "Why must antivirus definitions be updated often?",
+   "q": "A trusted tool must accept connections from other PCs on one port. What do you set up in the firewall?",
    "o": [
-    "To speed up the PC",
-    "To free up disk space",
-    "To recognize new malware",
-    "To keep Windows activated"
+    "A rule that opens every port",
+    "An inbound rule for that port",
+    "A second antivirus program",
+    "An exception for all apps"
    ],
-   "a": 2,
-   "w": "Definitions describe known malware. Old ones miss new threats."
+   "a": 1,
+   "w": "An inbound rule opens just that one port, and everything else stays protected."
+  }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "Dot’s Defender is off. Put the repair steps in order, as in the video.",
+   "i": [
+    "Remove the old, expired antivirus",
+    "Turn real-time protection on",
+    "Update the definitions"
+   ],
+   "w": "The old antivirus was in the way. Once it’s gone, Defender can start and get its updates."
+  },
+  {
+   "k": "fill",
+   "q": "A tool needs one port open. In the firewall, you add an [inbound rule] for just that port.",
+   "d": [
+    "antivirus scan",
+    "guest account",
+    "recovery key"
+   ],
+   "w": "It opens only that port. Make small exceptions and never drop the whole wall."
   }
  ]
 }

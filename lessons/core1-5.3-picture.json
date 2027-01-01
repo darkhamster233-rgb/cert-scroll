@@ -222,15 +222,55 @@
    "w": "A picture left on for months can leave a ghost behind. That’s burn-in."
   },
   {
-   "q": "A projector’s picture is wider at the top than at the bottom. What fixes it?",
+   "q": "On a new monitor, circles look like ovals and faces look too wide. What should you fix?",
    "o": [
-    "Keystone correction",
-    "A new bulb",
-    "A new HDMI cable",
-    "More RAM"
+    "The brightness",
+    "The refresh rate",
+    "The backlight",
+    "The aspect ratio"
    ],
-   "a": 0,
-   "w": "Keystone correction squares up a picture when the projector is tilted."
+   "a": 3,
+   "w": "A stretched picture means the aspect ratio doesn’t match the screen’s shape."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the bad picture to its fix.",
+   "p": [
+    [
+     "Fuzzy",
+     "Set the native resolution"
+    ],
+    [
+     "Wrong colors",
+     "Push the cable in, check for bent pins"
+    ],
+    [
+     "Stretched",
+     "Match the aspect ratio"
+    ],
+    [
+     "Too dim",
+     "Turn up the brightness"
+    ],
+    [
+     "Dead pixels",
+     "Get a new screen"
+    ]
+   ],
+   "w": "Most bad pictures need only a cable or a setting. Dead pixels are the ones no setting can fix."
+  },
+  {
+   "k": "order",
+   "q": "The picture is bad. In which order do you check things, cheapest first?",
+   "i": [
+    "The cable",
+    "The settings",
+    "The driver",
+    "The screen itself"
+   ],
+   "w": "Cable, settings, driver, then the screen. Try the cheap fixes before you buy anything."
   }
  ]
 }

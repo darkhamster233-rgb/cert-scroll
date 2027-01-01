@@ -234,5 +234,39 @@
    "a": 0,
    "w": "The feeder’s rollers can bend or tear it. The glass is safe."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "One printer, forty people. Match the tool to its job.",
+   "p": [
+    [
+     "Print server",
+     "Handles the whole office’s jobs"
+    ],
+    [
+     "Secured print",
+     "Waits until you tap your badge"
+    ],
+    [
+     "Audit log",
+     "Shows who printed what, and when"
+    ],
+    [
+     "Scan to SMB",
+     "Sends scans to a shared folder"
+    ]
+   ],
+   "w": "The server shares, the badge keeps pages private, and the log remembers."
+  },
+  {
+   "k": "fill",
+   "q": "To scan a big stack, use the [document feeder]. To scan an old book, use the [flat glass].",
+   "d": [
+    "toner cartridge",
+    "print queue"
+   ],
+   "w": "The feeder is fast, but it can jam or tear old photos and books."
+  }
  ]
 }

@@ -9,13 +9,17 @@ Live: https://darkhamster233-rgb.github.io/cert-scroll/ (every push to `main` go
 
 ## What exists
 - Feed of 500+ Core 1 cards, five bosses, a port drill, a mock exam, friend challenges by link, offline use, install on phone and computer
-- Narrated lessons of 30 to 60 seconds, each with notes and three questions. `npm run check` says how many are done
+- Narrated lessons, each with notes, three pick-one questions and two playable ones. `npm run check` says how many are done
 - One pipeline that makes every video look and sound the same: `make-lesson.sh`
 
 ## What the owner has decided
-- Videos run 30 to 60 seconds, with big pop-up word captions and the spoken word lit up
+- Long videos (over a minute, 3:30 at most) are for Lessons. Short ones (up to a minute) are for the feed. Every long lesson gets at least two shorts cut from it
+- The feed follows what the person has studied, in random order, with something new after every refresh. Videos from further ahead only show up right after one on the same subject
+- Videos have big pop-up word captions and the spoken word lit up
 - Output is consistent. Every lesson comes from the shared template in `video/`
 - Making lessons steadily is approved, with no question per lesson
+- Every question must be answerable from its own video, cartoon or section. No typing and no "fill in the blank": people drag, swipe, match and tap
+- Several videos on one topic are fine when each uses a different format
 - The name is Uptime
 - Codex may be used for interface graphics
 

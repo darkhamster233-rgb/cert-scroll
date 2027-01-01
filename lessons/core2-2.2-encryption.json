@@ -1,0 +1,195 @@
+{
+ "id": "core2-2.2-encryption",
+ "exam": 2,
+ "s": "2.2",
+ "title": "BitLocker and EFS",
+ "scenes": {
+  "hook": {
+   "type": "news"
+  },
+  "a": {
+   "type": "news",
+   "tag": "AT THE SCENE"
+  },
+  "b": {
+   "type": "news",
+   "tag": "ALSO TODAY"
+  },
+  "trap": {
+   "type": "news",
+   "tag": "WARNING"
+  },
+  "end": {
+   "type": "news",
+   "tag": "GOOD NIGHT"
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Breaking news! A crook stole Max’s laptop, and he can’t read a single file.",
+   "v": "bm_george",
+   "head": "Stolen laptop is useless to thief",
+   "icon": "@crook-caught"
+  },
+  {
+   "s": "a",
+   "x": "The whole drive was locked with BitLocker. Without the key, it’s nonsense.",
+   "v": "bm_george",
+   "head": "BitLocker locks the whole drive",
+   "icon": "@bootkey"
+  },
+  {
+   "s": "a",
+   "x": "A chip called the TPM keeps the key, and releases it if startup looks normal.",
+   "v": "bm_george",
+   "head": "The TPM guards the key",
+   "icon": "@tpm"
+  },
+  {
+   "s": "a",
+   "x": "He moved the drive to another PC. It asked for the recovery key!",
+   "v": "bm_george",
+   "head": "New PC? Recovery key, please",
+   "icon": "@hdd25"
+  },
+  {
+   "s": "b",
+   "x": "Max lost a USB stick, too. BitLocker To Go protects removable drives.",
+   "v": "bm_george",
+   "head": "USB sticks: BitLocker To Go",
+   "icon": "@usba"
+  },
+  {
+   "s": "b",
+   "x": "And in accounting, one secret folder is locked with EFS.",
+   "v": "bm_george",
+   "head": "EFS locks files and folders",
+   "icon": "@lockpage"
+  },
+  {
+   "s": "b",
+   "x": "EFS belongs to one Windows account. By default, other users can’t open those files.",
+   "v": "bm_george",
+   "head": "EFS is tied to your account",
+   "icon": "@finger"
+  },
+  {
+   "s": "trap",
+   "x": "But viewers, beware! Lose the recovery key, and you’re locked out as well.",
+   "v": "bm_george",
+   "head": "Lost the key? Lost the files",
+   "icon": "@siren"
+  },
+  {
+   "s": "trap",
+   "x": "Save it somewhere else, like your Microsoft account. Never on that laptop.",
+   "v": "bm_george",
+   "head": "Keep the key somewhere else",
+   "icon": "@cloudfiles"
+  },
+  {
+   "s": "end",
+   "x": "BitLocker for drives, To Go for sticks, EFS for files. Good night!",
+   "v": "bm_george",
+   "head": "Drives, sticks, files",
+   "icon": "@pip-relax"
+  }
+ ],
+ "notes": {
+  "c": [
+   "Tool",
+   "What it locks"
+  ],
+  "r": [
+   [
+    "BitLocker",
+    "A whole drive. Usually works with a TPM"
+   ],
+   [
+    "BitLocker To Go",
+    "Removable drives, such as USB sticks"
+   ],
+   [
+    "EFS",
+    "Encrypting File System: single files and folders on NTFS, tied to a user account"
+   ],
+   [
+    "Recovery key",
+    "A 48-digit number that unlocks a BitLocker drive when the normal way fails"
+   ]
+  ],
+  "t": [
+   "BitLocker and EFS need Windows Pro, Enterprise or Education, not Home. Some Home PCs have a simpler version called device encryption.",
+   "A BIOS update or a new motherboard can make BitLocker ask for the recovery key.",
+   "At work, recovery keys are often stored in Active Directory or Microsoft Entra ID."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Which tool encrypts a whole Windows drive?",
+   "o": [
+    "EFS",
+    "BitLocker",
+    "NTFS",
+    "Defender"
+   ],
+   "a": 1,
+   "w": "BitLocker protects the full drive. EFS protects chosen files and folders."
+  },
+  {
+   "q": "An employee carries client files on a USB stick. Which tool fits?",
+   "o": [
+    "Windows Hello",
+    "EFS",
+    "UAC",
+    "BitLocker To Go"
+   ],
+   "a": 3,
+   "w": "BitLocker To Go is made for removable drives."
+  },
+  {
+   "q": "You turn on BitLocker on your own laptop. Where should you keep the recovery key?",
+   "o": [
+    "In a file on that laptop",
+    "On a note stuck to that laptop",
+    "Nowhere, because it’s never needed",
+    "Somewhere else, like a Microsoft account"
+   ],
+   "a": 3,
+   "w": "If the laptop locks you out, you can only use a key that is stored somewhere else."
+  }
+ ],
+ "ticker": "Thief returns laptop, says it was boring   •   Max finds USB stick in his soup   •   TPM chip declines to comment",
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the tool to what it does.",
+   "p": [
+    [
+     "BitLocker",
+     "Locks a whole drive"
+    ],
+    [
+     "BitLocker To Go",
+     "Locks a USB stick"
+    ],
+    [
+     "EFS",
+     "Locks chosen files and folders"
+    ],
+    [
+     "TPM",
+     "The chip that keeps the key"
+    ]
+   ],
+   "w": "BitLocker for drives, To Go for sticks, EFS for files. The TPM guards the BitLocker key."
+  },
+  {
+   "k": "swipe",
+   "q": "The best place to save your BitLocker recovery key is on the same laptop.",
+   "a": false,
+   "w": "If the laptop locks you out, the key is locked in too. Save it somewhere else."
+  }
+ ]
+}

@@ -226,15 +226,32 @@
    "w": "ECC corrects single-bit errors, which helps keep servers stable."
   },
   {
-   "q": "A PC has two identical sticks but runs in single channel. What is the most likely cause?",
+   "q": "A desktop supports dual channel and needs 16 GB of RAM. Which choice moves the most data at once?",
    "o": [
-    "The sticks are too new",
-    "The power supply is weak",
-    "The drive is full",
-    "The sticks are in the wrong slots"
+    "Two matching 8 GB sticks",
+    "One 16 GB stick",
+    "One 16 GB laptop stick",
+    "Any old sticks that add up to 16 GB"
    ],
-   "a": 3,
-   "w": "Dual channel needs the pair in the slots the manual names, often two and four."
+   "a": 0,
+   "w": "A matching pair can run in dual channel, so more data moves at once."
+  }
+ ],
+ "play": [
+  {
+   "k": "fill",
+   "q": "Laptops usually take [SODIMM] memory. Desktops take full-size [DIMM] memory.",
+   "d": [
+    "M.2",
+    "SATA"
+   ],
+   "w": "A SODIMM is about half as long, so it fits in a small laptop."
+  },
+  {
+   "k": "swipe",
+   "q": "In a desktop, two matching 8 GB sticks can move more data at once than one 16 GB stick.",
+   "a": true,
+   "w": "A matching pair can run in dual channel, so more data moves at once."
   }
  ]
 }

@@ -225,5 +225,26 @@
    "a": 2,
    "w": "Teaching the user how it happened is the final step."
   }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "The exam loves this one. Put the malware removal steps in order.",
+   "i": [
+    "Verify the symptoms",
+    "Quarantine the PC",
+    "Turn off System Restore",
+    "Update the tool, scan and remove",
+    "Turn System Restore back on",
+    "Teach the user"
+   ],
+   "w": "Verify, quarantine, restore off, clean, restore on, teach."
+  },
+  {
+   "k": "swipe",
+   "q": "You scanned and removed, but the PC still isn’t clean. Reimaging it is the surest fix.",
+   "a": true,
+   "w": "Reimaging starts fresh, so nothing infected is left behind."
+  }
  ]
 }

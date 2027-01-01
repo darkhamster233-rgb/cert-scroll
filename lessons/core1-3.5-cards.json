@@ -232,15 +232,49 @@
    "w": "Without fresh paste, heat can’t move well from the CPU to the cooler."
   },
   {
-   "q": "A new graphics card is installed but the screen is blank. The cable is still in the motherboard’s port. What do you do?",
+   "q": "A PC has one network port, but it must connect to two wired networks. What do you add?",
    "o": [
-    "Move the cable to the graphics card",
-    "Add more thermal paste",
-    "Replace the monitor",
-    "Turn off Secure Boot"
+    "A capture card",
+    "A sound card",
+    "A network interface card",
+    "A video card"
    ],
-   "a": 0,
-   "w": "The picture comes from the port on the new card."
+   "a": 2,
+   "w": "A network interface card, or NIC, gives the PC another network port."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "The CPU is hot! Match each cooling part to its job.",
+   "p": [
+    [
+     "Thermal paste",
+     "Fills the tiny gaps"
+    ],
+    [
+     "Heat sink",
+     "Pulls heat into the metal"
+    ],
+    [
+     "Fan",
+     "Blows heat off the metal"
+    ],
+    [
+     "Liquid cooling",
+     "Carries heat to a radiator"
+    ]
+   ],
+   "w": "Paste, sink, fan: the heat is passed along until it leaves. Very hot chips may get liquid."
+  },
+  {
+   "k": "fill",
+   "q": "A [capture card] brings video into the PC. A [video card] sends pictures out.",
+   "d": [
+    "sound card",
+    "network card"
+   ],
+   "w": "To record a game console you need video coming in, so you want a capture card."
   }
  ]
 }

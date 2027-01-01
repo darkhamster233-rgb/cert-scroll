@@ -236,5 +236,40 @@
    "a": 0,
    "w": "PaaS gives a ready platform. You bring the app."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Find each cloud its perfect match.",
+   "p": [
+    [
+     "Private",
+     "Belongs to one company"
+    ],
+    [
+     "Public",
+     "Open to anyone who signs up"
+    ],
+    [
+     "Hybrid",
+     "Links private and public"
+    ],
+    [
+     "Community",
+     "Shared by groups with the same needs"
+    ]
+   ],
+   "w": "Ask who may use it: one company, everyone, a mix of both, or a group with the same needs."
+  },
+  {
+   "k": "order",
+   "q": "Who does the work? Put these in order, from most work for you to least.",
+   "i": [
+    "IaaS",
+    "PaaS",
+    "SaaS"
+   ],
+   "w": "With IaaS you run almost everything. With PaaS you bring the app. With SaaS you just sign in."
+  }
  ]
 }

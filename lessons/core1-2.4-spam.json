@@ -377,5 +377,36 @@
    "a": 3,
    "w": "The receiver checks the signature with a public key in DNS."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the email word to its meaning.",
+   "p": [
+    [
+     "SPF",
+     "Guest list of servers that may send"
+    ],
+    [
+     "DKIM",
+     "Seal that shows nothing changed"
+    ],
+    [
+     "DMARC",
+     "Says what to do when checks fail"
+    ],
+    [
+     "Spoofing",
+     "Putting a fake name on an email"
+    ]
+   ],
+   "w": "SPF is the guest list, DKIM is the seal, and DMARC is the boss. Together they fight spoofing."
+  },
+  {
+   "k": "swipe",
+   "q": "An email can pass SPF, DKIM and DMARC, and still come from a crook.",
+   "a": true,
+   "w": "A crook can buy a name with one letter changed. His own domain passes, so read the address."
+  }
  ]
 }

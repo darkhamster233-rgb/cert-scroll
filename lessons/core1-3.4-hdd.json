@@ -228,5 +228,45 @@
    "a": 0,
    "w": "Desktop hard drives are 3.5-inch. Laptop drives are 2.5-inch."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the storage to its description.",
+   "p": [
+    [
+     "3.5 inch",
+     "Hard drive size for a desktop"
+    ],
+    [
+     "2.5 inch",
+     "Hard drive size for a laptop"
+    ],
+    [
+     "Flash drive",
+     "Plugs into USB, no moving parts"
+    ],
+    [
+     "Optical drive",
+     "Reads DVDs with a laser"
+    ],
+    [
+     "Card reader",
+     "Reads your camera’s card"
+    ]
+   ],
+   "w": "The bigger hard drive is for the bigger computer. Discs and cards each need their own reader."
+  },
+  {
+   "k": "order",
+   "q": "Ready, set, spin! Put these hard drives in order, from slowest to fastest.",
+   "i": [
+    "5,400 RPM",
+    "7,200 RPM",
+    "10,000 RPM",
+    "15,000 RPM"
+   ],
+   "w": "Faster spin, faster drive. Desktops mostly use 7,200, and the top two were made for servers."
+  }
  ]
 }

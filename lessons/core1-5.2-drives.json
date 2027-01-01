@@ -213,5 +213,36 @@
    "a": 0,
    "w": "S.M.A.R.T. watches the drive’s health and reports trouble."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Be the detective. Match each clue to its meaning.",
+   "p": [
+    [
+     "Clicking or grinding",
+     "Moving parts are failing"
+    ],
+    [
+     "S.M.A.R.T. failure",
+     "The drive’s own health check says so"
+    ],
+    [
+     "Low IOPS",
+     "Few jobs done per second"
+    ],
+    [
+     "Boot device not found",
+     "The PC can’t find a drive to start"
+    ]
+   ],
+   "w": "For a missing drive, check the cable and boot order first. For the others, save your files now."
+  },
+  {
+   "k": "swipe",
+   "q": "A drive light that never comes on can be a warning sign.",
+   "a": true,
+   "w": "A light that never rests or never comes on can both mean trouble."
+  }
  ]
 }

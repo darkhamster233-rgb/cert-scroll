@@ -250,5 +250,40 @@
    "a": 0,
    "w": "The printer’s parts work, so look at the PC, the driver or the file."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "The page doctor is in. Match the symptom to the cause.",
+   "p": [
+    [
+     "Same black line on every page",
+     "Dirty or scratched drum"
+    ],
+    [
+     "Random symbols",
+     "Wrong driver"
+    ],
+    [
+     "Pale pages",
+     "Low toner"
+    ],
+    [
+     "Specks everywhere",
+     "Loose toner spilled inside"
+    ],
+    [
+     "Printed sideways",
+     "Orientation setting"
+    ]
+   ],
+   "w": "Lines mean drum, symbols mean driver, and pale means toner."
+  },
+  {
+   "k": "swipe",
+   "q": "A ghost of the same picture shows up lower on the page. Suspect the drum, then the fuser.",
+   "a": true,
+   "w": "The drum may not be wiped clean, so the picture prints twice. The fuser is next in line."
+  }
  ]
 }

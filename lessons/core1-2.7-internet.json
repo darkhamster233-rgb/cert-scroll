@@ -314,5 +314,44 @@
    "a": 0,
    "w": "A wide area network links places that are far apart."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the internet connection to how it travels.",
+   "p": [
+    [
+     "Fiber",
+     "Light through glass"
+    ],
+    [
+     "Cable",
+     "The TV line, shared with neighbors"
+    ],
+    [
+     "DSL",
+     "The phone line"
+    ],
+    [
+     "WISP",
+     "Radio to an antenna on your roof"
+    ],
+    [
+     "Satellite",
+     "Up to space and back"
+    ]
+   ],
+   "w": "The way it travels explains its limits. DSL fades with distance, and the trip to space adds delay."
+  },
+  {
+   "k": "order",
+   "q": "Put these networks in order, from smallest area to largest.",
+   "i": [
+    "LAN",
+    "MAN",
+    "WAN"
+   ],
+   "w": "A LAN covers a home, a MAN covers a city, and a WAN links places far apart."
+  }
  ]
 }

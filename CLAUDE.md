@@ -26,4 +26,8 @@ Set up once with `./setup.sh`. Then:
 5. `./make-lesson.sh <id>`, then `npm run frames -- <id>` and look at `.build/<id>/sheet.png`.
 6. `npm run check` and `npm test -- <id>`. Then the pull request.
 
-Spoken lines are at most 90 characters. Videos run 30 to 60 seconds. Plain English, short sentences, contractions.
+Spoken lines are at most 90 characters. Videos run up to a minute. A long lesson runs up to 3:30 and never plays in the feed: set `"long": true` and list at least two `"shorts"`, which `video/shorts.mjs` cuts from its scenes. See `lessons/core2-2.4-villains.json`. A short's two `play` questions may only ask what that short says. Several videos on one topic are fine if the formats differ.
+
+**Questions:** ask only what that video, cartoon or section teaches. Someone who only watched it must be able to answer. Each lesson has 3 pick-one questions (`quiz`) and 2 playable ones of different kinds (`play`): `swipe` true or false, `match`, `order`, or `fill`, where people drag words into a sentence (right words in `[brackets]`, wrong ones in `d`). Nobody types an answer. Cartoon questions are in `story-q.js`. In `plus.js`, each question's `at` lists what teaches it; `npm run check` fails without it.
+
+ Plain English, short sentences, contractions.

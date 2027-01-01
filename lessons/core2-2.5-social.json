@@ -230,15 +230,50 @@
    "w": "Voice phishing. A real help desk doesn’t need your password."
   },
   {
-   "q": "A coffee shop shows two networks with almost the same name, and one is fake. What is the fake one called?",
+   "q": "You unlock the office door with your badge, and a stranger slips in right behind you. What is this called?",
    "o": [
+    "Shoulder surfing",
+    "Tailgating",
     "Whaling",
-    "Rootkit",
-    "Evil twin",
-    "Spear phishing"
+    "Vishing"
    ],
-   "a": 2,
-   "w": "An evil twin copies a trusted network name to capture traffic."
+   "a": 1,
+   "w": "Tailgating means following someone through a secure door."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the trick to how it’s done.",
+   "p": [
+    [
+     "Vishing",
+     "A fake phone call"
+    ],
+    [
+     "Smishing",
+     "A fake text message"
+    ],
+    [
+     "Whaling",
+     "A fake message aimed at the boss"
+    ],
+    [
+     "Tailgating",
+     "Slipping in behind you at the door"
+    ],
+    [
+     "Shoulder surfing",
+     "Reading your screen"
+    ]
+   ],
+   "w": "V is for voice, SMS makes smishing, and the biggest fish is the boss."
+  },
+  {
+   "k": "swipe",
+   "q": "Your “bank” calls and rushes you. You hang up and call the bank yourself. Smart move!",
+   "a": true,
+   "w": "Pressure is a warning sign. Stop, hang up, and check another way."
   }
  ]
 }

@@ -11,5 +11,7 @@ PY=python3; for p in $B/venv/Scripts/python.exe $B/venv/bin/python; do [ -x $p ]
 node crew/lessons.mjs --draft
 $PY video/voice.py $(for i in "$@"; do echo lessons/$i.json; done) $B $M
 for i in "$@"; do node video/render.mjs $B/$i lib/$i.mp4; echo "made $i"; done
+# shorts for the feed, cut from the long lessons
+for f in $(node video/shorts.mjs "$@"); do $PY video/voice.py $f $B $M; s=$(basename $f .json); node video/render.mjs $B/$s lib/$s.mp4; echo "made $s"; done
 [ -f crew/src_study.html ] && node crew/build.mjs
 node crew/lessons.mjs

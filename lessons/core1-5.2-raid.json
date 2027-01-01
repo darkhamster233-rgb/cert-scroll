@@ -170,5 +170,24 @@
    "a": 1,
    "w": "A reset can turn RAID mode off, so the system no longer sees the array."
   }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "A RAID 5 server is screaming. Put your steps in order.",
+   "i": [
+    "Find the drive with the warning light",
+    "Check the backup",
+    "Swap the failed drive",
+    "Let the array rebuild"
+   ],
+   "w": "Be sure which drive is bad, and be sure your backup is good, before you pull anything."
+  },
+  {
+   "k": "swipe",
+   "q": "A RAID 5 is still rebuilding when a second drive dies. No problem, it can take it.",
+   "a": false,
+   "w": "RAID 5 survives losing one drive. Lose a second during the rebuild, and everything is gone."
+  }
  ]
 }

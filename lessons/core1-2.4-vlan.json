@@ -204,5 +204,22 @@
    "a": 0,
    "w": "Each VLAN is its own network, so traffic between them must be routed."
   }
+ ],
+ "play": [
+  {
+   "k": "fill",
+   "q": "A [VLAN] splits one network into separate ones. A [VPN] is a private tunnel into a network.",
+   "d": [
+    "DNS server",
+    "Hotspot"
+   ],
+   "w": "They look alike, but one divides and the other connects."
+  },
+  {
+   "k": "swipe",
+   "q": "A PC moves to a new VLAN and can’t find the printer. The printer must be broken.",
+   "a": false,
+   "w": "The printer is fine. It’s on another VLAN, with no route to it."
+  }
  ]
 }

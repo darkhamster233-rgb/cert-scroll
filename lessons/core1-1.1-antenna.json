@@ -205,26 +205,60 @@
    "w": "The antennas are usually in the lid, so their wires are easy to loosen during a screen repair."
   },
   {
-   "q": "Which of these is a biometric sign-in?",
+   "q": "Staff should sign in to their laptops by holding a work badge close to them. Which part must the laptop have?",
    "o": [
-    "A PIN",
-    "A badge tap",
-    "A fingerprint",
-    "A password"
+    "A fingerprint reader",
+    "A face camera",
+    "A microphone",
+    "An NFC scanner"
    ],
-   "a": 2,
-   "w": "Biometrics use a part of you. A badge is something you have, and a PIN is something you know."
+   "a": 3,
+   "w": "An NFC scanner reads a badge that is held close to it."
   },
   {
-   "q": "A webcam shows only a black picture. What is the quickest first check?",
+   "q": "Why are a laptop’s Wi-Fi antennas usually placed up in the lid?",
    "o": [
-    "Replace the webcam",
-    "The privacy shutter",
-    "Reinstall Windows",
-    "The antenna wires"
+    "To keep them cool",
+    "To get a better signal",
+    "To power the webcam",
+    "To make the screen brighter"
    ],
    "a": 1,
-   "w": "A closed shutter gives a black picture, and it takes a second to look."
+   "w": "Up high around the screen, the antennas get a better signal."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match each laptop part to what it does.",
+   "p": [
+    [
+     "Fingerprint reader",
+     "Checks your finger"
+    ],
+    [
+     "Special camera",
+     "Checks your face"
+    ],
+    [
+     "NFC scanner",
+     "Reads a badge held close"
+    ],
+    [
+     "Antenna",
+     "Picks up the Wi-Fi signal"
+    ]
+   ],
+   "w": "Finger, face and badge are three ways to prove it’s you. The antenna only cares about Wi-Fi."
+  },
+  {
+   "k": "fill",
+   "q": "The antenna wires run through the [hinge], down to the [wireless card].",
+   "d": [
+    "battery",
+    "webcam"
+   ],
+   "w": "The antennas usually sit in the lid, so their wires must pass the hinge to reach the card."
   }
  ]
 }

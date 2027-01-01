@@ -232,5 +232,40 @@
    "a": 0,
    "w": "Each OLED pixel makes its own light. The others are LCDs, which need a light behind them."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Help a friend shop. Match the screen to its description.",
+   "p": [
+    [
+     "IPS",
+     "Looks good from wide angles"
+    ],
+    [
+     "TN",
+     "Cheap and fast, poor from the side"
+    ],
+    [
+     "VA",
+     "Deep blacks, but fast scenes smear"
+    ],
+    [
+     "OLED",
+     "Every pixel lights itself"
+    ],
+    [
+     "Mini-LED",
+     "LCD with thousands of tiny lights"
+    ]
+   ],
+   "w": "OLED is the only one here with no backlight. The rest are all LCDs."
+  },
+  {
+   "k": "swipe",
+   "q": "A very old laptop is super dim. The screen may be fine, and the inverter may be the problem.",
+   "a": true,
+   "w": "Old LCDs have an inverter that powers the backlight. If it fails, the picture goes very dim."
+  }
  ]
 }

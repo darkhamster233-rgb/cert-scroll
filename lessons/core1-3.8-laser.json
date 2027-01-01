@@ -153,15 +153,15 @@
  },
  "quiz": [
   {
-   "q": "Toner rubs off the page when you touch it. Which part is the likely problem?",
+   "q": "You need to open a laser printer that has just been printing. What do you do first?",
    "o": [
-    "The paper tray",
-    "The network card",
-    "The fuser",
-    "The scanner glass"
+    "Reset the counter",
+    "Calibrate it",
+    "Turn it off, unplug it and let it cool",
+    "Wipe it with hot water"
    ],
    "a": 2,
-   "w": "The fuser melts toner onto the paper. Too little heat, and it stays loose."
+   "w": "The fuser gets hot enough to burn you. Turn the printer off, unplug it and wait."
   },
   {
    "q": "What should you use to clean up spilled toner inside a printer?",
@@ -184,6 +184,37 @@
    ],
    "a": 1,
    "w": "The message is based on a page counter that has to be reset."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Welcome to the printer ER. Match the patient to the treatment.",
+   "p": [
+    [
+     "Faded prints",
+     "Swap the toner cartridge"
+    ],
+    [
+     "Colors don’t line up",
+     "Calibrate it"
+    ],
+    [
+     "Loose toner inside",
+     "Use a toner vacuum"
+    ],
+    [
+     "Maintenance kit just fitted",
+     "Reset the counter"
+    ]
+   ],
+   "w": "Toner, kit, calibrate, clean. Every patient goes home happy."
+  },
+  {
+   "k": "swipe",
+   "q": "Toner on your hands? Wash it off with nice hot water.",
+   "a": false,
+   "w": "Heat makes toner stick. Use cold water."
   }
  ]
 }

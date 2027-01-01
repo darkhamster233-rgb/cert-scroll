@@ -352,5 +352,45 @@
    "a": 0,
    "w": "It’s a metal detector. Guards use walk-through and handheld ones."
   }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "Put the crook’s obstacles in order, from the street to the server.",
+   "i": [
+    "Bollards out front",
+    "Guard who checks visitors",
+    "Vestibule behind the badge door",
+    "Lock on the server rack"
+   ],
+   "w": "Good security has layers. If one fails, the next one is waiting."
+  },
+  {
+   "k": "match",
+   "q": "Match the defense to what it does.",
+   "p": [
+    [
+     "Bollards",
+     "Stop cars"
+    ],
+    [
+     "Magnetometer",
+     "Finds metal"
+    ],
+    [
+     "Motion sensor",
+     "Spots someone moving"
+    ],
+    [
+     "Camera",
+     "Records a face"
+    ],
+    [
+     "Vestibule",
+     "Opens only one door at a time"
+    ]
+   ],
+   "w": "Each one stops or spots something different, so a building needs several."
+  }
  ]
 }

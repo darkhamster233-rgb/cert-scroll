@@ -232,5 +232,32 @@
    "a": 0,
    "w": "The big parts draw their power from the 12 volt lines."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the voltage to what it feeds.",
+   "p": [
+    [
+     "12 volts",
+     "CPU, graphics card and fans"
+    ],
+    [
+     "5 volts",
+     "USB and drives"
+    ],
+    [
+     "3.3 volts",
+     "Small chips and M.2 drives"
+    ]
+   ],
+   "w": "The hungriest parts get the highest voltage."
+  },
+  {
+   "k": "swipe",
+   "q": "You move to a country with 230 volts. Your old PC’s red switch says 115. Just plug it in!",
+   "a": false,
+   "w": "Bang! Check the voltage switch before you plug anything in."
+  }
  ]
 }

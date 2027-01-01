@@ -261,12 +261,31 @@
    "q": "What do containers on the same computer share?",
    "o": [
     "The same files and passwords",
-    "The operating system’s kernel",
+    "The operating system",
     "One screen",
     "One user account"
    ],
    "a": 1,
-   "w": "They share the host’s kernel, so they’re small and start fast."
+   "w": "They all share the host’s operating system (its kernel), so they’re small and start fast."
+  }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "Build a type 2 setup. Put the layers in order, from bottom to top.",
+   "i": [
+    "Hardware",
+    "Windows or macOS",
+    "Hypervisor app",
+    "Virtual machine"
+   ],
+   "w": "With type 2, the hypervisor is just an app on your normal system. Type 1 skips that system."
+  },
+  {
+   "k": "swipe",
+   "q": "With VDI, your desktop runs on a company server, not on the laptop in front of you.",
+   "a": true,
+   "w": "Your screen only shows it. That’s why even a simple thin client is enough."
   }
  ]
 }

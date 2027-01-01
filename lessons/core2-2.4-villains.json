@@ -1,0 +1,669 @@
+{
+ "id": "core2-2.4-villains",
+ "exam": 2,
+ "s": "2.4",
+ "title": "Malware villains: name all twelve",
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "h": "Name the villain",
+   "items": [
+    {
+     "t": "Virus",
+     "icon": "@mal-virus"
+    },
+    {
+     "t": "Trojan",
+     "icon": "@mal-trojan"
+    },
+    {
+     "t": "Rootkit",
+     "icon": "@mal-rootkit"
+    }
+   ]
+  },
+  "a": {
+   "type": "guess",
+   "h": "Files locked. Pay up!",
+   "a": 0,
+   "w": "Locks files, wants money",
+   "items": [
+    {
+     "t": "Ransomware",
+     "icon": "@mal-ransom"
+    },
+    {
+     "t": "Spyware",
+     "icon": "@mal-spy"
+    }
+   ]
+  },
+  "b": {
+   "type": "guess",
+   "h": "The free game",
+   "a": 1,
+   "w": "Pretends to be useful",
+   "items": [
+    {
+     "t": "Virus",
+     "icon": "@mal-virus"
+    },
+    {
+     "t": "Trojan",
+     "icon": "@mal-trojan"
+    }
+   ]
+  },
+  "c": {
+   "type": "swipe",
+   "h": "The spies",
+   "items": [
+    {
+     "t": "Spyware",
+     "icon": "@mal-spy",
+     "d": "Collects what you do, in secret",
+     "tag": "Nosy",
+     "stamp": "BLOCK"
+    },
+    {
+     "t": "Keylogger",
+     "icon": "@mal-keylog",
+     "d": "Records every key you press",
+     "tag": "Good listener",
+     "stamp": "BLOCK"
+    },
+    {
+     "t": "Stalkerware",
+     "icon": "@mal-stalker",
+     "d": "Tracks one person through a phone",
+     "tag": "Clingy",
+     "stamp": "BLOCK"
+    }
+   ]
+  },
+  "d": {
+   "type": "guess",
+   "h": "Hot PC, nothing open",
+   "a": 0,
+   "w": "Uses your PC to make coins",
+   "items": [
+    {
+     "t": "Cryptominer",
+     "icon": "@mal-miner"
+    },
+    {
+     "t": "Adware",
+     "icon": "@mal-adware"
+    }
+   ]
+  },
+  "e": {
+   "type": "case",
+   "h": "The hiders",
+   "items": [
+    {
+     "t": "Rootkit",
+     "icon": "@mal-rootkit",
+     "d": "Deep in the system"
+    },
+    {
+     "t": "Boot sector virus",
+     "icon": "@mal-boot",
+     "d": "Loads before Windows"
+    },
+    {
+     "t": "Fileless",
+     "icon": "@mal-fileless",
+     "d": "Lives in memory"
+    }
+   ]
+  },
+  "f": {
+   "type": "guess",
+   "h": "Pop-ups everywhere",
+   "a": 1,
+   "w": "Shows ads you never wanted",
+   "items": [
+    {
+     "t": "Rootkit",
+     "icon": "@mal-rootkit"
+    },
+    {
+     "t": "Adware",
+     "icon": "@mal-adware"
+    }
+   ]
+  },
+  "h": {
+   "type": "swipe",
+   "h": "The odd one out",
+   "items": [
+    {
+     "t": "PUP",
+     "icon": "@mal-pup",
+     "d": "An unwanted program that tags along",
+     "tag": "Sorry face",
+     "stamp": "UNINSTALL"
+    }
+   ]
+  },
+  "trap": {
+   "type": "choose",
+   "h": "Ransomware! First move?",
+   "a": 1,
+   "items": [
+    {
+     "t": "Pay the crook",
+     "icon": "@mal-ransom"
+    },
+    {
+     "t": "Cut it off the network",
+     "icon": "@offlinepc"
+    },
+    {
+     "t": "Keep working",
+     "icon": "@laptop"
+    }
+   ]
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Trojan tricks"
+    },
+    {
+     "t": "Rootkit hides"
+    },
+    {
+     "t": "Miner runs hot"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Twelve villains want into this office. Name each one before the timer runs out."
+  },
+  {
+   "s": "a",
+   "x": "Every file is locked, and a note wants money. Ransomware, or spyware?",
+   "wait": 2
+  },
+  {
+   "s": "a",
+   "x": "Ransomware! Don’t count on the crook. The way back is a clean backup, kept offline."
+  },
+  {
+   "s": "b",
+   "x": "A free game works fine, but it lets an attacker in. Virus, or Trojan?",
+   "wait": 2
+  },
+  {
+   "s": "b",
+   "x": "Trojan. It pretends to be something you want, like a gift with a monster inside."
+  },
+  {
+   "s": "b",
+   "x": "A virus is different. It hides in a file, and spreads when someone runs it."
+  },
+  {
+   "s": "c",
+   "x": "Now, three spies. Spyware secretly collects what you do."
+  },
+  {
+   "s": "c",
+   "x": "A keylogger records every key you press. Yes, your passwords too."
+  },
+  {
+   "s": "c",
+   "x": "And stalkerware tracks one person, usually through their phone."
+  },
+  {
+   "s": "d",
+   "x": "A PC runs hot and slow with nothing open. Cryptominer, or adware?",
+   "wait": 2
+  },
+  {
+   "s": "d",
+   "x": "Cryptominer. It uses your processor to make digital coins for someone else."
+  },
+  {
+   "s": "e",
+   "x": "Next, the hiders. A rootkit digs in deep, so a normal scan can miss it."
+  },
+  {
+   "s": "e",
+   "x": "A boot sector virus loads before Windows does. It’s awake before your antivirus."
+  },
+  {
+   "s": "e",
+   "x": "Fileless malware lives in memory, so there’s hardly a file to find."
+  },
+  {
+   "s": "f",
+   "x": "Pop-up ads cover the screen, even with the browser closed. Rootkit, or adware?",
+   "wait": 2
+  },
+  {
+   "s": "f",
+   "x": "Adware. It makes money by showing you ads you never asked for."
+  },
+  {
+   "s": "h",
+   "x": "And this sad puppy is a PUP, a potentially unwanted program."
+  },
+  {
+   "s": "h",
+   "x": "It tags along when you install something else. So read each step before you click Next."
+  },
+  {
+   "s": "trap",
+   "x": "Your turn. Ransomware hits one PC. Pay, cut it off the network, or keep working?",
+   "wait": 2.5
+  },
+  {
+   "s": "trap",
+   "x": "Cut it off! Ransomware can spread to other PCs. Paying may get you nothing."
+  },
+  {
+   "s": "end",
+   "x": "Look at what it does, and you’ll know its name. That was all twelve. How many did you get?"
+  }
+ ],
+ "notes": {
+  "c": [
+   "Villain",
+   "How you spot it"
+  ],
+  "r": [
+   [
+    "Virus",
+    "Hides in a file and spreads when someone runs it"
+   ],
+   [
+    "Trojan",
+    "Looks useful, but lets an attacker in"
+   ],
+   [
+    "Ransomware",
+    "Locks your files and asks for money"
+   ],
+   [
+    "Spyware",
+    "Secretly collects what you do"
+   ],
+   [
+    "Keylogger",
+    "Records every key you press"
+   ],
+   [
+    "Stalkerware",
+    "Tracks one person, usually through a phone"
+   ],
+   [
+    "Cryptominer",
+    "PC runs hot and slow with nothing open"
+   ],
+   [
+    "Rootkit",
+    "Hides deep in the system, so scans can miss it"
+   ],
+   [
+    "Boot sector virus",
+    "Loads before the operating system"
+   ],
+   [
+    "Fileless malware",
+    "Lives in memory and leaves few files"
+   ],
+   [
+    "Adware",
+    "Shows ads you never asked for"
+   ],
+   [
+    "PUP",
+    "Unwanted program that tags along with another"
+   ]
+  ],
+  "t": [
+   "PUP stands for potentially unwanted program.",
+   "Ransomware on one PC: take it off the network first. Then wipe the PC, and restore from a clean offline backup."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "A gaming PC roars like a jet, even with nothing open. Task Manager shows the processor at 100%. Which villain fits best?",
+   "o": [
+    "Keylogger",
+    "PUP",
+    "Cryptominer",
+    "Stalkerware"
+   ],
+   "a": 2,
+   "w": "A cryptominer uses your processor to make coins for someone else, so the PC runs hot."
+  },
+  {
+   "q": "Your antivirus starts with Windows, but this malware was already awake. What is it?",
+   "o": [
+    "Boot sector virus",
+    "Adware",
+    "Trojan",
+    "Spyware"
+   ],
+   "a": 0,
+   "w": "A boot sector virus loads before Windows does."
+  },
+  {
+   "q": "You installed a free PDF reader, and a toolbar you didn’t want came with it. What’s the toolbar?",
+   "o": [
+    "Ransomware",
+    "A rootkit",
+    "A keylogger",
+    "A PUP"
+   ],
+   "a": 3,
+   "w": "A potentially unwanted program tags along when you install something else."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Name the villain! Match the clue to the malware.",
+   "p": [
+    [
+     "A note wants money",
+     "Ransomware"
+    ],
+    [
+     "Every key you press is recorded",
+     "Keylogger"
+    ],
+    [
+     "Ads with the browser closed",
+     "Adware"
+    ],
+    [
+     "A scan misses it, deep in the system",
+     "Rootkit"
+    ],
+    [
+     "A gift with a monster inside",
+     "Trojan"
+    ]
+   ],
+   "w": "Look at what it does, and you’ll know its name."
+  },
+  {
+   "k": "fill",
+   "q": "Fileless malware lives in [memory]. A boot sector virus loads before [Windows].",
+   "d": [
+    "the printer",
+    "the cloud"
+   ],
+   "w": "Both are hard to spot: one leaves hardly any files, and the other wakes up first."
+  }
+ ],
+ "long": true,
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "Three kinds of spies",
+   "use": [
+    "c"
+   ],
+   "hook": {
+    "x": "Three spies may be watching your screen. Can you tell them apart?",
+    "scene": {
+     "type": "hook",
+     "h": "Who’s watching?",
+     "items": [
+      {
+       "t": "Spyware",
+       "icon": "@mal-spy"
+      },
+      {
+       "t": "Keylogger",
+       "icon": "@mal-keylog"
+      },
+      {
+       "t": "Stalkerware",
+       "icon": "@mal-stalker"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "What you do, what you type, where you are. Three spies, three jobs.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Spyware: what you do"
+      },
+      {
+       "t": "Keylogger: what you type"
+      },
+      {
+       "t": "Stalkerware: one person"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Match the spy to its job.",
+     "p": [
+      [
+       "Spyware",
+       "Collects what you do"
+      ],
+      [
+       "Keylogger",
+       "Records every key you press"
+      ],
+      [
+       "Stalkerware",
+       "Tracks one person"
+      ]
+     ],
+     "w": "What you do, what you type, and where you are."
+    },
+    {
+     "k": "swipe",
+     "q": "A keylogger can catch your passwords as you type them.",
+     "a": true,
+     "w": "It records every key you press, passwords too."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Malware that hides from your scan",
+   "use": [
+    "e"
+   ],
+   "hook": {
+    "x": "The scan says all clear. The scan can be wrong.",
+    "scene": {
+     "type": "hook",
+     "h": "All clear?",
+     "items": [
+      {
+       "t": "Rootkit",
+       "icon": "@mal-rootkit"
+      },
+      {
+       "t": "Boot virus",
+       "icon": "@mal-boot"
+      },
+      {
+       "t": "Fileless",
+       "icon": "@mal-fileless"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Deep in the system, awake before Windows, or only in memory. Those are the hiders.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Rootkit: deep"
+      },
+      {
+       "t": "Boot sector: first awake"
+      },
+      {
+       "t": "Fileless: in memory"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "match",
+     "q": "Where is it hiding?",
+     "p": [
+      [
+       "Rootkit",
+       "Deep in the system"
+      ],
+      [
+       "Boot sector virus",
+       "Loads before Windows"
+      ],
+      [
+       "Fileless malware",
+       "In memory"
+      ]
+     ],
+     "w": "Three hiders, three hiding places."
+    },
+    {
+     "k": "fill",
+     "q": "A [rootkit] digs in deep, so a normal [scan] can miss it.",
+     "d": [
+      "PUP",
+      "pop-up"
+     ],
+     "w": "That’s why “no threats found” isn’t always the end of it."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Ransomware! What do you do first?",
+   "use": [
+    "a",
+    "trap"
+   ],
+   "hook": {
+    "x": "One wrong move here, and the whole office loses its files.",
+    "scene": {
+     "type": "hook",
+     "h": "Don’t panic",
+     "items": [
+      {
+       "t": "Ransomware",
+       "icon": "@mal-ransom"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Off the network first. Wipe the PC. Then restore from a clean, offline backup.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "1. Off the network"
+      },
+      {
+       "t": "2. Wipe the PC"
+      },
+      {
+       "t": "3. Clean offline backup"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "fill",
+     "q": "First, take the PC off the [network]. Once it’s wiped, restore from a clean, [offline] backup.",
+     "d": [
+      "desk",
+      "infected"
+     ],
+     "w": "Stop the spread first, then bring the files back."
+    },
+    {
+     "k": "swipe",
+     "q": "Paying the crook is a sure way to get your files back.",
+     "a": false,
+     "w": "Paying may get you nothing. A clean backup is the way back."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Hot PC or pop-ups everywhere?",
+   "use": [
+    "d",
+    "f"
+   ],
+   "hook": {
+    "x": "Your PC is acting strange. Name the villain before the timer runs out.",
+    "scene": {
+     "type": "hook",
+     "h": "What’s wrong with it?",
+     "items": [
+      {
+       "t": "Cryptominer",
+       "icon": "@mal-miner"
+      },
+      {
+       "t": "Adware",
+       "icon": "@mal-adware"
+      }
+     ]
+    }
+   },
+   "end": {
+    "x": "Hot and slow means a miner. Endless pop-ups mean adware.",
+    "scene": {
+     "type": "endnotes",
+     "items": [
+      {
+       "t": "Hot and slow: miner"
+      },
+      {
+       "t": "Pop-ups: adware"
+      }
+     ]
+    }
+   },
+   "play": [
+    {
+     "k": "swipe",
+     "q": "A PC that runs hot and slow with nothing open could have a cryptominer.",
+     "a": true,
+     "w": "It uses your processor to make coins for someone else."
+    },
+    {
+     "k": "fill",
+     "q": "Endless pop-ups point to [adware]. Hot and slow with nothing open points to a [cryptominer].",
+     "d": [
+      "rootkit",
+      "keylogger"
+     ],
+     "w": "Adware makes money from ads. A miner uses your processor to make coins."
+    }
+   ]
+  }
+ ]
+}

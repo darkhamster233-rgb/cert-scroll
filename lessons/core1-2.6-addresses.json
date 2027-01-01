@@ -272,5 +272,22 @@
    "a": 0,
    "w": "Users need to find the server in the same place every time, inside the network."
   }
+ ],
+ "play": [
+  {
+   "k": "fill",
+   "q": "The [subnet mask] shows a PC which addresses are local. For all the others, it asks the [gateway].",
+   "d": [
+    "printer",
+    "screen saver"
+   ],
+   "w": "The gateway is your router, the way out of your own network."
+  },
+  {
+   "k": "swipe",
+   "q": "172.32.5.5 looks private, but it’s really a public address.",
+   "a": true,
+   "w": "That private range stops at 172.31, so 172.32 is just outside it."
+  }
  ]
 }

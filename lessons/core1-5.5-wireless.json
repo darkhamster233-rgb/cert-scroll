@@ -339,5 +339,40 @@
    "a": 3,
    "w": "Wired PCs don’t use Wi-Fi. Something they all share must be at fault."
   }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "Everyone in the café drops offline at once. Put the steps in order.",
+   "i": [
+    "Plug in a cable to test",
+    "The cable drops too: restart the modem",
+    "Still down: call the provider"
+   ],
+   "w": "The cable test shows it’s not the Wi-Fi. Then restart the modem before you call anyone."
+  },
+  {
+   "k": "match",
+   "q": "Match the café’s Wi-Fi problem to its fix.",
+   "p": [
+    [
+     "Microwave on 2.4 GHz",
+     "Move everyone to 5 GHz"
+    ],
+    [
+     "Router hidden in a closet",
+     "Put it high up in the open"
+    ],
+    [
+     "No good IP address",
+     "Give the router more addresses"
+    ],
+    [
+     "The password changed",
+     "Forget the network, sign in again"
+    ]
+   ],
+   "w": "Ask what’s jamming it, where it sits, and what the laptop is telling you."
+  }
  ]
 }

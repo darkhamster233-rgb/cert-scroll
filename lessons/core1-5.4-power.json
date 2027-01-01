@@ -205,5 +205,40 @@
    "a": 1,
    "w": "Power plus water causes short circuits. Turn it off, and don’t charge it."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Phone ER! Match the patient to the first aid.",
+   "p": [
+    [
+     "Swollen battery",
+     "Stop using it, recycle it safely"
+    ],
+    [
+     "Fell in the sink",
+     "Turn it off, don’t charge it"
+    ],
+    [
+     "Won’t charge",
+     "Clean the lint out of the port"
+    ],
+    [
+     "Burning hot",
+     "Get it out of the sun"
+    ],
+    [
+     "Dies by lunch",
+     "Fit a new battery"
+    ]
+   ],
+   "w": "Swollen, wet, hot or tired: each patient needs its own first step."
+  },
+  {
+   "k": "swipe",
+   "q": "Your phone took a bath. A bowl of rice is the best cure.",
+   "a": false,
+   "w": "Forget the rice. Turn it off, don’t charge it, and let a repair shop open, dry and clean it."
+  }
  ]
 }

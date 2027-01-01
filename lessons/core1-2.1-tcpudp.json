@@ -396,5 +396,22 @@
    "a": 1,
    "w": "21 carries commands and 20 carries data in active mode."
   }
+ ],
+ "play": [
+  {
+   "k": "fill",
+   "q": "[TCP] gets a signature for every parcel. [UDP] throws the parcel and rides on.",
+   "d": [
+    "SMB",
+    "FTP"
+   ],
+   "w": "TCP checks every delivery and sends lost parts again. UDP just sends, which is great for calls."
+  },
+  {
+   "k": "swipe",
+   "q": "Plain FTP is a safe way to send files, because it hides your password.",
+   "a": false,
+   "w": "Plain FTP isn’t encrypted, so passwords can be read. Use SFTP on port 22."
+  }
  ]
 }

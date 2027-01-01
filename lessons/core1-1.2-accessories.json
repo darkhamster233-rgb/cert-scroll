@@ -263,5 +263,39 @@
    "a": 0,
    "w": "NFC works at about 4 centimeters or less."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Guess the gadget! Match each one to its clue.",
+   "p": [
+    [
+     "Docking station",
+     "Full desktop setup from one plug"
+    ],
+    [
+     "Port replicator",
+     "Mainly copies common ports"
+    ],
+    [
+     "Stylus",
+     "Draws on the screen"
+    ],
+    [
+     "Track point",
+     "Tiny stick between the keys"
+    ]
+   ],
+   "w": "A dock gives you a full desk. A replicator is simpler and mostly adds ports."
+  },
+  {
+   "k": "fill",
+   "q": "Using your phone’s internet on a laptop is [tethering]. Over Wi-Fi, it’s called a [hotspot].",
+   "d": [
+    "docking",
+    "track point"
+   ],
+   "w": "No Wi-Fi around? If your phone has signal, your laptop can borrow it."
+  }
  ]
 }

@@ -263,5 +263,40 @@
    "a": 1,
    "w": "RDP is 3389. Port 389 is LDAP, the directory lookup."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Who needs which door? Match the port to its job.",
+   "p": [
+    [
+     "443",
+     "Secure websites"
+    ],
+    [
+     "25",
+     "Sending mail"
+    ],
+    [
+     "53",
+     "Looking up names (DNS)"
+    ],
+    [
+     "22",
+     "Encrypted command line"
+    ],
+    [
+     "67 and 68",
+     "Handing out addresses (DHCP)"
+    ]
+   ],
+   "w": "Each port is a door for one service: HTTPS, outgoing mail, DNS, SSH and DHCP."
+  },
+  {
+   "k": "swipe",
+   "q": "Someone asks you to open port 23 for Telnet. It’s nicely encrypted, so you say yes.",
+   "a": false,
+   "w": "Denied! Telnet isn’t encrypted, so anyone could read it. Use SSH on port 22."
+  }
  ]
 }

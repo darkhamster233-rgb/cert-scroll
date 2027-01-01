@@ -244,5 +244,36 @@
    "a": 1,
    "w": "Every virtual machine takes a share of the same real hardware."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the use of a virtual machine to the example.",
+   "p": [
+    [
+     "Sandbox",
+     "Open a risky file"
+    ],
+    [
+     "Test lab",
+     "Try an update before everyone gets it"
+    ],
+    [
+     "Old software",
+     "Run a program from an old system"
+    ],
+    [
+     "Cross-platform",
+     "Run Linux on a Windows PC"
+    ]
+   ],
+   "w": "One real PC can play many roles, and your real system is kept apart."
+  },
+  {
+   "k": "swipe",
+   "q": "A virtual machine is only software, so it doesn’t need updates or protection.",
+   "a": false,
+   "w": "It’s a full computer made of software. Protect it just like a real PC."
+  }
  ]
 }

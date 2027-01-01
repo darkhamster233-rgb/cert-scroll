@@ -249,5 +249,40 @@
    "a": 2,
    "w": "It applies the current policies right away instead of waiting for the next refresh."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the command to its job.",
+   "p": [
+    [
+     "ipconfig",
+     "Shows your network address"
+    ],
+    [
+     "ping",
+     "Asks: can I reach it?"
+    ],
+    [
+     "nslookup",
+     "Tests DNS"
+    ],
+    [
+     "chkdsk",
+     "Checks the disk for errors"
+    ],
+    [
+     "sfc",
+     "Repairs Windows system files"
+    ]
+   ],
+   "w": "Start with ipconfig, then ping. Most network problems show up right there."
+  },
+  {
+   "k": "swipe",
+   "q": "In diskpart, the clean command removes every partition without asking if you’re sure.",
+   "a": true,
+   "w": "No second chance! Be very careful with diskpart."
+  }
  ]
 }

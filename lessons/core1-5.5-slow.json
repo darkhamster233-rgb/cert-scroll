@@ -353,5 +353,36 @@
    "a": 0,
    "w": "Jitter is delay that keeps changing. It ruins calls and games."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the network word to its meaning.",
+   "p": [
+    [
+     "Latency",
+     "The delay before packets arrive"
+    ],
+    [
+     "Jitter",
+     "Packets arrive unevenly"
+    ],
+    [
+     "QoS",
+     "Calls go first, games wait"
+    ],
+    [
+     "Port flapping",
+     "A port goes up, down, up, down"
+    ]
+   ],
+   "w": "High latency makes you talk at once. Jitter makes you sound like a robot."
+  },
+  {
+   "k": "swipe",
+   "q": "A super fast speed test doesn’t prove that your calls will sound good.",
+   "a": true,
+   "w": "Speed is how much. Calls need packets on time, every time."
+  }
  ]
 }

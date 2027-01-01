@@ -216,5 +216,32 @@
    "a": 3,
    "w": "Every IPv6 device makes a link-local address for its own network."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "You spot these in an IP address. What do they tell you?",
+   "p": [
+    [
+     "fe80",
+     "IPv6 link-local, perfectly normal"
+    ],
+    [
+     "169.254",
+     "No DHCP server answered"
+    ],
+    [
+     "::",
+     "A run of zeros was left out"
+    ]
+   ],
+   "w": "fe80 is normal, 169.254 points to a DHCP problem, and the double colon just saves space."
+  },
+  {
+   "k": "swipe",
+   "q": "You can use the double colon twice in one IPv6 address to make it extra short.",
+   "a": false,
+   "w": "Only once! With two, nobody could tell how many zeros each one replaces."
+  }
  ]
 }

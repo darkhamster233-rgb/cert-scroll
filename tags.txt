@@ -58,6 +58,7 @@ core1-5.6-quality: Drum, Printer driver, Toner, Fuser, Orientation
 core1-5.6-paper: Paper jam, Pickup roller, Print spooler, Print queue
 core2-1.5-commands: ipconfig, ping, sfc, chkdsk, gpupdate
 core2-2.4-malware: Trojan, Ransomware, Rootkit, Keylogger, Fileless malware
+core2-2.4-villains: Ransomware, Cryptominer, Rootkit, Boot sector virus, PUP
 core2-2.5-social: Phishing, Vishing, Tailgating, Whaling, Evil twin
 core2-2.6-removal: Quarantine, System Restore, Safe mode, Reimage
 core2-2.1-building: Bollard, Vestibule, Magnetometer, Tailgating, Motion sensor
@@ -66,6 +67,9 @@ core2-2.1-logical: Least privilege, Zero Trust, ACL, SSO, DLP
 core2-2.1-mfa: MFA, TOTP, OTP, Authenticator app, Hardware token
 core2-2.2-defender: Defender, Firewall, Real-time protection, Definitions, Port
 core2-2.2-accounts: Standard user, Administrator, UAC, Windows Hello, Microsoft account
+core2-2.2-permissions: NTFS, Share permission, Inheritance, Attributes
+core2-2.2-encryption: BitLocker, BitLocker To Go, EFS, TPM, Recovery key
+core2-2.2-directory: Active Directory, Domain, OU, Group Policy, Security group
 
 SODIMM | The short kind of memory stick, made for laptops and other small computers.
 SSD | Solid-state drive. Storage with no moving parts, so it is much faster than a hard drive.
@@ -350,3 +354,19 @@ Administrator | A Windows account that can change everything on the PC.
 UAC | User Account Control. Windows asks before a program makes system changes.
 Windows Hello | Signing in to Windows with your face, a fingerprint or a PIN.
 Microsoft account | An online account that signs in to Windows and syncs settings between devices.
+NTFS | The Windows file system that guards files with permissions, over the network and at the PC itself.
+Share permission | A rule on a shared folder. It only counts when someone comes in over the network.
+Inheritance | When a file or folder gets its permissions from the folder it sits in.
+Attributes | Small settings on a file, such as read-only or hidden.
+BitLocker | Windows encryption that locks a whole drive.
+BitLocker To Go | BitLocker for removable drives, such as USB sticks.
+EFS | Encrypting File System. Locks single files and folders to one Windows account.
+Recovery key | A 48-digit code that opens a BitLocker drive when the normal way fails. Keep it off that PC.
+Active Directory | Microsoft’s system for managing a company’s users and computers from one place.
+Domain | A group of computers and users that a company manages together.
+OU | Organizational unit. A folder in Active Directory for sorting users and PCs, so settings can be applied.
+Group Policy | Rules that push settings to many Windows PCs or users at once.
+Security group | A list of users that gets access together, so you set permissions once.
+Cryptominer | Malware that uses your computer to make digital coins for someone else. The PC runs hot and slow.
+Boot sector virus | A virus that loads before the operating system, so it’s awake before your antivirus.
+PUP | Potentially unwanted program. Software you didn’t really ask for that came along with something else.

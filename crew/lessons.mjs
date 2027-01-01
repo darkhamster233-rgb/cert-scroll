@@ -19,10 +19,18 @@ for(const d of L){const e=m=>bad.push(d.id+': '+m),v=`lib/${d.id}.mp4`;
  for(const m of JSON.stringify([d.scenes,d.lines]).matchAll(/"icon":"@([^"]+)"/g))if(!fs.existsSync(`video/pics/${m[1]}.webp`))e('no picture '+m[1]);
  for(const l of d.lines)for(const q of l.shots||[])for(const n of[q.bg,...(q.who||[]).map(w=>w.p)])if(!fs.existsSync(`video/pics/${n}.webp`))e('no picture '+n);
  if(!(TAG[d.id]?.length>=3&&TAG[d.id].length<=5))e('needs 3 to 5 tags in tags.txt');
- if(d.quiz.length!==3)e('needs 3 questions');for(const q of d.quiz)if(q.o.length!==4||!(q.a>=0&&q.a<4)||!q.w)e('bad question: '+q.q);
+ if(d.quiz.length!==3)e('needs 3 questions');
+ // a long lesson (over a minute, 3:30 at most) stays in Lessons, so it needs shorts for the feed
+ if(d.long&&!(d.shorts?.length>1))e('a long lesson needs at least 2 shorts for the feed');for(const h of d.shorts||[]){const z=`${d.id}-${h.id}`;if(!/^s\d$/.test(h.id)||!h.title||!h.hook||!h.end||h.hook.x.length>90||h.end.x.length>90)e('short needs id s1 to s9, title, hook and end');for(const s of h.use||[''])if(!d.scenes[s])e(h.id+': no scene '+s);if(need&&!fs.existsSync(`lib/${z}.mp4`))e('no video for short '+h.id)}
+ // 2 playable ones: swipe (true or false), match, order, or fill (drag the words, right ones in [brackets], wrong ones in d)
+ const PLAY=(P,w)=>{P=P||[];if(P.length!==2||P[0].k===P[1].k)e('needs 2 playable questions of different kinds');for(const q of P)if(!q.q||!q.w||!({swipe:()=>typeof q.a==='boolean',match:()=>q.p?.length>2&&new Set(q.p.map(p=>p[1])).size===q.p.length,order:()=>q.i?.length>2,fill:()=>/\[[^\]]+\]/.test(q.q)&&q.d?.length>1}[q.k]?.()))e(w+' bad playable question: '+q.q)};PLAY(d.play,'');for(const h of d.shorts||[])PLAY(h.play,h.id);
+ for(const q of d.quiz)if(q.o.length!==4||!(q.a>=0&&q.a<4)||!q.w)e('bad question: '+q.q);
  for(const r of d.notes.r)if(r.length!==d.notes.c.length)e('notes row does not fit: '+r[0]);
  if(!fs.existsSync(v)){if(need)e('no video');continue}
- out.push({id:d.id,exam:d.exam,s:d.s,title:d.title,mp4:v,tags:TAG[d.id],text:d.lines.map(l=>l.x),notes:d.notes,quiz:d.quiz})}
+ out.push({id:d.id,exam:d.exam,s:d.s,title:d.title,mp4:v,tags:TAG[d.id],text:d.lines.map(l=>l.x),notes:d.notes,quiz:d.quiz,play:d.play,...(d.long?{long:1}:{}),...(d.shorts?{shorts:d.shorts.filter(h=>fs.existsSync(`lib/${d.id}-${h.id}.mp4`)).map(h=>({id:d.id+'-'+h.id,title:h.title,mp4:`lib/${d.id}-${h.id}.mp4`,text:[h.hook.x,...d.lines.filter(l=>h.use.includes(l.s)).map(l=>l.x),h.end.x],play:h.play}))}:{})})}
+// road map questions: at = the words, ideas or cartoon that teach the answer. Cartoons: three questions each
+{const w={};new Function('window',fs.readFileSync('plus.js','utf8')+';'+fs.readFileSync('story-q.js','utf8'))(w);for(const x of[1,2])for(const s of w.PLUS[x]){const e=m=>bad.push('plus.js '+x+'/'+s.n+': '+m),T=new Set(s.cards.map(c=>c[0]));for(const q of s.q){if(!q.at?.length)e('nothing teaches: '+(q.p||''));for(const a of q.at||[])if(a!=='story'&&!T.has(a)&&!(/^i\d$/.test(a)&&s.ideas[a.slice(1)]))e('no word or idea '+a);if(q.k==='fill'&&!(q.d?.length>1))e('needs wrong words (d): '+q.p)}
+ const Q=w.STORYQ[x+'/'+s.n];if(Q?.length!==3)e('the cartoon needs 3 questions in story-q.js')}}
 // variety: the main format of a lesson is the one most of its lines use between the hook and the ending
 const PLAIN=['list','steps','duo','hook','trap','end'],look=d=>{if(d.film)return'film';if(d.look)return d.look;const n={};for(const l of d.lines)if(!['hook','trap','end'].includes(l.s)){let f=d.scenes[l.s].type;if(PLAIN.includes(f))f='plain';n[f]=(n[f]||0)+1}return Object.entries(n).sort((a,b)=>b[1]-a[1])[0][0]};
 const dull=[];for(const c of C){const m=c.l.map(l=>L.find(d=>d.id===l.id)),F=m.map(d=>d&&look(d)),done=F.filter(Boolean),kinds=new Set(done),want=Math.min(5,c.l.length);if(process.argv.includes('--formats'))console.log(`${c.exam}.${c.n} ${kinds.size} formats: ${F.map((f,i)=>f&&c.l[i].id.replace(/^core\d-/,'')+'='+f).filter(Boolean).join(', ')}`);

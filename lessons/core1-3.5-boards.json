@@ -249,5 +249,44 @@
    "a": 1,
    "w": "The button connects to small header pins on the board."
   }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "Put the motherboards in order, from biggest to smallest.",
+   "i": [
+    "ATX",
+    "microATX",
+    "Mini-ITX"
+   ],
+   "w": "ATX has room for up to seven cards, microATX for four, and Mini-ITX for just one."
+  },
+  {
+   "k": "match",
+   "q": "Match the spot on the board to its job.",
+   "p": [
+    [
+     "PCIe slot",
+     "Graphics and network cards"
+    ],
+    [
+     "SATA port",
+     "Drives"
+    ],
+    [
+     "Header",
+     "Power button, front USB and fans"
+    ],
+    [
+     "24 pin plug",
+     "Powers the whole board"
+    ],
+    [
+     "Plug near the CPU",
+     "Powers the processor"
+    ]
+   ],
+   "w": "There are two power plugs. The one near the CPU is easy to forget."
+  }
  ]
 }

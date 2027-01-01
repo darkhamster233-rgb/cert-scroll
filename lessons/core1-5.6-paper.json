@@ -232,5 +232,40 @@
    "a": 1,
    "w": "The fuser is very hot. Switch off and wait before you reach in."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "The printer has tickets! Match each problem to its fix.",
+   "p": [
+    [
+     "Won’t pick up paper",
+     "Clean or replace the roller"
+    ],
+    [
+     "Tray not recognized",
+     "Push it in until it clicks"
+    ],
+    [
+     "Grinding noise",
+     "Look for a scrap or a worn gear"
+    ],
+    [
+     "Won’t punch holes",
+     "Empty the hole bin"
+    ],
+    [
+     "Nobody can connect",
+     "Check the cable, then the IP address"
+    ]
+   ],
+   "w": "The symptom tells you where to look: the roller, the tray, the gears, the bin or the network."
+  },
+  {
+   "k": "swipe",
+   "q": "Got a paper jam? Pull the sheet out slowly, the same way it was moving.",
+   "a": true,
+   "w": "Going slowly along the paper path helps you avoid tearing it. Get every scrap out."
+  }
  ]
 }

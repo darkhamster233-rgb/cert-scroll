@@ -1,0 +1,275 @@
+{
+ "id": "core2-2.2-directory",
+ "exam": 2,
+ "s": "2.2",
+ "title": "Active Directory basics",
+ "scenes": {
+  "hook": {
+   "type": "story"
+  },
+  "a": {
+   "type": "chat",
+   "h": "Max, new admin",
+   "sub": "online"
+  },
+  "b": {
+   "type": "chat",
+   "h": "Max, new admin",
+   "sub": "online"
+  },
+  "trap": {
+   "type": "chat",
+   "h": "Max, new admin",
+   "sub": "online"
+  },
+  "end": {
+   "type": "endnotes",
+   "items": [
+    {
+     "t": "Join the domain first"
+    },
+    {
+     "t": "OU + Group Policy = settings"
+    },
+    {
+     "t": "Security group = access"
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "s": "hook",
+   "x": "Fifty new laptops, one admin, and it’s his first day. Poor Max.",
+   "shots": [
+    {
+     "bg": "bgoffice",
+     "z": [
+      1,
+      1.15
+     ],
+     "who": [
+      {
+       "p": "max-worry",
+       "x": 540,
+       "y": 1330,
+       "h": 760,
+       "in": "pop"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "a",
+   "x": "Do I set up fifty laptops one by one?",
+   "who": "them"
+  },
+  {
+   "s": "a",
+   "x": "No! Join them to the domain. Active Directory manages them all in one place.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Join the domain",
+    "icon": "@tenants"
+   }
+  },
+  {
+   "s": "a",
+   "x": "Then move each PC and user into an OU, a folder for a team.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Organizational unit",
+    "icon": "@cloudfiles"
+   }
+  },
+  {
+   "s": "a",
+   "x": "Link a Group Policy to that OU, and the whole team gets your settings.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Group Policy",
+    "icon": "@refresh"
+   }
+  },
+  {
+   "s": "b",
+   "x": "Sales needs the client folder. Do I add each person?",
+   "who": "them"
+  },
+  {
+   "s": "b",
+   "x": "Use a security group. Give the group access, then add people to it.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Security group",
+    "icon": "@nfcbadge"
+   }
+  },
+  {
+   "s": "b",
+   "x": "A login script can map their drives every time they sign in.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Login script",
+    "icon": "@txtnote"
+   }
+  },
+  {
+   "s": "b",
+   "x": "Give each user a home folder on the server, for their own files.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Home folder",
+    "icon": "@srvdata"
+   }
+  },
+  {
+   "s": "b",
+   "x": "And folder redirection keeps Documents on the server, so it’s easy to back up.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "Folder redirection",
+    "icon": "@smbshare"
+   }
+  },
+  {
+   "s": "trap",
+   "x": "I put Dot in the Sales OU. She still can’t open the folder!",
+   "who": "them"
+  },
+  {
+   "s": "trap",
+   "x": "An OU gives settings, not access. Add her to the security group.",
+   "who": "me",
+   "v": "am_michael",
+   "card": {
+    "t": "OU isn’t a group",
+    "icon": "@siren"
+   }
+  },
+  {
+   "s": "end",
+   "x": "OUs carry settings. Groups carry access. Mix them up, and Dot calls you."
+  }
+ ],
+ "notes": {
+  "c": [
+   "Item",
+   "What it does"
+  ],
+  "r": [
+   [
+    "Domain",
+    "A network of users and PCs managed together. Windows Home can’t join one"
+   ],
+   [
+    "Organizational unit (OU)",
+    "A container for users and computers, often one per team"
+   ],
+   [
+    "Group Policy",
+    "Settings applied to a site, a domain or an OU"
+   ],
+   [
+    "Security group",
+    "Gives its members access to files, printers and other resources"
+   ],
+   [
+    "Login script",
+    "Commands that run at sign-in, such as mapping a drive"
+   ],
+   [
+    "Home folder",
+    "A private network folder for each user"
+   ],
+   [
+    "Folder redirection",
+    "Moves folders such as Documents to a server"
+   ]
+  ],
+  "t": [
+   "gpupdate applies changed policies now, and /force applies all of them again. Some, like folder redirection, need a new sign-in. gpresult shows which ones apply.",
+   "After you add someone to a group, they must sign out and in again.",
+   "To join a domain: Settings, Accounts, Access work or school, Connect. You need a domain login and a restart.",
+   "Set login scripts and home folders on the user’s Profile tab in Active Directory. Folder redirection is set with Group Policy."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "An admin wants the same settings on every PC in one department. What should they use?",
+   "o": [
+    "A home folder",
+    "EFS",
+    "Group Policy linked to an OU",
+    "A guest account"
+   ],
+   "a": 2,
+   "w": "Group Policy applies settings to everything in the OU."
+  },
+  {
+   "q": "What is the best way to give ten people access to a shared folder?",
+   "o": [
+    "Move them to a new OU",
+    "Add them to a security group that has access",
+    "Give each one admin rights",
+    "Send them a login script"
+   ],
+   "a": 1,
+   "w": "Security groups grant access. OUs only organize and receive settings."
+  },
+  {
+   "q": "What does folder redirection do?",
+   "o": [
+    "Stores folders such as Documents on a server",
+    "Encrypts a folder",
+    "Hides system files",
+    "Deletes old files"
+   ],
+   "a": 0,
+   "w": "The files live on the server, so they can be backed up and used from other PCs."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Help Max on day one. Match the tool to its job.",
+   "p": [
+    [
+     "Group Policy",
+     "Gives a whole team its settings"
+    ],
+    [
+     "Security group",
+     "Gives people access to a folder"
+    ],
+    [
+     "Login script",
+     "Maps drives at every sign-in"
+    ],
+    [
+     "Home folder",
+     "Holds one user’s own files"
+    ],
+    [
+     "Folder redirection",
+     "Keeps Documents on the server"
+    ]
+   ],
+   "w": "Settings come from Group Policy. Access comes from security groups."
+  },
+  {
+   "k": "swipe",
+   "q": "Dot can’t open the Sales folder. Moving her into the Sales OU gives her access.",
+   "a": false,
+   "w": "An OU gives settings, not access. Add her to the security group."
+  }
+ ]
+}

@@ -440,5 +440,25 @@
    "a": 0,
    "w": "The PC may be sending sound to the wrong device. Choose the right output."
   }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "Max’s projector is acting up. Put Pip’s checks in order.",
+   "i": [
+    "The input source",
+    "The cable",
+    "The sound output",
+    "Dust and heat",
+    "The bulb"
+   ],
+   "w": "Input, cable, sound, dust, bulb. The quick checks come first, and the new part comes last."
+  },
+  {
+   "k": "swipe",
+   "q": "The projector bulb just burnt out. Quick, grab it and put in a new one!",
+   "a": false,
+   "w": "Ouch! Switch off and let the hot bulb cool before you touch it."
+  }
  ]
 }

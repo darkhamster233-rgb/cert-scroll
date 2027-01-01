@@ -246,5 +246,40 @@
    "a": 3,
    "w": "If a camera is hacked, a separate network helps keep the attacker away from everything else."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Guess the server! Match each one to its job.",
+   "p": [
+    [
+     "Web server",
+     "Sends you the page"
+    ],
+    [
+     "Mail server",
+     "Sends, receives and stores email"
+    ],
+    [
+     "Database server",
+     "Finds a record fast"
+    ],
+    [
+     "NTP server",
+     "Keeps every clock the same"
+    ],
+    [
+     "Spam gateway",
+     "Catches junk email"
+    ]
+   ],
+   "w": "Each one has one main job. A UTM is different, because it packs many security tools into one box."
+  },
+  {
+   "k": "swipe",
+   "q": "A smart bulb is just a bulb, so its default password is fine.",
+   "a": false,
+   "w": "Smart bulbs are computers too. Change the password and keep them on their own network."
+  }
  ]
 }

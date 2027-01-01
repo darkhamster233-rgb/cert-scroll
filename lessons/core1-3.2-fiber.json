@@ -193,5 +193,32 @@
    "a": 2,
    "w": "LC is the small one, and the most common on modern network gear."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the fiber connector to how it behaves.",
+   "p": [
+    [
+     "ST",
+     "Round: stick it in and twist"
+    ],
+    [
+     "SC",
+     "Square: stick it in and it clicks"
+    ],
+    [
+     "LC",
+     "Little, with a small latch"
+    ]
+   ],
+   "w": "ST: stick and twist. SC: stick and click. LC: little connector."
+  },
+  {
+   "k": "swipe",
+   "q": "The end of the fiber looks dark, so it’s safe to peek inside.",
+   "a": false,
+   "w": "Fiber can look dark and still carry light that damages your eyes. Never look into the end."
+  }
  ]
 }

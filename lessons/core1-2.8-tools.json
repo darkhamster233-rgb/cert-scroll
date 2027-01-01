@@ -374,15 +374,15 @@
    "w": "Put a tone on the cable in room 12, then listen for it in the closet."
   },
   {
-   "q": "You are connecting new wall cables to the back of a patch panel. Which tool do you use?",
+   "q": "You cut a network cable to length and stripped off the end of its jacket. Which tool puts the plug on?",
    "o": [
     "Crimper",
-    "Network tap",
-    "Cable tester",
-    "Punchdown tool"
+    "Punchdown tool",
+    "Toner probe",
+    "Loopback plug"
    ],
-   "a": 3,
-   "w": "Patch panels and wall jacks are punched down. Crimpers are for plugs."
+   "a": 0,
+   "w": "A crimper presses the plug onto the wires, while a punchdown tool is for jacks."
   },
   {
    "q": "You suspect a PC’s network port is dead. What proves it without another device?",
@@ -394,6 +394,44 @@
    ],
    "a": 0,
    "w": "The plug sends the port’s signal straight back, so the PC can test itself."
+  }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Open Pip’s tool bag. Match the tool to its job.",
+   "p": [
+    [
+     "Loopback plug",
+     "Sends a port’s signal back"
+    ],
+    [
+     "Cable tester",
+     "Checks every wire in a cable"
+    ],
+    [
+     "Cable stripper",
+     "Takes off the jacket"
+    ],
+    [
+     "Wi-Fi analyzer",
+     "Finds a less busy channel"
+    ],
+    [
+     "Network tap",
+     "Copies traffic to study"
+    ]
+   ],
+   "w": "Test the port, test the cable, then make a new one. The last two help you study a network."
+  },
+  {
+   "k": "fill",
+   "q": "You [crimp] a plug onto a cable. You [punch down] wires into a wall jack.",
+   "d": [
+    "glue",
+    "staple"
+   ],
+   "w": "Crimper for plugs, punchdown tool for jacks. Please leave the glue at home."
   }
  ]
 }

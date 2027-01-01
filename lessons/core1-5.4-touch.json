@@ -294,5 +294,36 @@
    "a": 1,
    "w": "Airplane mode turns the radios off. Toggling it is quick and erases nothing."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the phone’s bad mood to the first fix.",
+   "p": [
+    [
+     "It taps things by itself",
+     "Restart it, clean the screen"
+    ],
+    [
+     "The stylus does nothing",
+     "Charge it and pair it again"
+    ],
+    [
+     "New apps won’t install",
+     "Free up storage"
+    ],
+    [
+     "No signal and no Wi-Fi",
+     "Airplane mode on and off"
+    ]
+   ],
+   "w": "Start small. All of these fixes are quick, and none of them wipes the phone."
+  },
+  {
+   "k": "swipe",
+   "q": "Pop-ups everywhere, plus apps you never added? That’s probably malware.",
+   "a": true,
+   "w": "Apps don’t move in by themselves. Remove the strange ones, then scan the phone."
+  }
  ]
 }

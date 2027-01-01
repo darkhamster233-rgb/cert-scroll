@@ -209,5 +209,36 @@
    "a": 3,
    "w": "Constant photo uploads use a lot of data. Waiting for Wi-Fi keeps them off the data plan."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Dana from IT uses these words. Match them to their meaning.",
+   "p": [
+    [
+     "BYOD",
+     "Your own phone, used for work"
+    ],
+    [
+     "Corporate device",
+     "A phone the company owns"
+    ],
+    [
+     "MDM",
+     "Lets IT set rules on phones"
+    ],
+    [
+     "Data cap",
+     "The limit on your mobile data"
+    ]
+   ],
+   "w": "BYOD or corporate is about who owns the phone. MDM is about the rules on it."
+  },
+  {
+   "k": "swipe",
+   "q": "You lose your own phone, which has work mail on it. IT usually wipes just the work data.",
+   "a": true,
+   "w": "It’s your phone, so your own photos are usually left alone. Only the work part goes."
+  }
  ]
 }

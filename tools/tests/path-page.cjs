@@ -2,7 +2,7 @@
 const fs=require('fs');const css=fs.readFileSync('index.html','utf8').match(/<style>([\s\S]*?)<\/style>/)[1];
 const plan=fs.readFileSync('sim/core.js','utf8').match(/PLAN=\{[\s\S]*?t10'\}/)[0].replace('PLAN=','const PLAN=')+';';
 fs.writeFileSync('.build/path.html',`<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="../"><script>document.documentElement.dataset.look=new URLSearchParams(location.search).get('look')||'light'</script><link rel="stylesheet" href="path.css"><style>${css}</style></head><body><main id="stage"><section class="view page map" id="learn"></section><section class="view" id="other" hidden></section></main><nav id="nav"><button id="navb">Tab</button></nav>
-<script src="plus.js"></script><script src="lessons.js"></script><script src="art.js"></script><script src="path.js"></script><script>
+<script src="plus.js"></script><script src="lessons.js"></script><script src="art.js"></script><script src="drop.js"></script><script src="path.js"></script><script>
 ${plan}
 const AFTER={},HOME={};for(const c in PLAN)for(const x of PLAN[c].split('|')){const[n,l,...ids]=x.split(' ');AFTER[c+'|'+n+'|'+(l-1)]=ids;ids.forEach(i=>HOME[i]={c,n,l:+l})}
 const LOG=window.LOG=[],T0=window.T0={rate:1};let X=1;const S=window.TS=JSON.parse(sessionStorage.s||'{"les":{},"set":{},"boss":{}}');

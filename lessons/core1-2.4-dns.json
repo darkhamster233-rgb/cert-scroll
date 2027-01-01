@@ -219,5 +219,36 @@
    "a": 0,
    "w": "A CNAME points one name to another name."
   }
+ ],
+ "play": [
+  {
+   "k": "match",
+   "q": "Match the DNS record to what it does.",
+   "p": [
+    [
+     "A",
+     "Name to an IPv4 address"
+    ],
+    [
+     "AAAA",
+     "Name to an IPv6 address"
+    ],
+    [
+     "CNAME",
+     "Name to another name"
+    ],
+    [
+     "MX",
+     "Says which server takes the email"
+    ]
+   ],
+   "w": "Four As for the address that’s four times as long, and MX for mail."
+  },
+  {
+   "k": "swipe",
+   "q": "A TXT record can prove that you own a domain.",
+   "a": true,
+   "w": "TXT holds plain text, and it’s often used as proof."
+  }
  ]
 }

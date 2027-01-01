@@ -254,5 +254,28 @@
    "a": 1,
    "w": "Airplane mode usually turns the radios off together, and it’s one tap to check."
   }
+ ],
+ "play": [
+  {
+   "k": "order",
+   "q": "Pair a new headset. Put the steps in order, as in the video.",
+   "i": [
+    "Turn on Bluetooth on the phone",
+    "Put the headset in pairing mode",
+    "Tap the headset in the list",
+    "Enter the PIN, if it asks",
+    "Play a sound to test it"
+   ],
+   "w": "The headset shows up in the list only after both sides are ready. Always finish with a test."
+  },
+  {
+   "k": "fill",
+   "q": "A [SIM] is a tiny card that tells the network who you are. An [eSIM] does the same job, but it’s built in.",
+   "d": [
+    "GPS chip",
+    "PIN"
+   ],
+   "w": "Same job, no card. The e version is already inside the phone."
+  }
  ]
 }
