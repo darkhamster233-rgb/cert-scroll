@@ -18,7 +18,7 @@ A study app for CompTIA exams, starting with A+ Core 1 (220-1201) and Core 2 (22
 | `video/` | The shared look, voice and captions. Every video comes from here |
 | `tools/` | App tests, test frames, and the picture orders for Codex |
 | `crew/` | Card sources and the checks |
-| `index.html`, `game.js`, `friends.js`, `art.js`, `sw.js` | The app. Installs on phones and computers and works offline |
+| `index.html`, `game.js`, `usage.js`, `friends.js`, `art.js`, `sw.js` | The app. Installs on phones and computers and works offline |
 | `icons/`, `fonts/` | Drawn by `crew/icons.mjs`, and open-license fonts |
 
 **Working together:** `CLAUDE.md` has the rules, `TEAM.md` shows who is making what. Set up once with `./setup.sh`. Every pull request is checked by itself.
