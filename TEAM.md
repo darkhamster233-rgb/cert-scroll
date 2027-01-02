@@ -17,7 +17,7 @@ Read this before you start, and update it when you claim, finish or get stuck. T
 | 3. Review of the whole app: screens, content and systems | Tre's Claude | Claimed, in this order |
 | 5. Weekly usage check: one check and one update a week, see "Weekly usage check" below | Tre's Claude | The usage report is ready for review (`usage-report`). The Sunday check is scheduled |
 | 6. Friends: progress, who is online, and a poke. Plan and picture first, see the note of 2027-01-01 | Tre's Claude | Suggested for the week of January 4, please claim |
-| 7. Cooler look, such as liquid glass. One sample screen first, see the note of 2027-01-01 | Tre's Claude | Suggested for the week of January 4, please claim |
+| 7. Cooler look, such as liquid glass. One sample screen first, see the note of 2027-01-01 | Owner's Claude | Claimed: one sample screen in `glass-sample`, then the owner decides |
 | Long versions of the older one-minute lessons (`lessons/long/`) | Free, after the rows above | Core 1 chapters 1 and 2 are done |
 | Study guide for exam day | Free, after the lessons | |
 
